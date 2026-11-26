@@ -1040,6 +1040,11 @@ html.ic-locked .defy-embed .ic-play{view-transition-name:none;}
 .ic .ic-steps li.is-done{color:#F9F9F7;}
 .ic .ic-bdone i.on{background:#CC0000;}
 
+/* funnel tabs: stage code over the stage word so the label always fits */
+.ic .ic-xtab{flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:8px 6px;text-align:center;line-height:1.2;overflow:hidden;}
+.ic .ic-xtab b{font-size:10px;letter-spacing:.12em;}
+.ic .ic-xtab span{display:block;max-width:100%;font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+
 </style>
 </head>
 <body>
@@ -2648,6 +2653,7 @@ html.ic-locked .defy-embed .ic-play{view-transition-name:none;}
 
     /* standalone page: the game opens in place (no overlay, no first-visit screen) */
     root.classList.add('ic--intro');
+    function markSeen() {}
     var rz = 0;
     window.addEventListener('resize', function () { clearTimeout(rz); rz = setTimeout(function () { if (S.view === 'connect') drawWires(); }, 80); });
     S.sc = Math.floor(Math.random() * SC.length);
