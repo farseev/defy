@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en" class="landing-open">
+<head>
+<script>
+/* First screen = the Defy game landing. Visitors who already chose "Enter site" (this session),
+   or who arrive via an internal link (/#main, /#platform …) go straight to the website. */
+(function(){try{var h=location.hash, s=sessionStorage.getItem('defy_entered');
+ if(s==='1'||(h&&h.length>1)){document.documentElement.className='entered';}}catch(e){}})();
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Defy — AI insight &amp; automation platform for agencies</title>
+<meta name="description" content="Defy gives independent agencies and in-house brand teams the AI intelligence stack the big networks built: competitor &amp; audience insight, Claude-native MCP and agentic workflows.">
+<link rel="canonical" href="https://defygroup.ai/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Defy Group Limited">
+<meta name="theme-color" content="#0a0a0a">
+<meta name="keywords" content="AI platform for agencies, agency AI, independent agency, social listening for agencies, competitor intelligence, audience insight, agentic workflows, Defy Monitor, Defy MCP, Defy Agents">
+<link rel="alternate" hreflang="en" href="https://defygroup.ai/">
+<link rel="alternate" hreflang="x-default" href="https://defygroup.ai/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Defy">
+<meta property="og:url" content="https://defygroup.ai/">
+<meta property="og:title" content="Win pitches &amp; deliver faster with our AI platform — Defy">
+<meta property="og:description" content="Defy gives independent agencies and in-house brand teams the AI intelligence stack the big networks built: competitor &amp; audience insight, Claude-native MCP and agentic workflows.">
+<meta property="og:image" content="https://defygroup.ai/og-default.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Win pitches &amp; deliver faster with our AI platform — Defy">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Win pitches &amp; deliver faster with our AI platform — Defy">
+<meta name="twitter:description" content="Defy gives independent agencies and in-house brand teams the AI intelligence stack the big networks built: competitor &amp; audience insight, Claude-native MCP and agentic workflows.">
+<meta name="twitter:image" content="https://defygroup.ai/og-default.jpg">
+<meta name="twitter:image:alt" content="Win pitches &amp; deliver faster with our AI platform — Defy">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Defy Journal" href="/blog/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Defy 洞察" href="/blog/zh/feed.xml">
+<link rel="alternate" type="text/plain" title="LLM index" href="/llms.txt">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LPDJLDH8ZT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LPDJLDH8ZT');
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,800;0,900;1,400;1,900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/defy-blog.css">
+<script type="application/ld+json">{"@type":"Organization","@id":"https://defygroup.ai/#org","name":"Defy","legalName":"Defy Group Limited","url":"https://defygroup.ai/","logo":{"@type":"ImageObject","url":"https://defygroup.ai/apple-touch-icon.png","width":180,"height":180},"@context":"https://schema.org","description":"Defy is the insight and automation platform for agencies that punch above their weight: live competitor, audience and conversation intelligence (Defy Monitor), the ability to interrogate it inside Claude (Defy MCP), and agentic workflows that take the repetitive delivery off your team (Defy Agents) — the same capability the holding networks built for millions, without the build cost or maintenance burden.","email":"talktous@defygroup.ai","slogan":"The insight & automation platform for agencies that punch above their weight.","image":"https://defygroup.ai/og-default.jpg","knowsLanguage":["en","zh-Hans","es","pt","fr","de"],"founder":[{"@type":"Person","name":"Ian Cassidy","jobTitle":"CEO & Co-Founder","image":"https://defygroup.ai/assets/img/founder-ian.jpg","description":"20 years in creative agencies; built and scaled SHARE Creative and led a private-equity exit to Bridgepoint."},{"@type":"Person","name":"Alek Farseev","jobTitle":"CTO & Co-Founder","image":"https://defygroup.ai/assets/img/founder-alek.jpg","description":"AI professor based in Singapore; leads all technical development at Defy."}],"contactPoint":{"@type":"ContactPoint","contactType":"sales","email":"talktous@defygroup.ai","availableLanguage":["en","zh"]}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://defygroup.ai/#website","url":"https://defygroup.ai/","name":"Defy","publisher":{"@id":"https://defygroup.ai/#org"},"inLanguage":"en"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Defy Monitor","applicationCategory":"BusinessApplication","operatingSystem":"Web","url":"https://defygroup.ai/#platform","description":"Live competitor, audience and conversation intelligence on every client and category you work in.","provider":{"@id":"https://defygroup.ai/#org"},"audience":{"@type":"BusinessAudience","name":"Marketing agencies and in-house brand teams"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Defy MCP","applicationCategory":"BusinessApplication","operatingSystem":"Web","url":"https://defygroup.ai/#platform","description":"Interrogate Defy's competitor and audience data inside Claude — prompt it like a co-worker, no dashboard to learn.","provider":{"@id":"https://defygroup.ai/#org"},"audience":{"@type":"BusinessAudience","name":"Marketing agencies and in-house brand teams"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Defy Agents","applicationCategory":"BusinessApplication","operatingSystem":"Web","url":"https://defygroup.ai/#platform","description":"Agentic workflows that handle repetitive agency delivery such as reporting, so people focus on the work that wins.","provider":{"@id":"https://defygroup.ai/#org"},"audience":{"@type":"BusinessAudience","name":"Marketing agencies and in-house brand teams"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://defygroup.ai/#faq","mainEntity":[{"@type":"Question","name":"What is Defy?","acceptedAnswer":{"@type":"Answer","text":"Defy is an AI insight and automation platform for marketing agencies and in-house brand teams. It combines Defy Monitor (live competitor, audience and conversation intelligence), Defy MCP (interrogate that data inside Claude, no dashboard to learn) and Defy Agents (agentic workflows for repetitive delivery), so independents get the analytical and AI capability of the holding networks without the build cost."}},{"@type":"Question","name":"Who is Defy for?","acceptedAnswer":{"@type":"Answer","text":"Independent agencies — creative, media, CRM, influencer, PR and social shops — that compete against holding-company networks, and brands with in-house teams that want direct access to the same intelligence stack without an agency margin layered on top."}},{"@type":"Question","name":"How is Defy different from building our own AI stack?","acceptedAnswer":{"@type":"Answer","text":"Building and maintaining an analytics and AI stack takes engineers, data pipelines and constant upkeep. Defy gives you a ready-made stack you can run for every client and category, with insight that traces back to the real published content behind it — without the development cost or the maintenance burden."}},{"@type":"Question","name":"Which brands and agencies use Defy?","acceptedAnswer":{"@type":"Answer","text":"SharkNinja's internal strategy team uses Defy Monitor to understand LATAM markets and build test-and-learn strategies. UK CRM agency Enchant uses Defy Monitor to automate CRM insight and campaign deployment for all its clients."}},{"@type":"Question","name":"Who founded Defy?","acceptedAnswer":{"@type":"Answer","text":"Defy was founded by Ian Cassidy (CEO), who spent 20 years in creative agencies, built and scaled SHARE Creative and led a nine-figure private-equity exit to Bridgepoint, and Alek Farseev (CTO), an AI professor based in Singapore who leads all of Defy's technical development."}},{"@type":"Question","name":"How do I get started or log in?","acceptedAnswer":{"@type":"Answer","text":"Email talktous@defygroup.ai to start a conversation — no pitch. Existing users log in to the Defy platform at cloud.defygroup.ai."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://defygroup.ai/#webpage","url":"https://defygroup.ai/","name":"Defy — The AI insight & automation platform for agencies","isPartOf":{"@id":"https://defygroup.ai/#website"},"about":{"@id":"https://defygroup.ai/#org"},"inLanguage":"en","primaryImageOfPage":"https://defygroup.ai/og-default.jpg","speakable":{"@type":"SpeakableSpecification","cssSelector":["#answer-box",".hero h1"]}}</script>
+
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+<style>
+
+:root{--red:#cc0000;--red-dark:#990000;--black:#0a0a0a;--charcoal:#2d2d2d;--grey:#777;--border:#e8e6e1;--warm:#f9f9f7;--cream:#f3f1ec;--white:#fff}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{font-family:'DM Sans',sans-serif;color:var(--charcoal);background:var(--black);overflow-x:hidden}
+.sq{display:inline-block;width:10px;height:10px;background:var(--red);margin-left:3px;vertical-align:baseline}
+.sq-sm{display:inline-block;width:7px;height:7px;background:var(--red);margin-left:2px;vertical-align:baseline}
+.sq-lg{display:inline-block;width:14px;height:14px;background:var(--red);margin-left:4px;vertical-align:baseline}
+
+#landing{min-height:100vh;min-height:100dvh;background:var(--black);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative}
+#landing::before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent,transparent 119px,rgba(255,255,255,.012) 119px,rgba(255,255,255,.012) 120px);pointer-events:none}
+#landing .logo-img{width:clamp(220px,36vw,420px);margin-bottom:8px;position:relative;z-index:2}
+#landing .tag{color:var(--grey);font-size:16px;margin-top:20px;letter-spacing:1px;position:relative;z-index:2;max-width:520px;line-height:1.6}
+#landing .btns{display:flex;gap:20px;margin-top:48px;flex-wrap:wrap;justify-content:center;position:relative;z-index:2}
+.cbtn{padding:18px 40px;font-family:'DM Sans',sans-serif;font-weight:700;font-size:13px;letter-spacing:3px;text-transform:uppercase;cursor:pointer;border:none;transition:all .3s}
+.cb1{background:transparent;color:var(--grey);border:1px solid #444}.cb1:hover{border-color:var(--white);color:var(--white)}
+.cb2{background:var(--red);color:var(--white)}.cb2:hover{background:var(--red-dark);transform:scale(1.04)}
+
+#normal-site{display:none;background:var(--warm)}
+
+.hero{background:var(--black);padding:90px 60px 90px;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent,transparent 119px,rgba(255,255,255,.012) 119px,rgba(255,255,255,.012) 120px);pointer-events:none}
+.hero .bk{position:absolute;top:28px;right:60px;color:#fff;font-size:13px;font-weight:700;cursor:pointer;background:transparent;border:1px solid var(--red);padding:10px 20px;font-family:'DM Sans';letter-spacing:2px;text-transform:uppercase;z-index:3}.hero .bk:hover{background:var(--red)}
+.hero .logo-img{width:130px;margin-bottom:40px;position:relative;z-index:2}
+.hero h1{font-family:'Playfair Display',serif;font-weight:900;font-size:clamp(40px,6vw,76px);color:var(--white);line-height:1.02;letter-spacing:-2px;position:relative;z-index:2;max-width:1000px}
+.hero p{color:var(--grey);font-size:clamp(16px,2vw,21px);margin-top:28px;max-width:640px;line-height:1.6;position:relative;z-index:2;font-family:'Playfair Display',serif;font-style:italic}
+
+.sec{padding:96px 60px;max-width:1280px;margin:0 auto}
+.eyebrow{font-size:11px;color:var(--red);font-weight:700;letter-spacing:5px;text-transform:uppercase;margin-bottom:14px}
+.sec-h{font-family:'Playfair Display',serif;font-weight:800;font-size:clamp(32px,4.5vw,52px);color:var(--black);line-height:1.1;letter-spacing:-1px;margin-bottom:18px}
+.sec-h .it{font-style:italic;font-weight:400;color:var(--grey)}
+.sec-lead{font-size:17px;color:#555;line-height:1.8;max-width:640px}
+
+.punch{background:var(--cream)}
+.punch-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:48px}
+.punch-card{background:var(--white);border:1px solid var(--border);border-left:3px solid var(--red);padding:36px 34px}
+.punch-card h3{font-family:'Playfair Display',serif;font-weight:800;font-size:23px;color:var(--red);margin-bottom:14px}
+.punch-card p{font-size:15px;color:#555;line-height:1.75}
+
+.platform{background:var(--warm)}
+.prod-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:48px}
+.prod-card{background:var(--white);border:1px solid var(--border);position:relative;transition:all .4s;overflow:hidden;display:flex;flex-direction:column}
+.prod-card:hover{border-color:var(--red);transform:translateY(-4px);box-shadow:0 18px 50px rgba(0,0,0,.08)}
+.prod-shot{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top center;border-bottom:1px solid var(--border);background:#f1f1f1}
+.prod-body{padding:30px 28px 34px}
+.prod-card .num{font-family:'Playfair Display',serif;font-style:italic;font-size:15px;color:var(--red);margin-bottom:10px}
+.prod-card h3{font-family:'Playfair Display',serif;font-weight:800;font-size:25px;color:var(--black);margin-bottom:8px}
+.prod-card .uline{width:36px;height:2px;background:var(--red);margin:0 0 16px}
+.prod-card p{font-size:14.5px;color:#555;line-height:1.75}
+
+.clients{background:var(--cream)}
+.client-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:40px;margin:48px auto 0;max-width:860px}
+.client-logo-wrap{height:80px;display:flex;align-items:center;justify-content:center;margin-bottom:22px}
+.client-logo-wrap img{max-height:54px;max-width:200px;width:auto;object-fit:contain}
+.client-type{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--red);font-weight:700;margin-bottom:12px}
+.client-card{text-align:center}.client-card p{font-size:14.5px;color:#555;line-height:1.75}
+
+.team{background:var(--warm)}
+.team-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:48px}
+.tmc{display:flex;flex-direction:column;align-items:center;text-align:center}
+.tmc img{width:150px;height:150px;border-radius:50%;object-fit:cover;border:3px solid var(--red);margin-bottom:22px}
+.tmc h3{font-family:'Playfair Display',serif;font-weight:800;font-size:23px;color:var(--black);margin-bottom:2px}
+.tmc .role{font-size:11px;color:var(--red);font-weight:700;letter-spacing:2px;text-transform:uppercase;margin-bottom:14px}
+.tmc p{font-size:14.5px;color:#555;line-height:1.7;max-width:420px}
+
+.cta{background:var(--red);padding:96px 60px;text-align:center}
+.cta h2{font-family:'Playfair Display',serif;font-weight:900;font-size:clamp(32px,5vw,46px);color:var(--white);letter-spacing:-1px}
+.cta p{font-size:18px;color:rgba(255,255,255,.8);margin:18px auto 36px;max-width:560px;line-height:1.6}
+.cta a{display:inline-block;padding:17px 46px;background:var(--white);color:var(--red);font-weight:700;font-size:13px;text-decoration:none;letter-spacing:3px;text-transform:uppercase;transition:all .3s}
+.cta a:hover{background:var(--cream);transform:translateY(-2px)}
+
+footer{background:var(--black);padding:48px 60px;text-align:center}
+footer .logo-img{width:110px;margin-bottom:14px;opacity:.9}
+footer p{color:#555;font-size:12px;letter-spacing:1px}
+
+#game-site{display:none;background:#050510;min-height:100vh;min-height:100dvh}
+#gc{display:block;width:100vw;height:100vh}
+#ghud{position:fixed;top:0;left:0;right:0;padding:14px 28px;display:flex;justify-content:space-between;align-items:flex-start;z-index:100;pointer-events:none;background:linear-gradient(180deg,rgba(5,5,16,.95),transparent)}
+#ghud .gl{font-family:'Press Start 2P',monospace;font-size:12px;color:var(--red)}
+#ghud .gs{font-family:'Press Start 2P',monospace;font-size:10px;color:#fff}
+#ghud .gh{font-family:'Press Start 2P',monospace;font-size:7px;color:#555;margin-top:6px}
+#gbk{position:fixed;top:14px;right:20px;z-index:100;background:rgba(5,5,16,.85);border:1px solid #333;color:#fff;padding:8px 18px;font-family:'Press Start 2P',monospace;font-size:7px;cursor:pointer;pointer-events:all}
+#gbk:hover{border-color:var(--red);color:var(--red)}
+#win{display:none;position:fixed;top:0;left:0;right:0;bottom:0;z-index:300;background:#050510;align-items:center;justify-content:center;flex-direction:column;text-align:center;padding:48px}
+#win h2{font-family:'Press Start 2P',monospace;font-size:28px;color:var(--red);margin-bottom:16px;line-height:1.5}
+#win p{font-family:'Press Start 2P',monospace;font-size:9px;color:#888;max-width:520px;line-height:2.2;margin-bottom:32px}
+#win .btns{display:flex;gap:16px;flex-wrap:wrap;justify-content:center}
+
+@media(max-width:900px){
+  .sec,.cta,.hero{padding-left:24px;padding-right:24px}
+  .hero .bk{right:24px}
+  .punch-grid,.prod-grid,.client-grid,.team-grid{grid-template-columns:1fr}
+  footer{padding:36px 24px}
+}
+
+/* ---- multi-page website layer ---- */
+#landing{position:fixed;inset:0;z-index:400;overflow:auto}
+html.entered #landing{display:none}
+html.landing-open body{overflow:hidden}
+#normal-site{display:block}
+img{height:auto}
+.mh{position:sticky;top:0;z-index:120;background:rgba(10,10,10,.92);backdrop-filter:blur(10px);border-bottom:1px solid #1d1d1d}
+.mh-in{max-width:1280px;margin:0 auto;padding:0 60px;height:68px;display:flex;align-items:center;gap:30px}
+.mh-logo img{width:84px;height:auto;display:block}
+.mh-nav{display:flex;gap:26px}
+.mh-nav a{color:#bbb;text-decoration:none;font-size:14px;font-weight:500;letter-spacing:.02em}
+.mh-nav a:hover{color:#fff;box-shadow:inset 0 -2px 0 var(--red)}
+.mh-r{margin-left:auto;display:flex;gap:10px;align-items:center}
+.mbtn{display:inline-flex;align-items:center;padding:10px 18px;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;border:1px solid #444;color:#fff;background:transparent;cursor:pointer;font-family:'DM Sans',sans-serif;white-space:nowrap}
+.mbtn:hover{border-color:#fff}
+.mbtn.r{background:var(--red);border-color:var(--red)}.mbtn.r:hover{background:var(--red-dark);border-color:var(--red-dark)}
+.mbtn.g{border-color:#333;color:#888;font-size:11px}.mbtn.g:hover{color:#fff;border-color:#fff}
+.mmenu{display:none;background:none;border:1px solid #333;color:#fff;width:42px;height:38px;font-size:18px;cursor:pointer}
+.hero{padding-top:70px}
+.team-grid .tmc img{width:190px;height:190px;border:3px solid var(--red)}
+.answer{background:var(--warm)}
+.answer-lead{background:var(--white);border:1px solid var(--border);border-left:3px solid var(--red);padding:30px 34px;margin-top:34px;font-size:18px;line-height:1.75;color:var(--black);max-width:900px}
+.faq-list{margin-top:34px;max-width:900px}
+.faq-list details{border-bottom:1px solid var(--border);padding:20px 0}
+.faq-list summary{list-style:none;cursor:pointer;font-family:'Playfair Display',serif;font-weight:800;font-size:21px;color:var(--black);display:flex;justify-content:space-between;gap:20px}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary::after{content:"+";color:var(--red);font-size:28px;line-height:1}
+.faq-list details[open] summary::after{content:"–"}
+.faq-list details p{margin-top:12px;font-size:16px;line-height:1.8;color:#555}
+.cta .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.cta a.o{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.55)}
+.cta a.o:hover{border-color:#fff;background:transparent}
+.fgrid{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:30px;text-align:left}
+.fgrid h4{color:#fff;font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin-bottom:14px}
+.fgrid a{display:block;color:#999;text-decoration:none;font-size:14px;margin-bottom:9px}.fgrid a:hover{color:#fff}
+.fgrid .about{color:#777;font-size:13.5px;line-height:1.7;max-width:34ch}
+footer .fbot{max-width:1180px;margin:34px auto 0;padding-top:20px;border-top:1px solid #1f1f1f;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:900px){
+ .mh-in{padding:0 20px}.mh-nav{display:none;position:absolute;top:68px;left:0;right:0;background:#0a0a0a;flex-direction:column;gap:0;padding:6px 20px 16px;border-bottom:1px solid #222}
+ .mh-nav.open{display:flex}.mh-nav a{padding:12px 0;border-bottom:1px solid #1a1a1a}.mmenu{display:block}.mh-r .mbtn.o,.mh-r .mbtn.g{display:none}
+ .fgrid{grid-template-columns:1fr 1fr}.answer-lead{padding:22px}
+}
+@media(max-width:560px){.fgrid{grid-template-columns:1fr}.mh-r .mbtn.r{padding:9px 12px;letter-spacing:.08em}}
+</style>
+<noscript><style>#landing{display:none!important}html.landing-open body{overflow:auto}</style></noscript>
+</head>
+<body>
+<div id="landing" role="dialog" aria-label="Defy — choose how to enter">
+<img class="logo-img" src="/assets/img/defy-logo-white.svg" alt="Defy" width="420" height="181">
+<p class="tag">The insight &amp; automation platform for agencies that punch above their weight.</p>
+<div class="btns">
+<button class="cbtn cb1" onclick="showNormal()">Enter site</button>
+<button class="cbtn cb2" onclick="showGame()">Defy my expectations</button>
+</div>
+</div>
+<div id="normal-site">
+<header class="mh">
+  <div class="mh-in">
+    <a class="mh-logo" href="#main" aria-label="Defy home"><img src="/assets/img/defy-logo-white.svg" alt="Defy" width="84" height="36"></a>
+    <nav class="mh-nav" aria-label="Primary">
+      <a href="#main">Main</a>
+      <a href="#platform">Platform</a>
+      <a href="#clients">Clients</a>
+      <a href="#team">Team</a>
+      <a href="/blog/" onclick="try{gtag('event','blog_click',{location:'nav'})}catch(e){}">Journal</a>
+    </nav>
+    <div class="mh-r">
+      <button class="mbtn g" onclick="goHome()" title="Back to the Defy game">▶ Play</button>
+      <a class="mbtn o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'nav'})}catch(e){}">Log in</a>
+      <a data-defy-book data-loc="nav" class="mbtn r" href="https://calendly.com/harry-defygroup/30min" target="_blank" rel="noopener" onclick="try{gtag('event','contact_click',{location:'nav'})}catch(e){}">Book a demo</a>
+      <button class="mmenu" aria-label="Menu" aria-expanded="false" onclick="var n=document.querySelector('.mh-nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">☰</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<div class="hero">
+<h1>Win pitches &amp; deliver faster with our AI platform<span class="sq-lg"></span></h1>
+<p>The insight and automation platform for agencies that punch above their weight.</p>
+</div>
+<section class="sec punch" style="max-width:none" aria-label="Why we exist">
+<div style="max-width:1280px;margin:0 auto">
+<div class="eyebrow">Why we exist</div>
+<h2 class="sec-h">We help you <span class="it">punch above your weight</span><span class="sq-sm"></span></h2>
+<p class="sec-lead">Independent agencies and in-house brand teams are competing against networks that have spent millions on analytics, AI and intelligence stacks. We level the playing field.</p>
+<div class="punch-grid">
+<div class="punch-card"><h3>For independent agencies</h3><p>The same analytical and AI capability as the holding networks — without the huge development cost or the maintenance burden.</p></div>
+<div class="punch-card"><h3>For brands with in-house teams</h3><p>Direct access to the same intelligence stack the big networks sell their clients — without the agency margin layered on top.</p></div>
+</div>
+</div>
+</section>
+<section id="platform" class="sec platform" style="max-width:none" aria-label="The platform">
+<div style="max-width:1280px;margin:0 auto">
+<div class="eyebrow">The platform</div>
+<h2 class="sec-h">Your own <span class="it">AI intelligence platform</span><span class="sq-sm"></span></h2>
+<p class="sec-lead">Everything an expensive in-house data and AI team used to do — in one stack you can run for your clients.</p>
+<div class="prod-grid">
+<div class="prod-card"><picture><source type="image/webp" srcset="/assets/img/shot-monitor-900.webp 900w, /assets/img/shot-monitor-1600.webp 1600w" sizes="(max-width:900px) 100vw, 400px"><img class="prod-shot" src="/assets/img/shot-monitor.jpg" alt="Defy Monitor Content Library: an inferred-audience treemap comparing Avis Budget Group, Enterprise and Hertz across 55 organic posts and 86,245 engagements" width="1600" height="1000" loading="lazy"></picture><div class="prod-body"><div class="num">01</div><h3>Defy Monitor</h3><div class="uline"></div><p>Live competitor, audience and conversation intelligence on every client and category you work in.</p></div></div>
+<div class="prod-card"><picture><source type="image/webp" srcset="/assets/img/shot-mcp-900.webp 900w, /assets/img/shot-mcp-1600.webp 1600w" sizes="(max-width:900px) 100vw, 400px"><img class="prod-shot" src="/assets/img/shot-mcp.jpg" alt="Defy MCP connected in Claude: two content strategies generated from a Land Rover Discovery buyer-themes analysis" width="1600" height="1000" loading="lazy"></picture><div class="prod-body"><div class="num">02</div><h3>Defy MCP</h3><div class="uline"></div><p>Interrogate that data inside Claude. Your team prompts it like a co-worker — no dashboard to learn.</p></div></div>
+<div class="prod-card"><picture><source type="image/webp" srcset="/assets/img/shot-agents-900.webp 900w, /assets/img/shot-agents-1600.webp 1600w" sizes="(max-width:900px) 100vw, 400px"><img class="prod-shot" src="/assets/img/shot-agents.jpg" alt="Defy Agents CRM &amp; Email Agent: an agent-drafted re-engagement email waiting for human approval, with open-rate and on-brand scores" width="1600" height="1000" loading="lazy"></picture><div class="prod-body"><div class="num">03</div><h3>Defy Agents</h3><div class="uline"></div><p>Agentic workflows that handle the repetitive delivery, so your people focus on the work that wins.</p></div></div>
+</div>
+</div>
+</section>
+<section id="clients" class="sec clients" style="max-width:none" aria-label="Current clients">
+<div style="max-width:1280px;margin:0 auto">
+<div class="eyebrow">Current clients</div>
+<h2 class="sec-h">Already adopted by <span class="it">global brands and agencies</span><span class="sq-sm"></span></h2>
+<div class="client-grid">
+<div class="client-card"><div class="client-logo-wrap"><img src="/assets/img/logo-sharkninja.png" alt="SharkNinja" width="449" height="120" loading="lazy"></div><div class="client-type">Internal strategy team</div><p>Adopted Defy Monitor to understand the LATAM markets and build strategies it could quickly test and learn.</p></div>
+
+<div class="client-card"><div class="client-logo-wrap"><img src="/assets/img/logo-enchant.png" alt="Enchant" width="132" height="120" loading="lazy"></div><div class="client-type">UK CRM agency</div><p>Adopted Defy Monitor to automate their approach to CRM delivery — insight and deployment of campaigns for all their clients.</p></div>
+</div>
+</div>
+</section>
+<section id="team" class="sec team" style="max-width:none" aria-label="Who we are">
+<div style="max-width:1100px;margin:0 auto">
+<div class="eyebrow" style="text-align:center">Who we are</div>
+<h2 class="sec-h" style="text-align:center">Founded by agency folk who <span class="it">understand your business</span>, and an AI professor who <span class="it">builds what it needs next</span><span class="sq-sm"></span></h2>
+<div class="team-grid">
+<div class="tmc">
+<picture><source type="image/webp" srcset="/assets/img/founder-ian.webp"><img src="/assets/img/founder-ian.jpg" alt="Ian Cassidy, CEO and co-founder of Defy" width="600" height="600" loading="lazy"></picture>
+<h3>Ian Cassidy</h3>
+<div class="role">CEO &amp; Co-Founder</div>
+<p>20 years in creative agencies. Built and scaled SHARE Creative, then led a successful private equity exit to Bridgepoint for nine figures. Now building the tools that help agencies compete with the large networks.</p>
+</div>
+<div class="tmc">
+<picture><source type="image/webp" srcset="/assets/img/founder-alek.webp"><img src="/assets/img/founder-alek.jpg" alt="Alek Farseev, CTO and co-founder of Defy" width="600" height="600" loading="lazy"></picture>
+<h3>Alek Farseev</h3>
+<div class="role">CTO &amp; Co-Founder</div>
+<p>AI professor based in Singapore. Leads all technical development at Defy. Founder, public speaker and published author.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="faq" class="sec answer" style="max-width:none" aria-label="Defy in plain terms">
+<div style="max-width:1280px;margin:0 auto">
+<div class="eyebrow">In one line</div>
+<h2 class="sec-h">What Defy is, <span class="it">in plain terms</span><span class="sq-sm"></span></h2>
+<p class="answer-lead" id="answer-box">Defy is the insight and automation platform for agencies that punch above their weight: live competitor, audience and conversation intelligence (Defy Monitor), the ability to interrogate it inside Claude (Defy MCP), and agentic workflows that take the repetitive delivery off your team (Defy Agents) — the same capability the holding networks built for millions, without the build cost or maintenance burden.</p>
+<div class="faq-list">
+<details open><summary>What is Defy?</summary><p>Defy is an AI insight and automation platform for marketing agencies and in-house brand teams. It combines Defy Monitor (live competitor, audience and conversation intelligence), Defy MCP (interrogate that data inside Claude, no dashboard to learn) and Defy Agents (agentic workflows for repetitive delivery), so independents get the analytical and AI capability of the holding networks without the build cost.</p></details>
+<details><summary>Who is Defy for?</summary><p>Independent agencies — creative, media, CRM, influencer, PR and social shops — that compete against holding-company networks, and brands with in-house teams that want direct access to the same intelligence stack without an agency margin layered on top.</p></details>
+<details><summary>How is Defy different from building our own AI stack?</summary><p>Building and maintaining an analytics and AI stack takes engineers, data pipelines and constant upkeep. Defy gives you a ready-made stack you can run for every client and category, with insight that traces back to the real published content behind it — without the development cost or the maintenance burden.</p></details>
+<details><summary>Which brands and agencies use Defy?</summary><p>SharkNinja&#39;s internal strategy team uses Defy Monitor to understand LATAM markets and build test-and-learn strategies. UK CRM agency Enchant uses Defy Monitor to automate CRM insight and campaign deployment for all its clients.</p></details>
+<details><summary>Who founded Defy?</summary><p>Defy was founded by Ian Cassidy (CEO), who spent 20 years in creative agencies, built and scaled SHARE Creative and led a nine-figure private-equity exit to Bridgepoint, and Alek Farseev (CTO), an AI professor based in Singapore who leads all of Defy&#39;s technical development.</p></details>
+<details><summary>How do I get started or log in?</summary><p>Email talktous@defygroup.ai to start a conversation — no pitch. Existing users log in to the Defy platform at cloud.defygroup.ai.</p></details>
+</div>
+</div>
+</section>
+<section class="cta" aria-label="Contact">
+<h2>Ready to punch above your weight?<span class="sq" style="background:#fff"></span></h2>
+<p>Let us show you the same intelligence stack the big networks guard so closely. No pitch — just a conversation.</p>
+<div class="row"><a data-defy-lead data-loc="home_cta" href="mailto:talktous@defygroup.ai" onclick="try{gtag('event','contact_click',{location:'home_cta'})}catch(e){}">Start a conversation</a><a class="o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'home_cta'})}catch(e){}">Log in</a></div>
+</section>
+</main>
+<footer>
+<div class="fgrid">
+<div><img class="logo-img" src="/assets/img/defy-logo-white.svg" alt="Defy" width="110" height="47"><p class="about">The insight &amp; automation platform for agencies that punch above their weight.</p></div>
+<div><h4>Defy</h4><a href="#main">Main</a><a href="#platform">Platform</a><a href="#clients">Clients</a><a href="#team">Team</a><a href="#faq">FAQ</a></div>
+<div><h4>Contact</h4><a href="mailto:talktous@defygroup.ai">talktous@defygroup.ai</a><a href="https://cloud.defygroup.ai" rel="noopener">Log in</a><a href="/llms.txt">llms.txt</a><a href="/blog/feed.xml">RSS</a></div>
+</div>
+<div class="fbot"><p>&copy; 2026 Defy Group Limited. All rights reserved.</p><p>defygroup.ai</p></div>
+</footer>
+</div>
+<div id="game-site">
+<div id="ghud"><div style="pointer-events:none"><div class="gl">DEFY.</div><div class="gh">ARROWS MOVE / CLICK OR UP TO SHOOT</div><div class="gs" style="margin-top:14px">DEFIED <span id="sc">0</span>/<span id="st">0</span></div></div></div>
+<canvas id="gc"></canvas>
+<button id="gbk" onclick="goHome()">BACK</button>
+</div>
+<div id="win">
+<h2>ALL PROCESSES DEFIED.</h2>
+<p>You obliterated every annoying agency process. Timesheets, scope creep, manual reporting. All automated by AI.</p>
+<div class="btns">
+<button class="cbtn cb1" onclick="showNormal()">See the full website</button>
+<button class="cbtn cb2" onclick="replayGame()">Play again</button>
+</div>
+</div>
+<script>
+var DOCEL=document.documentElement;
+function $id(i){return document.getElementById(i);}
+function showNormal(){$id("landing").style.display="none";$id("game-site").style.display="none";$id("win").style.display="none";$id("normal-site").style.display="block";DOCEL.classList.add("entered");DOCEL.classList.remove("landing-open");try{sessionStorage.setItem("defy_entered","1");}catch(e){}window.scrollTo(0,0);document.body.style.overflow="auto";gameOn=false;try{gtag('event','enter_site');}catch(e){}}
+function showGame(){$id("landing").style.display="none";$id("normal-site").style.display="none";$id("game-site").style.display="block";document.body.style.overflow="hidden";startGame();try{gtag('event','play_game');}catch(e){}}
+function goHome(){DOCEL.classList.remove("entered");DOCEL.classList.add("landing-open");$id("landing").style.display="flex";$id("normal-site").style.display="none";$id("game-site").style.display="none";$id("win").style.display="none";gameOn=false;window.scrollTo(0,0);}
+function replayGame(){$id("win").style.display="none";$id("game-site").style.display="block";document.body.style.overflow="hidden";startGame();}
+document.querySelectorAll('.mh-nav a').forEach(function(a){a.addEventListener('click',function(){document.querySelector('.mh-nav').classList.remove('open');});});
+var RS=[[0,0,0,0,0,0,0,3,3,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,3,3,0,0,0,0,0,0,0],[0,0,0,0,0,3,3,3,3,3,3,0,0,0,0,0],[0,0,0,0,3,1,1,1,1,1,1,3,0,0,0,0],[0,0,0,3,1,1,1,1,1,1,1,1,3,0,0,0],[0,0,0,3,1,2,1,1,1,2,1,1,3,0,0,0],[0,0,0,3,1,2,1,1,1,2,1,1,3,0,0,0],[0,0,0,3,1,1,1,3,1,1,1,1,3,0,0,0],[0,0,3,1,1,1,1,1,1,1,1,1,1,3,0,0],[0,0,3,1,3,3,1,1,1,3,3,1,1,3,0,0],[0,3,1,1,1,1,1,1,1,1,1,1,1,1,3,0],[0,3,1,1,1,1,1,1,1,1,1,1,1,1,3,0],[0,0,3,3,0,0,3,3,3,3,0,0,3,3,0,0],[0,0,3,3,0,0,3,3,3,3,0,0,3,3,0,0]];
+var RC={"1":"#ccc","2":"#cc0000","3":"#555"};
+var EL=["TIMESHEETS","MONTHLY REPORTS","STATUS MEETINGS","SCOPE CREEP","CLIENT AMENDS","BUDGET TRACKING","RESOURCE PLANNING","MANUAL RESIZING","INVOICE CHASING","COMPETITOR AUDITS"];
+var EE=["⏱","📊","🗣","📐","✏","💰","📋","🖼","📨","🔍"];
+var cv,cx,W,H,gameOn=false,pl,bul,crt,par,scr,stm,ky={},mx=null,umx=false,done;
+function dpx(c,d,x,y,s,co){var r,cl,v;for(r=0;r<d.length;r++){for(cl=0;cl<d[r].length;cl++){v=d[r][cl];if(v>0&&co[v]){c.fillStyle=co[v];c.fillRect(x+cl*s,y+r*s,s,s);}}}}
+function startGame(){cv=document.getElementById("gc");cx=cv.getContext("2d");W=cv.width=window.innerWidth;H=cv.height=window.innerHeight;var ps=Math.max(3,Math.min(5,Math.floor(W/200)));pl={x:W/2,y:H-170,w:16*ps,h:14*ps,s:ps,cd:0};bul=[];crt=[];par=[];scr=0;stm=0;gameOn=true;umx=false;mx=null;done={};document.getElementById("sc").textContent="0";document.getElementById("st").textContent=EL.length;spw();window.onresize=function(){W=cv.width=window.innerWidth;H=cv.height=window.innerHeight;};document.onkeydown=function(e){ky[e.key]=true;if(e.key==="ArrowUp"||e.key===" "){e.preventDefault();fire();}};document.onkeyup=function(e){ky[e.key]=false;};cv.onmousemove=function(e){mx=e.clientX;umx=true;};cv.onmousedown=function(){fire();};cv.ontouchmove=function(e){e.preventDefault();mx=e.touches[0].clientX;umx=true;};cv.ontouchstart=function(e){e.preventDefault();mx=e.touches[0].clientX;umx=true;fire();};requestAnimationFrame(tick);}
+function spw(){var rem=[],i;for(i=0;i<EL.length;i++){if(!done[i]){var has=false;var j;for(j=0;j<crt.length;j++){if(crt[j].idx===i)has=true;}if(!has)rem.push(i);}}if(rem.length===0)return;var n=Math.min(3,rem.length);var k;for(k=rem.length-1;k>0;k--){var r=Math.floor(Math.random()*(k+1));var t=rem[k];rem[k]=rem[r];rem[r]=t;}for(i=0;i<n;i++){var idx=rem[i];var cw=120+Math.random()*40;crt.push({idx:idx,x:Math.random()*(W-cw-40)+20,y:-68-Math.random()*200,w:cw,h:68,vy:0.5+Math.random()*0.5,vx:(Math.random()-0.5)*0.8,hp:2,fl:0});}}
+function fire(){if(pl.cd>0)return;pl.cd=12;var bx=pl.x+pl.w/2-2,by=pl.y-4;bul.push({x:bx,y:by,w:4,h:12});var i;for(i=0;i<5;i++){par.push({x:bx+2,y:by,vx:(Math.random()-0.5)*3,vy:-Math.random()*4,l:1,d:0.06,s:2+Math.random()*2,c:"#cc0000"});}}
+function tick(){if(!gameOn)return;cx.fillStyle="#050510";cx.fillRect(0,0,W,H);var i;cx.fillStyle="#1a1a2e";for(i=0;i<60;i++){cx.fillRect((i*137.5+Date.now()*0.001*(i%3+1))%W,(i*89.3+Date.now()*0.002*(i%2+1))%H,1,1);}cx.fillStyle="rgba(255,255,255,0.008)";for(i=0;i<H;i+=3){cx.fillRect(0,i,W,1);}if(umx&&mx!==null){pl.x+=(mx-pl.w/2-pl.x)*0.12;}if(ky["ArrowLeft"]||ky["a"]){pl.x-=5;umx=false;}if(ky["ArrowRight"]||ky["d"]){pl.x+=5;umx=false;}if(pl.x<0)pl.x=0;if(pl.x>W-pl.w)pl.x=W-pl.w;if(pl.cd>0)pl.cd--;dpx(cx,RS,pl.x,pl.y,pl.s,RC);if(pl.cd>8){cx.fillStyle="rgba(204,0,0,"+((pl.cd-8)/4)+")";cx.fillRect(pl.x+pl.w/2-3,pl.y-4,6,6);}cx.fillStyle="#cc0000";cx.font="700 8px 'Press Start 2P',monospace";cx.textAlign="center";cx.fillText("AI BOT",pl.x+pl.w/2,pl.y+pl.h+14);for(i=0;i<bul.length;i++){bul[i].y-=10;}var nb=[];for(i=0;i<bul.length;i++){if(bul[i].y>-20)nb.push(bul[i]);}bul=nb;cx.fillStyle="#cc0000";cx.shadowColor="#cc0000";cx.shadowBlur=8;for(i=0;i<bul.length;i++){cx.fillRect(bul[i].x,bul[i].y,bul[i].w,bul[i].h);}cx.shadowBlur=0;stm++;if(stm>180){stm=0;spw();}for(i=0;i<crt.length;i++){var cr=crt[i];cr.y+=cr.vy;cr.x+=cr.vx;if(cr.x<10)cr.vx=Math.abs(cr.vx);if(cr.x+cr.w>W-10)cr.vx=-Math.abs(cr.vx);if(cr.y>H+50){cr.y=-cr.h-Math.random()*150;cr.x=Math.random()*(W-cr.w-40)+20;}if(cr.fl>0)cr.fl--;cx.shadowColor=cr.fl>0?"#ff4444":"rgba(204,0,0,0.25)";cx.shadowBlur=cr.fl>0?15:4;cx.fillStyle=cr.fl>0?"#2a0000":"#111118";cx.fillRect(cr.x,cr.y,cr.w,cr.h);cx.strokeStyle=cr.fl>0?"#ff4444":"#cc0000";cx.lineWidth=1.5;cx.strokeRect(cr.x,cr.y,cr.w,cr.h);cx.shadowBlur=0;cx.fillStyle="#cc0000";cx.fillRect(cr.x,cr.y,18,3);cx.font="20px sans-serif";cx.textAlign="center";cx.fillText(EE[cr.idx],cr.x+cr.w/2,cr.y+26);cx.fillStyle="#aaa";cx.font="700 7px 'Press Start 2P',monospace";cx.fillText(EL[cr.idx],cr.x+cr.w/2,cr.y+44);cx.fillStyle="#330000";cx.fillRect(cr.x+8,cr.y+cr.h-8,cr.w-16,3);cx.fillStyle="#cc0000";cx.fillRect(cr.x+8,cr.y+cr.h-8,(cr.w-16)*(cr.hp/2),3);}var bi,ci;for(bi=bul.length-1;bi>=0;bi--){var b=bul[bi];for(ci=crt.length-1;ci>=0;ci--){var c2=crt[ci];if(b.x<c2.x+c2.w&&b.x+b.w>c2.x&&b.y<c2.y+c2.h&&b.y+b.h>c2.y){bul.splice(bi,1);c2.hp--;c2.fl=8;for(i=0;i<8;i++){par.push({x:b.x,y:b.y,vx:(Math.random()-0.5)*6,vy:(Math.random()-0.5)*6,l:1,d:0.04,s:2+Math.random()*3,c:"#cc0000"});}if(c2.hp<=0){scr++;done[c2.idx]=true;document.getElementById("sc").textContent=scr;for(i=0;i<40;i++){par.push({x:c2.x+c2.w/2,y:c2.y+c2.h/2,vx:(Math.random()-0.5)*14,vy:(Math.random()-0.5)*14,l:1,d:0.015+Math.random()*0.02,s:2+Math.random()*5,c:Math.random()>0.4?"#cc0000":"#ff6644"});}for(i=0;i<15;i++){par.push({x:c2.x+c2.w/2,y:c2.y+c2.h/2,vx:(Math.random()-0.5)*10,vy:(Math.random()-0.5)*10,l:1,d:0.02,s:2+Math.random()*3,c:"#fff"});}par.push({x:c2.x+c2.w/2,y:c2.y+c2.h/2,vx:0,vy:-1.5,l:1,d:0.012,s:0,c:"t",tx:"AUTOMATED!"});crt.splice(ci,1);if(scr>=EL.length){setTimeout(function(){gameOn=false;document.getElementById("game-site").style.display="none";document.getElementById("win").style.display="flex";},800);}}break;}}}var np=[];for(i=0;i<par.length;i++){var pp=par[i];pp.x+=(pp.vx||0);pp.y+=(pp.vy||0);if(pp.c!=="t")pp.vy=(pp.vy||0)+0.08;pp.l-=pp.d;if(pp.l>0)np.push(pp);}par=np;for(i=0;i<par.length;i++){var p2=par[i];if(p2.c==="t"){cx.globalAlpha=p2.l;cx.fillStyle="#cc0000";cx.font="700 10px 'Press Start 2P',monospace";cx.textAlign="center";cx.fillText(p2.tx,p2.x,p2.y);cx.globalAlpha=1;}else{cx.globalAlpha=p2.l;cx.fillStyle=p2.c;cx.fillRect(p2.x,p2.y,p2.s,p2.s);cx.globalAlpha=1;}}cx.strokeStyle="#1a1a2e";cx.lineWidth=1;cx.beginPath();cx.moveTo(0,H-40);cx.lineTo(W,H-40);cx.stroke();var dst=[],di;for(di=0;di<EL.length;di++){if(done[di])dst.push(di);}if(dst.length>0){cx.font="700 7px 'Press Start 2P',monospace";cx.textAlign="left";for(di=0;di<dst.length;di++){var yp2=65+12+di*16;cx.fillStyle="#cc0000";cx.fillText("\u2713",12,yp2);cx.fillStyle="#ff8888";cx.fillText(EL[dst[di]],28,yp2);}}requestAnimationFrame(tick);}
+
+</script>
+<script src="/assets/js/defy-contact.js" defer></script>
+</body>
+</html>
