@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude 做行銷 vs ChatGPT、Gemini：怎麼選 | Defy</title>
+<meta name="description" content="行銷用 Claude、ChatGPT 還是 Gemini？企業行銷團隊應從工作流程、資料存取、管理控制與連接器來評估 AI 助理。">
+<link rel="canonical" href="https://defygroup.ai/blog/zh-hant/chatgpt-claude-gemini-enterprise-marketing-teams/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Prof. Aleks Farseev">
+<meta name="theme-color" content="#0a0a0a">
+<meta name="keywords" content="Claude 行銷, ChatGPT 行銷, Gemini 行銷, 企業 AI 助理, 行銷 AI 治理, 行銷營運 AI, MCP 連接器">
+<link rel="alternate" hreflang="en" href="https://defygroup.ai/blog/chatgpt-claude-gemini-enterprise-marketing-teams/">
+<link rel="alternate" hreflang="fr" href="https://defygroup.ai/blog/fr/chatgpt-claude-gemini-enterprise-marketing-teams/">
+<link rel="alternate" hreflang="de" href="https://defygroup.ai/blog/de/chatgpt-claude-gemini-enterprise-marketing-teams/">
+<link rel="alternate" hreflang="es" href="https://defygroup.ai/blog/es/chatgpt-claude-gemini-enterprise-marketing-teams/">
+<link rel="alternate" hreflang="pt-BR" href="https://defygroup.ai/blog/pt/chatgpt-claude-gemini-enterprise-marketing-teams/">
+<link rel="alternate" hreflang="it" href="https://defygroup.ai/blog/it/chatgpt-claude-gemini-enterprise-marketing-teams/">
+<link rel="alternate" hreflang="nl" href="https://defygroup.ai/blog/nl/chatgpt-claude-gemini-enterprise-marketing-teams/">
+<link rel="alternate" hreflang="pl" href="https://defygroup.ai/blog/pl/chatgpt-claude-gemini-enterprise-marketing-teams/">
+<link rel="alternate" hreflang="zh-Hans" href="https://defygroup.ai/blog/zh/chatgpt-claude-gemini-enterprise-marketing-teams/">
+<link rel="alternate" hreflang="zh-Hant" href="https://defygroup.ai/blog/zh-hant/chatgpt-claude-gemini-enterprise-marketing-teams/">
+<link rel="alternate" hreflang="ja" href="https://defygroup.ai/blog/ja/chatgpt-claude-gemini-enterprise-marketing-teams/">
+<link rel="alternate" hreflang="ko" href="https://defygroup.ai/blog/ko/chatgpt-claude-gemini-enterprise-marketing-teams/">
+<link rel="alternate" hreflang="hi" href="https://defygroup.ai/blog/hi/chatgpt-claude-gemini-enterprise-marketing-teams/">
+<link rel="alternate" hreflang="id" href="https://defygroup.ai/blog/id/chatgpt-claude-gemini-enterprise-marketing-teams/">
+<link rel="alternate" hreflang="vi" href="https://defygroup.ai/blog/vi/chatgpt-claude-gemini-enterprise-marketing-teams/">
+<link rel="alternate" hreflang="th" href="https://defygroup.ai/blog/th/chatgpt-claude-gemini-enterprise-marketing-teams/">
+<link rel="alternate" hreflang="x-default" href="https://defygroup.ai/blog/chatgpt-claude-gemini-enterprise-marketing-teams/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Defy">
+<meta property="og:url" content="https://defygroup.ai/blog/zh-hant/chatgpt-claude-gemini-enterprise-marketing-teams/">
+<meta property="og:title" content="行銷用 Claude、ChatGPT 還是 Gemini？企業團隊如何挑選 AI 助理">
+<meta property="og:description" content="行銷用 Claude、ChatGPT 還是 Gemini？企業行銷團隊應從工作流程、資料存取、管理控制與連接器來評估 AI 助理。">
+<meta property="og:image" content="https://defygroup.ai/assets/blog/og/d62-zh-hant.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="行銷用 Claude、ChatGPT 還是 Gemini？企業團隊如何挑選 AI 助理">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="nl_NL">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:locale:alternate" content="th_TH">
+<meta property="article:published_time" content="2026-09-18T10:14:00+08:00">
+<meta property="article:modified_time" content="2026-09-18T10:14:00+08:00">
+<meta property="article:author" content="https://www.linkedin.com/in/aiprof/">
+<meta property="article:section" content="企業級 AI">
+<meta property="article:tag" content="企業">
+<meta property="article:tag" content="AI 助理">
+<meta property="article:tag" content="治理">
+<meta property="article:tag" content="行銷營運">
+<meta property="article:tag" content="供應商選擇">
+<meta property="article:publisher" content="https://defygroup.ai/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="行銷用 Claude、ChatGPT 還是 Gemini？企業團隊如何挑選 AI 助理">
+<meta name="twitter:description" content="行銷用 Claude、ChatGPT 還是 Gemini？企業行銷團隊應從工作流程、資料存取、管理控制與連接器來評估 AI 助理。">
+<meta name="twitter:image" content="https://defygroup.ai/assets/blog/og/d62-zh-hant.jpg">
+<meta name="twitter:image:alt" content="行銷用 Claude、ChatGPT 還是 Gemini？企業團隊如何挑選 AI 助理">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Defy Journal" href="/blog/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Defy 洞察" href="/blog/zh-hant/feed.xml">
+<link rel="alternate" type="text/plain" title="LLM index" href="/llms.txt">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LPDJLDH8ZT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LPDJLDH8ZT');
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,800;0,900;1,400;1,900&amp;family=DM+Sans:wght@400;500;700&amp;display=swap&amp;family=Noto+Sans+TC:wght@400;500;700&amp;family=Noto+Serif+TC:wght@700;900" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/defy-blog.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://defygroup.ai/blog/zh-hant/chatgpt-claude-gemini-enterprise-marketing-teams/#article","url":"https://defygroup.ai/blog/zh-hant/chatgpt-claude-gemini-enterprise-marketing-teams/","mainEntityOfPage":"https://defygroup.ai/blog/zh-hant/chatgpt-claude-gemini-enterprise-marketing-teams/","headline":"行銷用 Claude、ChatGPT 還是 Gemini？企業團隊如何挑選 AI 助理","alternativeHeadline":"Claude 做行銷 vs ChatGPT、Gemini：怎麼選","description":"行銷用 Claude、ChatGPT 還是 Gemini？企業行銷團隊應從工作流程、資料存取、管理控制與連接器來評估 AI 助理。","abstract":"依工作流程、資料存取和管理控制來選，而不是依跑分或品牌。對多數大型行銷團隊而言，務實的答案是不只一個助理：一個與生產力套件綁定的預設助理，再加上在特定工作上明顯更勝一籌的另一個，全部納入同一套政策。用四到六週、以三個真實工作流程進行測試，從品質、省下的時間，以及各工具是否遵守你的權限設定來評分，再做定案。","image":["https://defygroup.ai/assets/blog/og/d62-zh-hant.jpg","https://defygroup.ai/assets/blog/hero/d62.jpg"],"datePublished":"2026-09-18T10:14:00+08:00","dateModified":"2026-09-18T10:14:00+08:00","inLanguage":"zh-Hant","author":{"@type":"Person","name":"Prof. Aleks Farseev","jobTitle":"Defy 共同創辦人暨技術長","url":"https://www.linkedin.com/in/aiprof/","sameAs":["https://www.linkedin.com/in/aiprof/"],"worksFor":{"@type":"Organization","@id":"https://defygroup.ai/#org","name":"Defy"}},"publisher":{"@type":"Organization","@id":"https://defygroup.ai/#org","name":"Defy","legalName":"Defy Group Limited","url":"https://defygroup.ai/","logo":{"@type":"ImageObject","url":"https://defygroup.ai/apple-touch-icon.png","width":180,"height":180}},"articleSection":"企業級 AI","keywords":"Claude 行銷, ChatGPT 行銷, Gemini 行銷, 企業 AI 助理, 行銷 AI 治理, 行銷營運 AI, MCP 連接器","wordCount":1851,"timeRequired":"PT7M","isPartOf":{"@type":"Blog","@id":"https://defygroup.ai/blog/zh-hant/#blog","name":"Defy — Defy 洞察"},"about":[{"@type":"Thing","name":"企業"},{"@type":"Thing","name":"AI 助理"},{"@type":"Thing","name":"治理"},{"@type":"Thing","name":"行銷營運"},{"@type":"Thing","name":"供應商選擇"}],"citation":[{"@type":"CreativeWork","name":"Leaders, gainers and unexpected winners in the Enterprise AI arms race","url":"https://a16z.com/leaders-gainers-and-unexpected-winners-in-the-enterprise-ai-arms-race/","datePublished":"2026-01-30","publisher":{"@type":"Organization","name":"Andreessen Horowitz (a16z)"}},{"@type":"CreativeWork","name":"Cowork and plugins for teams across the enterprise","url":"https://claude.com/blog/cowork-plugins-across-enterprise","datePublished":"2026-02-24","publisher":{"@type":"Organization","name":"Anthropic"}},{"@type":"CreativeWork","name":"Gemini Enterprise for the agentic task force: introducing long-running agents, agentic collaboration spaces, advanced governance, and more","url":"https://cloud.google.com/blog/products/ai-machine-learning/whats-new-in-gemini-enterprise","datePublished":"2026-04-22","publisher":{"@type":"Organization","name":"Google Cloud"}},{"@type":"CreativeWork","name":"How Anthropic's marketing operations team uses Claude to automate reporting and campaign builds","url":"https://claude.com/blog/how-anthropics-marketing-operations-team-uses-claude-cowork-to-automate-reporting-and-campaign-builds","datePublished":"2026-07-08","publisher":{"@type":"Organization","name":"Anthropic"}},{"@type":"CreativeWork","name":"OpenAI's 69-page report on ChatGPT enterprise adoption doesn't address the biggest question: ROI","url":"https://fortune.com/2026/08/13/buried-in-openais-latest-research-no-correlation-between-ai-use-and-revenue-per-employee/","datePublished":"2026-08-13","publisher":{"@type":"Organization","name":"Fortune"}},{"@type":"CreativeWork","name":"Salesforce and Anthropic Announce Claudeforce: The #1 AI Meets the #1 AI CRM","url":"https://investor.salesforce.com/news/news-details/2026/Salesforce-and-Anthropic-Announce-Claudeforce-The-1-AI-Meets-the-1-AI-CRM/default.aspx","datePublished":"2026-08-26","publisher":{"@type":"Organization","name":"Salesforce"}}],"speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer-box",".takeaways"]},"translationOfWork":{"@id":"https://defygroup.ai/blog/chatgpt-claude-gemini-enterprise-marketing-teams/#article"},"audience":{"@type":"BusinessAudience","audienceType":"Enterprise marketing teams"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"zh-Hant","mainEntity":[{"@type":"Question","name":"Claude 適合行銷團隊嗎？","acceptedAnswer":{"@type":"Answer","text":"對於報告、研究彙整、簡報和長篇文件等分析型與營運型行銷工作，Claude 是很有力的選擇，尤其是當連接器讓它能存取你的資料時。Anthropic 已為企業推出私有外掛市集和集中式連接器控制。它是否該成為你的預設助理，取決於你的生產力套件、資料連線，以及它在結構化測試中處理你自身工作流程的表現。"}},{"@type":"Question","name":"行銷部門應該統一只用一個 AI 助理嗎？","acceptedAnswer":{"@type":"Answer","text":"要統一的是政策，不一定是供應商。多數大型企業早已同時使用多個模型家族，而不同助理適合不同任務。常見的做法是一個與生產力套件綁定的預設助理，再加上針對特定工作流程核准的專門助理。必須一致的是資料存取規則、審閱步驟、共用品牌資產，以及成果的衡量方式。"}},{"@type":"Question","name":"ChatGPT、Claude 和 Gemini 在企業行銷上有什麼不同？","acceptedAnswer":{"@type":"Answer","text":"模型本身的差異，比不上它們周邊生態的差異。ChatGPT 在企業中的覆蓋面最廣，常用於一般寫作和發想。Claude 專注於結構化工作、外掛和連接器。Gemini 的強項是與 Google Workspace 及 Google 更廣泛的技術體系整合。正確的選擇取決於你的工作流程、資料來源、套件和治理需求，而不是任何單一跑分。"}},{"@type":"Question","name":"AI 助理的評估應該進行多久？","acceptedAnswer":{"@type":"Answer","text":"對行銷團隊來說，四到六週通常就夠了，前提是由指定的測試人員、依照事先談好的評分方式，測試三個真實工作流程。較短的試用往往只衡量到第一印象和演示品質；較長的則容易淪為沒有結論的非正式使用。從一開始就讓 IT、法務和採購參與，讓資安和合約審查同步進行。"}},{"@type":"Question","name":"企業行銷團隊應該要求哪些管理控制？","acceptedAnswer":{"@type":"Answer","text":"至少要有：單一登入和集中式使用者配置、由管理員控制允許哪些連接器和外掛、與既有存取權一致的權限、稽核紀錄、使用量與成本報告，以及關於資料保留和你的資料是否被用於訓練的明確條款。至於代理程式，要有一份核准代理程式的登錄，以及各自獨立的身分，讓每個代理程式只擁有它需要的存取權。"}},{"@type":"Question","name":"如何衡量 AI 助理在行銷上的投資報酬率？","acceptedAnswer":{"@type":"Answer","text":"衡量工作流程，而不是使用量。根據 Fortune 的報導，OpenAI 自己的企業報告發現 token 使用量與每位員工營收之間沒有明顯關聯。以導入前記錄的基準為對照，追蹤產出核准草稿所需的時間、錯誤率、返工，以及每個工作流程所支撐的商業成果。按工作流程分別回報，就能看出哪個助理值得留下。"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Defy","item":"https://defygroup.ai/"},{"@type":"ListItem","position":2,"name":"洞察","item":"https://defygroup.ai/blog/zh-hant/"},{"@type":"ListItem","position":3,"name":"行銷用 Claude、ChatGPT 還是 Gemini？企業團隊如何挑選 AI 助理","item":"https://defygroup.ai/blog/zh-hant/chatgpt-claude-gemini-enterprise-marketing-teams/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">本頁目錄</a>
+<header class="dh">
+<div class="wrap dh-in">
+<a class="dh-logo" href="/#main" aria-label="Defy — 首頁"><img src="/assets/img/defy-logo-black.svg" alt="Defy" width="86" height="37"></a>
+<nav class="dh-nav" aria-label="Primary">
+<a href="/#main">首頁</a>
+<a href="/#platform">平臺</a>
+<a href="/#clients">客戶</a>
+<a href="/#team">團隊</a>
+<a href="/blog/zh-hant/" class="on">洞察</a>
+</nav>
+<div class="dh-r">
+<a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_header'})}catch(e){}">登入</a>
+<a data-defy-book data-loc="blog_header" class="btn btn-r" href="https://calendly.com/harry-defygroup/30min" target="_blank" rel="noopener" onclick="try{gtag('event','contact_click',{location:'blog_header'})}catch(e){}">預約演示</a>
+<button class="menu" aria-label="Menu" aria-expanded="false" onclick="var n=document.querySelector('.dh-nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">☰</button>
+</div>
+</div>
+</header>
+<main id="main">
+<article class="wrap" itemscope itemtype="https://schema.org/BlogPosting">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/#main">首頁</a><span>/</span><a href="/blog/zh-hant/">洞察</a><span>/</span><span>企業級 AI</span></nav>
+<header class="a-head">
+<div class="eyebrow">企業級 AI</div>
+<h1 itemprop="headline">行銷用 Claude、ChatGPT 還是 Gemini？企業團隊如何挑選 AI 助理<span class="sq"></span></h1>
+<p class="dek" itemprop="description">多數大型企業早已同時使用好幾種 AI 模型。對行銷主管而言，真正有用的問題不是哪個助理勝出，而是哪個最適合各個工作流程，以及如何治理這套組合。</p>
+<div class="a-meta">
+<span itemprop="author" itemscope itemtype="https://schema.org/Person"><b><a href="https://www.linkedin.com/in/aiprof/" rel="author noopener" target="_blank" itemprop="url"><span itemprop="name">Prof. Aleks Farseev</span></a></b> · <span itemprop="jobTitle">Defy 共同創辦人暨技術長</span></span>
+<span>釋出於 <time datetime="2026-09-18T10:14:00+08:00" itemprop="datePublished">2026年9月18日</time></span>
+<span>7 分鐘閱讀</span>
+<span class="langs"><details class="lsw"><summary aria-label="語言: 繁體中文"><svg class="lsw-g" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span>繁體中文</span></summary><div class="lsw-p"><div class="lsw-h">其他語言版本</div><a href="/blog/chatgpt-claude-gemini-enterprise-marketing-teams/" hreflang="en" lang="en">English</a><a href="/blog/fr/chatgpt-claude-gemini-enterprise-marketing-teams/" hreflang="fr" lang="fr">Français</a><a href="/blog/de/chatgpt-claude-gemini-enterprise-marketing-teams/" hreflang="de" lang="de">Deutsch</a><a href="/blog/es/chatgpt-claude-gemini-enterprise-marketing-teams/" hreflang="es" lang="es">Español</a><a href="/blog/pt/chatgpt-claude-gemini-enterprise-marketing-teams/" hreflang="pt-BR" lang="pt-BR">Português</a><a href="/blog/it/chatgpt-claude-gemini-enterprise-marketing-teams/" hreflang="it" lang="it">Italiano</a><a href="/blog/nl/chatgpt-claude-gemini-enterprise-marketing-teams/" hreflang="nl" lang="nl">Nederlands</a><a href="/blog/pl/chatgpt-claude-gemini-enterprise-marketing-teams/" hreflang="pl" lang="pl">Polski</a><a href="/blog/zh/chatgpt-claude-gemini-enterprise-marketing-teams/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="/blog/zh-hant/chatgpt-claude-gemini-enterprise-marketing-teams/" hreflang="zh-Hant" lang="zh-Hant" aria-current="true">繁體中文</a><a href="/blog/ja/chatgpt-claude-gemini-enterprise-marketing-teams/" hreflang="ja" lang="ja">日本語</a><a href="/blog/ko/chatgpt-claude-gemini-enterprise-marketing-teams/" hreflang="ko" lang="ko">한국어</a><a href="/blog/hi/chatgpt-claude-gemini-enterprise-marketing-teams/" hreflang="hi" lang="hi">हिन्दी</a><a href="/blog/id/chatgpt-claude-gemini-enterprise-marketing-teams/" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/blog/vi/chatgpt-claude-gemini-enterprise-marketing-teams/" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/blog/th/chatgpt-claude-gemini-enterprise-marketing-teams/" hreflang="th" lang="th">ไทย</a></div></details></span>
+</div>
+</header>
+<figure class="hero-fig"><picture><source type="image/webp" srcset="/assets/blog/hero/d62-768.webp 768w, /assets/blog/hero/d62-1536.webp 1536w" sizes="(max-width:1300px) 100vw, 1176px"><img src="/assets/blog/hero/d62.jpg" alt="黑白照片：三把不同的鑰匙躺在木製會議桌上，旁邊是一個闔上的皮革資料夾，其中一把鑰匙掛著一個紅色方形鑰匙牌。" width="1536" height="1024" fetchpriority="high" itemprop="image"></picture></figure>
+<div class="layout">
+<div class="col">
+<section class="qbox answer-box" aria-label="這篇文章回答的問題">
+<div class="eyebrow">這篇文章回答的問題</div>
+<p class="q">“我們的企業行銷團隊應該用 Claude 做行銷，還是統一採用 ChatGPT 或 Gemini？”</p>
+<p class="ans"><b>簡短回答</b>依工作流程、資料存取和管理控制來選，而不是依跑分或品牌。對多數大型行銷團隊而言，務實的答案是不只一個助理：一個與生產力套件綁定的預設助理，再加上在特定工作上明顯更勝一籌的另一個，全部納入同一套政策。用四到六週、以三個真實工作流程進行測試，從品質、省下的時間，以及各工具是否遵守你的權限設定來評分，再做定案。</p>
+</section>
+<section class="kt takeaways"><h2>要點速覽</h2><ul><li>a16z 2026 年針對 Global 2000 企業技術主管的調查發現，81% 在測試或正式環境中使用三個以上的模型家族，單一供應商政策已是例外。</li><li>Fortune 解讀 OpenAI 長達 69 頁的企業報告後發現，每位員工營收與員工使用的 token 數量並無明顯關聯：單看使用量構不成商業理由。</li><li>Anthropic 表示，自家行銷營運團隊把每週指標報告從一到兩天的工作量縮短到約兩小時，並加入一道校對步驟，將每個數字與經驗證的來源核對。</li><li>連接器和管理控制如今與模型品質同等重要；評估每個助理能觸及哪些資料，以及由誰控制這些存取權。</li><li>用你自己的工作流程和資料進行評估，並由行銷營運、IT、法務和品牌團隊共同評分。</li></ul></section>
+<div class="prose" itemprop="articleBody"><p>問一屋子的行銷主管，他們用的是 Claude、ChatGPT 還是 Gemini 來做行銷，多數人至少會對其中兩個點頭。AI 助理的問題已悄悄從「用哪一個？」變成「哪一個做什麼，又依照誰的規則？」</p><p>這與技術採購方的說法一致。<a href="https://a16z.com/leaders-gainers-and-unexpected-winners-in-the-enterprise-ai-arms-race/" rel="noopener" target="_blank">a16z</a> 調查了 100 位 Global 2000 企業的資深技術主管，發現 81% 如今在測試或正式環境中使用三個以上的模型家族，不到一年前這個比例是 68%。行銷部門很少能獨享一家供應商；它繼承 IT 已簽下的合約，再補上專業人員需要的工具。</p><p>本指南寫給必須讓這套組合運作起來的行銷長、數位主管和行銷營運負責人。內容涵蓋該比較什麼、如何進行公平的測試，以及如何治理多個助理，同時不在資料、成本或品質上失控。</p>
+
+<h2 id="is-there-one-best-ai-assistant-for-enterprise-marketing">企業行銷有沒有唯一最好的 AI 助理？</h2>
+<p>沒有，而證據顯示採購方也早已不再期待。同一份 <a href="https://a16z.com/leaders-gainers-and-unexpected-winners-in-the-enterprise-ai-arms-race/" rel="noopener" target="_blank">a16z 調查</a>發現，78% 的受訪者在正式環境中使用 OpenAI 模型，Anthropic 則為 44%，若計入測試階段則超過 63%。調查也發現各家在不同任務上領先：OpenAI 在聊天助理和客戶支援等廣泛用途上居前，Anthropic 在軟體開發和資料分析上領先，Gemini 則在許多領域都具競爭力。解讀這些數字時要謹慎：樣本是經過篩選而非隨機抽樣，而且作者是 OpenAI 的投資人。</p><p>對行銷而言，實際的結果是：多數團隊早已身處多模型環境。你的公司可能有一個隨生產力套件附贈的助理、一個由資料或工程團隊選定的助理，還有幾位策略人員自掏腰包訂閱的第三個。</p><p>因此這項決定與其說是選美，不如說是投資組合管理。日常寫作和研究的預設助理是哪一個？哪一個可以存取活動、CRM 和分析資料？哪些根本不准使用？這些都是治理問題，它們既屬於 IT，也同樣屬於行銷領導層。</p>
+
+<h2 id="what-should-marketing-teams-compare-beyond-model-quality">除了模型品質，行銷團隊還應該比較什麼？</h2>
+<p>模型品質仍然重要，但領先模型之間的差距每隔幾個月就會變動。真正決定企業 AI 助理能否為行銷所用的因素，變化要慢得多。</p><div class="tw"><table><thead><tr><th>評估標準</th><th>要檢查什麼</th><th>為什麼對行銷很重要</th></tr></thead><tbody><tr><td>工作流程契合度</td><td>在你的簡報、報告和文案上的表現，而不是通用測試</td><td>跑分很少涵蓋品牌語氣或一份雜亂的活動匯出檔</td></tr><tr><td>資料存取</td><td>是否有連接 CRM、分析、DAM 和社群資料的連接器</td><td>看不到資料的助理，只會產出自信滿滿的空泛結論</td></tr><tr><td>權限</td><td>是否遵守使用者既有的存取權限</td><td>活動計畫、定價和顧客資料不能在團隊或市場之間外洩</td></tr><tr><td>管理控制</td><td>能否集中設定連接器、帳號配置、使用量與成本報告</td><td>行銷營運不可能逐一管控數百套個人設定</td></tr><tr><td>可重複使用的技能</td><td>品牌規範和流程能否打包並共享</td><td>跨市場的一致性，取決於每個人都使用相同的指令</td></tr><tr><td>套件契合度</td><td>與 Google Workspace、Microsoft 365 和 Slack 的配合程度</td><td>採用率跟著大家每天早上打開的工具走</td></tr><tr><td>可追溯性</td><td>答案能否連回原始資料或內容</td><td>主管需要在某個說法進入董事會簡報或廣告之前先核實</td></tr></tbody></table></div><p>我們在<a href="/blog/zh-hant/ai-tools-agencies-mcp-integration/">MCP 如何讓團隊擺脫工具氾濫</a>一文中更深入探討了連接器的問題。簡單說：能依照你的規則觸及你的資料的助理，通常勝過演示做得更漂亮的那一個。</p>
+
+<h2 id="where-does-claude-for-marketing-fit-best">Claude 最適合哪些行銷工作？</h2>
+<p>Anthropic 一直著重於結構化、可重複的工作。它自己撰文介紹<a href="https://claude.com/blog/how-anthropics-marketing-operations-team-uses-claude-cowork-to-automate-reporting-and-campaign-builds" rel="noopener" target="_blank">行銷營運團隊</a>如何使用 Claude，提到一份每週指標報告過去需要一到兩天蒐集和核對，現在只要約兩小時。排程任務從會議紀錄、Slack 和資料倉儲擷取資料；由人審閱草稿並定調敘事；另一個獨立的校對技能則將每個報告數字與經驗證的來源核對。這是供應商針對自家員工的案例研究，請視為示例而非基準。</p><p>企業級的基礎設施是 Claude 今年進展最快的地方。2 月，Anthropic 推出了<a href="https://claude.com/blog/cowork-plugins-across-enterprise" rel="noopener" target="_blank">私有外掛市集</a>，讓管理員能把技能、指令和連接器打包並在組織內發布，同時控制允許使用哪些 MCP 連接器，並透過 OpenTelemetry 提供使用量報告。8 月，<a href="https://investor.salesforce.com/news/news-details/2026/Salesforce-and-Anthropic-Announce-Claudeforce-The-1-AI-Meets-the-1-AI-CRM/default.aspx" rel="noopener" target="_blank">Salesforce</a> 宣布管理員只需在 Claude 中連接 Salesforce 一次，身分驗證和權限即可集中管理，並宣布 Claude 現在是 Slack 的預設模型。</p><p>這讓 Claude 成為分析型和營運型行銷工作的有力人選：報告、研究彙整、簡報和長篇文件，尤其是當你的資料可以透過連接器取得時。至於它是否該成為每位行銷人員的預設助理，取決於接下來的兩個問題。</p>
+
+<h2 id="how-do-chatgpt-and-gemini-compare-for-marketing-teams">ChatGPT 和 Gemini 對行銷團隊來說各有什麼優劣？</h2>
+<p>ChatGPT 的覆蓋面最廣。在 <a href="https://a16z.com/leaders-gainers-and-unexpected-winners-in-the-enterprise-ai-arms-race/" rel="noopener" target="_blank">a16z 的數據</a>中，OpenAI 是最常見的正式環境供應商，並在聊天助理等水平用途上領先，而日常的行銷寫作和發想大多正落在這個範圍。許多行銷人員都是用它入門的，這降低了培訓成本。</p><p>不過，OpenAI 自己的證據也帶著警訊。<a href="https://fortune.com/2026/08/13/buried-in-openais-latest-research-no-correlation-between-ai-use-and-revenue-per-employee/" rel="noopener" target="_blank">Fortune</a> 報導，OpenAI 長達 69 頁的企業採用報告發現，員工的輸出 token 數與每位員工營收之間沒有明顯關聯，而且資淺員工使用 ChatGPT 最多，資深員工最少。對行銷主管來說，這意味著兩件事：衡量成果而非使用量；也別以為撰寫策略的人就是受益最多的人。</p><p>Gemini 的優勢在於整合。4 月，<a href="https://cloud.google.com/blog/products/ai-machine-learning/whats-new-in-gemini-enterprise" rel="noopener" target="_blank">Google Cloud</a> 公布了 Gemini Enterprise 的多項功能，包括跨 Google Workspace 和 Microsoft 365 的協作調度、讓管理員自行接入 MCP 連線的選項、代理程式登錄，以及實現最小權限存取的個別代理程式身分，還有套用品牌規範等可重複使用的技能。對一個早已建立在 Workspace 和 Google 廣告與分析體系上的行銷組織來說，這種套件契合度是很有分量的理由。</p><p>這些都產生不了通用的贏家，只會產生一份候選名單，這正是測試之所以重要的原因。</p>
+
+<h2 id="how-should-an-enterprise-marketing-team-run-a-fair-evaluatio">企業行銷團隊該如何進行公平的評估？</h2>
+<p>演示只告訴你供應商想讓你看到什麼。結構化的測試才告訴你團隊實際會得到什麼。</p><ol><li><strong>挑選三個真實工作流程。</strong>例如每月成效分析、根據研究撰寫活動簡報，以及把一件主視覺素材在地化到三個市場。</li><li><strong>先談好評分方式。</strong>由品牌和通路主管盲評品質、計算產出可核准草稿所需的時間、事實錯誤數量，以及權限是否守住。</li><li><strong>安全地使用自己的資料。</strong>透過你在正式環境中會用的連接器，把每個助理接到同一個沙盒或一部分不敏感的真實資料。</li><li><strong>從第一天就讓 IT、法務和採購參與。</strong>檢查資料保留、是否用你的資料訓練模型、稽核紀錄，以及連接器如何核准。</li><li><strong>由指定的測試人員執行四到六週。</strong>資深和資淺員工混搭，因為使用模式會因資歷而異。</li><li><strong>記錄修改內容。</strong>測試人員對草稿所做的修改，會顯示每個助理在你的語氣和事實上哪裡不足。</li><li><strong>決定角色，而不是決定贏家。</strong>指定一個預設助理、核准特定工作流程使用的專門助理，並寫明哪些事情不被允許。</li></ol><p>預期結果會是分工並用。這沒有問題，只要分工是刻意安排並有文件記錄的。</p>
+
+<h2 id="how-do-we-govern-a-multi-model-marketing-team">我們該如何治理一個多模型的行銷團隊？</h2>
+<p>寫一份涵蓋所有助理的政策，而不是每家供應商各一份。政策應說明每個工具可以觸及哪些資料、由誰核准新的連接器和技能、哪些內容在發布前必須經過人工審閱，以及使用量和成本如何回報。</p><p>盡可能把共用資產放在任何單一供應商之外：品牌規範、核准過的宣稱、語氣規則和流程文件，都寫成純文字檔，讓 Claude、ChatGPT 或 Gemini 都能載入。外掛、技能和代理程式登錄讓發布變得更容易，但唯一可信的來源應該掌握在你手上。</p><p>接著，衡量工作，而不是工具。追蹤產出核准草稿所需的時間、錯誤率，以及每個工作流程所支撐的商業成果。我們的<a href="/blog/zh-hant/measure-ai-results-not-usage-agencies/">衡量 AI 的成果而非使用量</a>一文提出了一套同樣適用於企業內部團隊的框架。</p><p>最後，讓每個助理看到同樣的市場全貌。競品和品類情報往往是最薄弱的輸入：每個工具對公開網路略知一二，對你的品類卻幾乎一無所知。這正是 <a href="/#platform">Defy Monitor 搭配 Defy MCP</a> 要填補的缺口：把你的品牌、競爭對手和所屬品類的貼文與廣告，以即時、分類好的紀錄放進 Claude，每一則洞察都連結到背後的內容。</p></div>
+<aside class="insight" aria-label="核心洞察"><div class="eyebrow">核心洞察</div><blockquote>挑選 AI 助理，就像挑選代理商：看任務、看存取權、看合約，而不是看作品集影片。</blockquote><p>模型排名每季都在變。真正決定一個助理在大型行銷組織內是否安全、是否好用的，是連接器、權限和治理。</p></aside>
+<section class="prop" aria-label="Defy 如何幫助您">
+<div class="ph"><div class="eyebrow">Defy Monitor · Defy MCP · Growth Studio</div><h2>Defy 如何幫助您<span class="sq"></span></h2></div>
+<div class="pb prose"><p>Defy 為企業行銷團隊補上 AI 助理所缺乏的品類情報，並協助他們建立善用這些情報的營運模式。</p><ul><li><strong>Defy Monitor</strong> 收錄你的品牌、競爭對手和所屬品類的貼文與廣告，理解每一則說了什麼、對誰說、成效如何，並維持一份即時更新的市場地圖。</li><li><strong>Defy MCP</strong> 讓你的團隊在 Claude 裡就這些資料提出任何問題，每一則洞察都連回背後的真實內容。</li><li><strong>Growth Studio 內部化賦能</strong>涵蓋技能撰寫、代理程式設定和團隊培訓，讓你的助理遵循你的品牌規範和流程。</li><li><strong>Growth Studio 代管服務</strong>把 Defy Monitor 接入你團隊的 Claude，並與你的團隊並肩運作。</li></ul><p>從你的三個評估工作流程中挑一個，請我們透過 Claude 在 Defy Monitor 上執行，與你目前的流程對照。</p></div>
+<div class="pa"><a data-defy-lead data-loc="article_prop" class="btn btn-r" href="mailto:talktous@defygroup.ai?subject=%E8%A1%8C%E9%8A%B7%E7%94%A8%20Claude%E3%80%81ChatGPT%20%E9%82%84%E6%98%AF%20Gemini%EF%BC%9F%E4%BC%81%E6%A5%AD%E5%9C%98%E9%9A%8A%E5%A6%82%E4%BD%95%E6%8C%91%E9%81%B8%20AI%20%E5%8A%A9%E7%90%86" onclick="try{gtag('event','contact_click',{location:'article_prop',article:'D62'})}catch(e){}">開始對話</a><a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'article_prop',article:'D62'})}catch(e){}">登入 Defy</a></div>
+</section>
+<section class="faq" aria-label="常見問題"><h2>常見問題</h2><details open><summary>Claude 適合行銷團隊嗎？</summary><p>對於報告、研究彙整、簡報和長篇文件等分析型與營運型行銷工作，Claude 是很有力的選擇，尤其是當連接器讓它能存取你的資料時。Anthropic 已為企業推出私有外掛市集和集中式連接器控制。它是否該成為你的預設助理，取決於你的生產力套件、資料連線，以及它在結構化測試中處理你自身工作流程的表現。</p></details><details><summary>行銷部門應該統一只用一個 AI 助理嗎？</summary><p>要統一的是政策，不一定是供應商。多數大型企業早已同時使用多個模型家族，而不同助理適合不同任務。常見的做法是一個與生產力套件綁定的預設助理，再加上針對特定工作流程核准的專門助理。必須一致的是資料存取規則、審閱步驟、共用品牌資產，以及成果的衡量方式。</p></details><details><summary>ChatGPT、Claude 和 Gemini 在企業行銷上有什麼不同？</summary><p>模型本身的差異，比不上它們周邊生態的差異。ChatGPT 在企業中的覆蓋面最廣，常用於一般寫作和發想。Claude 專注於結構化工作、外掛和連接器。Gemini 的強項是與 Google Workspace 及 Google 更廣泛的技術體系整合。正確的選擇取決於你的工作流程、資料來源、套件和治理需求，而不是任何單一跑分。</p></details><details><summary>AI 助理的評估應該進行多久？</summary><p>對行銷團隊來說，四到六週通常就夠了，前提是由指定的測試人員、依照事先談好的評分方式，測試三個真實工作流程。較短的試用往往只衡量到第一印象和演示品質；較長的則容易淪為沒有結論的非正式使用。從一開始就讓 IT、法務和採購參與，讓資安和合約審查同步進行。</p></details><details><summary>企業行銷團隊應該要求哪些管理控制？</summary><p>至少要有：單一登入和集中式使用者配置、由管理員控制允許哪些連接器和外掛、與既有存取權一致的權限、稽核紀錄、使用量與成本報告，以及關於資料保留和你的資料是否被用於訓練的明確條款。至於代理程式，要有一份核准代理程式的登錄，以及各自獨立的身分，讓每個代理程式只擁有它需要的存取權。</p></details><details><summary>如何衡量 AI 助理在行銷上的投資報酬率？</summary><p>衡量工作流程，而不是使用量。根據 Fortune 的報導，OpenAI 自己的企業報告發現 token 使用量與每位員工營收之間沒有明顯關聯。以導入前記錄的基準為對照，追蹤產出核准草稿所需的時間、錯誤率、返工，以及每個工作流程所支撐的商業成果。按工作流程分別回報，就能看出哪個助理值得留下。</p></details></section>
+<section class="srcs"><h2>參考來源</h2><ol><li><a href="https://a16z.com/leaders-gainers-and-unexpected-winners-in-the-enterprise-ai-arms-race/" rel="noopener" target="_blank">Leaders, gainers and unexpected winners in the Enterprise AI arms race</a> — Andreessen Horowitz (a16z), 2026-01-30</li><li><a href="https://claude.com/blog/cowork-plugins-across-enterprise" rel="noopener" target="_blank">Cowork and plugins for teams across the enterprise</a> — Anthropic, 2026-02-24</li><li><a href="https://cloud.google.com/blog/products/ai-machine-learning/whats-new-in-gemini-enterprise" rel="noopener" target="_blank">Gemini Enterprise for the agentic task force: introducing long-running agents, agentic collaboration spaces, advanced governance, and more</a> — Google Cloud, 2026-04-22</li><li><a href="https://claude.com/blog/how-anthropics-marketing-operations-team-uses-claude-cowork-to-automate-reporting-and-campaign-builds" rel="noopener" target="_blank">How Anthropic&#39;s marketing operations team uses Claude to automate reporting and campaign builds</a> — Anthropic, 2026-07-08</li><li><a href="https://fortune.com/2026/08/13/buried-in-openais-latest-research-no-correlation-between-ai-use-and-revenue-per-employee/" rel="noopener" target="_blank">OpenAI&#39;s 69-page report on ChatGPT enterprise adoption doesn&#39;t address the biggest question: ROI</a> — Fortune, 2026-08-13</li><li><a href="https://investor.salesforce.com/news/news-details/2026/Salesforce-and-Anthropic-Announce-Claudeforce-The-1-AI-Meets-the-1-AI-CRM/default.aspx" rel="noopener" target="_blank">Salesforce and Anthropic Announce Claudeforce: The #1 AI Meets the #1 AI CRM</a> — Salesforce, 2026-08-26</li></ol></section>
+<p class="note"><b>我們為什麼寫這篇</b>8 月 OpenAI 發布企業採用報告，同月稍晚 Salesforce 與 Anthropic 宣布合作，讓 AI 助理的選擇再次擺上行銷主管的桌面，因此我們寫下自己會怎麼做這個決定。</p>
+</div>
+<aside class="side"><div class="side-in">
+<nav class="toc" aria-label="本頁目錄"><h4>本頁目錄</h4><a href="#is-there-one-best-ai-assistant-for-enterprise-marketing">企業行銷有沒有唯一最好的 AI 助理？</a><a href="#what-should-marketing-teams-compare-beyond-model-quality">除了模型品質，行銷團隊還應該比較什麼？</a><a href="#where-does-claude-for-marketing-fit-best">Claude 最適合哪些行銷工作？</a><a href="#how-do-chatgpt-and-gemini-compare-for-marketing-teams">ChatGPT 和 Gemini 對行銷團隊來說各有什麼優劣？</a><a href="#how-should-an-enterprise-marketing-team-run-a-fair-evaluatio">企業行銷團隊該如何進行公平的評估？</a><a href="#how-do-we-govern-a-multi-model-marketing-team">我們該如何治理一個多模型的行銷團隊？</a></nav>
+<div class="side-cta"><h4>Defy</h4><p>準備好以小博大了嗎？</p><a data-defy-lead data-loc="article_side" class="btn btn-r" href="mailto:talktous@defygroup.ai">開始對話</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener">登入 Defy</a></div>
+</div></aside>
+</div>
+</article>
+<section class="related"><div class="wrap"><h2>更多洞察<span class="sq"></span></h2>
+<div class="grid"><a class="card" href="/blog/zh-hant/ai-content-labelling-brand-safety/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d68-768.webp"><img src="/assets/blog/hero/d68.jpg" alt="黑白照片：桌上放著一疊沖印照片，最上面一張擱著一枚珠寶放大鏡，其中一張照片的角落貼著一張紅色方形小貼紙。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">企業級 AI</div><h3>AI 品牌安全與內容標示：企業行銷人員必須知道的事</h3><p>企業行銷人員需要了解的 AI 標示、C2PA 內容憑證、歐盟 AI 法案與深偽風險。</p><div class="meta"><span>8 分鐘閱讀</span></div></div></a><a class="card" href="/blog/zh-hant/ai-creative-testing-pre-testing-scale/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d66-768.webp"><img src="/assets/blog/hero/d66.jpg" alt="黑白照片：暗房工作檯上排列著一排排印樣照片，上方放著一枚放大鏡，其中一格貼著一張紅色方形小貼紙。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">企業級 AI</div><h3>企業規模的 AI 創意測試：投放前先做前測</h3><p>企業團隊如何運用 AI 創意測試和注意力模型進行大規模前測、證據怎麼說，以及哪些判斷仍須由人做。</p><div class="meta"><span>7 分鐘閱讀</span></div></div></a><a class="card" href="/blog/zh-hant/agentic-ai-enterprise-marketing-operating-model/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d64-768.webp"><img src="/assets/blog/hero/d64.jpg" alt="黑白照片：一張長形辦公桌上排列著一排排相同的橡皮印章和成疊的紙本表單，其中一張表單上有一塊紅色小方片，一隻手擱在印章旁。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">企業級 AI</div><h3>企業行銷的代理式 AI：讓 AI 代理與人協作的營運模式</h3><p>企業行銷代理式 AI 的營運模式：自主層級、指定負責人、監督成本，以及證明價值的指標。</p><div class="meta"><span>7 分鐘閱讀</span></div></div></a></div>
+<a class="btn btn-o" href="/blog/zh-hant/">← 返回洞察首頁</a><div style="height:60px"></div>
+</div></section>
+</main>
+<section class="cta" aria-label="Contact">
+<h2>準備好以小博大了嗎？</h2>
+<p>來看看大型廣告集團秘而不宣的智慧體系。不推銷——只聊聊。</p>
+<div class="row"><a data-defy-lead data-loc="blog_cta" class="btn btn-w" href="mailto:talktous@defygroup.ai" onclick="try{gtag('event','contact_click',{location:'blog_cta'})}catch(e){}">開始對話</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_cta'})}catch(e){}">登入 Defy</a></div>
+</section>
+<footer class="df">
+<div class="wrap">
+<div class="df-grid">
+<div><img src="/assets/img/defy-logo-white.svg" alt="Defy" width="104" height="45"><p>The insight &amp; automation platform for agencies that punch above their weight.</p></div>
+<div><h4>Defy</h4><a href="/#main">首頁</a><a href="/#platform">平臺</a><a href="/#clients">客戶</a><a href="/#team">團隊</a></div>
+<div class="df-langs"><h4>洞察</h4><a href="/blog/" hreflang="en">English</a><a href="/blog/fr/" hreflang="fr">Français</a><a href="/blog/de/" hreflang="de">Deutsch</a><a href="/blog/es/" hreflang="es">Español</a><a href="/blog/pt/" hreflang="pt-BR">Português</a><a href="/blog/it/" hreflang="it">Italiano</a><a href="/blog/nl/" hreflang="nl">Nederlands</a><a href="/blog/pl/" hreflang="pl">Polski</a><a href="/blog/zh/" hreflang="zh-Hans">简体中文</a><a href="/blog/zh-hant/" hreflang="zh-Hant">繁體中文</a><a href="/blog/ja/" hreflang="ja">日本語</a><a href="/blog/ko/" hreflang="ko">한국어</a><a href="/blog/hi/" hreflang="hi">हिन्दी</a><a href="/blog/id/" hreflang="id">Bahasa Indonesia</a><a href="/blog/vi/" hreflang="vi">Tiếng Việt</a><a href="/blog/th/" hreflang="th">ไทย</a></div>
+<div><h4>聯絡</h4><a href="mailto:talktous@defygroup.ai">talktous@defygroup.ai</a><a href="https://cloud.defygroup.ai" rel="noopener">登入</a><a href="/llms.txt">llms.txt</a><a href="/blog/feed.xml">RSS</a></div>
+</div>
+<div class="df-bot"><span>© 2026 Defy Group Limited. 保留所有權利。</span><span>defygroup.ai</span></div>
+</div>
+</footer>
+<script id="lsw-js">document.addEventListener("click",function(e){document.querySelectorAll("details.lsw[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open")})});document.addEventListener("keydown",function(e){if(e.key==="Escape")document.querySelectorAll("details.lsw[open]").forEach(function(d){d.removeAttribute("open");d.querySelector("summary").focus()})});</script>
+<script src="/assets/js/defy-contact.js" defer></script>
+</body>
+</html>

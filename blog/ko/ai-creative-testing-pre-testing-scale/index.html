@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 크리에이티브 테스트: 대규모 광고 사전 검증 | Defy</title>
+<meta name="description" content="AI 크리에이티브 테스트는 매체비 집행 전 수백 개 광고를 평가합니다. 정확도는 어느 정도인지, 어텐션 모델의 한계, 테스트 프로그램 설계법을 소개합니다.">
+<link rel="canonical" href="https://defygroup.ai/blog/ko/ai-creative-testing-pre-testing-scale/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Dr. C. Daniel Onishchenko">
+<meta name="theme-color" content="#0a0a0a">
+<meta name="keywords" content="AI 크리에이티브 테스트, 광고 사전 테스트, AI 영상 마케팅, 크리에이티브 효과, 크리에이티브 예측 점수, 어텐션 지표, 광고 테스트">
+<link rel="alternate" hreflang="en" href="https://defygroup.ai/blog/ai-creative-testing-pre-testing-scale/">
+<link rel="alternate" hreflang="fr" href="https://defygroup.ai/blog/fr/ai-creative-testing-pre-testing-scale/">
+<link rel="alternate" hreflang="de" href="https://defygroup.ai/blog/de/ai-creative-testing-pre-testing-scale/">
+<link rel="alternate" hreflang="es" href="https://defygroup.ai/blog/es/ai-creative-testing-pre-testing-scale/">
+<link rel="alternate" hreflang="pt-BR" href="https://defygroup.ai/blog/pt/ai-creative-testing-pre-testing-scale/">
+<link rel="alternate" hreflang="it" href="https://defygroup.ai/blog/it/ai-creative-testing-pre-testing-scale/">
+<link rel="alternate" hreflang="nl" href="https://defygroup.ai/blog/nl/ai-creative-testing-pre-testing-scale/">
+<link rel="alternate" hreflang="pl" href="https://defygroup.ai/blog/pl/ai-creative-testing-pre-testing-scale/">
+<link rel="alternate" hreflang="zh-Hans" href="https://defygroup.ai/blog/zh/ai-creative-testing-pre-testing-scale/">
+<link rel="alternate" hreflang="zh-Hant" href="https://defygroup.ai/blog/zh-hant/ai-creative-testing-pre-testing-scale/">
+<link rel="alternate" hreflang="ja" href="https://defygroup.ai/blog/ja/ai-creative-testing-pre-testing-scale/">
+<link rel="alternate" hreflang="ko" href="https://defygroup.ai/blog/ko/ai-creative-testing-pre-testing-scale/">
+<link rel="alternate" hreflang="hi" href="https://defygroup.ai/blog/hi/ai-creative-testing-pre-testing-scale/">
+<link rel="alternate" hreflang="id" href="https://defygroup.ai/blog/id/ai-creative-testing-pre-testing-scale/">
+<link rel="alternate" hreflang="vi" href="https://defygroup.ai/blog/vi/ai-creative-testing-pre-testing-scale/">
+<link rel="alternate" hreflang="th" href="https://defygroup.ai/blog/th/ai-creative-testing-pre-testing-scale/">
+<link rel="alternate" hreflang="x-default" href="https://defygroup.ai/blog/ai-creative-testing-pre-testing-scale/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Defy">
+<meta property="og:url" content="https://defygroup.ai/blog/ko/ai-creative-testing-pre-testing-scale/">
+<meta property="og:title" content="기업 규모의 AI 크리에이티브 테스트: 집행 전에 먼저 검증하라">
+<meta property="og:description" content="AI 크리에이티브 테스트는 매체비 집행 전 수백 개 광고를 평가합니다. 정확도는 어느 정도인지, 어텐션 모델의 한계, 테스트 프로그램 설계법을 소개합니다.">
+<meta property="og:image" content="https://defygroup.ai/assets/blog/og/d66-ko.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="기업 규모의 AI 크리에이티브 테스트: 집행 전에 먼저 검증하라">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="nl_NL">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:locale:alternate" content="th_TH">
+<meta property="article:published_time" content="2026-09-30T08:42:00+08:00">
+<meta property="article:modified_time" content="2026-09-30T08:42:00+08:00">
+<meta property="article:author" content="https://www.linkedin.com/in/kairos-labs/">
+<meta property="article:section" content="엔터프라이즈 AI">
+<meta property="article:tag" content="크리에이티브 테스트">
+<meta property="article:tag" content="성과 측정">
+<meta property="article:tag" content="크리에이티브 효과">
+<meta property="article:tag" content="엔터프라이즈 AI">
+<meta property="article:tag" content="어텐션">
+<meta property="article:publisher" content="https://defygroup.ai/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="기업 규모의 AI 크리에이티브 테스트: 집행 전에 먼저 검증하라">
+<meta name="twitter:description" content="AI 크리에이티브 테스트는 매체비 집행 전 수백 개 광고를 평가합니다. 정확도는 어느 정도인지, 어텐션 모델의 한계, 테스트 프로그램 설계법을 소개합니다.">
+<meta name="twitter:image" content="https://defygroup.ai/assets/blog/og/d66-ko.jpg">
+<meta name="twitter:image:alt" content="기업 규모의 AI 크리에이티브 테스트: 집행 전에 먼저 검증하라">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Defy Journal" href="/blog/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Defy 저널" href="/blog/ko/feed.xml">
+<link rel="alternate" type="text/plain" title="LLM index" href="/llms.txt">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LPDJLDH8ZT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LPDJLDH8ZT');
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,800;0,900;1,400;1,900&amp;family=DM+Sans:wght@400;500;700&amp;display=swap&amp;family=Noto+Sans+KR:wght@400;500;700&amp;family=Noto+Serif+KR:wght@700;900" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/defy-blog.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://defygroup.ai/blog/ko/ai-creative-testing-pre-testing-scale/#article","url":"https://defygroup.ai/blog/ko/ai-creative-testing-pre-testing-scale/","mainEntityOfPage":"https://defygroup.ai/blog/ko/ai-creative-testing-pre-testing-scale/","headline":"기업 규모의 AI 크리에이티브 테스트: 집행 전에 먼저 검증하라","alternativeHeadline":"AI 크리에이티브 테스트: 대규모 광고 사전 검증","description":"AI 크리에이티브 테스트는 매체비 집행 전 수백 개 광고를 평가합니다. 정확도는 어느 정도인지, 어텐션 모델의 한계, 테스트 프로그램 설계법을 소개합니다.","abstract":"AI 크리에이티브 테스트는 대량의 광고를 빠르게 선별하고 순위를 매기는 데 쓰고, 지출이 크거나 색다른 작업에는 사람 대상 사전 테스트와 라이브 테스트를 유지하십시오. 어떤 툴이든 믿기 전에 자사의 과거 광고로 보정하고, 지출 규모에 따라 테스트 관문을 정하며, 어텐션 지표는 성과가 아니라 진단 도구로 다루십시오. 수동 개입 내역을 추적하고 매 분기 점수를 실제 시장 성과와 비교하십시오.","image":["https://defygroup.ai/assets/blog/og/d66-ko.jpg","https://defygroup.ai/assets/blog/hero/d66.jpg"],"datePublished":"2026-09-30T08:42:00+08:00","dateModified":"2026-09-30T08:42:00+08:00","inLanguage":"ko","author":{"@type":"Person","name":"Dr. C. Daniel Onishchenko","jobTitle":"Defy 리서치·데이터 사이언스 총괄","url":"https://www.linkedin.com/in/kairos-labs/","sameAs":["https://www.linkedin.com/in/kairos-labs/"],"worksFor":{"@type":"Organization","@id":"https://defygroup.ai/#org","name":"Defy"}},"publisher":{"@type":"Organization","@id":"https://defygroup.ai/#org","name":"Defy","legalName":"Defy Group Limited","url":"https://defygroup.ai/","logo":{"@type":"ImageObject","url":"https://defygroup.ai/apple-touch-icon.png","width":180,"height":180}},"articleSection":"엔터프라이즈 AI","keywords":"AI 크리에이티브 테스트, 광고 사전 테스트, AI 영상 마케팅, 크리에이티브 효과, 크리에이티브 예측 점수, 어텐션 지표, 광고 테스트","wordCount":1057,"timeRequired":"PT7M","isPartOf":{"@type":"Blog","@id":"https://defygroup.ai/blog/ko/#blog","name":"Defy — Defy 저널"},"about":[{"@type":"Thing","name":"크리에이티브 테스트"},{"@type":"Thing","name":"성과 측정"},{"@type":"Thing","name":"크리에이티브 효과"},{"@type":"Thing","name":"엔터프라이즈 AI"},{"@type":"Thing","name":"어텐션"}],"citation":[{"@type":"CreativeWork","name":"Marketers use gen AI to make creative, not to test it","url":"https://www.emarketer.com/content/marketers-use-gen-ai-make-creative--not-test","datePublished":"2026-09-30","publisher":{"@type":"Organization","name":"EMARKETER"}},{"@type":"CreativeWork","name":"Can AI really decode creative effectiveness?","url":"https://www.kantar.com/north-america/Inspiration/Agile-market-research/Can-AI-really-decode-creative-effectiveness","datePublished":"2026-08-19","publisher":{"@type":"Organization","name":"Kantar"}},{"@type":"CreativeWork","name":"ARF Releases Large-Scale Study of Attention Metrics in Live Campaigns","url":"https://thearf.org/wp-content/uploads/2026/06/Attention-Phase-3-Press-Release-June-2026_FINAL_CLEAN.pdf","datePublished":"2026-06-09","publisher":{"@type":"Organization","name":"Advertising Research Foundation"}},{"@type":"CreativeWork","name":"'The bridge between intuition and ROI': The M&A race to own advertising's last unmeasured lever","url":"https://digiday.com/marketing/the-bridge-between-intuition-and-roi-the-ma-race-to-own-advertisings-last-unmeasured-lever/","datePublished":"2026-04-29","publisher":{"@type":"Organization","name":"Digiday"}},{"@type":"CreativeWork","name":"Marketers bemoan the culture of 'good enough' as standards fall amid the AI bubble","url":"https://digiday.com/marketing/marketers-bemoan-the-culture-of-good-enough-go-as-standards-fall-amid-the-ai-bubble/","datePublished":"2026-09-25","publisher":{"@type":"Organization","name":"Digiday"}}],"speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer-box",".takeaways"]},"translationOfWork":{"@id":"https://defygroup.ai/blog/ai-creative-testing-pre-testing-scale/#article"},"audience":{"@type":"BusinessAudience","audienceType":"Enterprise marketing teams"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"ko","mainEntity":[{"@type":"Question","name":"AI 크리에이티브 테스트란 무엇일까요?","acceptedAnswer":{"@type":"Answer","text":"AI 크리에이티브 테스트는 과거 광고 테스트와 성과로 학습한 모델을 이용해, 새 광고가 집행되기 전에 그 성과를 예측하는 방법입니다. 툴은 보통 브랜드 영향, 감정 반응, 어텐션, 예상 매출 효과에 대한 점수를 며칠이 아니라 몇 분 안에 내놓습니다. 대량의 변형 광고를 선별하고 순위를 매기는 데 가장 유용하며, 걸린 것이 큰 작업에는 사람 대상 사전 테스트와 라이브 테스트를 유지해야 합니다."}},{"@type":"Question","name":"AI 광고 사전 테스트 툴은 얼마나 정확할까요?","acceptedAnswer":{"@type":"Answer","text":"대량의 광고에 순위를 매기기에는 충분히 정확하지만, 광고 하나에 대한 판정으로는 덜 믿을 만합니다. Kantar는 디지털 영상·TV 광고의 열 개 중 일곱 개 이상에서 자사 AI가 사람 대상 설문과 비슷한 평가를 내린다고 밝혔으며, 이는 열 개 중 최대 세 개는 다를 수 있다는 뜻입니다. 공개된 근거의 대부분이 벤더에게서 나오므로, 어떤 툴이든 의존하기 전에 결과를 알고 있는 자사 과거 광고로 보정하십시오."}},{"@type":"Question","name":"AI가 기존 크리에이티브 사전 테스트를 대체할 수 있을까요?","acceptedAnswer":{"@type":"Answer","text":"완전히는 아닙니다. AI 점수는 광고당 더 빠르고 저렴하며, 초기 걸러 내기와 대량 작업에 잘 맞습니다. 실제 사람 대상 사전 테스트는 핵심 캠페인, 새로운 아이디어, 신규 시장, 민감한 주제처럼 과거 광고에서 얻은 학습 데이터가 길잡이로 약한 경우에 여전히 가치가 있습니다. 대부분의 기업 팀은 매체 지출과 위험도에 따라 관문을 두고 둘 다 쓰게 될 것입니다."}},{"@type":"Question","name":"어텐션 지표는 크리에이티브 효과를 재는 좋은 척도일까요?","acceptedAnswer":{"@type":"Answer","text":"유용한 진단 도구이지만 단독 성과 지표로는 부족합니다. ARF의 2026년 검증 연구에서 어텐션과 브랜드 리프트 사이에 단순한 일대일 관계는 없었고, 어텐션 측정 방식마다 플랫폼과 지면 수준에서 결과가 엇갈렸습니다. 늦은 브랜드 노출이나 약한 도입부 같은 문제를 찾는 데 어텐션을 쓰고, 한 가지 방법을 꾸준히 유지하며, 도달·빈도와 함께 읽으십시오."}},{"@type":"Question","name":"크리에이티브 테스트 툴을 검증하려면 광고가 몇 개나 필요할까요?","acceptedAnswer":{"@type":"Answer","text":"대부분의 팀이 쓰는 것보다 많이 필요합니다. Kantar는 소수의 광고로 툴을 확인하는 것은 한두 건의 불일치가 논의를 지배할 수 있어 신뢰할 수 없다고 경고합니다. 시장 성과를 알고 있는 과거 광고 최소 100개를 평가한 뒤, 채널, 시장, 포맷별로 툴이 현실과 얼마나 일치하는지 확인하는 것이 합리적인 방법입니다."}},{"@type":"Question","name":"AI 크리에이티브 테스트는 영상 광고에도 효과가 있을까요?","acceptedAnswer":{"@type":"Answer","text":"그렇습니다. 공개된 검증 자료의 상당 부분이 TV와 온라인 영상에 관한 것입니다. Kantar는 검증한 디지털 영상·TV 광고 대부분에서 사람 대상 설문과 비슷한 결과를 얻었다고 밝혔고, 어텐션 모델은 도입부 몇 초와 브랜드 노출 시점을 확인하는 데 자주 쓰입니다. 숏폼 소셜 포맷과 크리에이터 콘텐츠는 빠르게 변하므로 더 자주 재보정하십시오."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Defy","item":"https://defygroup.ai/"},{"@type":"ListItem","position":2,"name":"저널","item":"https://defygroup.ai/blog/ko/"},{"@type":"ListItem","position":3,"name":"기업 규모의 AI 크리에이티브 테스트: 집행 전에 먼저 검증하라","item":"https://defygroup.ai/blog/ko/ai-creative-testing-pre-testing-scale/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">이 페이지의 내용</a>
+<header class="dh">
+<div class="wrap dh-in">
+<a class="dh-logo" href="/#main" aria-label="Defy — 메인"><img src="/assets/img/defy-logo-black.svg" alt="Defy" width="86" height="37"></a>
+<nav class="dh-nav" aria-label="주 메뉴">
+<a href="/#main">메인</a>
+<a href="/#platform">플랫폼</a>
+<a href="/#clients">고객사</a>
+<a href="/#team">팀</a>
+<a href="/blog/ko/" class="on">저널</a>
+</nav>
+<div class="dh-r">
+<a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_header'})}catch(e){}">로그인</a>
+<a data-defy-book data-loc="blog_header" class="btn btn-r" href="https://calendly.com/harry-defygroup/30min" target="_blank" rel="noopener" onclick="try{gtag('event','contact_click',{location:'blog_header'})}catch(e){}">데모 예약</a>
+<button class="menu" aria-label="메뉴" aria-expanded="false" onclick="var n=document.querySelector('.dh-nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">☰</button>
+</div>
+</div>
+</header>
+<main id="main">
+<article class="wrap" itemscope itemtype="https://schema.org/BlogPosting">
+<nav class="crumbs" aria-label="이동 경로"><a href="/#main">홈</a><span>/</span><a href="/blog/ko/">저널</a><span>/</span><span>엔터프라이즈 AI</span></nav>
+<header class="a-head">
+<div class="eyebrow">엔터프라이즈 AI</div>
+<h1 itemprop="headline">기업 규모의 AI 크리에이티브 테스트: 집행 전에 먼저 검증하라<span class="sq"></span></h1>
+<p class="dek" itemprop="description">생성형 AI는 광고 수를 늘렸지만, 예산이나 선택하는 사람의 수까지 늘리지는 않았습니다. 판단을 점수에 넘기지 않으면서 기업 팀이 대규모로 사전 테스트하는 방법을 소개합니다.</p>
+<div class="a-meta">
+<span itemprop="author" itemscope itemtype="https://schema.org/Person"><b><a href="https://www.linkedin.com/in/kairos-labs/" rel="author noopener" target="_blank" itemprop="url"><span itemprop="name">Dr. C. Daniel Onishchenko</span></a></b> · <span itemprop="jobTitle">Defy 리서치·데이터 사이언스 총괄</span></span>
+<span>게시일 <time datetime="2026-09-30T08:42:00+08:00" itemprop="datePublished">2026년 9월 30일</time></span>
+<span>7분 분량</span>
+<span class="langs"><details class="lsw"><summary aria-label="언어: 한국어"><svg class="lsw-g" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span>한국어</span></summary><div class="lsw-p"><div class="lsw-h">다른 언어로도 제공됩니다</div><a href="/blog/ai-creative-testing-pre-testing-scale/" hreflang="en" lang="en">English</a><a href="/blog/fr/ai-creative-testing-pre-testing-scale/" hreflang="fr" lang="fr">Français</a><a href="/blog/de/ai-creative-testing-pre-testing-scale/" hreflang="de" lang="de">Deutsch</a><a href="/blog/es/ai-creative-testing-pre-testing-scale/" hreflang="es" lang="es">Español</a><a href="/blog/pt/ai-creative-testing-pre-testing-scale/" hreflang="pt-BR" lang="pt-BR">Português</a><a href="/blog/it/ai-creative-testing-pre-testing-scale/" hreflang="it" lang="it">Italiano</a><a href="/blog/nl/ai-creative-testing-pre-testing-scale/" hreflang="nl" lang="nl">Nederlands</a><a href="/blog/pl/ai-creative-testing-pre-testing-scale/" hreflang="pl" lang="pl">Polski</a><a href="/blog/zh/ai-creative-testing-pre-testing-scale/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="/blog/zh-hant/ai-creative-testing-pre-testing-scale/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/blog/ja/ai-creative-testing-pre-testing-scale/" hreflang="ja" lang="ja">日本語</a><a href="/blog/ko/ai-creative-testing-pre-testing-scale/" hreflang="ko" lang="ko" aria-current="true">한국어</a><a href="/blog/hi/ai-creative-testing-pre-testing-scale/" hreflang="hi" lang="hi">हिन्दी</a><a href="/blog/id/ai-creative-testing-pre-testing-scale/" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/blog/vi/ai-creative-testing-pre-testing-scale/" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/blog/th/ai-creative-testing-pre-testing-scale/" hreflang="th" lang="th">ไทย</a></div></details></span>
+</div>
+</header>
+<figure class="hero-fig"><picture><source type="image/webp" srcset="/assets/blog/hero/d66-768.webp 768w, /assets/blog/hero/d66-1536.webp 1536w" sizes="(max-width:1300px) 100vw, 1176px"><img src="/assets/blog/hero/d66.jpg" alt="암실 작업대 위 루페 아래에 밀착 인화지가 줄지어 놓인 흑백 사진. 한 프레임에 작은 빨간색 정사각형 스티커가 붙어 있다." width="1536" height="1024" fetchpriority="high" itemprop="image"></picture></figure>
+<div class="layout">
+<div class="col">
+<section class="qbox answer-box" aria-label="이 글의 출발점이 된 질문">
+<div class="eyebrow">이 글의 출발점이 된 질문</div>
+<p class="q">“우리 기업 마케팅팀은 광고에 매체비를 쓰기 전에 AI 크리에이티브 테스트로 어떻게 사전 검증해야 할까요?”</p>
+<p class="ans"><b>핵심 답변</b>AI 크리에이티브 테스트는 대량의 광고를 빠르게 선별하고 순위를 매기는 데 쓰고, 지출이 크거나 색다른 작업에는 사람 대상 사전 테스트와 라이브 테스트를 유지하십시오. 어떤 툴이든 믿기 전에 자사의 과거 광고로 보정하고, 지출 규모에 따라 테스트 관문을 정하며, 어텐션 지표는 성과가 아니라 진단 도구로 다루십시오. 수동 개입 내역을 추적하고 매 분기 점수를 실제 시장 성과와 비교하십시오.</p>
+</section>
+<section class="kt takeaways"><h2>핵심 요약</h2><ul><li>EMARKETER가 보도한 TikTok 의뢰 WARC 조사에서 마케터의 88%는 생성형 AI로 더 많은 크리에이티브를 만든다고 답했지만, 품질이 크게 나아졌다고 답한 비율은 45%뿐이었습니다.</li><li>Kantar는 디지털 영상·TV 광고의 열 개 중 일곱 개 이상에서 자사 AI 사전 테스트가 사람 대상 설문과 비슷한 평가를 내린다고 밝혔습니다. 열 개 중 최대 세 개는 결과가 다르다는 뜻입니다.</li><li>ARF는 어텐션과 브랜드 리프트 사이에 단순한 일대일 관계가 없으며, 어텐션 측정값이 플랫폼과 지면 수준에서는 서로 엇갈린다는 것을 확인했습니다.</li><li>어떤 예측형 크리에이티브 툴이든 작업을 걸러 내는 데 쓰기 전에, 결과를 알고 있는 자사의 과거 광고 최소 100개로 보정하십시오.</li><li>사전 테스트 관문은 지출 규모에 따라 정하고, 사람이 결과를 뒤집은 경우를 모두 기록해 어디서 판단이 모델을 이기는지 배우십시오.</li></ul></section>
+<div class="prose" itemprop="articleBody"><p>AI 크리에이티브 테스트를 쓰면 기업 팀은 매체비를 쓰기 전에 수백 개의 광고를 평가할 수 있습니다. 잘 쓰면 약한 작업을 일찍 걸러 내고, 사람의 판단을 정말 중요한 몇 가지 결정에 집중시킵니다. 잘못 쓰면 아무도 의심하지 않는 자신만만한 숫자 하나를 만들어 냅니다.</p>
+<p>광고를 만드는 비용은 싸졌지만 그중에서 고르는 일은 그렇지 않기 때문에, 이 기술을 써야 한다는 압박이 커지고 있습니다. TikTok이 의뢰한 WARC 조사를 정리한 <a href="https://www.emarketer.com/content/marketers-use-gen-ai-make-creative--not-test" rel="noopener" target="_blank">EMARKETER</a>에 따르면, 마케터의 88%는 생성형 AI로 크리에이티브 생산량이 늘었다고 답했지만 품질이 크게 나아졌다고 답한 비율은 45%였고, 테스트와 최적화에 이 기술을 쓰는 비율은 41%에 그쳤습니다. 변형 광고는 늘었는데 매체 예산도, 결정할 사람의 수도 그대로입니다. 대규모 크리에이티브 사전 테스트가 풀어야 할 문제가 바로 이것입니다.</p>
+
+<h2 id="what-is-ai-creative-testing-and-how-is-it-different-from-a-t">AI 크리에이티브 테스트란 무엇이고, 기존 사전 테스트와 어떻게 다를까요?</h2>
+<p>기존 사전 테스트는 실제 사람들로 구성된 새 패널에게 광고를 보여 주고 질문을 던집니다. 며칠이 걸리고 광고 하나당 적지 않은 비용이 듭니다. AI 크리에이티브 테스트는 과거 테스트와 성과로 학습한 모델을 이용해 새 광고의 성과를 예측하며, 대개 몇 분이면 끝납니다. 예를 들어 <a href="https://www.kantar.com/north-america/Inspiration/Agile-market-research/Can-AI-really-decode-creative-effectiveness" rel="noopener" target="_blank">Kantar</a>는 자사 LINK AI 툴이 30만 건 이상의 테스트와 4,000만 건 이상의 사람 반응으로 학습했으며, 광고 하나를 5분 이내에 평가한다고 밝혔습니다.</p>
+<p>크게 두 계열이 있습니다. 예측 점수 모델은 브랜드 영향, 감정 반응, 예상 매출 효과 같은 성과를 추정합니다. 어텐션 모델은 사람들이 광고를 볼지, 어디를 얼마나 오래 볼지, 브랜드가 눈에 띄는지를 추정합니다.</p>
+<p>시장은 빠르게 재편되고 있습니다. <a href="https://digiday.com/marketing/the-bridge-between-intuition-and-roi-the-ma-race-to-own-advertisings-last-unmeasured-lever/" rel="noopener" target="_blank">Digiday</a>는 4월, Publicis가 예측형 크리에이티브 분석 플랫폼 AdgeAI를 $1억에 인수한 것으로 알려졌고, Brave Bison이 System1의 지분을 대거 확보했다고 보도했습니다. 같은 기사에 인용된 Winterberry Group은 크리에이티브 인텔리전스의 안내를 받는 미국 크리에이티브 지출이 연 23%가량 성장해 2028년 $114억 7,000만에 이를 것으로 전망합니다. 요청하든 안 하든, 이런 툴이 에이전시나 플랫폼 계약에 묶여 들어올 것으로 예상하십시오.</p>
+
+<h2 id="how-accurate-is-predictive-creative-scoring">크리에이티브 예측 점수는 얼마나 정확할까요?</h2>
+<p>대량의 광고에 순위를 매기기에는 충분히 정확하지만, 광고 하나에 판정을 내리기에는 충분하지 않습니다. 가장 좋은 공개 근거는 벤더에게서 나오므로, 그 점을 염두에 두고 읽으십시오.</p>
+<p><a href="https://www.kantar.com/north-america/Inspiration/Agile-market-research/Can-AI-really-decode-creative-effectiveness" rel="noopener" target="_blank">Kantar</a>에 따르면 디지털 영상·TV 광고의 열 개 중 일곱 개 이상에서 자사 AI의 평가가 같은 채널과 시장의 사람 대상 설문 결과와 비슷했습니다. 한 FMCG 고객사의 경우, AI가 순위를 매긴 디지털 광고 8,500개 중 상위 3분의 1이 하위 3분의 1보다 플랫폼 기여 증분 매출을 37% 더 냈으며, 이는 마케팅 믹스 모델링으로 측정됐습니다. 대량 선별에 유용한 결과입니다.</p>
+<p>단서는 헤드라인만큼 중요합니다. 여전히 열 개 중 최대 세 개는 결과가 일치하지 않습니다. Kantar 스스로도 AI와 설문 결과가 엇갈릴 때 광고의 실제 힘은 아마 그 둘 사이 어딘가에 있을 것이라고 말하며, 소수의 광고로 툴을 검증하는 것은 몇 건의 불일치가 논의를 지배할 수 있어 신뢰할 수 없다고 경고합니다. 모델은 과거로부터 배우기 때문에, 아이디어가 색다를수록 학습 데이터와 닮은 점이 줄어듭니다. 점수는 더미를 분류하는 데 쓰고, 걸린 것이 크거나 새로움이 큰 광고에는 사람 대상 테스트를 유지하십시오.</p>
+
+<h2 id="do-attention-metrics-predict-creative-effectiveness">어텐션 지표로 크리에이티브 효과를 예측할 수 있을까요?</h2>
+<p>그것만으로는 안 됩니다. 6월 <a href="https://thearf.org/wp-content/uploads/2026/06/Attention-Phase-3-Press-Release-June-2026_FINAL_CLEAN.pdf" rel="noopener" target="_blank">미국광고연구재단(ARF)</a>은 실제 캠페인을 바탕으로 한 어텐션 검증 연구 3단계 결과를 발표했습니다. 어텐션 측정값은 넓은 채널 수준에서는 일치했지만 플랫폼과 지면 수준에서는 더 크게 엇갈렸고, 어텐션과 상위 퍼널의 브랜드 리프트 사이에 단순한 일대일 관계는 없었습니다. 어텐션이 낮은 일부 채널도 매체 물량, 도달, 빈도가 충분하면 회상률과 인지도를 높였습니다.</p>
+<p>ARF의 조언은 실용적입니다. 각 어텐션 지표가 실제로 무엇을 측정하는지 이해하고, 과거 기준치를 요청하고, 캠페인 간에 측정 방식을 일관되게 유지하고, 어텐션 데이터를 아주 세밀한 최적화에 적용하기 전에는 판단을 거치고, 성과의 대용물이 아니라 도달·빈도와 함께 읽으라는 것입니다.</p>
+<p>크리에이티브 테스트에서 이는 어텐션이 KPI가 아니라 진단 도구라는 뜻입니다. 로고가 너무 늦게 나온다거나 첫 2초에 사람들이 이탈한다는 것을 알려 주는 데는 뛰어납니다. 잘 만든 두 광고 중 어느 쪽이 더 많이 팔지 알려 주는 데는 약합니다. 벤더마다 다른 숫자를 내놓기도 하므로, 질문 하나에 방법 하나를 정해 자체 기준치를 쌓을 만큼 충분히 오래 유지하십시오.</p>
+
+<h2 id="which-creative-pre-testing-method-should-we-use-for-which-de">어떤 결정에 어떤 크리에이티브 사전 테스트 방법을 써야 할까요?</h2>
+<p>방법을 결정의 성격과 거기에 걸린 돈에 맞추십시오. 모든 질문에 답하는 단일 방법은 없으며, 모든 광고에 모든 방법을 돌리면 AI 테스트의 매력이었던 속도를 낭비하게 됩니다.</p>
+<div class="tw"><table><thead><tr><th>방법</th><th>가장 적합한 용도</th><th>속도</th><th>주요 한계</th></tr></thead><tbody>
+<tr><td>AI 예측 점수</td><td>대량 선별, 변형 광고 순위 매기기, 초기 걸러 내기</td><td>몇 분</td><td>과거 광고로 학습해 새로운 아이디어에 약함. 대부분 벤더 자체 검증</td></tr>
+<tr><td>어텐션 모델</td><td>브랜드 노출, 레이아웃, 첫 몇 초</td><td>몇 분~몇 시간</td><td>벤더마다 방법이 다름. 어텐션은 성과가 아님</td></tr>
+<tr><td>실제 사람 대상 설문 사전 테스트</td><td>핵심 캠페인, 새로운 아이디어, 민감한 시장</td><td>며칠</td><td>광고당 비용. 실제 행동이 아니라 응답자의 진술</td></tr>
+<tr><td>플랫폼 내 A/B·리프트 테스트</td><td>라이브 매체에서 최종 후보 중 선택</td><td>1~4주</td><td>예산과 물량이 필요. 플랫폼의 지표에 맞춰 최적화됨</td></tr>
+<tr><td>마케팅 믹스 모델링·증분 측정</td><td>어떤 크리에이티브 방향이 매출을 이끌었는지 증명</td><td>몇 달</td><td>느리고, 과거 데이터가 필요하며, 광고 단위로는 거침</td></tr>
+</tbody></table></div>
+<p>실제로 이 방법들은 깔때기를 이룹니다. AI 점수가 수백 개의 변형을 수십 개로 좁히고, 어텐션과 설문이 후보 목록을 확인하고, 라이브 테스트가 승자를 고르며, 모델링이 전체 시스템이 매출을 향하고 있는지 알려 줍니다.</p>
+
+<h2 id="how-do-we-design-an-ai-creative-testing-programme-at-enterpr">기업 규모의 AI 크리에이티브 테스트 프로그램은 어떻게 설계할까요?</h2>
+<p>툴 라이선스가 아니라 규칙이 있는 측정 프로그램으로 구축하십시오. 대규모 인하우스 팀에 통하는 순서는 다음과 같습니다.</p>
+<ol><li><strong>각 테스트가 뒷받침할 결정을 명시하십시오.</strong> 버릴지 남길지, 어떤 수정을 할지, 어떤 최종 후보에 예산을 줄지. 결정과 연결되지 않은 점수는 소음입니다.</li>
+<li><strong>자사의 과거로 보정하십시오.</strong> 시장 성과를 알고 있는 과거 광고 최소 100개를 평가하고, 툴을 믿기 전에 채널, 시장, 포맷별로 일치도를 확인하십시오.</li>
+<li><strong>지출 규모에 따라 관문을 정하십시오.</strong> 지출이 적은 변형은 AI 점수만, 중간 규모 작업에는 어텐션이나 간단한 설문을 더하고, 핵심 캠페인에는 사람 대상 사전 테스트까지 모두 진행하십시오.</li>
+<li><strong>지표마다 방법을 하나로 고정하십시오.</strong> ARF의 조언대로 측정 항목마다 같은 벤더와 방식을 유지해야 시간이 지나도 결과를 비교할 수 있습니다.</li>
+<li><strong>수동 개입을 허용하되 이유를 남기십시오.</strong> 어떤 승인자든 점수가 낮은 광고를 밀어줄 수 있지만, 그 이유를 기록하고 결과를 추적해야 합니다.</li>
+<li><strong>매 분기 고리를 닫으십시오.</strong> 사전 테스트 점수를 실제 시장 성과와 비교하고, 툴과 현실이 엇갈리는 지점의 기준값을 조정하십시오.</li>
+<li><strong>생산한 점수가 아니라 아낀 매체비를 보고하십시오.</strong> 출시 전에 걸러 낸 광고가 몇 개인지, 어떤 지출이 더 강한 작업으로 옮겨 갔는지 추적하십시오.</li></ol>
+<p>수동 개입 기록은 가장 가치 있는 데이터가 됩니다. 브랜드의 판단이 어디서 모델을 이기고 어디서 그렇지 않은지 보여 주기 때문입니다. 더 넓은 균형의 문제는 <a href="/blog/ko/creativity-vs-performance-pre-testing/">크리에이티브 대 퍼포먼스 논쟁 끝내기</a>에서 다룹니다.</p>
+
+<h2 id="where-does-human-judgement-still-matter-in-creative-testing">크리에이티브 테스트에서 사람의 판단은 어디에서 여전히 중요할까요?</h2>
+<p>모델이 뒤를 보고 있고 브랜드는 앞을 봐야 하는 모든 곳입니다. 예측 툴은 과거에 효과가 있었던 것에 보상합니다. 독특한 아이디어, 새로운 어조, 카테고리에서 쓰인 적 없는 포맷은 작년 우승작을 능숙하게 따라 한 것보다 점수가 낮게 나오는 경우가 많습니다. 모든 결정이 점수를 따른다면 작업은 카테고리 평균으로 수렴합니다.</p>
+<p>판단은 모델이 측정하지 않는 것도 다룹니다. 브랜드 적합성, 문화적 위험, 법적 표현, 그리고 그 광고가 회사의 이름을 걸 만큼 충분히 좋은지 여부입니다. 기준은 이미 흔들리고 있습니다. Digiday의 AI Marketing Strategies 행사에서 한 브랜드 측 마케터는 <a href="https://digiday.com/marketing/marketers-bemoan-the-culture-of-good-enough-go-as-standards-fall-amid-the-ai-bubble/" rel="noopener" target="_blank">Digiday에</a> 이렇게 말했습니다. “‘이 정도면 됐다, 내보내자’를 받아들이는 분위기가 커지고 있습니다.” 사전 테스트는 그 기준을 높여야지, 기준을 낮추는 구실이 되어서는 안 됩니다.</p><p>모델과 사람 모두에게 가장 유용한 입력값은 맥락입니다. 경쟁사와 카테고리 전반이 무엇을 집행하고 있는지, 어떤 내러티브가 포화 상태이고 어디에 빈 공간이 있는지입니다. <a href="/#platform">Defy</a> Monitor는 바로 그 근거를 최신으로 유지하고, Defy MCP를 사용하면 크리에이티브·인사이트 팀이 Claude 안에서 그 데이터에 질문할 수 있으며, 모든 발견 사항은 그 근거가 된 실제 광고와 게시물로 연결됩니다. 합성 툴과 예측 툴 모두 이런 기반이 필요합니다. 이 점은 <a href="/blog/ko/synthetic-audiences-agencies-validation/">합성 오디언스를 정직하게 유지하는 법</a>에서도 짚었습니다.</p></div>
+<aside class="insight" aria-label="인사이트"><div class="eyebrow">인사이트</div><blockquote>사전 테스트 점수는 판결이 아니라 필터입니다.</blockquote><p>예측 툴은 대량의 광고를 분류하는 데는 뛰어나지만, 색다른 광고 하나를 판단하는 데는 약합니다. 사람 대신 결정하는 데가 아니라, 사람이 어디를 봐야 할지 정하는 데 쓰십시오.</p></aside>
+<section class="prop" aria-label="Defy가 돕는 방법">
+<div class="ph"><div class="eyebrow">Defy Monitor · Defy MCP · Growth Studio</div><h2>Defy가 돕는 방법<span class="sq"></span></h2></div>
+<div class="pb prose"><p>Defy는 기업의 크리에이티브·인사이트 팀에 사전 테스트 결과를 해석하기 쉽게 해 주는 카테고리 근거를 제공하고, 테스트 역량을 내부에 구축하도록 돕습니다.</p><ul><li><strong>Defy Monitor</strong>는 우리 브랜드, 경쟁사, 카테고리의 게시물과 광고를 수집해 게시물 유형, 참여도, 오디언스, 내러티브별로 분류하므로, 무엇이 포화 상태이고 무엇이 비어 있는지 볼 수 있습니다.</li><li><strong>Defy MCP</strong>를 사용하면 팀이 Claude 안에서 그 데이터에 무엇이든 물어볼 수 있고, 모든 인사이트는 그 근거가 된 실제 광고와 게시물로 연결됩니다.</li><li><strong>Growth Studio 인소싱 지원</strong>은 팀이 스킬을 작성하고, 에이전트를 설정하고, 사람들을 교육해 크리에이티브 분석을 직접 할 수 있도록 돕습니다.</li><li><strong>Growth Studio 캠페인 제작</strong>은 테스트뿐 아니라 제작까지 필요할 때 실제 전략가, 디자이너, 크리에이티브 인력과 AI를 함께 투입합니다.</li></ul><p>다음 대형 캠페인 전에, 결과를 알고 있는 과거 광고 100개를 평가해 지금 쓰는 테스트 툴이 현실과 얼마나 일치하는지 확인해 보십시오.</p></div>
+<div class="pa"><a data-defy-lead data-loc="article_prop" class="btn btn-r" href="mailto:talktous@defygroup.ai?subject=%EA%B8%B0%EC%97%85%20%EA%B7%9C%EB%AA%A8%EC%9D%98%20AI%20%ED%81%AC%EB%A6%AC%EC%97%90%EC%9D%B4%ED%8B%B0%EB%B8%8C%20%ED%85%8C%EC%8A%A4%ED%8A%B8%3A%20%EC%A7%91%ED%96%89%20%EC%A0%84%EC%97%90%20%EB%A8%BC%EC%A0%80%20%EA%B2%80%EC%A6%9D%ED%95%98%EB%9D%BC" onclick="try{gtag('event','contact_click',{location:'article_prop',article:'D66'})}catch(e){}">대화 시작하기</a><a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'article_prop',article:'D66'})}catch(e){}">Defy 로그인</a></div>
+</section>
+<section class="faq" aria-label="자주 묻는 질문"><h2>자주 묻는 질문</h2><details open><summary>AI 크리에이티브 테스트란 무엇일까요?</summary><p>AI 크리에이티브 테스트는 과거 광고 테스트와 성과로 학습한 모델을 이용해, 새 광고가 집행되기 전에 그 성과를 예측하는 방법입니다. 툴은 보통 브랜드 영향, 감정 반응, 어텐션, 예상 매출 효과에 대한 점수를 며칠이 아니라 몇 분 안에 내놓습니다. 대량의 변형 광고를 선별하고 순위를 매기는 데 가장 유용하며, 걸린 것이 큰 작업에는 사람 대상 사전 테스트와 라이브 테스트를 유지해야 합니다.</p></details><details><summary>AI 광고 사전 테스트 툴은 얼마나 정확할까요?</summary><p>대량의 광고에 순위를 매기기에는 충분히 정확하지만, 광고 하나에 대한 판정으로는 덜 믿을 만합니다. Kantar는 디지털 영상·TV 광고의 열 개 중 일곱 개 이상에서 자사 AI가 사람 대상 설문과 비슷한 평가를 내린다고 밝혔으며, 이는 열 개 중 최대 세 개는 다를 수 있다는 뜻입니다. 공개된 근거의 대부분이 벤더에게서 나오므로, 어떤 툴이든 의존하기 전에 결과를 알고 있는 자사 과거 광고로 보정하십시오.</p></details><details><summary>AI가 기존 크리에이티브 사전 테스트를 대체할 수 있을까요?</summary><p>완전히는 아닙니다. AI 점수는 광고당 더 빠르고 저렴하며, 초기 걸러 내기와 대량 작업에 잘 맞습니다. 실제 사람 대상 사전 테스트는 핵심 캠페인, 새로운 아이디어, 신규 시장, 민감한 주제처럼 과거 광고에서 얻은 학습 데이터가 길잡이로 약한 경우에 여전히 가치가 있습니다. 대부분의 기업 팀은 매체 지출과 위험도에 따라 관문을 두고 둘 다 쓰게 될 것입니다.</p></details><details><summary>어텐션 지표는 크리에이티브 효과를 재는 좋은 척도일까요?</summary><p>유용한 진단 도구이지만 단독 성과 지표로는 부족합니다. ARF의 2026년 검증 연구에서 어텐션과 브랜드 리프트 사이에 단순한 일대일 관계는 없었고, 어텐션 측정 방식마다 플랫폼과 지면 수준에서 결과가 엇갈렸습니다. 늦은 브랜드 노출이나 약한 도입부 같은 문제를 찾는 데 어텐션을 쓰고, 한 가지 방법을 꾸준히 유지하며, 도달·빈도와 함께 읽으십시오.</p></details><details><summary>크리에이티브 테스트 툴을 검증하려면 광고가 몇 개나 필요할까요?</summary><p>대부분의 팀이 쓰는 것보다 많이 필요합니다. Kantar는 소수의 광고로 툴을 확인하는 것은 한두 건의 불일치가 논의를 지배할 수 있어 신뢰할 수 없다고 경고합니다. 시장 성과를 알고 있는 과거 광고 최소 100개를 평가한 뒤, 채널, 시장, 포맷별로 툴이 현실과 얼마나 일치하는지 확인하는 것이 합리적인 방법입니다.</p></details><details><summary>AI 크리에이티브 테스트는 영상 광고에도 효과가 있을까요?</summary><p>그렇습니다. 공개된 검증 자료의 상당 부분이 TV와 온라인 영상에 관한 것입니다. Kantar는 검증한 디지털 영상·TV 광고 대부분에서 사람 대상 설문과 비슷한 결과를 얻었다고 밝혔고, 어텐션 모델은 도입부 몇 초와 브랜드 노출 시점을 확인하는 데 자주 쓰입니다. 숏폼 소셜 포맷과 크리에이터 콘텐츠는 빠르게 변하므로 더 자주 재보정하십시오.</p></details></section>
+<section class="srcs"><h2>출처</h2><ol><li><a href="https://www.emarketer.com/content/marketers-use-gen-ai-make-creative--not-test" rel="noopener" target="_blank">Marketers use gen AI to make creative, not to test it</a> — EMARKETER, 2026-09-30</li><li><a href="https://www.kantar.com/north-america/Inspiration/Agile-market-research/Can-AI-really-decode-creative-effectiveness" rel="noopener" target="_blank">Can AI really decode creative effectiveness?</a> — Kantar, 2026-08-19</li><li><a href="https://thearf.org/wp-content/uploads/2026/06/Attention-Phase-3-Press-Release-June-2026_FINAL_CLEAN.pdf" rel="noopener" target="_blank">ARF Releases Large-Scale Study of Attention Metrics in Live Campaigns</a> — Advertising Research Foundation, 2026-06-09</li><li><a href="https://digiday.com/marketing/the-bridge-between-intuition-and-roi-the-ma-race-to-own-advertisings-last-unmeasured-lever/" rel="noopener" target="_blank">&#39;The bridge between intuition and ROI&#39;: The M&amp;A race to own advertising&#39;s last unmeasured lever</a> — Digiday, 2026-04-29</li><li><a href="https://digiday.com/marketing/marketers-bemoan-the-culture-of-good-enough-go-as-standards-fall-amid-the-ai-bubble/" rel="noopener" target="_blank">Marketers bemoan the culture of &#39;good enough&#39; as standards fall amid the AI bubble</a> — Digiday, 2026-09-25</li></ol></section>
+<p class="note"><b>이 글을 쓴 이유</b>9월에는 생성형 AI가 팀의 판단 속도보다 빠르게 크리에이티브 생산량을 늘렸다는 새로운 근거가 나왔고, 동시에 벤더들과 ARF가 예측 툴과 어텐션 툴을 어디까지 믿을 수 있는지에 관한 새 데이터를 발표했습니다. 그래서 이 글을 썼습니다.</p>
+</div>
+<aside class="side"><div class="side-in">
+<nav class="toc" aria-label="이 페이지의 내용"><h4>이 페이지의 내용</h4><a href="#what-is-ai-creative-testing-and-how-is-it-different-from-a-t">AI 크리에이티브 테스트란 무엇이고, 기존 사전 테스트와 어떻게 다를까요?</a><a href="#how-accurate-is-predictive-creative-scoring">크리에이티브 예측 점수는 얼마나 정확할까요?</a><a href="#do-attention-metrics-predict-creative-effectiveness">어텐션 지표로 크리에이티브 효과를 예측할 수 있을까요?</a><a href="#which-creative-pre-testing-method-should-we-use-for-which-de">어떤 결정에 어떤 크리에이티브 사전 테스트 방법을 써야 할까요?</a><a href="#how-do-we-design-an-ai-creative-testing-programme-at-enterpr">기업 규모의 AI 크리에이티브 테스트 프로그램은 어떻게 설계할까요?</a><a href="#where-does-human-judgement-still-matter-in-creative-testing">크리에이티브 테스트에서 사람의 판단은 어디에서 여전히 중요할까요?</a></nav>
+<div class="side-cta"><h4>Defy</h4><p>체급을 뛰어넘을 준비가 되셨습니까?</p><a data-defy-lead data-loc="article_side" class="btn btn-r" href="mailto:talktous@defygroup.ai">대화 시작하기</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener">Defy 로그인</a></div>
+</div></aside>
+</div>
+</article>
+<section class="related"><div class="wrap"><h2>저널의 다른 글<span class="sq"></span></h2>
+<div class="grid"><a class="card" href="/blog/ko/ai-content-labelling-brand-safety/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d68-768.webp"><img src="/assets/blog/hero/d68.jpg" alt="책상 위에 쌓인 인화 사진 더미를 찍은 흑백 사진. 맨 위 사진에 보석 감정용 루페가 놓여 있고, 한 사진의 모서리에 작은 빨간색 정사각형 스티커 하나가 붙어 있다." width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">엔터프라이즈 AI</div><h3>AI 브랜드 세이프티와 콘텐츠 라벨링: 기업 마케터가 알아야 할 것</h3><p>AI 라벨링, C2PA 콘텐츠 자격 증명, EU AI법, 딥페이크 위험에 대해 기업 마케터가 알아야 할 것.</p><div class="meta"><span>8분 분량</span></div></div></a><a class="card" href="/blog/ko/agentic-ai-enterprise-marketing-operating-model/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d64-768.webp"><img src="/assets/blog/hero/d64.jpg" alt="똑같은 고무 도장들이 줄지어 있고 서류 양식이 쌓인 긴 사무실 테이블을 찍은 흑백 사진. 양식 하나에 작은 빨간색 정사각형 타일이 표시되어 있고, 도장 옆에 손 하나가 놓여 있다." width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">엔터프라이즈 AI</div><h3>기업 마케팅의 에이전틱 AI: 에이전트와 사람을 위한 운영 모델</h3><p>기업 마케팅의 에이전틱 AI를 위한 운영 모델: 자율성 단계, 지정된 책임자, 감독 비용, 가치를 증명하는 지표.</p><div class="meta"><span>7분 분량</span></div></div></a><a class="card" href="/blog/ko/chatgpt-claude-gemini-enterprise-marketing-teams/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d62-768.webp"><img src="/assets/blog/hero/d62.jpg" alt="나무 회의 테이블 위 닫힌 가죽 폴더 옆에 놓인 서로 다른 열쇠 세 개를 찍은 흑백 사진. 그중 하나에 작은 빨간색 정사각형 열쇠 태그가 달려 있다." width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">엔터프라이즈 AI</div><h3>마케팅에 Claude, ChatGPT, Gemini 중 무엇을 쓸까? 기업 마케팅팀의 AI 어시스턴트 선택법</h3><p>기업 마케팅팀이 Claude, ChatGPT, Gemini 중에서 고르는 법: 벤치마크가 아니라 워크플로, 데이터 접근, 관리자 통제, 커넥터를 기준으로.</p><div class="meta"><span>7분 분량</span></div></div></a></div>
+<a class="btn btn-o" href="/blog/ko/">← 저널로 돌아가기</a><div style="height:60px"></div>
+</div></section>
+</main>
+<section class="cta" aria-label="문의">
+<h2>체급을 뛰어넘을 준비가 되셨습니까?</h2>
+<p>대형 네트워크 에이전시들이 꽁꽁 감춰 온 인텔리전스 스택을 직접 확인해 보십시오. 영업 권유 없이, 편하게 대화만 나눕니다.</p>
+<div class="row"><a data-defy-lead data-loc="blog_cta" class="btn btn-w" href="mailto:talktous@defygroup.ai" onclick="try{gtag('event','contact_click',{location:'blog_cta'})}catch(e){}">대화 시작하기</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_cta'})}catch(e){}">Defy 로그인</a></div>
+</section>
+<footer class="df">
+<div class="wrap">
+<div class="df-grid">
+<div><img src="/assets/img/defy-logo-white.svg" alt="Defy" width="104" height="45"><p>체급 이상의 성과를 내는 에이전시를 위한 인사이트·자동화 플랫폼.</p></div>
+<div><h4>Defy</h4><a href="/#main">메인</a><a href="/#platform">플랫폼</a><a href="/#clients">고객사</a><a href="/#team">팀</a></div>
+<div class="df-langs"><h4>저널</h4><a href="/blog/" hreflang="en">English</a><a href="/blog/fr/" hreflang="fr">Français</a><a href="/blog/de/" hreflang="de">Deutsch</a><a href="/blog/es/" hreflang="es">Español</a><a href="/blog/pt/" hreflang="pt-BR">Português</a><a href="/blog/it/" hreflang="it">Italiano</a><a href="/blog/nl/" hreflang="nl">Nederlands</a><a href="/blog/pl/" hreflang="pl">Polski</a><a href="/blog/zh/" hreflang="zh-Hans">简体中文</a><a href="/blog/zh-hant/" hreflang="zh-Hant">繁體中文</a><a href="/blog/ja/" hreflang="ja">日本語</a><a href="/blog/ko/" hreflang="ko">한국어</a><a href="/blog/hi/" hreflang="hi">हिन्दी</a><a href="/blog/id/" hreflang="id">Bahasa Indonesia</a><a href="/blog/vi/" hreflang="vi">Tiếng Việt</a><a href="/blog/th/" hreflang="th">ไทย</a></div>
+<div><h4>문의</h4><a href="mailto:talktous@defygroup.ai">talktous@defygroup.ai</a><a href="https://cloud.defygroup.ai" rel="noopener">로그인</a><a href="/llms.txt">llms.txt</a><a href="/blog/ko/feed.xml">RSS</a></div>
+</div>
+<div class="df-bot"><span>© 2026 Defy Group Limited. 모든 권리 보유.</span><span>defygroup.ai</span></div>
+</div>
+</footer>
+<script id="lsw-js">document.addEventListener("click",function(e){document.querySelectorAll("details.lsw[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open")})});document.addEventListener("keydown",function(e){if(e.key==="Escape")document.querySelectorAll("details.lsw[open]").forEach(function(d){d.removeAttribute("open");d.querySelector("summary").focus()})});</script>
+<script src="/assets/js/defy-contact.js" defer></script>
+</body>
+</html>

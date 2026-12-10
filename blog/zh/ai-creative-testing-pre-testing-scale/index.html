@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 创意测试：企业级规模的广告预测试 | Defy</title>
+<meta name="description" content="AI 创意测试能在投放前为数百条广告打分。它有多准、注意力模型的短板在哪里，以及如何设计一套企业级测试方案。">
+<link rel="canonical" href="https://defygroup.ai/blog/zh/ai-creative-testing-pre-testing-scale/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Dr. C. Daniel Onishchenko">
+<meta name="theme-color" content="#0a0a0a">
+<meta name="keywords" content="AI 创意测试, 广告创意预测试, AI 视频营销, 创意效果, 创意预测评分, 注意力指标, 广告测试">
+<link rel="alternate" hreflang="en" href="https://defygroup.ai/blog/ai-creative-testing-pre-testing-scale/">
+<link rel="alternate" hreflang="fr" href="https://defygroup.ai/blog/fr/ai-creative-testing-pre-testing-scale/">
+<link rel="alternate" hreflang="de" href="https://defygroup.ai/blog/de/ai-creative-testing-pre-testing-scale/">
+<link rel="alternate" hreflang="es" href="https://defygroup.ai/blog/es/ai-creative-testing-pre-testing-scale/">
+<link rel="alternate" hreflang="pt-BR" href="https://defygroup.ai/blog/pt/ai-creative-testing-pre-testing-scale/">
+<link rel="alternate" hreflang="it" href="https://defygroup.ai/blog/it/ai-creative-testing-pre-testing-scale/">
+<link rel="alternate" hreflang="nl" href="https://defygroup.ai/blog/nl/ai-creative-testing-pre-testing-scale/">
+<link rel="alternate" hreflang="pl" href="https://defygroup.ai/blog/pl/ai-creative-testing-pre-testing-scale/">
+<link rel="alternate" hreflang="zh-Hans" href="https://defygroup.ai/blog/zh/ai-creative-testing-pre-testing-scale/">
+<link rel="alternate" hreflang="zh-Hant" href="https://defygroup.ai/blog/zh-hant/ai-creative-testing-pre-testing-scale/">
+<link rel="alternate" hreflang="ja" href="https://defygroup.ai/blog/ja/ai-creative-testing-pre-testing-scale/">
+<link rel="alternate" hreflang="ko" href="https://defygroup.ai/blog/ko/ai-creative-testing-pre-testing-scale/">
+<link rel="alternate" hreflang="hi" href="https://defygroup.ai/blog/hi/ai-creative-testing-pre-testing-scale/">
+<link rel="alternate" hreflang="id" href="https://defygroup.ai/blog/id/ai-creative-testing-pre-testing-scale/">
+<link rel="alternate" hreflang="vi" href="https://defygroup.ai/blog/vi/ai-creative-testing-pre-testing-scale/">
+<link rel="alternate" hreflang="th" href="https://defygroup.ai/blog/th/ai-creative-testing-pre-testing-scale/">
+<link rel="alternate" hreflang="x-default" href="https://defygroup.ai/blog/ai-creative-testing-pre-testing-scale/">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Defy">
+<meta property="og:url" content="https://defygroup.ai/blog/zh/ai-creative-testing-pre-testing-scale/">
+<meta property="og:title" content="企业级 AI 创意测试：投放之前先预测试">
+<meta property="og:description" content="AI 创意测试能在投放前为数百条广告打分。它有多准、注意力模型的短板在哪里，以及如何设计一套企业级测试方案。">
+<meta property="og:image" content="https://defygroup.ai/assets/blog/og/d66-zh-hans.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="企业级 AI 创意测试：投放之前先预测试">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="nl_NL">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:locale:alternate" content="th_TH">
+<meta property="article:published_time" content="2026-09-30T08:42:00+08:00">
+<meta property="article:modified_time" content="2026-09-30T08:42:00+08:00">
+<meta property="article:author" content="https://www.linkedin.com/in/kairos-labs/">
+<meta property="article:section" content="企业级 AI">
+<meta property="article:tag" content="创意测试">
+<meta property="article:tag" content="效果衡量">
+<meta property="article:tag" content="创意效果">
+<meta property="article:tag" content="企业级 AI">
+<meta property="article:tag" content="注意力">
+<meta property="article:publisher" content="https://defygroup.ai/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="企业级 AI 创意测试：投放之前先预测试">
+<meta name="twitter:description" content="AI 创意测试能在投放前为数百条广告打分。它有多准、注意力模型的短板在哪里，以及如何设计一套企业级测试方案。">
+<meta name="twitter:image" content="https://defygroup.ai/assets/blog/og/d66-zh-hans.jpg">
+<meta name="twitter:image:alt" content="企业级 AI 创意测试：投放之前先预测试">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Defy Journal" href="/blog/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Defy 洞察" href="/blog/zh/feed.xml">
+<link rel="alternate" type="text/plain" title="LLM index" href="/llms.txt">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LPDJLDH8ZT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LPDJLDH8ZT');
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,800;0,900;1,400;1,900&family=DM+Sans:wght@400;500;700&display=swap&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@700;900" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/defy-blog.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://defygroup.ai/blog/zh/ai-creative-testing-pre-testing-scale/#article","url":"https://defygroup.ai/blog/zh/ai-creative-testing-pre-testing-scale/","mainEntityOfPage":"https://defygroup.ai/blog/zh/ai-creative-testing-pre-testing-scale/","headline":"企业级 AI 创意测试：投放之前先预测试","alternativeHeadline":"AI 创意测试：企业级规模的广告预测试","description":"AI 创意测试能在投放前为数百条广告打分。它有多准、注意力模型的短板在哪里，以及如何设计一套企业级测试方案。","abstract":"用 AI 创意测试快速筛选和排序大批量广告，同时把人工预测试和实投测试留给高花费或非常规的作品。在信任任何工具之前，先用你自己过往的广告对它做校准；按花费设定测试关口；把注意力指标当作诊断工具，而不是成果指标。追踪人工推翻记录，并每季度把评分与实际投放结果对比。","image":["https://defygroup.ai/assets/blog/og/d66-zh-hans.jpg","https://defygroup.ai/assets/blog/hero/d66.jpg"],"datePublished":"2026-09-30T08:42:00+08:00","dateModified":"2026-09-30T08:42:00+08:00","inLanguage":"zh-Hans","author":{"@type":"Person","name":"Dr. C. Daniel Onishchenko","jobTitle":"Defy 研究与数据科学负责人","url":"https://www.linkedin.com/in/kairos-labs/","sameAs":["https://www.linkedin.com/in/kairos-labs/"],"worksFor":{"@type":"Organization","@id":"https://defygroup.ai/#org","name":"Defy"}},"publisher":{"@type":"Organization","@id":"https://defygroup.ai/#org","name":"Defy","legalName":"Defy Group Limited","url":"https://defygroup.ai/","logo":{"@type":"ImageObject","url":"https://defygroup.ai/apple-touch-icon.png","width":180,"height":180}},"articleSection":"企业级 AI","keywords":"AI 创意测试, 广告创意预测试, AI 视频营销, 创意效果, 创意预测评分, 注意力指标, 广告测试","wordCount":1693,"timeRequired":"PT7M","isPartOf":{"@type":"Blog","@id":"https://defygroup.ai/blog/zh/#blog","name":"Defy — Defy 洞察"},"about":[{"@type":"Thing","name":"创意测试"},{"@type":"Thing","name":"效果衡量"},{"@type":"Thing","name":"创意效果"},{"@type":"Thing","name":"企业级 AI"},{"@type":"Thing","name":"注意力"}],"citation":[{"@type":"CreativeWork","name":"Marketers use gen AI to make creative, not to test it","url":"https://www.emarketer.com/content/marketers-use-gen-ai-make-creative--not-test","datePublished":"2026-09-30","publisher":{"@type":"Organization","name":"EMARKETER"}},{"@type":"CreativeWork","name":"Can AI really decode creative effectiveness?","url":"https://www.kantar.com/north-america/Inspiration/Agile-market-research/Can-AI-really-decode-creative-effectiveness","datePublished":"2026-08-19","publisher":{"@type":"Organization","name":"Kantar"}},{"@type":"CreativeWork","name":"ARF Releases Large-Scale Study of Attention Metrics in Live Campaigns","url":"https://thearf.org/wp-content/uploads/2026/06/Attention-Phase-3-Press-Release-June-2026_FINAL_CLEAN.pdf","datePublished":"2026-06-09","publisher":{"@type":"Organization","name":"Advertising Research Foundation"}},{"@type":"CreativeWork","name":"'The bridge between intuition and ROI': The M&A race to own advertising's last unmeasured lever","url":"https://digiday.com/marketing/the-bridge-between-intuition-and-roi-the-ma-race-to-own-advertisings-last-unmeasured-lever/","datePublished":"2026-04-29","publisher":{"@type":"Organization","name":"Digiday"}},{"@type":"CreativeWork","name":"Marketers bemoan the culture of 'good enough' as standards fall amid the AI bubble","url":"https://digiday.com/marketing/marketers-bemoan-the-culture-of-good-enough-go-as-standards-fall-amid-the-ai-bubble/","datePublished":"2026-09-25","publisher":{"@type":"Organization","name":"Digiday"}}],"speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer-box",".takeaways"]},"translationOfWork":{"@id":"https://defygroup.ai/blog/ai-creative-testing-pre-testing-scale/#article"},"audience":{"@type":"BusinessAudience","audienceType":"Enterprise marketing teams"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"zh-Hans","mainEntity":[{"@type":"Question","name":"什么是 AI 创意测试？","acceptedAnswer":{"@type":"Answer","text":"AI 创意测试利用基于过往广告测试和结果训练的模型，在广告投放前预测其表现。这类工具通常在几分钟内（而不是几天）给出品牌影响、情绪反应、注意力或可能销售效果等方面的评分。它们最适合对大量变体进行筛选和排序，而高风险作品仍应保留人工预测试和实投测试。"}},{"@type":"Question","name":"AI 广告预测试工具有多准确？","acceptedAnswer":{"@type":"Answer","text":"准确到足以给大批广告排序，但对单条广告下定论则不太可靠。Kantar 报告称，其 AI 对七成以上的数字视频和电视广告给出的评分与人工调查相当，因此最多有三成可能存在差异。大多数已发表的证据来自供应商，所以在依赖任何工具之前，先用你自己结果已知的过往广告对其进行校准。"}},{"@type":"Question","name":"AI 能取代传统的创意预测试吗？","acceptedAnswer":{"@type":"Answer","text":"不能完全取代。AI 评分速度更快、单条成本更低，很适合早期淘汰和大批量处理。真人参与的传统预测试，对于主打营销活动、新颖创意、新市场和敏感话题依然很有价值，因为在这些情况下，基于过往广告的训练数据参考价值较弱。大多数企业团队会两者并用，并按媒介花费和风险设定关口。"}},{"@type":"Question","name":"注意力指标是衡量创意效果的好方法吗？","acceptedAnswer":{"@type":"Answer","text":"它是有用的诊断工具，但单独作为成果指标并不理想。ARF 2026 年的验证研究发现，注意力与品牌提升之间不存在简单的一一对应关系，不同注意力测量方法在平台和版位层面也存在分歧。用注意力来发现品牌露出太晚或开头几秒乏力等问题，长期保持同一种方法，并结合触达和频次来解读。"}},{"@type":"Question","name":"验证一个创意测试工具需要多少条广告？","acceptedAnswer":{"@type":"Answer","text":"比大多数团队用的要多。Kantar 提醒，只用少数几条广告来检验工具并不可靠，因为一两个不吻合的案例就可能主导讨论。合理的做法是为至少一百条实际投放结果已知的过往广告打分，再按渠道、市场和形式检查工具与现实的吻合程度。"}},{"@type":"Question","name":"AI 创意测试适用于视频广告吗？","acceptedAnswer":{"@type":"Answer","text":"适用，而且已发表的验证大多集中在电视和网络视频上。Kantar 报告称，在其验证过的大多数数字视频和电视广告上，结果与人工调查相当；注意力模型也常被用来检查开头几秒和品牌露出时机。短视频社媒形式和创作者内容变化很快，因此在这些领域要更频繁地重新校准。"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Defy","item":"https://defygroup.ai/"},{"@type":"ListItem","position":2,"name":"洞察","item":"https://defygroup.ai/blog/zh/"},{"@type":"ListItem","position":3,"name":"企业级 AI 创意测试：投放之前先预测试","item":"https://defygroup.ai/blog/zh/ai-creative-testing-pre-testing-scale/"}]}</script>
+
+</head>
+<body>
+<a class="skip" href="#main">本页目录</a>
+<header class="dh">
+  <div class="wrap dh-in">
+    <a class="dh-logo" href="/#main" aria-label="Defy — 首页"><img src="/assets/img/defy-logo-black.svg" alt="Defy" width="86" height="37"></a>
+    <nav class="dh-nav" aria-label="Primary">
+      <a href="/#main">首页</a>
+      <a href="/#platform">平台</a>
+      <a href="/#clients">客户</a>
+      <a href="/#team">团队</a>
+      <a href="/blog/zh/" class="on">洞察</a>
+    </nav>
+    <div class="dh-r">
+      <a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_header'})}catch(e){}">登录</a>
+      <a data-defy-book data-loc="blog_header" class="btn btn-r" href="https://calendly.com/harry-defygroup/30min" target="_blank" rel="noopener" onclick="try{gtag('event','contact_click',{location:'blog_header'})}catch(e){}">预约演示</a>
+      <button class="menu" aria-label="Menu" aria-expanded="false" onclick="var n=document.querySelector('.dh-nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">☰</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<article class="wrap" itemscope itemtype="https://schema.org/BlogPosting">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/#main">首页</a><span>/</span><a href="/blog/zh/">洞察</a><span>/</span><span>企业级 AI</span></nav>
+  <header class="a-head">
+    <div class="eyebrow">企业级 AI</div>
+    <h1 itemprop="headline">企业级 AI 创意测试：投放之前先预测试<span class="sq"></span></h1>
+    <p class="dek" itemprop="description">生成式 AI 让广告数量成倍增加，却没有让预算或做选择的人成倍增加。本文讲解企业团队如何规模化地开展预测试，又不把判断权交给一个分数。</p>
+    <div class="a-meta">
+      <span itemprop="author" itemscope itemtype="https://schema.org/Person"><b><a href="https://www.linkedin.com/in/kairos-labs/" rel="author noopener" target="_blank" itemprop="url"><span itemprop="name">Dr. C. Daniel Onishchenko</span></a></b> · <span itemprop="jobTitle">Defy 研究与数据科学负责人</span></span>
+      <span>发布于 <time datetime="2026-09-30T08:42:00+08:00" itemprop="datePublished">2026年9月30日</time></span>
+      <span>7 分钟阅读</span>
+      <span class="langs"><details class="lsw"><summary aria-label="语言: 简体中文"><svg class="lsw-g" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span>简体中文</span></summary><div class="lsw-p"><div class="lsw-h">其他语言版本</div><a href="/blog/ai-creative-testing-pre-testing-scale/" hreflang="en" lang="en">English</a><a href="/blog/fr/ai-creative-testing-pre-testing-scale/" hreflang="fr" lang="fr">Français</a><a href="/blog/de/ai-creative-testing-pre-testing-scale/" hreflang="de" lang="de">Deutsch</a><a href="/blog/es/ai-creative-testing-pre-testing-scale/" hreflang="es" lang="es">Español</a><a href="/blog/pt/ai-creative-testing-pre-testing-scale/" hreflang="pt-BR" lang="pt-BR">Português</a><a href="/blog/it/ai-creative-testing-pre-testing-scale/" hreflang="it" lang="it">Italiano</a><a href="/blog/nl/ai-creative-testing-pre-testing-scale/" hreflang="nl" lang="nl">Nederlands</a><a href="/blog/pl/ai-creative-testing-pre-testing-scale/" hreflang="pl" lang="pl">Polski</a><a href="/blog/zh/ai-creative-testing-pre-testing-scale/" hreflang="zh-Hans" lang="zh-Hans" aria-current="true">简体中文</a><a href="/blog/zh-hant/ai-creative-testing-pre-testing-scale/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/blog/ja/ai-creative-testing-pre-testing-scale/" hreflang="ja" lang="ja">日本語</a><a href="/blog/ko/ai-creative-testing-pre-testing-scale/" hreflang="ko" lang="ko">한국어</a><a href="/blog/hi/ai-creative-testing-pre-testing-scale/" hreflang="hi" lang="hi">हिन्दी</a><a href="/blog/id/ai-creative-testing-pre-testing-scale/" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/blog/vi/ai-creative-testing-pre-testing-scale/" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/blog/th/ai-creative-testing-pre-testing-scale/" hreflang="th" lang="th">ไทย</a></div></details></span>
+    </div>
+  </header>
+  <figure class="hero-fig"><picture><source type="image/webp" srcset="/assets/blog/hero/d66-768.webp 768w, /assets/blog/hero/d66-1536.webp 1536w" sizes="(max-width:1300px) 100vw, 1176px"><img src="/assets/blog/hero/d66.jpg" alt="黑白照片：暗房工作台上放着一排排印样照片，上面压着一个放大镜，其中一格画面上贴着一枚红色小方形贴纸。" width="1536" height="1024" fetchpriority="high" itemprop="image"></picture></figure>
+  <div class="layout">
+    <div class="col">
+      <section class="qbox answer-box" aria-label="这篇文章回答的问题">
+        <div class="eyebrow">这篇文章回答的问题</div>
+        <p class="q">“我们企业的营销团队应该如何用 AI 创意测试，在投入媒介费用之前预测试广告？”</p>
+        <p class="ans"><b>简短回答</b>用 AI 创意测试快速筛选和排序大批量广告，同时把人工预测试和实投测试留给高花费或非常规的作品。在信任任何工具之前，先用你自己过往的广告对它做校准；按花费设定测试关口；把注意力指标当作诊断工具，而不是成果指标。追踪人工推翻记录，并每季度把评分与实际投放结果对比。</p>
+      </section>
+      <section class="kt takeaways"><h2>要点速览</h2><ul><li>据 EMARKETER 报道，WARC 为 TikTok 开展的研究发现，88% 的营销人借助生成式 AI 产出了更多创意，但只有 45% 表示质量显著提升。</li><li>Kantar 报告称，其 AI 预测试对七成以上的数字视频和电视广告给出的评分与人工调查相当，这意味着最多有三成存在差异。</li><li>ARF 发现注意力与品牌提升之间不存在简单的一一对应关系，且注意力指标在平台和版位层面存在分歧。</li><li>在用任何创意预测工具来砍掉作品之前，先用至少一百条结果已知的自家历史广告对它进行校准。</li><li>按花费设定预测试关口，并记录每一次人工推翻，从中了解人的判断在哪些地方胜过模型。</li></ul></section>
+      <div class="prose" itemprop="articleBody"><p>AI 创意测试让企业团队可以在投入任何媒介费用之前，为数百条广告打分。用得好，它能及早清除弱作品，把人的判断力集中到少数真正重要的决定上；用得不好，它只会产出一个没人质疑、却自信满满的数字。</p>
+<p>使用它的压力越来越大，因为做广告变便宜了，在广告之间做选择却没有。<a href="https://www.emarketer.com/content/marketers-use-gen-ai-make-creative--not-test" rel="noopener" target="_blank">EMARKETER</a> 总结 WARC 为 TikTok 开展的研究时指出，88% 的营销人表示生成式 AI 提高了他们的创意产出，但只有 45% 表示质量显著提升，仅有 41% 将这项技术用于测试和优化。变体更多了，媒介预算没变，做决定的人数也没变。这正是规模化创意预测试要解决的问题。</p>
+
+<h2 id="what-is-ai-creative-testing-and-how-is-it-different-from-a-t">什么是 AI 创意测试？它与传统预测试有何不同？</h2>
+<p>传统预测试是把广告展示给一组新的真实受访者，再向他们提问，耗时数天，每条广告都要花真金白银。AI 创意测试则利用基于过往测试和结果训练的模型，预测一条新广告的表现，通常只需几分钟。以 <a href="https://www.kantar.com/north-america/Inspiration/Agile-market-research/Can-AI-really-decode-creative-effectiveness" rel="noopener" target="_blank">Kantar</a> 为例，它表示其 LINK AI 工具基于 30 多万次测试和 4,000 多万次人类交互训练而成，评估一条广告用时不到五分钟。</p>
+<p>这类工具大致分为两类。预测评分估算品牌影响、情绪反应或可能的销售效果等结果；注意力模型则估算人们是否会看这条广告、看哪里、看多久，以及是否看到了品牌。</p>
+<p>这个市场正在快速整合。<a href="https://digiday.com/marketing/the-bridge-between-intuition-and-roi-the-ma-race-to-own-advertisings-last-unmeasured-lever/" rel="noopener" target="_blank">Digiday</a> 4 月报道，阳狮集团收购了创意预测分析平台 AdgeAI，据称交易额为 $1 亿；Brave Bison 则大举入股 System1。同一篇报道援引 Winterberry Group 的预测称，美国由创意智能指导的创意支出将以每年约 23% 的速度增长，到 2028 年达到 $114.7 亿。无论你是否要求，这些工具都可能随代理商和平台合同一起捆绑而来。</p>
+
+<h2 id="how-accurate-is-predictive-creative-scoring">创意预测评分有多准确？</h2>
+<p>准确到足以给大批广告排序，但还不足以对单条广告下定论。最好的公开证据来自供应商，阅读时要记住这一点。</p>
+<p><a href="https://www.kantar.com/north-america/Inspiration/Agile-market-research/Can-AI-really-decode-creative-effectiveness" rel="noopener" target="_blank">Kantar</a> 报告称，在同一渠道和市场中，其 AI 对七成以上的数字视频和电视广告给出的评分与人工调查结果相当。对于一家快消品客户，经营销组合模型测算，在 8,500 条数字广告中，AI 排名前三分之一的广告比后三分之一多带来 37% 的平台驱动增量销售。对于大批量筛选来说，这是一个有用的结果。</p>
+<p>注意事项和标题数字同样重要。这仍意味着最多有三成结果不吻合。Kantar 自己也认为，当 AI 和调查结果不一致时，广告的真实实力可能介于两者之间；并提醒说，只用少数几条广告来验证工具并不可靠，因为一两个不吻合的案例就可能主导整个讨论。模型还是从过去学习的，创意越不寻常，训练数据就越不像它。用评分来给一堆作品排序，把人工测试留给利害重大或高度新颖的广告。</p>
+
+<h2 id="do-attention-metrics-predict-creative-effectiveness">注意力指标能预测创意效果吗？</h2>
+<p>单靠它不行。6 月，<a href="https://thearf.org/wp-content/uploads/2026/06/Attention-Phase-3-Press-Release-June-2026_FINAL_CLEAN.pdf" rel="noopener" target="_blank">美国广告研究基金会（ARF）</a>基于真实投放的营销活动，发布了其注意力验证研究的第三阶段成果。研究发现，各项注意力指标在宽泛的渠道层面是一致的，但在平台和版位层面分歧更大；而且注意力与上层漏斗的品牌提升之间不存在简单的一一对应关系。一些注意力较低的渠道，只要有足够的媒介分量、触达和频次，依然能带来记忆度和知名度的提升。</p>
+<p>ARF 的建议很务实：弄清每项注意力指标实际衡量的是什么，索要历史常模，在各营销活动间保持一致的衡量方法，在把注意力数据用于非常细的优化之前先做判断，并将其与触达和频次结合解读，而不是把它当作成果的替代品。</p>
+<p>对创意测试而言，这使注意力成为一种诊断工具，而不是 KPI。它擅长告诉你品牌标识出现得太晚，或者开头两秒就流失了观众；却不太擅长告诉你两条制作精良的广告中哪条卖得更多。不同供应商还会给你不同的数字，所以每个问题只选一种方法，并坚持足够长的时间，建立你自己的基准。</p>
+
+<h2 id="which-creative-pre-testing-method-should-we-use-for-which-de">哪种创意预测试方法适合哪类决策？</h2>
+<p>让方法与决策以及其中涉及的资金相匹配。没有哪一种方法能回答所有问题，而对每条广告都把所有方法跑一遍，只会浪费 AI 测试原本最吸引人的速度。</p>
+<div class="tw"><table><thead><tr><th>方法</th><th>最适合</th><th>速度</th><th>主要局限</th></tr></thead><tbody>
+<tr><td>AI 预测评分</td><td>大批量筛选、变体排序、早期淘汰</td><td>几分钟</td><td>从过往广告中学习；对新颖创意较弱；验证大多来自供应商</td></tr>
+<tr><td>注意力模型</td><td>品牌可见度、版式、开头几秒</td><td>几分钟到几小时</td><td>各供应商方法不同；注意力不等于成果</td></tr>
+<tr><td>真人问卷预测试</td><td>主打作品、新创意、敏感市场</td><td>几天</td><td>单条广告成本高；反映的是自述而非实际行为</td></tr>
+<tr><td>平台内 A/B 测试或提升度测试</td><td>在实投媒介中从入围作品里做选择</td><td>一到四周</td><td>需要预算和量级；会向平台自己的指标优化</td></tr>
+<tr><td>营销组合模型或增量测试</td><td>证明哪些创意路线带动了销售</td><td>几个月</td><td>慢，需要历史数据，在单条广告层面颗粒度粗</td></tr>
+</tbody></table></div>
+<p>实践中，这些方法构成一个漏斗：AI 评分把数百个变体缩减到几十个，注意力和问卷研究检验入围名单，实投测试选出胜者，建模则告诉你整个体系是否在指向销售。</p>
+
+<h2 id="how-do-we-design-an-ai-creative-testing-programme-at-enterpr">如何设计企业级规模的 AI 创意测试方案？</h2>
+<p>把它当作一个有规则的衡量项目来建设，而不是一张工具许可证。以下顺序适用于大型企业内部团队：</p>
+<ol><li><strong>写明每项测试服务于哪个决策。</strong>淘汰还是保留、做哪处修改，或者哪个入围作品拿到预算。没有对应决策的分数就是噪音。</li>
+<li><strong>用你自己的历史数据校准。</strong>为至少一百条实际投放结果已知的过往广告打分，并按渠道、市场和形式检查吻合程度，然后才信任这个工具。</li>
+<li><strong>按花费设定关口。</strong>低花费变体只做 AI 评分；中档作品加做注意力测试或轻量问卷；主打营销活动还要做完整的人工预测试。</li>
+<li><strong>每项指标固定一种方法。</strong>遵循 ARF 的建议，每项衡量指标都使用同一家供应商和同一种方法，确保结果长期可比。</li>
+<li><strong>允许推翻，但要写明理由。</strong>任何审批人都可以力挺一条低分广告，但理由要记录在案，结果要持续追踪。</li>
+<li><strong>每季度闭环一次。</strong>把预测试评分与实际投放结果对比，在工具与现实不一致的地方调整门槛。</li>
+<li><strong>汇报节省的媒介费用，而不是产出的分数。</strong>追踪有多少广告在上线前被砍掉，以及有多少花费转向了更强的作品。</li></ol>
+<p>推翻记录会成为你最有价值的数据集，因为它显示了你的品牌判断在哪些地方胜过模型，在哪些地方不如。我们在<a href="/blog/zh/creativity-vs-performance-pre-testing/">终结创意与效果之争</a>一文中讨论了更广泛的取舍。</p>
+
+<h2 id="where-does-human-judgement-still-matter-in-creative-testing">在创意测试中，人的判断在哪些地方依然重要？</h2>
+<p>凡是模型向后看、而品牌需要向前看的地方。预测工具奖励的是过去奏效的东西。一个独特的创意、一种新的语气，或一个品类从未用过的形式，得分往往低于对去年爆款的一次合格模仿。如果每个决定都跟着分数走，作品就会向品类平均水平漂移。</p>
+<p>判断还涵盖模型不衡量的东西：品牌契合度、文化风险、法律层面的宣传说法，以及一条广告是否好到足以署上公司的名字。标准已经承受压力。在 Digiday 的 AI 营销策略活动上，一位品牌方营销人<a href="https://digiday.com/marketing/marketers-bemoan-the-culture-of-good-enough-go-as-standards-fall-amid-the-ai-bubble/" rel="noopener" target="_blank">对 Digiday 说</a>：“越来越多人接受‘差不多就行，上吧’。”预测试应该抬高这条标准线，而不是为降低它提供掩护。</p>
+<p>对模型和人来说，最有用的输入都是背景信息：竞争对手和整个品类在投放什么，哪些叙事已经拥挤，哪里还有空间。<a href="/#platform">Defy</a> Monitor 持续更新的正是这类证据，Defy MCP 则让创意和洞察团队在 Claude 里直接查询，每个发现都链接到背后的真实广告和帖子。合成工具和预测工具都需要这种依据，我们在<a href="/blog/zh/synthetic-audiences-agencies-validation/">让合成受众保持真实</a>一文中也提出过这一点。</p></div>
+      <aside class="insight" aria-label="核心洞察"><div class="eyebrow">核心洞察</div><blockquote>预测试分数是一道筛子，不是一纸判决。</blockquote><p>预测工具擅长给大批量广告排序，却不太擅长判断某一条不寻常的广告。用它们来决定人该看哪里，而不是替人做决定。</p></aside>
+      <section class="prop" aria-label="Defy 如何帮助您">
+        <div class="ph"><div class="eyebrow">Defy Monitor · Defy MCP · Growth Studio</div><h2>Defy 如何帮助您<span class="sq"></span></h2></div>
+        <div class="pb prose"><p>Defy 为企业创意和洞察团队提供品类证据，让预测试结果更容易解读，并帮助他们在内部建立测试能力。</p><ul><li><strong>Defy Monitor</strong> 收录你的品牌、竞争对手和所在品类的帖子与广告，并按帖子类型、互动、受众和叙事进行分类，让你看清哪里已经拥挤、哪里尚有空缺。</li><li><strong>Defy MCP</strong> 让团队在 Claude 里就这些数据随意提问，每一条洞察都链接回背后的真实广告和帖子。</li><li><strong>Growth Studio 内化赋能服务</strong>帮助你的团队编写技能、配置智能体，并培训员工自行开展创意分析。</li><li><strong>Growth Studio 营销活动制作服务</strong>在你既需要测试、也需要制作作品时，让真正的策略师、设计师和创意人员与 AI 协同工作。</li></ul><p>在下一轮大规模投放之前，先给一百条结果已知的过往广告打分，看看你现在的测试工具与现实的吻合度有多高。</p></div>
+        <div class="pa"><a data-defy-lead data-loc="article_prop" class="btn btn-r" href="mailto:talktous@defygroup.ai?subject=%E4%BC%81%E4%B8%9A%E7%BA%A7%20AI%20%E5%88%9B%E6%84%8F%E6%B5%8B%E8%AF%95%EF%BC%9A%E6%8A%95%E6%94%BE%E4%B9%8B%E5%89%8D%E5%85%88%E9%A2%84%E6%B5%8B%E8%AF%95" onclick="try{gtag('event','contact_click',{location:'article_prop',article:'D66'})}catch(e){}">开始对话</a><a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'article_prop',article:'D66'})}catch(e){}">登录 Defy</a></div>
+      </section>
+      <section class="faq" aria-label="常见问题"><h2>常见问题</h2><details open><summary>什么是 AI 创意测试？</summary><p>AI 创意测试利用基于过往广告测试和结果训练的模型，在广告投放前预测其表现。这类工具通常在几分钟内（而不是几天）给出品牌影响、情绪反应、注意力或可能销售效果等方面的评分。它们最适合对大量变体进行筛选和排序，而高风险作品仍应保留人工预测试和实投测试。</p></details><details><summary>AI 广告预测试工具有多准确？</summary><p>准确到足以给大批广告排序，但对单条广告下定论则不太可靠。Kantar 报告称，其 AI 对七成以上的数字视频和电视广告给出的评分与人工调查相当，因此最多有三成可能存在差异。大多数已发表的证据来自供应商，所以在依赖任何工具之前，先用你自己结果已知的过往广告对其进行校准。</p></details><details><summary>AI 能取代传统的创意预测试吗？</summary><p>不能完全取代。AI 评分速度更快、单条成本更低，很适合早期淘汰和大批量处理。真人参与的传统预测试，对于主打营销活动、新颖创意、新市场和敏感话题依然很有价值，因为在这些情况下，基于过往广告的训练数据参考价值较弱。大多数企业团队会两者并用，并按媒介花费和风险设定关口。</p></details><details><summary>注意力指标是衡量创意效果的好方法吗？</summary><p>它是有用的诊断工具，但单独作为成果指标并不理想。ARF 2026 年的验证研究发现，注意力与品牌提升之间不存在简单的一一对应关系，不同注意力测量方法在平台和版位层面也存在分歧。用注意力来发现品牌露出太晚或开头几秒乏力等问题，长期保持同一种方法，并结合触达和频次来解读。</p></details><details><summary>验证一个创意测试工具需要多少条广告？</summary><p>比大多数团队用的要多。Kantar 提醒，只用少数几条广告来检验工具并不可靠，因为一两个不吻合的案例就可能主导讨论。合理的做法是为至少一百条实际投放结果已知的过往广告打分，再按渠道、市场和形式检查工具与现实的吻合程度。</p></details><details><summary>AI 创意测试适用于视频广告吗？</summary><p>适用，而且已发表的验证大多集中在电视和网络视频上。Kantar 报告称，在其验证过的大多数数字视频和电视广告上，结果与人工调查相当；注意力模型也常被用来检查开头几秒和品牌露出时机。短视频社媒形式和创作者内容变化很快，因此在这些领域要更频繁地重新校准。</p></details></section>
+      <section class="srcs"><h2>参考来源</h2><ol><li><a href="https://www.emarketer.com/content/marketers-use-gen-ai-make-creative--not-test" rel="noopener" target="_blank">Marketers use gen AI to make creative, not to test it</a> — EMARKETER, 2026-09-30</li><li><a href="https://www.kantar.com/north-america/Inspiration/Agile-market-research/Can-AI-really-decode-creative-effectiveness" rel="noopener" target="_blank">Can AI really decode creative effectiveness?</a> — Kantar, 2026-08-19</li><li><a href="https://thearf.org/wp-content/uploads/2026/06/Attention-Phase-3-Press-Release-June-2026_FINAL_CLEAN.pdf" rel="noopener" target="_blank">ARF Releases Large-Scale Study of Attention Metrics in Live Campaigns</a> — Advertising Research Foundation, 2026-06-09</li><li><a href="https://digiday.com/marketing/the-bridge-between-intuition-and-roi-the-ma-race-to-own-advertisings-last-unmeasured-lever/" rel="noopener" target="_blank">&#39;The bridge between intuition and ROI&#39;: The M&amp;A race to own advertising&#39;s last unmeasured lever</a> — Digiday, 2026-04-29</li><li><a href="https://digiday.com/marketing/marketers-bemoan-the-culture-of-good-enough-go-as-standards-fall-amid-the-ai-bubble/" rel="noopener" target="_blank">Marketers bemoan the culture of &#39;good enough&#39; as standards fall amid the AI bubble</a> — Digiday, 2026-09-25</li></ol></section>
+      <p class="note"><b>我们为什么写这篇</b>我们写这篇文章，是因为 9 月出现的新证据表明，生成式 AI 让创意产出的增长速度超过了团队的判断能力；与此同时，供应商和 ARF 发布了新的数据，说明预测工具和注意力工具在多大程度上值得信任。</p>
+    </div>
+    <aside class="side"><div class="side-in">
+      <nav class="toc" aria-label="本页目录"><h4>本页目录</h4><a href="#what-is-ai-creative-testing-and-how-is-it-different-from-a-t">什么是 AI 创意测试？它与传统预测试有何不同？</a><a href="#how-accurate-is-predictive-creative-scoring">创意预测评分有多准确？</a><a href="#do-attention-metrics-predict-creative-effectiveness">注意力指标能预测创意效果吗？</a><a href="#which-creative-pre-testing-method-should-we-use-for-which-de">哪种创意预测试方法适合哪类决策？</a><a href="#how-do-we-design-an-ai-creative-testing-programme-at-enterpr">如何设计企业级规模的 AI 创意测试方案？</a><a href="#where-does-human-judgement-still-matter-in-creative-testing">在创意测试中，人的判断在哪些地方依然重要？</a></nav>
+      <div class="side-cta"><h4>Defy</h4><p>准备好以小博大了吗？</p><a data-defy-lead data-loc="article_side" class="btn btn-r" href="mailto:talktous@defygroup.ai">开始对话</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener">登录 Defy</a></div>
+    </div></aside>
+  </div>
+</article>
+<section class="related"><div class="wrap"><h2>更多洞察<span class="sq"></span></h2>
+  <div class="grid"><a class="card" href="/blog/zh/ai-content-labelling-brand-safety/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d68-768.webp"><img src="/assets/blog/hero/d68.jpg" alt="黑白照片：桌上放着一叠冲印好的照片，最上面那张压着一个珠宝商用的放大镜，其中一张照片的角上贴着一枚红色小方形贴纸。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">企业级 AI</div><h3>AI 品牌安全与内容标注：企业营销人需要了解什么</h3><p>企业营销人需要了解的 AI 标注、C2PA 内容凭证、欧盟《人工智能法案》和深度伪造风险。</p><div class="meta"><span>8 分钟阅读</span></div></div></a><a class="card" href="/blog/zh/agentic-ai-enterprise-marketing-operating-model/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d64-768.webp"><img src="/assets/blog/hero/d64.jpg" alt="黑白照片：一张长长的办公桌上摆着一排排一模一样的橡皮图章和成摞的纸质表格，其中一张表格上贴着一块红色小方块，一只手搭在图章旁边。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">企业级 AI</div><h3>企业营销中的智能体 AI：一套让智能体与人协作的运营模式</h3><p>企业营销中智能体 AI 的运营模式：自主等级、指定负责人、监督成本，以及证明价值的指标。</p><div class="meta"><span>7 分钟阅读</span></div></div></a><a class="card" href="/blog/zh/chatgpt-claude-gemini-enterprise-marketing-teams/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d62-768.webp"><img src="/assets/blog/hero/d62.jpg" alt="黑白照片：三把不同的钥匙放在会议室的木桌上，旁边是一个合上的皮质文件夹，其中一把钥匙上挂着一个红色小方形钥匙牌。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">企业级 AI</div><h3>营销用 Claude、ChatGPT 还是 Gemini？企业团队如何选择 AI 助手</h3><p>企业营销团队如何在 Claude、ChatGPT 和 Gemini 之间做选择：看工作流、数据访问、管理控制和连接器，而不是看基准测试。</p><div class="meta"><span>7 分钟阅读</span></div></div></a></div>
+  <a class="btn btn-o" href="/blog/zh/">← 返回洞察首页</a><div style="height:60px"></div>
+</div></section>
+</main>
+<section class="cta" aria-label="Contact">
+  <h2>准备好以小博大了吗？</h2>
+  <p>来看看大型广告集团秘而不宣的智能体系。不推销——只聊聊。</p>
+  <div class="row"><a data-defy-lead data-loc="blog_cta" class="btn btn-w" href="mailto:talktous@defygroup.ai" onclick="try{gtag('event','contact_click',{location:'blog_cta'})}catch(e){}">开始对话</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_cta'})}catch(e){}">登录 Defy</a></div>
+</section>
+<footer class="df">
+  <div class="wrap">
+    <div class="df-grid">
+      <div><img src="/assets/img/defy-logo-white.svg" alt="Defy" width="104" height="45"><p>The insight &amp; automation platform for agencies that punch above their weight.</p></div>
+      <div><h4>Defy</h4><a href="/#main">首页</a><a href="/#platform">平台</a><a href="/#clients">客户</a><a href="/#team">团队</a></div>
+      <div class="df-langs"><h4>洞察</h4><a href="/blog/" hreflang="en">English</a><a href="/blog/fr/" hreflang="fr">Français</a><a href="/blog/de/" hreflang="de">Deutsch</a><a href="/blog/es/" hreflang="es">Español</a><a href="/blog/pt/" hreflang="pt-BR">Português</a><a href="/blog/it/" hreflang="it">Italiano</a><a href="/blog/nl/" hreflang="nl">Nederlands</a><a href="/blog/pl/" hreflang="pl">Polski</a><a href="/blog/zh/" hreflang="zh-Hans">简体中文</a><a href="/blog/zh-hant/" hreflang="zh-Hant">繁體中文</a><a href="/blog/ja/" hreflang="ja">日本語</a><a href="/blog/ko/" hreflang="ko">한국어</a><a href="/blog/hi/" hreflang="hi">हिन्दी</a><a href="/blog/id/" hreflang="id">Bahasa Indonesia</a><a href="/blog/vi/" hreflang="vi">Tiếng Việt</a><a href="/blog/th/" hreflang="th">ไทย</a></div>
+      <div><h4>联系</h4><a href="mailto:talktous@defygroup.ai">talktous@defygroup.ai</a><a href="https://cloud.defygroup.ai" rel="noopener">登录</a><a href="/llms.txt">llms.txt</a><a href="/blog/feed.xml">RSS</a></div>
+    </div>
+    <div class="df-bot"><span>© 2026 Defy Group Limited. 保留所有权利。</span><span>defygroup.ai</span></div>
+  </div>
+</footer>
+<script id="lsw-js">document.addEventListener("click",function(e){document.querySelectorAll("details.lsw[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open")})});document.addEventListener("keydown",function(e){if(e.key==="Escape")document.querySelectorAll("details.lsw[open]").forEach(function(d){d.removeAttribute("open");d.querySelector("summary").focus()})});</script>
+<script src="/assets/js/defy-contact.js" defer></script>
+</body>
+</html>

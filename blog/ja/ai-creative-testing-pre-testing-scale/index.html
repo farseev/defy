@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIクリエイティブテスト：大規模な広告の事前検証 | Defy</title>
+<meta name="description" content="AIクリエイティブテストなら、広告費を投じる前に数百本の広告を評価できます。その精度、アテンションモデルの限界、テストプログラムの設計方法を解説します。">
+<link rel="canonical" href="https://defygroup.ai/blog/ja/ai-creative-testing-pre-testing-scale/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Dr. C. Daniel Onishchenko">
+<meta name="theme-color" content="#0a0a0a">
+<meta name="keywords" content="AIクリエイティブテスト, 広告 事前テスト, AI 動画広告 マーケティング, クリエイティブ 効果測定, クリエイティブ 予測スコア, アテンション指標, 広告テスト">
+<link rel="alternate" hreflang="en" href="https://defygroup.ai/blog/ai-creative-testing-pre-testing-scale/">
+<link rel="alternate" hreflang="fr" href="https://defygroup.ai/blog/fr/ai-creative-testing-pre-testing-scale/">
+<link rel="alternate" hreflang="de" href="https://defygroup.ai/blog/de/ai-creative-testing-pre-testing-scale/">
+<link rel="alternate" hreflang="es" href="https://defygroup.ai/blog/es/ai-creative-testing-pre-testing-scale/">
+<link rel="alternate" hreflang="pt-BR" href="https://defygroup.ai/blog/pt/ai-creative-testing-pre-testing-scale/">
+<link rel="alternate" hreflang="it" href="https://defygroup.ai/blog/it/ai-creative-testing-pre-testing-scale/">
+<link rel="alternate" hreflang="nl" href="https://defygroup.ai/blog/nl/ai-creative-testing-pre-testing-scale/">
+<link rel="alternate" hreflang="pl" href="https://defygroup.ai/blog/pl/ai-creative-testing-pre-testing-scale/">
+<link rel="alternate" hreflang="zh-Hans" href="https://defygroup.ai/blog/zh/ai-creative-testing-pre-testing-scale/">
+<link rel="alternate" hreflang="zh-Hant" href="https://defygroup.ai/blog/zh-hant/ai-creative-testing-pre-testing-scale/">
+<link rel="alternate" hreflang="ja" href="https://defygroup.ai/blog/ja/ai-creative-testing-pre-testing-scale/">
+<link rel="alternate" hreflang="ko" href="https://defygroup.ai/blog/ko/ai-creative-testing-pre-testing-scale/">
+<link rel="alternate" hreflang="hi" href="https://defygroup.ai/blog/hi/ai-creative-testing-pre-testing-scale/">
+<link rel="alternate" hreflang="id" href="https://defygroup.ai/blog/id/ai-creative-testing-pre-testing-scale/">
+<link rel="alternate" hreflang="vi" href="https://defygroup.ai/blog/vi/ai-creative-testing-pre-testing-scale/">
+<link rel="alternate" hreflang="th" href="https://defygroup.ai/blog/th/ai-creative-testing-pre-testing-scale/">
+<link rel="alternate" hreflang="x-default" href="https://defygroup.ai/blog/ai-creative-testing-pre-testing-scale/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Defy">
+<meta property="og:url" content="https://defygroup.ai/blog/ja/ai-creative-testing-pre-testing-scale/">
+<meta property="og:title" content="エンタープライズ規模のAIクリエイティブテスト：広告費を投じる前に事前検証を">
+<meta property="og:description" content="AIクリエイティブテストなら、広告費を投じる前に数百本の広告を評価できます。その精度、アテンションモデルの限界、テストプログラムの設計方法を解説します。">
+<meta property="og:image" content="https://defygroup.ai/assets/blog/og/d66-ja.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="エンタープライズ規模のAIクリエイティブテスト：広告費を投じる前に事前検証を">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="nl_NL">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:locale:alternate" content="th_TH">
+<meta property="article:published_time" content="2026-09-30T08:42:00+08:00">
+<meta property="article:modified_time" content="2026-09-30T08:42:00+08:00">
+<meta property="article:author" content="https://www.linkedin.com/in/kairos-labs/">
+<meta property="article:section" content="エンタープライズAI">
+<meta property="article:tag" content="クリエイティブテスト">
+<meta property="article:tag" content="効果測定">
+<meta property="article:tag" content="クリエイティブの効果">
+<meta property="article:tag" content="エンタープライズAI">
+<meta property="article:tag" content="アテンション">
+<meta property="article:publisher" content="https://defygroup.ai/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="エンタープライズ規模のAIクリエイティブテスト：広告費を投じる前に事前検証を">
+<meta name="twitter:description" content="AIクリエイティブテストなら、広告費を投じる前に数百本の広告を評価できます。その精度、アテンションモデルの限界、テストプログラムの設計方法を解説します。">
+<meta name="twitter:image" content="https://defygroup.ai/assets/blog/og/d66-ja.jpg">
+<meta name="twitter:image:alt" content="エンタープライズ規模のAIクリエイティブテスト：広告費を投じる前に事前検証を">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Defy Journal" href="/blog/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Defyジャーナル" href="/blog/ja/feed.xml">
+<link rel="alternate" type="text/plain" title="LLM index" href="/llms.txt">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LPDJLDH8ZT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LPDJLDH8ZT');
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,800;0,900;1,400;1,900&amp;family=DM+Sans:wght@400;500;700&amp;display=swap&amp;family=Noto+Sans+JP:wght@400;500;700&amp;family=Noto+Serif+JP:wght@700;900" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/defy-blog.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://defygroup.ai/blog/ja/ai-creative-testing-pre-testing-scale/#article","url":"https://defygroup.ai/blog/ja/ai-creative-testing-pre-testing-scale/","mainEntityOfPage":"https://defygroup.ai/blog/ja/ai-creative-testing-pre-testing-scale/","headline":"エンタープライズ規模のAIクリエイティブテスト：広告費を投じる前に事前検証を","alternativeHeadline":"AIクリエイティブテスト：大規模な広告の事前検証","description":"AIクリエイティブテストなら、広告費を投じる前に数百本の広告を評価できます。その精度、アテンションモデルの限界、テストプログラムの設計方法を解説します。","abstract":"AIクリエイティブテストは、大量の広告をすばやく選別・順位付けするために使い、高額な出稿や型破りなクリエイティブについては、人による事前テストと実配信でのテストを残しましょう。どのツールも、信頼する前に自社の過去の広告で精度を検証し、出稿額に応じてテストの関門を設け、アテンション指標は成果ではなく診断として扱います。人による上書きを記録し、四半期ごとにスコアと実際の市場での成果を比べましょう。","image":["https://defygroup.ai/assets/blog/og/d66-ja.jpg","https://defygroup.ai/assets/blog/hero/d66.jpg"],"datePublished":"2026-09-30T08:42:00+08:00","dateModified":"2026-09-30T08:42:00+08:00","inLanguage":"ja","author":{"@type":"Person","name":"Dr. C. Daniel Onishchenko","jobTitle":"Defy リサーチ＆データサイエンス責任者","url":"https://www.linkedin.com/in/kairos-labs/","sameAs":["https://www.linkedin.com/in/kairos-labs/"],"worksFor":{"@type":"Organization","@id":"https://defygroup.ai/#org","name":"Defy"}},"publisher":{"@type":"Organization","@id":"https://defygroup.ai/#org","name":"Defy","legalName":"Defy Group Limited","url":"https://defygroup.ai/","logo":{"@type":"ImageObject","url":"https://defygroup.ai/apple-touch-icon.png","width":180,"height":180}},"articleSection":"エンタープライズAI","keywords":"AIクリエイティブテスト, 広告 事前テスト, AI 動画広告 マーケティング, クリエイティブ 効果測定, クリエイティブ 予測スコア, アテンション指標, 広告テスト","wordCount":2603,"timeRequired":"PT7M","isPartOf":{"@type":"Blog","@id":"https://defygroup.ai/blog/ja/#blog","name":"Defy — Defyジャーナル"},"about":[{"@type":"Thing","name":"クリエイティブテスト"},{"@type":"Thing","name":"効果測定"},{"@type":"Thing","name":"クリエイティブの効果"},{"@type":"Thing","name":"エンタープライズAI"},{"@type":"Thing","name":"アテンション"}],"citation":[{"@type":"CreativeWork","name":"Marketers use gen AI to make creative, not to test it","url":"https://www.emarketer.com/content/marketers-use-gen-ai-make-creative--not-test","datePublished":"2026-09-30","publisher":{"@type":"Organization","name":"EMARKETER"}},{"@type":"CreativeWork","name":"Can AI really decode creative effectiveness?","url":"https://www.kantar.com/north-america/Inspiration/Agile-market-research/Can-AI-really-decode-creative-effectiveness","datePublished":"2026-08-19","publisher":{"@type":"Organization","name":"Kantar"}},{"@type":"CreativeWork","name":"ARF Releases Large-Scale Study of Attention Metrics in Live Campaigns","url":"https://thearf.org/wp-content/uploads/2026/06/Attention-Phase-3-Press-Release-June-2026_FINAL_CLEAN.pdf","datePublished":"2026-06-09","publisher":{"@type":"Organization","name":"Advertising Research Foundation"}},{"@type":"CreativeWork","name":"'The bridge between intuition and ROI': The M&A race to own advertising's last unmeasured lever","url":"https://digiday.com/marketing/the-bridge-between-intuition-and-roi-the-ma-race-to-own-advertisings-last-unmeasured-lever/","datePublished":"2026-04-29","publisher":{"@type":"Organization","name":"Digiday"}},{"@type":"CreativeWork","name":"Marketers bemoan the culture of 'good enough' as standards fall amid the AI bubble","url":"https://digiday.com/marketing/marketers-bemoan-the-culture-of-good-enough-go-as-standards-fall-amid-the-ai-bubble/","datePublished":"2026-09-25","publisher":{"@type":"Organization","name":"Digiday"}}],"speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer-box",".takeaways"]},"translationOfWork":{"@id":"https://defygroup.ai/blog/ai-creative-testing-pre-testing-scale/#article"},"audience":{"@type":"BusinessAudience","audienceType":"Enterprise marketing teams"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"ja","mainEntity":[{"@type":"Question","name":"AIクリエイティブテストとは何ですか？","acceptedAnswer":{"@type":"Answer","text":"AIクリエイティブテストとは、過去の広告テストと成果で学習したモデルを使って、新しい広告が配信前にどのようなパフォーマンスを上げるかを予測するものです。ツールは通常、ブランドへの影響、感情的な反応、アテンション、見込まれる売上効果のスコアを、数日ではなく数分で返します。大量のバリエーションの選別や順位付けに最も役立ち、リスクの高いクリエイティブには人による事前テストと実配信のテストを残します。"}},{"@type":"Question","name":"AIによる広告の事前テストツールは、どのくらい正確ですか？","acceptedAnswer":{"@type":"Answer","text":"大量の広告を順位付けするには十分な精度ですが、1本の広告への判定としては信頼性が下がります。Kantarによると、同社のAIはデジタル動画広告とテレビ広告の10本に7本以上で人によるアンケートと同等の評価を出しますが、最大で10本に3本は異なる可能性があります。公開されているエビデンスの多くはベンダーによるものなので、どのツールも頼る前に、結果がわかっている自社の過去の広告で精度を検証しましょう。"}},{"@type":"Question","name":"AIは従来のクリエイティブ事前テストに取って代われますか？","acceptedAnswer":{"@type":"Answer","text":"完全には取って代われません。AIスコアリングは広告1本当たりのスピードとコストで優れ、早期の絞り込みや大量の広告に適しています。実在の人々による従来の事前テストは、過去の広告の学習データが頼りになりにくい主力キャンペーン、新しいアイデア、新しい市場、センシティブなテーマで引き続き価値があります。多くのエンタープライズチームは、メディア出稿額とリスクに応じた関門を設けて、両方を使い分けることになるでしょう。"}},{"@type":"Question","name":"アテンション指標は、クリエイティブの効果を測る良い尺度ですか？","acceptedAnswer":{"@type":"Answer","text":"有用な診断ツールですが、単独の成果指標としては不十分です。ARFの2026年の検証研究では、アテンションとブランドリフトの間に単純な1対1の関係は見られず、アテンションの測定手法によってプラットフォームや掲載面の単位で結果が食い違いました。アテンションは、ブランドの登場が遅い、冒頭の数秒が弱いといった問題を見つけるために使い、1つの手法を継続的に使い、リーチやフリークエンシーとあわせて読み解きましょう。"}},{"@type":"Question","name":"クリエイティブテストツールを検証するには、何本の広告が必要ですか？","acceptedAnswer":{"@type":"Answer","text":"多くのチームが使っているより多くの本数が必要です。Kantarは、数本の広告でツールを確認するのは信頼性に欠けると警告しています。1～2件の不一致が議論を支配してしまうからです。賢明なのは、市場での成果がわかっている過去の広告を少なくとも100本評価し、チャネル、市場、フォーマットごとに、ツールがどれだけ現実と一致するかを確認する方法です。"}},{"@type":"Question","name":"AIクリエイティブテストは動画広告にも有効ですか？","acceptedAnswer":{"@type":"Answer","text":"有効です。公開されている検証の多くは、テレビ広告とオンライン動画広告に関するものです。Kantarによると、同社が検証したデジタル動画広告とテレビ広告の大半で、人によるアンケートと同等の結果が出ています。また、アテンションモデルは冒頭の数秒やブランドの登場タイミングの確認によく使われます。ショート動画のSNSフォーマットやクリエイターのコンテンツは変化が速いため、より頻繁に精度を検証し直しましょう。"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Defy","item":"https://defygroup.ai/"},{"@type":"ListItem","position":2,"name":"ジャーナル","item":"https://defygroup.ai/blog/ja/"},{"@type":"ListItem","position":3,"name":"エンタープライズ規模のAIクリエイティブテスト：広告費を投じる前に事前検証を","item":"https://defygroup.ai/blog/ja/ai-creative-testing-pre-testing-scale/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">このページの内容</a>
+<header class="dh">
+<div class="wrap dh-in">
+<a class="dh-logo" href="/#main" aria-label="Defy — メイン"><img src="/assets/img/defy-logo-black.svg" alt="Defy" width="86" height="37"></a>
+<nav class="dh-nav" aria-label="メインナビゲーション">
+<a href="/#main">メイン</a>
+<a href="/#platform">プラットフォーム</a>
+<a href="/#clients">クライアント</a>
+<a href="/#team">チーム</a>
+<a href="/blog/ja/" class="on">ジャーナル</a>
+</nav>
+<div class="dh-r">
+<a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_header'})}catch(e){}">ログイン</a>
+<a data-defy-book data-loc="blog_header" class="btn btn-r" href="https://calendly.com/harry-defygroup/30min" target="_blank" rel="noopener" onclick="try{gtag('event','contact_click',{location:'blog_header'})}catch(e){}">デモを予約</a>
+<button class="menu" aria-label="メニュー" aria-expanded="false" onclick="var n=document.querySelector('.dh-nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">☰</button>
+</div>
+</div>
+</header>
+<main id="main">
+<article class="wrap" itemscope itemtype="https://schema.org/BlogPosting">
+<nav class="crumbs" aria-label="パンくずリスト"><a href="/#main">ホーム</a><span>/</span><a href="/blog/ja/">ジャーナル</a><span>/</span><span>エンタープライズAI</span></nav>
+<header class="a-head">
+<div class="eyebrow">エンタープライズAI</div>
+<h1 itemprop="headline">エンタープライズ規模のAIクリエイティブテスト：広告費を投じる前に事前検証を<span class="sq"></span></h1>
+<p class="dek" itemprop="description">生成AIで広告の数は何倍にも増えましたが、予算も、選ぶ人の数も増えていません。判断をスコアに委ねることなく、エンタープライズのチームが大規模に事前検証を行う方法を紹介します。</p>
+<div class="a-meta">
+<span itemprop="author" itemscope itemtype="https://schema.org/Person"><b><a href="https://www.linkedin.com/in/kairos-labs/" rel="author noopener" target="_blank" itemprop="url"><span itemprop="name">Dr. C. Daniel Onishchenko</span></a></b> · <span itemprop="jobTitle">Defy リサーチ＆データサイエンス責任者</span></span>
+<span>公開日 <time datetime="2026-09-30T08:42:00+08:00" itemprop="datePublished">2026年9月30日</time></span>
+<span>約7分で読めます</span>
+<span class="langs"><details class="lsw"><summary aria-label="言語: 日本語"><svg class="lsw-g" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span>日本語</span></summary><div class="lsw-p"><div class="lsw-h">他の言語で読む</div><a href="/blog/ai-creative-testing-pre-testing-scale/" hreflang="en" lang="en">English</a><a href="/blog/fr/ai-creative-testing-pre-testing-scale/" hreflang="fr" lang="fr">Français</a><a href="/blog/de/ai-creative-testing-pre-testing-scale/" hreflang="de" lang="de">Deutsch</a><a href="/blog/es/ai-creative-testing-pre-testing-scale/" hreflang="es" lang="es">Español</a><a href="/blog/pt/ai-creative-testing-pre-testing-scale/" hreflang="pt-BR" lang="pt-BR">Português</a><a href="/blog/it/ai-creative-testing-pre-testing-scale/" hreflang="it" lang="it">Italiano</a><a href="/blog/nl/ai-creative-testing-pre-testing-scale/" hreflang="nl" lang="nl">Nederlands</a><a href="/blog/pl/ai-creative-testing-pre-testing-scale/" hreflang="pl" lang="pl">Polski</a><a href="/blog/zh/ai-creative-testing-pre-testing-scale/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="/blog/zh-hant/ai-creative-testing-pre-testing-scale/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/blog/ja/ai-creative-testing-pre-testing-scale/" hreflang="ja" lang="ja" aria-current="true">日本語</a><a href="/blog/ko/ai-creative-testing-pre-testing-scale/" hreflang="ko" lang="ko">한국어</a><a href="/blog/hi/ai-creative-testing-pre-testing-scale/" hreflang="hi" lang="hi">हिन्दी</a><a href="/blog/id/ai-creative-testing-pre-testing-scale/" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/blog/vi/ai-creative-testing-pre-testing-scale/" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/blog/th/ai-creative-testing-pre-testing-scale/" hreflang="th" lang="th">ไทย</a></div></details></span>
+</div>
+</header>
+<figure class="hero-fig"><picture><source type="image/webp" srcset="/assets/blog/hero/d66-768.webp 768w, /assets/blog/hero/d66-1536.webp 1536w" sizes="(max-width:1300px) 100vw, 1176px"><img src="/assets/blog/hero/d66.jpg" alt="暗室の作業台の上で、ルーペの下にコンタクトシートのプリントが何列も並ぶモノクロ写真。1つのコマに小さな赤い正方形のシールが貼られている。" width="1536" height="1024" fetchpriority="high" itemprop="image"></picture></figure>
+<div class="layout">
+<div class="col">
+<section class="qbox answer-box" aria-label="この記事が答える問い">
+<div class="eyebrow">この記事が答える問い</div>
+<p class="q">「エンタープライズのマーケティングチームは、広告費を投じる前に広告を事前検証するために、AIクリエイティブテストをどう活用すべきでしょうか？」</p>
+<p class="ans"><b>結論</b>AIクリエイティブテストは、大量の広告をすばやく選別・順位付けするために使い、高額な出稿や型破りなクリエイティブについては、人による事前テストと実配信でのテストを残しましょう。どのツールも、信頼する前に自社の過去の広告で精度を検証し、出稿額に応じてテストの関門を設け、アテンション指標は成果ではなく診断として扱います。人による上書きを記録し、四半期ごとにスコアと実際の市場での成果を比べましょう。</p>
+</section>
+<section class="kt takeaways"><h2>この記事のポイント</h2><ul><li>EMARKETERが報じた、TikTokのためのWARCの調査では、マーケターの88%が生成AIでクリエイティブの制作量が増えたと答えた一方、品質が大幅に向上したと答えたのは45%にとどまりました。</li><li>Kantarによると、同社のAI事前テストは、デジタル動画広告とテレビ広告の10本に7本以上で人によるアンケート調査と同等の評価を出しますが、裏を返せば最大で10本に3本は結果が異なります。</li><li>ARFの調査では、アテンションとブランドリフトの間に単純な1対1の関係は見られず、アテンションの測定値はプラットフォームや掲載面の単位で食い違いました。</li><li>予測型のクリエイティブツールを使ってクリエイティブを絞り込む前に、結果がわかっている自社の過去の広告少なくとも100本でその精度を検証しましょう。</li><li>出稿額に応じて事前テストの関門を設け、人による上書きをすべて記録しましょう。人の判断がモデルに勝る領域がわかります。</li></ul></section>
+<div class="prose" itemprop="articleBody"><p>AIクリエイティブテストを使えば、エンタープライズのチームは、広告費を投じる前に数百本の広告を評価できます。うまく使えば、弱いクリエイティブを早い段階でふるい落とし、人の判断を本当に重要な少数の意思決定に向けられます。使い方を誤れば、誰も疑わない自信満々の数字が生まれるだけです。</p>
+<p>活用への圧力が高まっているのは、広告を作るのは安くなったのに、その中から選ぶのは安くなっていないからです。<a href="https://www.emarketer.com/content/marketers-use-gen-ai-make-creative--not-test" rel="noopener" target="_blank">EMARKETER</a>がTikTokのためのWARCの調査をまとめたところによると、マーケターの88%が生成AIでクリエイティブの制作量が増えたと答えた一方、品質が大幅に向上したと答えたのは45%にとどまり、テストや最適化にこの技術を使っているのはわずか41%でした。バリエーションは増えたのに、メディア予算も、判断する人の数も変わらない。大規模なクリエイティブの事前テストが解決すべきなのは、この問題です。</p>
+
+<h2 id="what-is-ai-creative-testing-and-how-is-it-different-from-a-t">AIクリエイティブテストとは何で、従来の事前テストとどう違うのでしょうか？</h2>
+<p>従来の事前テストでは、広告を新たに集めた実在の人々のパネルに見せて質問します。数日かかり、広告1本ごとにそれなりの費用がかかります。AIクリエイティブテストでは、過去のテストと成果で学習したモデルを使って、新しい広告のパフォーマンスを予測します。通常は数分で終わります。たとえば<a href="https://www.kantar.com/north-america/Inspiration/Agile-market-research/Can-AI-really-decode-creative-effectiveness" rel="noopener" target="_blank">Kantar</a>によると、同社のLINK AIは30万件以上のテストと4,000万件以上の人の反応で学習しており、広告1本を5分以内に評価します。</p>
+<p>大きく分けて2つの系統があります。予測スコアリングは、ブランドへの影響、感情的な反応、見込まれる売上効果などの成果を推定します。アテンションモデルは、人々が広告を見るかどうか、どこをどれくらいの時間見るか、そしてブランドが目に入るかどうかを推定します。</p>
+<p>市場は急速に統合が進んでいます。<a href="https://digiday.com/marketing/the-bridge-between-intuition-and-roi-the-ma-race-to-own-advertisings-last-unmeasured-lever/" rel="noopener" target="_blank">Digiday</a>は4月、Publicisが予測型クリエイティブ分析プラットフォームのAdgeAIを買収し、その額は1億ドルと伝えられていること、そしてBrave BisonがSystem1の大株主になったことを報じました。同じ記事で引用されたWinterberry Groupは、クリエイティブインテリジェンスに基づく米国のクリエイティブ支出が年率約23%で伸び、2028年には114億7,000万ドルに達すると予測しています。求めるかどうかにかかわらず、こうしたツールがエージェンシーやプラットフォームとの契約にセットで付いてくると考えておきましょう。</p>
+
+<h2 id="how-accurate-is-predictive-creative-scoring">予測型クリエイティブスコアリングは、どのくらい正確なのでしょうか？</h2>
+<p>大量の広告を順位付けするには十分な精度ですが、1本の広告に判定を下せるほどではありません。公開されている最良のエビデンスはベンダーによるものなので、その点を念頭に置いて読んでください。</p>
+<p><a href="https://www.kantar.com/north-america/Inspiration/Agile-market-research/Can-AI-really-decode-creative-effectiveness" rel="noopener" target="_blank">Kantar</a>によると、デジタル動画広告とテレビ広告の10本に7本以上で、同社のAIは同じチャネルと市場での人によるアンケート調査の結果と同等の評価を出しています。ある日用消費財メーカーのクライアントでは、AIが順位付けした8,500本のデジタル広告のうち上位3分の1が、下位3分の1よりもプラットフォーム経由の増分売上を37%多く生み出しました。これはマーケティング・ミックス・モデリングで測定されたものです。大量の広告を選別するうえでは有用な結果です。</p>
+<p>ただし注意点は、見出しの数字と同じくらい重要です。最大で10本に3本は一致しないということでもあります。Kantar自身も、AIとアンケートの結果が食い違う場合、広告の本当の実力はおそらくその中間にあると述べ、数本の広告でツールを検証するのは信頼性に欠けると警告しています。1～2件の不一致が議論を支配してしまうからです。また、モデルは過去から学ぶため、アイデアが型破りであるほど、学習データとはかけ離れたものになります。スコアは山を仕分けるために使い、リスクや新規性が高い広告には人によるテストを残しましょう。</p>
+
+<h2 id="do-attention-metrics-predict-creative-effectiveness">アテンション指標で、クリエイティブの効果を予測できるのでしょうか？</h2>
+<p>それだけでは予測できません。<a href="https://thearf.org/wp-content/uploads/2026/06/Attention-Phase-3-Press-Release-June-2026_FINAL_CLEAN.pdf" rel="noopener" target="_blank">米国広告調査財団（ARF）</a>は6月、実際のキャンペーンに基づくアテンション検証研究の第3フェーズを発表しました。それによると、アテンションの測定値は大まかなチャネル単位では一致したものの、プラットフォームや掲載面の単位では大きく食い違い、アテンションとファネル上部のブランドリフトの間に単純な1対1の関係はありませんでした。アテンションの低いチャネルでも、十分な出稿量、リーチ、フリークエンシーがあれば、想起率や認知度が向上したケースもありました。</p>
+<p>ARFの助言は実践的です。各アテンション指標が実際に何を測っているのかを理解する、過去の基準値を求める、キャンペーン間で測定方法を一貫させる、非常に細かい最適化にアテンションデータを使う前に判断力を働かせる、そして成果の代わりとしてではなく、リーチやフリークエンシーとあわせて読み解く、というものです。</p>
+<p>クリエイティブテストにおいては、アテンションはKPIではなく診断ツールということになります。ロゴの登場が遅すぎる、最初の2秒で視聴者が離れる、といったことを教えてくれるのは得意です。しかし、よくできた2本の広告のどちらがより売れるかを教えてくれる力は弱いのです。また、ベンダーによって数値が異なるため、問いごとに1つの手法を選び、自社のベンチマークを築けるだけの期間、それを使い続けましょう。</p>
+
+<h2 id="which-creative-pre-testing-method-should-we-use-for-which-de">どの意思決定に、どのクリエイティブ事前テスト手法を使うべきでしょうか？</h2>
+<p>手法は、意思決定とそれに懸かる金額に合わせて選びましょう。すべての問いに答えられる手法は1つもなく、すべての広告にすべての手法を使えば、AIテストの魅力であるスピードが無駄になります。</p>
+<div class="tw"><table><thead><tr><th>手法</th><th>最適な用途</th><th>スピード</th><th>主な限界</th></tr></thead><tbody>
+<tr><td>AIによる予測スコアリング</td><td>大量の広告の選別、バリエーションの順位付け、早期の絞り込み</td><td>数分</td><td>過去の広告から学ぶため、新しいアイデアには弱い。検証の多くはベンダーによるもの</td></tr>
+<tr><td>アテンションモデル</td><td>ブランドの視認性、レイアウト、冒頭の数秒</td><td>数分～数時間</td><td>ベンダーによって手法が異なる。アテンションは成果ではない</td></tr>
+<tr><td>実在の人々によるアンケート型事前テスト</td><td>主力クリエイティブ、新しいアイデア、センシティブな市場</td><td>数日</td><td>広告1本当たりのコスト。実際の行動ではなく申告に基づく</td></tr>
+<tr><td>プラットフォーム内のA/Bテストやリフトテスト</td><td>実配信で最終候補から選ぶ</td><td>1～4週間</td><td>予算と量が必要。プラットフォームの指標に最適化される</td></tr>
+<tr><td>マーケティング・ミックス・モデリングや増分効果の測定</td><td>どのクリエイティブの方向性が売上を生んだかを証明する</td><td>数か月</td><td>時間がかかり、過去データが必要で、広告単位では粗い</td></tr>
+</tbody></table></div>
+<p>実際には、これらの手法はファネルを形成します。AIスコアリングで数百のバリエーションを数十に絞り、アテンションとアンケートで候補リストを確認し、実配信のテストで勝者を選び、モデリングでシステム全体が売上に向かっているかを確認するのです。</p>
+
+<h2 id="how-do-we-design-an-ai-creative-testing-programme-at-enterpr">エンタープライズ規模のAIクリエイティブテストのプログラムは、どう設計すればよいでしょうか？</h2>
+<p>ツールのライセンスとしてではなく、ルールを備えた測定プログラムとして構築しましょう。大規模なインハウスチームで機能する手順は次のとおりです。</p>
+<ol><li><strong>各テストがどの意思決定に役立つかを明確にする。</strong>止めるか残すか、どこを修正するか、どの最終候補に予算を配分するか。意思決定に結びつかないスコアは雑音にすぎません。</li>
+<li><strong>自社の過去データで精度を検証する。</strong>市場での成果がわかっている過去の広告を少なくとも100本評価し、ツールを信頼する前に、チャネル、市場、フォーマットごとの一致度を確認します。</li>
+<li><strong>出稿額に応じて関門を設ける。</strong>出稿額の少ないバリエーションはAIスコアリングのみ、中程度のものにはアテンションや簡易なアンケートを追加し、主力キャンペーンには人による本格的な事前テストも行います。</li>
+<li><strong>指標ごとに手法を1つに固定する。</strong>ARFの助言に従い、各指標について同じベンダーと手法を使い続け、結果を時系列で比較できるようにします。</li>
+<li><strong>理由を添えた上書きを認める。</strong>承認者は誰でもスコアの低い広告を支持できますが、その理由を記録し、結果を追跡します。</li>
+<li><strong>四半期ごとにループを閉じる。</strong>事前テストのスコアと市場での成果を比較し、ツールと現実が食い違う部分のしきい値を調整します。</li>
+<li><strong>生み出したスコアではなく、節約できたメディア費を報告する。</strong>配信前に何本の広告を外し、どれだけの費用をより強いクリエイティブに振り向けたかを追跡します。</li></ol>
+<p>上書きの記録は、最も価値のあるデータセットになります。自社ブランドの判断がモデルに勝る領域と、そうでない領域がわかるからです。より広い視点でのトレードオフについては、<a href="/blog/ja/creativity-vs-performance-pre-testing/">クリエイティビティ対パフォーマンスの対立を終わらせる</a>で取り上げています。</p>
+
+<h2 id="where-does-human-judgement-still-matter-in-creative-testing">クリエイティブテストで、今も人の判断が重要なのはどこでしょうか？</h2>
+<p>モデルが過去を見ていて、ブランドが未来を見る必要があるところすべてです。予測ツールは、過去にうまくいったものを高く評価します。独自性のあるアイデア、新しいトーン、カテゴリーで使われたことのないフォーマットは、昨年の勝者をそつなくまねたものよりスコアが低くなることがよくあります。すべての判断をスコアに従って下せば、クリエイティブはカテゴリーの平均へと流れていきます。</p>
+<p>人の判断は、モデルが測らないものも担います。ブランドとの適合性、文化的なリスク、法的な表示、そして広告が単純に会社の名前を背負うに足る出来かどうかです。品質基準はすでに揺らいでいます。DigidayのAI Marketing Strategiesイベントで、あるブランド側のマーケターは<a href="https://digiday.com/marketing/marketers-bemoan-the-culture-of-good-enough-go-as-standards-fall-amid-the-ai-bubble/" rel="noopener" target="_blank">Digidayに</a>「『そこそこで十分、出してしまえ』という風潮が広がっています」と語りました。事前テストはその基準を引き上げるためのものであり、基準を下げる口実にすべきではありません。</p>
+<p>モデルにとっても人にとっても最も有用なインプットは、文脈です。競合やカテゴリー全体が何を配信しているか、どのナラティブが飽和していて、どこに余地があるか。<a href="/#platform">Defy</a> Monitorはそうしたエビデンスを常に最新に保ち、Defy MCPを使えば、クリエイティブチームやインサイトチームがClaudeの中でそれに問いかけることができます。すべての発見は、その根拠となる実際の広告や投稿にリンクしています。合成型のツールも予測型のツールも、こうした裏付けを必要とします。この点は、<a href="/blog/ja/synthetic-audiences-agencies-validation/">合成オーディエンスの信頼性を保つ</a>方法を解説した記事でも取り上げました。</p></div>
+<aside class="insight" aria-label="インサイト"><div class="eyebrow">インサイト</div><blockquote>事前テストのスコアはフィルターであって、判決ではない。</blockquote><p>予測ツールは大量の広告を仕分けるのは得意ですが、型破りな1本の広告については弱いものです。人の代わりに判断させるのではなく、人がどこに目を向けるべきかを決めるために使いましょう。</p></aside>
+<section class="prop" aria-label="Defyができること">
+<div class="ph"><div class="eyebrow">Defy Monitor・Defy MCP・Growth Studio</div><h2>Defyができること<span class="sq"></span></h2></div>
+<div class="pb prose"><p>Defyは、エンタープライズのクリエイティブチームやインサイトチームに、事前テストの結果を解釈しやすくするカテゴリーのエビデンスを提供し、テストのスキルを社内で培えるよう支援します。</p><ul><li><strong>Defy Monitor</strong>は、自社ブランド、競合、カテゴリーの投稿と広告を取り込み、投稿タイプ、エンゲージメント、オーディエンス、ナラティブで分類するので、何が飽和していて何が欠けているかがわかります。</li><li><strong>Defy MCP</strong>を使えば、チームはClaudeの中でそのデータに何でも問いかけられます。すべてのインサイトは、その根拠となる実際の広告や投稿にリンクしています。</li><li><strong>Growth Studioのインソーシング支援</strong>では、チームがスキルを作成し、エージェントを設定し、クリエイティブ分析を自ら行えるよう人材を育成します。</li><li><strong>Growth Studioのキャンペーン制作</strong>では、テストだけでなく制作も必要なときに、実際のストラテジスト、デザイナー、クリエイターとAIを組み合わせます。</li></ul><p>次の大型出稿の前に、結果がわかっている過去の広告100本を評価し、現在のテストツールがどこまで現実と一致するかを確かめてみてください。</p></div>
+<div class="pa"><a data-defy-lead data-loc="article_prop" class="btn btn-r" href="mailto:talktous@defygroup.ai?subject=%E3%82%A8%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%97%E3%83%A9%E3%82%A4%E3%82%BA%E8%A6%8F%E6%A8%A1%E3%81%AEAI%E3%82%AF%E3%83%AA%E3%82%A8%E3%82%A4%E3%83%86%E3%82%A3%E3%83%96%E3%83%86%E3%82%B9%E3%83%88%EF%BC%9A%E5%BA%83%E5%91%8A%E8%B2%BB%E3%82%92%E6%8A%95%E3%81%98%E3%82%8B%E5%89%8D%E3%81%AB%E4%BA%8B%E5%89%8D%E6%A4%9C%E8%A8%BC%E3%82%92" onclick="try{gtag('event','contact_click',{location:'article_prop',article:'D66'})}catch(e){}">相談してみる</a><a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'article_prop',article:'D66'})}catch(e){}">Defyにログイン</a></div>
+</section>
+<section class="faq" aria-label="よくある質問"><h2>よくある質問</h2><details open><summary>AIクリエイティブテストとは何ですか？</summary><p>AIクリエイティブテストとは、過去の広告テストと成果で学習したモデルを使って、新しい広告が配信前にどのようなパフォーマンスを上げるかを予測するものです。ツールは通常、ブランドへの影響、感情的な反応、アテンション、見込まれる売上効果のスコアを、数日ではなく数分で返します。大量のバリエーションの選別や順位付けに最も役立ち、リスクの高いクリエイティブには人による事前テストと実配信のテストを残します。</p></details><details><summary>AIによる広告の事前テストツールは、どのくらい正確ですか？</summary><p>大量の広告を順位付けするには十分な精度ですが、1本の広告への判定としては信頼性が下がります。Kantarによると、同社のAIはデジタル動画広告とテレビ広告の10本に7本以上で人によるアンケートと同等の評価を出しますが、最大で10本に3本は異なる可能性があります。公開されているエビデンスの多くはベンダーによるものなので、どのツールも頼る前に、結果がわかっている自社の過去の広告で精度を検証しましょう。</p></details><details><summary>AIは従来のクリエイティブ事前テストに取って代われますか？</summary><p>完全には取って代われません。AIスコアリングは広告1本当たりのスピードとコストで優れ、早期の絞り込みや大量の広告に適しています。実在の人々による従来の事前テストは、過去の広告の学習データが頼りになりにくい主力キャンペーン、新しいアイデア、新しい市場、センシティブなテーマで引き続き価値があります。多くのエンタープライズチームは、メディア出稿額とリスクに応じた関門を設けて、両方を使い分けることになるでしょう。</p></details><details><summary>アテンション指標は、クリエイティブの効果を測る良い尺度ですか？</summary><p>有用な診断ツールですが、単独の成果指標としては不十分です。ARFの2026年の検証研究では、アテンションとブランドリフトの間に単純な1対1の関係は見られず、アテンションの測定手法によってプラットフォームや掲載面の単位で結果が食い違いました。アテンションは、ブランドの登場が遅い、冒頭の数秒が弱いといった問題を見つけるために使い、1つの手法を継続的に使い、リーチやフリークエンシーとあわせて読み解きましょう。</p></details><details><summary>クリエイティブテストツールを検証するには、何本の広告が必要ですか？</summary><p>多くのチームが使っているより多くの本数が必要です。Kantarは、数本の広告でツールを確認するのは信頼性に欠けると警告しています。1～2件の不一致が議論を支配してしまうからです。賢明なのは、市場での成果がわかっている過去の広告を少なくとも100本評価し、チャネル、市場、フォーマットごとに、ツールがどれだけ現実と一致するかを確認する方法です。</p></details><details><summary>AIクリエイティブテストは動画広告にも有効ですか？</summary><p>有効です。公開されている検証の多くは、テレビ広告とオンライン動画広告に関するものです。Kantarによると、同社が検証したデジタル動画広告とテレビ広告の大半で、人によるアンケートと同等の結果が出ています。また、アテンションモデルは冒頭の数秒やブランドの登場タイミングの確認によく使われます。ショート動画のSNSフォーマットやクリエイターのコンテンツは変化が速いため、より頻繁に精度を検証し直しましょう。</p></details></section>
+<section class="srcs"><h2>出典</h2><ol><li><a href="https://www.emarketer.com/content/marketers-use-gen-ai-make-creative--not-test" rel="noopener" target="_blank">Marketers use gen AI to make creative, not to test it</a> — EMARKETER, 2026-09-30</li><li><a href="https://www.kantar.com/north-america/Inspiration/Agile-market-research/Can-AI-really-decode-creative-effectiveness" rel="noopener" target="_blank">Can AI really decode creative effectiveness?</a> — Kantar, 2026-08-19</li><li><a href="https://thearf.org/wp-content/uploads/2026/06/Attention-Phase-3-Press-Release-June-2026_FINAL_CLEAN.pdf" rel="noopener" target="_blank">ARF Releases Large-Scale Study of Attention Metrics in Live Campaigns</a> — Advertising Research Foundation, 2026-06-09</li><li><a href="https://digiday.com/marketing/the-bridge-between-intuition-and-roi-the-ma-race-to-own-advertisings-last-unmeasured-lever/" rel="noopener" target="_blank">&#39;The bridge between intuition and ROI&#39;: The M&amp;A race to own advertising&#39;s last unmeasured lever</a> — Digiday, 2026-04-29</li><li><a href="https://digiday.com/marketing/marketers-bemoan-the-culture-of-good-enough-go-as-standards-fall-amid-the-ai-bubble/" rel="noopener" target="_blank">Marketers bemoan the culture of &#39;good enough&#39; as standards fall amid the AI bubble</a> — Digiday, 2026-09-25</li></ol></section>
+<p class="note"><b>この記事を書いた理由</b>9月には、生成AIによってクリエイティブの制作量が、チームが判断できるペースを上回って増えていることを示す新たなエビデンスが出てきました。同時に、ベンダーやARFが、予測ツールやアテンションツールをどこまで信頼できるかに関する新しいデータを発表しました。そこで、この記事を書きました。</p>
+</div>
+<aside class="side"><div class="side-in">
+<nav class="toc" aria-label="このページの内容"><h4>このページの内容</h4><a href="#what-is-ai-creative-testing-and-how-is-it-different-from-a-t">AIクリエイティブテストとは何で、従来の事前テストとどう違うのでしょうか？</a><a href="#how-accurate-is-predictive-creative-scoring">予測型クリエイティブスコアリングは、どのくらい正確なのでしょうか？</a><a href="#do-attention-metrics-predict-creative-effectiveness">アテンション指標で、クリエイティブの効果を予測できるのでしょうか？</a><a href="#which-creative-pre-testing-method-should-we-use-for-which-de">どの意思決定に、どのクリエイティブ事前テスト手法を使うべきでしょうか？</a><a href="#how-do-we-design-an-ai-creative-testing-programme-at-enterpr">エンタープライズ規模のAIクリエイティブテストのプログラムは、どう設計すればよいでしょうか？</a><a href="#where-does-human-judgement-still-matter-in-creative-testing">クリエイティブテストで、今も人の判断が重要なのはどこでしょうか？</a></nav>
+<div class="side-cta"><h4>Defy</h4><p>規模の壁を越えて戦う準備はできていますか？</p><a data-defy-lead data-loc="article_side" class="btn btn-r" href="mailto:talktous@defygroup.ai">相談してみる</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener">Defyにログイン</a></div>
+</div></aside>
+</div>
+</article>
+<section class="related"><div class="wrap"><h2>ジャーナルの他の記事<span class="sq"></span></h2>
+<div class="grid"><a class="card" href="/blog/ja/ai-content-labelling-brand-safety/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d68-768.webp"><img src="/assets/blog/hero/d68.jpg" alt="机の上に積まれたプリント写真のモノクロ写真。一番上のプリントには宝石用のルーペが置かれ、1枚の写真の隅にだけ小さな赤い正方形のシールが貼られている。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">エンタープライズAI</div><h3>AIとブランドセーフティ、コンテンツ表示：エンタープライズのマーケターが知っておくべきこと</h3><p>AIコンテンツの表示、C2PAのContent Credentials、EU AI法、ディープフェイクのリスクについて、エンタープライズのマーケターが知っておくべきこと。</p><div class="meta"><span>約8分で読めます</span></div></div></a><a class="card" href="/blog/ja/agentic-ai-enterprise-marketing-operating-model/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d64-768.webp"><img src="/assets/blog/hero/d64.jpg" alt="長いオフィステーブルの上に同じゴム印が何列も並び、紙の書類が積み重ねられたモノクロ写真。1枚の書類に小さな赤い正方形のタイルが置かれ、ゴム印のそばに手が添えられている。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">エンタープライズAI</div><h3>エンタープライズマーケティングのエージェント型AI：エージェントと人のための運用モデル</h3><p>エンタープライズマーケティングにおけるエージェント型AIの運用モデル。自律レベル、担当者の明確化、監督コスト、価値を証明する指標を解説します。</p><div class="meta"><span>約7分で読めます</span></div></div></a><a class="card" href="/blog/ja/chatgpt-claude-gemini-enterprise-marketing-teams/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d62-768.webp"><img src="/assets/blog/hero/d62.jpg" alt="木製の会議テーブルの上、閉じた革のフォルダーの横に置かれた3本の異なる鍵のモノクロ写真。そのうち1本には小さな赤い正方形のキータグが付いている。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">エンタープライズAI</div><h3>マーケティングにClaude、ChatGPT、Gemini？エンタープライズチームのためのAIアシスタントの選び方</h3><p>企業のマーケティングチームがClaude、ChatGPT、Geminiを選ぶ方法。ベンチマークではなく、ワークフロー、データアクセス、管理機能、コネクターで判断します。</p><div class="meta"><span>約7分で読めます</span></div></div></a></div>
+<a class="btn btn-o" href="/blog/ja/">← ジャーナル一覧に戻る</a><div style="height:60px"></div>
+</div></section>
+</main>
+<section class="cta" aria-label="お問い合わせ">
+<h2>規模の壁を越えて戦う準備はできていますか？</h2>
+<p>大手エージェンシーネットワークが門外不出にしてきたインテリジェンス基盤をご覧ください。売り込みはしません。まずはお話ししましょう。</p>
+<div class="row"><a data-defy-lead data-loc="blog_cta" class="btn btn-w" href="mailto:talktous@defygroup.ai" onclick="try{gtag('event','contact_click',{location:'blog_cta'})}catch(e){}">相談してみる</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_cta'})}catch(e){}">Defyにログイン</a></div>
+</section>
+<footer class="df">
+<div class="wrap">
+<div class="df-grid">
+<div><img src="/assets/img/defy-logo-white.svg" alt="Defy" width="104" height="45"><p>規模の壁を越えて戦うエージェンシーのための、インサイトと自動化のプラットフォーム。</p></div>
+<div><h4>Defy</h4><a href="/#main">メイン</a><a href="/#platform">プラットフォーム</a><a href="/#clients">クライアント</a><a href="/#team">チーム</a></div>
+<div class="df-langs"><h4>ジャーナル</h4><a href="/blog/" hreflang="en">English</a><a href="/blog/fr/" hreflang="fr">Français</a><a href="/blog/de/" hreflang="de">Deutsch</a><a href="/blog/es/" hreflang="es">Español</a><a href="/blog/pt/" hreflang="pt-BR">Português</a><a href="/blog/it/" hreflang="it">Italiano</a><a href="/blog/nl/" hreflang="nl">Nederlands</a><a href="/blog/pl/" hreflang="pl">Polski</a><a href="/blog/zh/" hreflang="zh-Hans">简体中文</a><a href="/blog/zh-hant/" hreflang="zh-Hant">繁體中文</a><a href="/blog/ja/" hreflang="ja">日本語</a><a href="/blog/ko/" hreflang="ko">한국어</a><a href="/blog/hi/" hreflang="hi">हिन्दी</a><a href="/blog/id/" hreflang="id">Bahasa Indonesia</a><a href="/blog/vi/" hreflang="vi">Tiếng Việt</a><a href="/blog/th/" hreflang="th">ไทย</a></div>
+<div><h4>お問い合わせ</h4><a href="mailto:talktous@defygroup.ai">talktous@defygroup.ai</a><a href="https://cloud.defygroup.ai" rel="noopener">ログイン</a><a href="/llms.txt">llms.txt</a><a href="/blog/ja/feed.xml">RSS</a></div>
+</div>
+<div class="df-bot"><span>© 2026 Defy Group Limited　無断転載・複製を禁じます。</span><span>defygroup.ai</span></div>
+</div>
+</footer>
+<script id="lsw-js">document.addEventListener("click",function(e){document.querySelectorAll("details.lsw[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open")})});document.addEventListener("keydown",function(e){if(e.key==="Escape")document.querySelectorAll("details.lsw[open]").forEach(function(d){d.removeAttribute("open");d.querySelector("summary").focus()})});</script>
+<script src="/assets/js/defy-contact.js" defer></script>
+</body>
+</html>

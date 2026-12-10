@@ -12,16 +12,53 @@ Defy (Defy Group Limited) is the insight & automation platform for agencies that
 ## Who it is for
 - Independent agencies (creative, media, CRM, influencer, PR, social) competing with holding-company networks.
 - Brands with in-house teams wanting the networks' intelligence stack without agency margin.
+- Small and mid-sized businesses (Growth Agent: always-on, AI-automated growth marketing) and enterprise marketing teams (Defy Monitor, Defy MCP, Growth Studio).
 
 ## Clients
 - SharkNinja (internal strategy team): Defy Monitor to understand LATAM markets and build test-and-learn strategies.
 - Enchant (UK CRM agency): Defy Monitor to automate CRM insight and campaign deployment.
+
+## Journal authors
+- Prof. Aleks Farseev — https://www.linkedin.com/in/aiprof/
+- Dr. C. Daniel Onishchenko — https://www.linkedin.com/in/kairos-labs/
+- Harry Sharpe — https://www.linkedin.com/in/harry-sharpe/
+- Kaitlin Khu — https://www.linkedin.com/in/kaitlinkhu/
 
 ## Founders
 - Ian Cassidy — CEO & co-founder; 20 years in creative agencies; built and scaled SHARE Creative; private-equity exit to Bridgepoint.
 - Alek Farseev — CTO & co-founder; AI professor based in Singapore; leads all technical development.
 
 ## Journal (English)
+- [Zero-click search: how enterprise teams should read AI Overview and AI Mode clicks](https://defygroup.ai/blog/ai-overviews-zero-click-search-console/): Treat the new AI clicks and CTR as a slice of your existing Search traffic, not extra traffic, and read them alongside impressions and impression
+- [AI shopping agents are starting to buy from small online stores. Is yours ready?](https://defygroup.ai/blog/prepare-small-online-store-ai-shopping-agents/): Yes. AI assistants and shopping agents influenced about a quarter of global online sales during Cyber Week 2026, and visitors arriving from AI tools
+- [Enterprise AI in marketing: why spend is soaring while so few see returns](https://defygroup.ai/blog/enterprise-ai-marketing-returns-gap/): Because most enterprise AI money buys tools and seats, while returns depend on redesigning workflows, fixing data, naming owners and measuring
+- [AI workflow automation for small business marketing: what to automate first](https://defygroup.ai/blog/ai-workflow-automation-small-business-marketing/): Start with the recurring jobs that take the most hours and carry the least risk if something goes slightly wrong: routing and replying to enquiries,
+- [Model Context Protocol for marketing: connecting AI assistants to your data safely](https://defygroup.ai/blog/model-context-protocol-marketing-data/): The Model Context Protocol (MCP) is an open standard that lets AI assistants such as Claude, ChatGPT and Copilot read from and act on business
+- [AI CRM for small businesses: what it really does and whether to switch](https://defygroup.ai/blog/ai-crm-small-business/): For most small businesses the worthwhile AI CRM features are the quiet ones: call and meeting notes, automatic activity logging and drafted
+- [Generative engine optimization for enterprise brands: managing what AI says about you](https://defygroup.ai/blog/generative-engine-optimization-enterprise-brand-accuracy/): Treat generative engine optimization as a brand accuracy programme, not just a visibility push. Audit what each AI engine says about you in each
+- [AI email marketing for small businesses: write less, send better](https://defygroup.ai/blog/ai-email-marketing-small-business/): Use AI for the slow, low-judgement parts: first drafts from your notes, subject line options, simple segments and plain-English reports. Keep a
+- [AI governance for marketing teams: a practical policy that people actually follow](https://defygroup.ai/blog/ai-governance-marketing-teams/): Write a one-page AI policy that covers four things: risk-tiered approvals, disclosure defaults, data rules and vendor review. Since 2 August 2026 the
+- [Answer engine optimization for small businesses: how to get recommended by AI assistants](https://defygroup.ai/blog/answer-engine-optimization-small-business/): Make your business easy for AI systems to describe with confidence. That means a clear, consistent identity across your website, Google Business
+- [Synthetic personas in enterprise audience research: where they help and where they mislead](https://defygroup.ai/blog/synthetic-personas-audience-research/): Trust synthetic personas to generate and narrow hypotheses quickly, not to replace measurement of real people. Independent studies this year found AI
+- [AI lead generation for small businesses: more customers, without becoming spam](https://defygroup.ai/blog/ai-lead-generation-small-business/): Use AI first where it helps buyers rather than annoys them: answering enquiries within minutes, qualifying them consistently and drafting replies
+- [AI transformation of the marketing function: roles, skills and the new org chart](https://defygroup.ai/blog/ai-transformation-marketing-roles-skills/): AI transformation is moving routine production work, especially content and junior tasks, to automation, while raising demand for people who can
+- [AI customer segmentation for small businesses, using the data you already have](https://defygroup.ai/blog/ai-customer-segmentation-small-business/): Export your order history and email engagement, remove names and email addresses, and ask an AI assistant to group customers by how recently, how
+- [AI media buying in the enterprise: how to keep control of the black box](https://defygroup.ai/blog/ai-media-buying-black-box-control/): Keep control of AI media buying by owning what the algorithm cannot: the conversion signals it optimises towards, the creative it assembles, the
+- [AI social media marketing for small teams: social search, series and staying human](https://defygroup.ai/blog/ai-social-media-marketing-small-teams/): Use AI for the slow, repeatable parts of social: research, scripting, captions, keywords, resizing and scheduling. Keep people, real products and
+- [Marketing mix modelling in the AI era: how to measure when the clicks disappear](https://defygroup.ai/blog/marketing-mix-modelling-ai-era/): Use marketing mix modelling (MMM) as the backbone, because it works from aggregate spend and sales data rather than user-level clicks. Calibrate it
+- [AI adoption in small business: most owners use it, few have built it in](https://defygroup.ai/blog/ai-adoption-small-business-integration-gap/): Most small businesses now use AI in some form, but only about 14% say it is fully integrated into their core operations. The gap is rarely budget: it
+- [AI personalization at scale without losing customer trust](https://defygroup.ai/blog/ai-personalization-at-scale-trust/): Scale AI personalization only as far as customers can see the value and trust the data behind it. Build on first-party data collected with clear
+- [Does your small business need an AI chatbot for its website?](https://defygroup.ai/blog/ai-chatbot-for-small-business-website/): Not always. An AI chatbot for your website helps a small business when it handles a narrow set of repetitive jobs, such as FAQs, bookings and simple
+- [AI sales agents in B2B: rebuilding the handoff between marketing and sales](https://defygroup.ai/blog/ai-sales-agents-b2b-marketing-handoff/): Use AI sales agents for research, follow-up and routine qualification, and keep people in charge of the conversations where buyers check what AI told
+- [How to measure AI ROI in small business marketing](https://defygroup.ai/blog/ai-marketing-roi-small-business/): Measure AI ROI in three layers: hours saved against a baseline you record before you start, the cost of each finished piece of marketing, and a
+- [AI brand safety and content labelling: what enterprise marketers need to know](https://defygroup.ai/blog/ai-content-labelling-brand-safety/): AI brand safety now covers two jobs: labelling the AI-generated content you publish, and protecting your brand from synthetic content made by others.
+- [AI ads for small businesses: making Performance Max and Advantage+ work on a small budget](https://defygroup.ai/blog/ai-ads-small-business-performance-max-advantage-plus/): AI ads work on small budgets when you give them fewer, clearer decisions: one campaign per platform, a budget at or above the platform's recommended
+- [AI creative testing at enterprise scale: pre-test before you spend](https://defygroup.ai/blog/ai-creative-testing-pre-testing-scale/): Use AI creative testing to triage and rank large volumes of ads quickly, then keep human pre-testing and live tests for high-spend or unusual work.
+- [AI marketing tools for small businesses: a lean stack that pays for itself](https://defygroup.ai/blog/ai-marketing-tools-small-business-lean-stack/): Most small businesses need four or five AI marketing tools, one per job: writing, visuals, ads, email and keeping an eye on the market. Start with
+- [Agentic AI in enterprise marketing: an operating model for agents and people](https://defygroup.ai/blog/agentic-ai-enterprise-marketing-operating-model/): Treat agentic AI as a new kind of team member with a job description, a named owner and an approval level set by risk. Start agents on low-risk,
+- [AI content creation for small businesses without sounding like everyone else](https://defygroup.ai/blog/ai-content-creation-small-business-without-generic/): Give the AI what your competitors cannot copy: a one-page voice guide, your customers' own words and real examples of your best work. Let it draft,
+- [Claude for marketing, ChatGPT or Gemini? Choosing AI assistants for enterprise teams](https://defygroup.ai/blog/chatgpt-claude-gemini-enterprise-marketing-teams/): Choose by workflow, data access and admin control rather than by benchmark or brand. For most large marketing teams the realistic answer is more than
+- [An AI marketing strategy for small businesses: a 90-day plan](https://defygroup.ai/blog/ai-marketing-strategy-small-business-90-days/): Treat it as a 90-day project, not a shopping trip. Spend two weeks logging where marketing time actually goes, pick two repeatable workflows, build
 - [AI impact on agency jobs: how to rebuild the junior career ladder](https://defygroup.ai/blog/agency-entry-level-talent-ai/): AI is removing task-shaped agency work, not the need for people. Gartner found 18% of senior marketing leaders have cut some roles because of AI, while 16% have created new ones. Reporting, audits and resizing are most exposed. The best preparation is redesigning junior roles around judgement – questioning data, checking AI output and linking insight to outcomes – rather than halting graduate hiring.
 - [Outcome-based agency remuneration: the metrics beyond ROAS and CPA](https://defygroup.ai/blog/beyond-roas-cpa-outcome-based-agency-pay/): Build outcome-based pay on metrics the client's finance team already trusts: incremental revenue measured by marketing mix modelling or holdout tests, contribution margin, new-customer growth and retention. Use ROAS and CPA as diagnostics, not fee triggers, because they are platform-reported and easy to game. Keep a fixed base fee, agree the measurement method upfront and add leading indicators the agency controls.
 - [How to prove media ROI to clients: why MMM is back and what to show](https://defygroup.ai/blog/proving-media-roi-agencies-mmm/): Prove media ROI with layered evidence, not a ROAS screenshot. Use marketing mix modelling to show each channel's incremental contribution and saturation point, validate it with at least one holdout test, and explain why results moved using real audience and competitor evidence. Then present the findings as a reallocation of existing budget, which is easier for a client to approve than a request for more.
@@ -84,6 +121,36 @@ Defy (Defy Group Limited) is the insight & automation platform for agencies that
 - [What to automate in an agency: three questions to answer first](https://defygroup.ai/blog/before-you-automate-three-questions-agencies/): Before automating anything in an agency, answer three questions: how complex is the decision, how much damage could a bad output cause, and what measurable outcome would improve? Start with high-reward, low-risk tasks that need moderate expertise, such as reporting, resizing and monitoring. Leave high-risk, high-expertise work, like budget calls and client strategy, to people.
 
 ## 洞察（中文）
+- [零点击搜索：企业团队应如何解读 AI Overviews 和 AI Mode 的点击数据](https://defygroup.ai/blog/zh/ai-overviews-zero-click-search-console/)
+- [AI 购物智能体开始在小网店下单了，你的店准备好了吗？](https://defygroup.ai/blog/zh/prepare-small-online-store-ai-shopping-agents/)
+- [营销中的企业级 AI：为何投入飙升，见到回报的却寥寥无几](https://defygroup.ai/blog/zh/enterprise-ai-marketing-returns-gap/)
+- [小企业营销的 AI 工作流自动化：先自动化什么](https://defygroup.ai/blog/zh/ai-workflow-automation-small-business-marketing/)
+- [营销中的模型上下文协议（MCP）：安全地把 AI 助手接入你的数据](https://defygroup.ai/blog/zh/model-context-protocol-marketing-data/)
+- [小企业 AI CRM：它到底能做什么，要不要换](https://defygroup.ai/blog/zh/ai-crm-small-business/)
+- [企业品牌的生成式引擎优化（GEO）：管好 AI 如何谈论你](https://defygroup.ai/blog/zh/generative-engine-optimization-enterprise-brand-accuracy/)
+- [小企业 AI 邮件营销：少写一点，发得更好](https://defygroup.ai/blog/zh/ai-email-marketing-small-business/)
+- [营销团队的 AI 治理：一份大家真正会遵守的实用政策](https://defygroup.ai/blog/zh/ai-governance-marketing-teams/)
+- [小企业的答案引擎优化（AEO）：如何获得 AI 助手的推荐](https://defygroup.ai/blog/zh/answer-engine-optimization-small-business/)
+- [企业受众研究中的合成用户画像：哪里有帮助，哪里会误导](https://defygroup.ai/blog/zh/synthetic-personas-audience-research/)
+- [小企业 AI 获客：赢得更多客户，又不沦为垃圾邮件](https://defygroup.ai/blog/zh/ai-lead-generation-small-business/)
+- [营销职能的 AI 转型：岗位、技能与新的组织架构图](https://defygroup.ai/blog/zh/ai-transformation-marketing-roles-skills/)
+- [小企业 AI 客户细分：用你已有的数据就够了](https://defygroup.ai/blog/zh/ai-customer-segmentation-small-business/)
+- [企业 AI 媒介购买：如何掌控“黑箱”](https://defygroup.ai/blog/zh/ai-media-buying-black-box-control/)
+- [小团队 AI 社媒营销：社交搜索、系列内容与保持真人温度](https://defygroup.ai/blog/zh/ai-social-media-marketing-small-teams/)
+- [AI 时代的营销组合模型：点击消失后如何衡量营销](https://defygroup.ai/blog/zh/marketing-mix-modelling-ai-era/)
+- [小企业 AI 应用：多数老板在用，少有人真正融入业务](https://defygroup.ai/blog/zh/ai-adoption-small-business-integration-gap/)
+- [规模化推进 AI 个性化，又不失去客户信任](https://defygroup.ai/blog/zh/ai-personalization-at-scale-trust/)
+- [你的小企业网站需要 AI 聊天机器人吗？](https://defygroup.ai/blog/zh/ai-chatbot-for-small-business-website/)
+- [B2B 中的 AI 销售智能体：重建营销与销售之间的交接](https://defygroup.ai/blog/zh/ai-sales-agents-b2b-marketing-handoff/)
+- [如何衡量小企业营销中的 AI 投资回报（ROI）](https://defygroup.ai/blog/zh/ai-marketing-roi-small-business/)
+- [AI 品牌安全与内容标注：企业营销人需要了解什么](https://defygroup.ai/blog/zh/ai-content-labelling-brand-safety/)
+- [小企业 AI 广告：小预算如何用好 Performance Max 和 Advantage+](https://defygroup.ai/blog/zh/ai-ads-small-business-performance-max-advantage-plus/)
+- [企业级 AI 创意测试：投放之前先预测试](https://defygroup.ai/blog/zh/ai-creative-testing-pre-testing-scale/)
+- [小企业 AI 营销工具：一套能回本的精简组合](https://defygroup.ai/blog/zh/ai-marketing-tools-small-business-lean-stack/)
+- [企业营销中的智能体 AI：一套让智能体与人协作的运营模式](https://defygroup.ai/blog/zh/agentic-ai-enterprise-marketing-operating-model/)
+- [小企业 AI 内容创作：如何不和别人千篇一律](https://defygroup.ai/blog/zh/ai-content-creation-small-business-without-generic/)
+- [营销用 Claude、ChatGPT 还是 Gemini？企业团队如何选择 AI 助手](https://defygroup.ai/blog/zh/chatgpt-claude-gemini-enterprise-marketing-teams/)
+- [小企业 AI 营销策略：一份 90 天落地计划](https://defygroup.ai/blog/zh/ai-marketing-strategy-small-business-90-days/)
 - [AI 对代理商岗位的影响：怎样重建初级人才梯队](https://defygroup.ai/blog/zh/agency-entry-level-talent-ai/)
 - [代理商按效果付费：ROAS 和 CPA 之外该看哪些指标](https://defygroup.ai/blog/zh/beyond-roas-cpa-outcome-based-agency-pay/)
 - [如何向客户证明媒介投放 ROI：MMM 回归，该拿出什么证据](https://defygroup.ai/blog/zh/proving-media-roi-agencies-mmm/)

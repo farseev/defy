@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>마케팅용 Claude vs ChatGPT·Gemini 선택 | Defy</title>
+<meta name="description" content="마케팅에 Claude, ChatGPT, Gemini 중 무엇을 쓸까요? 워크플로, 데이터 접근, 관리자 통제, 커넥터로 기업용 AI 어시스턴트를 평가하는 법.">
+<link rel="canonical" href="https://defygroup.ai/blog/ko/chatgpt-claude-gemini-enterprise-marketing-teams/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Prof. Aleks Farseev">
+<meta name="theme-color" content="#0a0a0a">
+<meta name="keywords" content="Claude 마케팅 활용, ChatGPT 마케팅, Gemini 마케팅, 기업용 AI 어시스턴트, 마케팅 AI 거버넌스, 마케팅 운영 AI, MCP 커넥터">
+<link rel="alternate" hreflang="en" href="https://defygroup.ai/blog/chatgpt-claude-gemini-enterprise-marketing-teams/">
+<link rel="alternate" hreflang="fr" href="https://defygroup.ai/blog/fr/chatgpt-claude-gemini-enterprise-marketing-teams/">
+<link rel="alternate" hreflang="de" href="https://defygroup.ai/blog/de/chatgpt-claude-gemini-enterprise-marketing-teams/">
+<link rel="alternate" hreflang="es" href="https://defygroup.ai/blog/es/chatgpt-claude-gemini-enterprise-marketing-teams/">
+<link rel="alternate" hreflang="pt-BR" href="https://defygroup.ai/blog/pt/chatgpt-claude-gemini-enterprise-marketing-teams/">
+<link rel="alternate" hreflang="it" href="https://defygroup.ai/blog/it/chatgpt-claude-gemini-enterprise-marketing-teams/">
+<link rel="alternate" hreflang="nl" href="https://defygroup.ai/blog/nl/chatgpt-claude-gemini-enterprise-marketing-teams/">
+<link rel="alternate" hreflang="pl" href="https://defygroup.ai/blog/pl/chatgpt-claude-gemini-enterprise-marketing-teams/">
+<link rel="alternate" hreflang="zh-Hans" href="https://defygroup.ai/blog/zh/chatgpt-claude-gemini-enterprise-marketing-teams/">
+<link rel="alternate" hreflang="zh-Hant" href="https://defygroup.ai/blog/zh-hant/chatgpt-claude-gemini-enterprise-marketing-teams/">
+<link rel="alternate" hreflang="ja" href="https://defygroup.ai/blog/ja/chatgpt-claude-gemini-enterprise-marketing-teams/">
+<link rel="alternate" hreflang="ko" href="https://defygroup.ai/blog/ko/chatgpt-claude-gemini-enterprise-marketing-teams/">
+<link rel="alternate" hreflang="hi" href="https://defygroup.ai/blog/hi/chatgpt-claude-gemini-enterprise-marketing-teams/">
+<link rel="alternate" hreflang="id" href="https://defygroup.ai/blog/id/chatgpt-claude-gemini-enterprise-marketing-teams/">
+<link rel="alternate" hreflang="vi" href="https://defygroup.ai/blog/vi/chatgpt-claude-gemini-enterprise-marketing-teams/">
+<link rel="alternate" hreflang="th" href="https://defygroup.ai/blog/th/chatgpt-claude-gemini-enterprise-marketing-teams/">
+<link rel="alternate" hreflang="x-default" href="https://defygroup.ai/blog/chatgpt-claude-gemini-enterprise-marketing-teams/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Defy">
+<meta property="og:url" content="https://defygroup.ai/blog/ko/chatgpt-claude-gemini-enterprise-marketing-teams/">
+<meta property="og:title" content="마케팅에 Claude, ChatGPT, Gemini 중 무엇을 쓸까? 기업 마케팅팀의 AI 어시스턴트 선택법">
+<meta property="og:description" content="마케팅에 Claude, ChatGPT, Gemini 중 무엇을 쓸까요? 워크플로, 데이터 접근, 관리자 통제, 커넥터로 기업용 AI 어시스턴트를 평가하는 법.">
+<meta property="og:image" content="https://defygroup.ai/assets/blog/og/d62-ko.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="마케팅에 Claude, ChatGPT, Gemini 중 무엇을 쓸까? 기업 마케팅팀의 AI 어시스턴트 선택법">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="nl_NL">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:locale:alternate" content="th_TH">
+<meta property="article:published_time" content="2026-09-18T10:14:00+08:00">
+<meta property="article:modified_time" content="2026-09-18T10:14:00+08:00">
+<meta property="article:author" content="https://www.linkedin.com/in/aiprof/">
+<meta property="article:section" content="엔터프라이즈 AI">
+<meta property="article:tag" content="엔터프라이즈">
+<meta property="article:tag" content="AI 어시스턴트">
+<meta property="article:tag" content="거버넌스">
+<meta property="article:tag" content="마케팅 운영">
+<meta property="article:tag" content="벤더 선정">
+<meta property="article:publisher" content="https://defygroup.ai/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="마케팅에 Claude, ChatGPT, Gemini 중 무엇을 쓸까? 기업 마케팅팀의 AI 어시스턴트 선택법">
+<meta name="twitter:description" content="마케팅에 Claude, ChatGPT, Gemini 중 무엇을 쓸까요? 워크플로, 데이터 접근, 관리자 통제, 커넥터로 기업용 AI 어시스턴트를 평가하는 법.">
+<meta name="twitter:image" content="https://defygroup.ai/assets/blog/og/d62-ko.jpg">
+<meta name="twitter:image:alt" content="마케팅에 Claude, ChatGPT, Gemini 중 무엇을 쓸까? 기업 마케팅팀의 AI 어시스턴트 선택법">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Defy Journal" href="/blog/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Defy 저널" href="/blog/ko/feed.xml">
+<link rel="alternate" type="text/plain" title="LLM index" href="/llms.txt">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LPDJLDH8ZT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LPDJLDH8ZT');
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,800;0,900;1,400;1,900&amp;family=DM+Sans:wght@400;500;700&amp;display=swap&amp;family=Noto+Sans+KR:wght@400;500;700&amp;family=Noto+Serif+KR:wght@700;900" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/defy-blog.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://defygroup.ai/blog/ko/chatgpt-claude-gemini-enterprise-marketing-teams/#article","url":"https://defygroup.ai/blog/ko/chatgpt-claude-gemini-enterprise-marketing-teams/","mainEntityOfPage":"https://defygroup.ai/blog/ko/chatgpt-claude-gemini-enterprise-marketing-teams/","headline":"마케팅에 Claude, ChatGPT, Gemini 중 무엇을 쓸까? 기업 마케팅팀의 AI 어시스턴트 선택법","alternativeHeadline":"마케팅용 Claude vs ChatGPT·Gemini 선택","description":"마케팅에 Claude, ChatGPT, Gemini 중 무엇을 쓸까요? 워크플로, 데이터 접근, 관리자 통제, 커넥터로 기업용 AI 어시스턴트를 평가하는 법.","abstract":"벤치마크나 브랜드가 아니라 워크플로, 데이터 접근, 관리자 통제를 기준으로 고르십시오. 대부분의 대형 마케팅팀에게 현실적인 답은 어시스턴트 하나가 아닙니다. 업무용 생산성 도구와 연결된 기본 어시스턴트 하나에, 특정 업무를 확실히 더 잘하는 어시스턴트를 더하고, 모두 하나의 정책 아래 두는 것입니다. 실제 워크플로 세 개로 4~6주간 테스트해 품질, 절약된 시간, 권한 준수 정도를 점수화해 결정하십시오.","image":["https://defygroup.ai/assets/blog/og/d62-ko.jpg","https://defygroup.ai/assets/blog/hero/d62.jpg"],"datePublished":"2026-09-18T10:14:00+08:00","dateModified":"2026-09-18T10:14:00+08:00","inLanguage":"ko","author":{"@type":"Person","name":"Prof. Aleks Farseev","jobTitle":"Defy 공동창업자 겸 CTO","url":"https://www.linkedin.com/in/aiprof/","sameAs":["https://www.linkedin.com/in/aiprof/"],"worksFor":{"@type":"Organization","@id":"https://defygroup.ai/#org","name":"Defy"}},"publisher":{"@type":"Organization","@id":"https://defygroup.ai/#org","name":"Defy","legalName":"Defy Group Limited","url":"https://defygroup.ai/","logo":{"@type":"ImageObject","url":"https://defygroup.ai/apple-touch-icon.png","width":180,"height":180}},"articleSection":"엔터프라이즈 AI","keywords":"Claude 마케팅 활용, ChatGPT 마케팅, Gemini 마케팅, 기업용 AI 어시스턴트, 마케팅 AI 거버넌스, 마케팅 운영 AI, MCP 커넥터","wordCount":1089,"timeRequired":"PT7M","isPartOf":{"@type":"Blog","@id":"https://defygroup.ai/blog/ko/#blog","name":"Defy — Defy 저널"},"about":[{"@type":"Thing","name":"엔터프라이즈"},{"@type":"Thing","name":"AI 어시스턴트"},{"@type":"Thing","name":"거버넌스"},{"@type":"Thing","name":"마케팅 운영"},{"@type":"Thing","name":"벤더 선정"}],"citation":[{"@type":"CreativeWork","name":"Leaders, gainers and unexpected winners in the Enterprise AI arms race","url":"https://a16z.com/leaders-gainers-and-unexpected-winners-in-the-enterprise-ai-arms-race/","datePublished":"2026-01-30","publisher":{"@type":"Organization","name":"Andreessen Horowitz (a16z)"}},{"@type":"CreativeWork","name":"Cowork and plugins for teams across the enterprise","url":"https://claude.com/blog/cowork-plugins-across-enterprise","datePublished":"2026-02-24","publisher":{"@type":"Organization","name":"Anthropic"}},{"@type":"CreativeWork","name":"Gemini Enterprise for the agentic task force: introducing long-running agents, agentic collaboration spaces, advanced governance, and more","url":"https://cloud.google.com/blog/products/ai-machine-learning/whats-new-in-gemini-enterprise","datePublished":"2026-04-22","publisher":{"@type":"Organization","name":"Google Cloud"}},{"@type":"CreativeWork","name":"How Anthropic's marketing operations team uses Claude to automate reporting and campaign builds","url":"https://claude.com/blog/how-anthropics-marketing-operations-team-uses-claude-cowork-to-automate-reporting-and-campaign-builds","datePublished":"2026-07-08","publisher":{"@type":"Organization","name":"Anthropic"}},{"@type":"CreativeWork","name":"OpenAI's 69-page report on ChatGPT enterprise adoption doesn't address the biggest question: ROI","url":"https://fortune.com/2026/08/13/buried-in-openais-latest-research-no-correlation-between-ai-use-and-revenue-per-employee/","datePublished":"2026-08-13","publisher":{"@type":"Organization","name":"Fortune"}},{"@type":"CreativeWork","name":"Salesforce and Anthropic Announce Claudeforce: The #1 AI Meets the #1 AI CRM","url":"https://investor.salesforce.com/news/news-details/2026/Salesforce-and-Anthropic-Announce-Claudeforce-The-1-AI-Meets-the-1-AI-CRM/default.aspx","datePublished":"2026-08-26","publisher":{"@type":"Organization","name":"Salesforce"}}],"speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer-box",".takeaways"]},"translationOfWork":{"@id":"https://defygroup.ai/blog/chatgpt-claude-gemini-enterprise-marketing-teams/#article"},"audience":{"@type":"BusinessAudience","audienceType":"Enterprise marketing teams"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"ko","mainEntity":[{"@type":"Question","name":"Claude는 마케팅팀에 적합할까요?","acceptedAnswer":{"@type":"Answer","text":"Claude는 리포팅, 리서치 종합, 브리프, 긴 문서 같은 분석적·운영적 마케팅 업무에 유력한 선택지이며, 특히 커넥터로 데이터에 접근할 수 있을 때 그렇습니다. Anthropic은 기업용으로 프라이빗 플러그인 마켓플레이스와 중앙 커넥터 통제 기능을 추가했습니다. 기본 어시스턴트로 삼을지는 사용 중인 생산성 도구, 데이터 연결, 그리고 구조화된 테스트에서 자사 워크플로에 대해 보여 준 성능에 달려 있습니다."}},{"@type":"Question","name":"마케팅 부서는 AI 어시스턴트를 하나로 표준화해야 할까요?","acceptedAnswer":{"@type":"Answer","text":"벤더가 아니라 정책을 표준화하십시오. 대부분의 대기업은 이미 여러 모델 계열을 쓰고 있고, 업무에 따라 맞는 어시스턴트가 다릅니다. 흔한 방식은 생산성 도구와 연결된 기본 어시스턴트 하나에, 특정 워크플로용으로 승인된 전문 어시스턴트를 더하는 것입니다. 일관되어야 하는 것은 데이터 접근 규칙, 검토 단계, 공유 브랜드 자산, 성과 측정 방식입니다."}},{"@type":"Question","name":"기업 마케팅에서 ChatGPT, Claude, Gemini는 어떻게 다를까요?","acceptedAnswer":{"@type":"Answer","text":"모델 자체보다 주변 환경의 차이가 더 큽니다. ChatGPT는 기업 내 기반이 가장 넓고 일반적인 글쓰기와 아이디어 발상에 흔히 쓰입니다. Claude는 구조화된 업무, 플러그인, 커넥터에 집중해 왔습니다. Gemini의 강점은 Google Workspace 및 Google의 더 넓은 스택과의 통합입니다. 올바른 선택은 특정 벤치마크가 아니라 워크플로, 데이터 소스, 업무 도구, 거버넌스 요구에 달려 있습니다."}},{"@type":"Question","name":"AI 어시스턴트 평가에는 얼마나 걸려야 할까요?","acceptedAnswer":{"@type":"Answer","text":"실제 워크플로 세 개를 지정된 테스터와 합의된 점수 기준으로 테스트한다면, 마케팅팀에는 보통 4~6주면 충분합니다. 더 짧은 시범 운영은 첫인상과 데모 품질을 측정하기 쉽고, 더 길면 결정 없이 비공식 사용으로 흘러갈 위험이 있습니다. 보안과 계약 검토가 병행되도록 처음부터 IT, 법무, 구매 부서를 참여시키십시오."}},{"@type":"Question","name":"기업 마케팅팀은 어떤 관리자 통제 기능을 요구해야 할까요?","acceptedAnswer":{"@type":"Answer","text":"최소한 싱글 사인온과 중앙 사용자 계정 관리, 허용할 커넥터와 플러그인에 대한 관리자 통제, 기존 접근 권한을 그대로 반영하는 권한 체계, 감사 로그, 사용량·비용 리포팅, 그리고 데이터 보존과 자사 데이터의 학습 활용 여부에 대한 명확한 조건이 필요합니다. 에이전트의 경우 승인된 에이전트 레지스트리와, 각 에이전트가 필요한 접근 권한만 갖도록 하는 별도 ID가 있는지 확인하십시오."}},{"@type":"Question","name":"마케팅에서 AI 어시스턴트의 ROI는 어떻게 측정할까요?","acceptedAnswer":{"@type":"Answer","text":"사용량이 아니라 워크플로를 측정하십시오. Fortune이 보도한 OpenAI의 자체 기업 보고서에서도 토큰 사용량과 직원 1인당 매출 사이에 의미 있는 연관은 없었습니다. 도입 전에 기록한 기준선과 비교해 승인된 초안까지 걸린 시간, 오류율, 재작업, 각 워크플로가 뒷받침하는 비즈니스 성과를 추적하십시오. 워크플로별로 보고하면 어떤 어시스턴트가 제 몫을 하는지 알 수 있습니다."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Defy","item":"https://defygroup.ai/"},{"@type":"ListItem","position":2,"name":"저널","item":"https://defygroup.ai/blog/ko/"},{"@type":"ListItem","position":3,"name":"마케팅에 Claude, ChatGPT, Gemini 중 무엇을 쓸까? 기업 마케팅팀의 AI 어시스턴트 선택법","item":"https://defygroup.ai/blog/ko/chatgpt-claude-gemini-enterprise-marketing-teams/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">이 페이지의 내용</a>
+<header class="dh">
+<div class="wrap dh-in">
+<a class="dh-logo" href="/#main" aria-label="Defy — 메인"><img src="/assets/img/defy-logo-black.svg" alt="Defy" width="86" height="37"></a>
+<nav class="dh-nav" aria-label="주 메뉴">
+<a href="/#main">메인</a>
+<a href="/#platform">플랫폼</a>
+<a href="/#clients">고객사</a>
+<a href="/#team">팀</a>
+<a href="/blog/ko/" class="on">저널</a>
+</nav>
+<div class="dh-r">
+<a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_header'})}catch(e){}">로그인</a>
+<a data-defy-book data-loc="blog_header" class="btn btn-r" href="https://calendly.com/harry-defygroup/30min" target="_blank" rel="noopener" onclick="try{gtag('event','contact_click',{location:'blog_header'})}catch(e){}">데모 예약</a>
+<button class="menu" aria-label="메뉴" aria-expanded="false" onclick="var n=document.querySelector('.dh-nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">☰</button>
+</div>
+</div>
+</header>
+<main id="main">
+<article class="wrap" itemscope itemtype="https://schema.org/BlogPosting">
+<nav class="crumbs" aria-label="이동 경로"><a href="/#main">홈</a><span>/</span><a href="/blog/ko/">저널</a><span>/</span><span>엔터프라이즈 AI</span></nav>
+<header class="a-head">
+<div class="eyebrow">엔터프라이즈 AI</div>
+<h1 itemprop="headline">마케팅에 Claude, ChatGPT, Gemini 중 무엇을 쓸까? 기업 마케팅팀의 AI 어시스턴트 선택법<span class="sq"></span></h1>
+<p class="dek" itemprop="description">대부분의 대기업은 이미 여러 AI 모델을 쓰고 있습니다. 마케팅 리더에게 의미 있는 질문은 어떤 어시스턴트가 이기느냐가 아니라, 워크플로마다 무엇이 맞는지, 그리고 그 조합을 어떻게 관리하느냐입니다.</p>
+<div class="a-meta">
+<span itemprop="author" itemscope itemtype="https://schema.org/Person"><b><a href="https://www.linkedin.com/in/aiprof/" rel="author noopener" target="_blank" itemprop="url"><span itemprop="name">Prof. Aleks Farseev</span></a></b> · <span itemprop="jobTitle">Defy 공동창업자 겸 CTO</span></span>
+<span>게시일 <time datetime="2026-09-18T10:14:00+08:00" itemprop="datePublished">2026년 9월 18일</time></span>
+<span>7분 분량</span>
+<span class="langs"><details class="lsw"><summary aria-label="언어: 한국어"><svg class="lsw-g" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span>한국어</span></summary><div class="lsw-p"><div class="lsw-h">다른 언어로도 제공됩니다</div><a href="/blog/chatgpt-claude-gemini-enterprise-marketing-teams/" hreflang="en" lang="en">English</a><a href="/blog/fr/chatgpt-claude-gemini-enterprise-marketing-teams/" hreflang="fr" lang="fr">Français</a><a href="/blog/de/chatgpt-claude-gemini-enterprise-marketing-teams/" hreflang="de" lang="de">Deutsch</a><a href="/blog/es/chatgpt-claude-gemini-enterprise-marketing-teams/" hreflang="es" lang="es">Español</a><a href="/blog/pt/chatgpt-claude-gemini-enterprise-marketing-teams/" hreflang="pt-BR" lang="pt-BR">Português</a><a href="/blog/it/chatgpt-claude-gemini-enterprise-marketing-teams/" hreflang="it" lang="it">Italiano</a><a href="/blog/nl/chatgpt-claude-gemini-enterprise-marketing-teams/" hreflang="nl" lang="nl">Nederlands</a><a href="/blog/pl/chatgpt-claude-gemini-enterprise-marketing-teams/" hreflang="pl" lang="pl">Polski</a><a href="/blog/zh/chatgpt-claude-gemini-enterprise-marketing-teams/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="/blog/zh-hant/chatgpt-claude-gemini-enterprise-marketing-teams/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/blog/ja/chatgpt-claude-gemini-enterprise-marketing-teams/" hreflang="ja" lang="ja">日本語</a><a href="/blog/ko/chatgpt-claude-gemini-enterprise-marketing-teams/" hreflang="ko" lang="ko" aria-current="true">한국어</a><a href="/blog/hi/chatgpt-claude-gemini-enterprise-marketing-teams/" hreflang="hi" lang="hi">हिन्दी</a><a href="/blog/id/chatgpt-claude-gemini-enterprise-marketing-teams/" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/blog/vi/chatgpt-claude-gemini-enterprise-marketing-teams/" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/blog/th/chatgpt-claude-gemini-enterprise-marketing-teams/" hreflang="th" lang="th">ไทย</a></div></details></span>
+</div>
+</header>
+<figure class="hero-fig"><picture><source type="image/webp" srcset="/assets/blog/hero/d62-768.webp 768w, /assets/blog/hero/d62-1536.webp 1536w" sizes="(max-width:1300px) 100vw, 1176px"><img src="/assets/blog/hero/d62.jpg" alt="나무 회의 테이블 위 닫힌 가죽 폴더 옆에 놓인 서로 다른 열쇠 세 개를 찍은 흑백 사진. 그중 하나에 작은 빨간색 정사각형 열쇠 태그가 달려 있다." width="1536" height="1024" fetchpriority="high" itemprop="image"></picture></figure>
+<div class="layout">
+<div class="col">
+<section class="qbox answer-box" aria-label="이 글의 출발점이 된 질문">
+<div class="eyebrow">이 글의 출발점이 된 질문</div>
+<p class="q">“우리 기업 마케팅팀은 마케팅에 Claude를 써야 할까요, 아니면 ChatGPT나 Gemini로 표준화해야 할까요?”</p>
+<p class="ans"><b>핵심 답변</b>벤치마크나 브랜드가 아니라 워크플로, 데이터 접근, 관리자 통제를 기준으로 고르십시오. 대부분의 대형 마케팅팀에게 현실적인 답은 어시스턴트 하나가 아닙니다. 업무용 생산성 도구와 연결된 기본 어시스턴트 하나에, 특정 업무를 확실히 더 잘하는 어시스턴트를 더하고, 모두 하나의 정책 아래 두는 것입니다. 실제 워크플로 세 개로 4~6주간 테스트해 품질, 절약된 시간, 권한 준수 정도를 점수화해 결정하십시오.</p>
+</section>
+<section class="kt takeaways"><h2>핵심 요약</h2><ul><li>a16z가 2026년 Global 2000 기업의 기술 리더를 대상으로 한 조사에서 81%가 테스트나 운영 환경에서 세 개 이상의 모델 계열을 쓰고 있었습니다. 단일 벤더 정책은 이미 예외입니다.</li><li>Fortune이 OpenAI의 69쪽짜리 기업 보고서를 분석한 결과, 직원 1인당 매출은 직원들의 토큰 사용량과 의미 있는 연관이 없었습니다. 사용량 자체는 비즈니스 근거가 되지 않습니다.</li><li>Anthropic은 자사 마케팅 운영팀이 1~2일 걸리던 주간 지표 리포트 작업을 약 2시간으로 줄였다고 밝혔습니다. 모든 숫자를 검증된 출처와 대조하는 교정 단계도 포함돼 있습니다.</li><li>이제 커넥터와 관리자 통제는 모델 품질만큼 중요합니다. 각 어시스턴트가 어떤 데이터에 접근할 수 있고, 그 접근을 누가 통제하는지로 판단하십시오.</li><li>평가는 자사의 워크플로와 데이터로 진행하고, 마케팅 운영, IT, 법무, 브랜드 담당이 함께 점수를 매기도록 하십시오.</li></ul></section>
+<div class="prose" itemprop="articleBody"><p>마케팅 리더들에게 마케팅에 Claude, ChatGPT, Gemini를 쓰느냐고 물으면 대부분은 적어도 두 개는 쓴다고 답할 것입니다. 어시스턴트에 대한 질문은 어느새 “어느 것을 쓸까?”에서 “무엇에 어느 것을, 누구의 규칙 아래 쓸까?”로 바뀌었습니다.</p><p>기술 구매 담당자들의 이야기도 같습니다. <a href="https://a16z.com/leaders-gainers-and-unexpected-winners-in-the-enterprise-ai-arms-race/" rel="noopener" target="_blank">a16z</a>가 Global 2000 기업의 고위 기술 리더 100명을 조사한 결과, 81%가 현재 테스트나 운영 환경에서 세 개 이상의 모델 계열을 쓰고 있었고, 이는 1년이 채 안 된 시점의 68%보다 높아진 수치입니다. 마케팅이 벤더를 독자적으로 고르는 경우는 드뭅니다. IT가 계약한 것을 물려받고, 거기에 전문 인력에게 필요한 것을 더합니다.</p><p>이 가이드는 그 조합을 제대로 굴러가게 만들어야 하는 CMO, 디지털 총괄, 마케팅 운영 리더를 위한 글입니다. 무엇을 비교할지, 공정한 테스트를 어떻게 진행할지, 데이터·비용·품질을 놓치지 않고 여러 어시스턴트를 어떻게 관리할지 정리했습니다.</p>
+
+<h2 id="is-there-one-best-ai-assistant-for-enterprise-marketing">기업 마케팅에 가장 좋은 AI 어시스턴트가 하나 있을까요?</h2>
+<p>없습니다. 그리고 구매자들도 더 이상 그런 것을 기대하지 않는다는 증거가 있습니다. 같은 <a href="https://a16z.com/leaders-gainers-and-unexpected-winners-in-the-enterprise-ai-arms-race/" rel="noopener" target="_blank">a16z 조사</a>에서 응답자의 78%가 OpenAI 모델을, 44%가 Anthropic 모델을 운영 환경에서 쓰고 있었고, 테스트까지 포함하면 Anthropic은 63%를 넘었습니다. 업무별로 앞서는 벤더도 달랐습니다. OpenAI는 채팅 어시스턴트나 고객 지원 같은 범용 업무에서, Anthropic은 소프트웨어 개발과 데이터 분석에서 앞섰고, Gemini는 폭넓은 영역에서 경쟁력을 보였습니다. 다만 이 수치는 신중하게 받아들여야 합니다. 표본은 무작위가 아니라 선별된 것이었고, 저자들은 OpenAI의 투자자입니다.</p><p>마케팅에 주는 실질적인 의미는 대부분의 팀이 이미 멀티 모델 환경 안에 있다는 것입니다. 회사에는 생산성 도구에 번들로 포함된 어시스턴트가 하나 있고, 데이터나 엔지니어링 팀이 고른 것이 또 하나 있으며, 몇몇 전략가가 사비로 결제하는 세 번째가 있을 수 있습니다.</p><p>그러니 이 결정은 미인 대회라기보다 포트폴리오 관리에 가깝습니다. 일상적인 글쓰기와 리서치의 기본 어시스턴트는 무엇인가? 캠페인, CRM, 분석 데이터에 접근할 수 있는 것은 무엇인가? 아예 허용되는 것은 무엇인가? 이것은 거버넌스의 문제이며, IT만큼이나 마케팅 리더십의 몫입니다.</p>
+
+<h2 id="what-should-marketing-teams-compare-beyond-model-quality">마케팅팀은 모델 품질 외에 무엇을 비교해야 할까요?</h2>
+<p>모델 품질은 여전히 중요하지만, 선두 모델 간의 격차는 몇 달마다 뒤바뀝니다. 기업용 AI 어시스턴트가 마케팅에서 제 역할을 하느냐를 결정하는 요소들은 훨씬 느리게 변합니다.</p><div class="tw"><table><thead><tr><th>기준</th><th>확인할 사항</th><th>마케팅에 중요한 이유</th></tr></thead><tbody><tr><td>워크플로 적합성</td><td>범용 테스트가 아니라 자사 브리프, 리포트, 카피에서의 성능</td><td>벤치마크에는 브랜드 보이스나 지저분한 캠페인 데이터 내보내기 파일이 거의 포함되지 않음</td></tr><tr><td>데이터 접근</td><td>CRM, 분석, DAM, 소셜 데이터용 커넥터가 있는지</td><td>데이터를 볼 수 없는 어시스턴트는 자신감 있는 일반론만 내놓음</td></tr><tr><td>권한</td><td>사용자가 이미 가진 접근 권한을 존중하는지</td><td>캠페인 계획, 가격, 고객 데이터가 팀이나 시장 사이로 새어 나가면 안 됨</td></tr><tr><td>관리자 통제</td><td>커넥터 설정, 계정 배포, 사용량·비용 리포팅의 중앙 관리</td><td>마케팅 운영팀이 수백 개의 개별 설정을 일일이 감시할 수 없음</td></tr><tr><td>재사용 가능한 스킬</td><td>브랜드 규칙과 프로세스를 패키지로 묶어 공유할 수 있는지</td><td>시장 간 일관성은 모두가 같은 지침을 쓰는 데 달려 있음</td></tr><tr><td>업무 도구 적합성</td><td>Google Workspace, Microsoft 365, Slack과 어떻게 연동되는지</td><td>도입률은 사람들이 매일 아침 여는 도구를 따라감</td></tr><tr><td>추적 가능성</td><td>답변이 원본 데이터나 콘텐츠로 연결되는지</td><td>리더는 주장이 이사회 자료나 광고에 들어가기 전에 확인할 수 있어야 함</td></tr></tbody></table></div><p>커넥터 문제는 <a href="/blog/ko/ai-tools-agencies-mcp-integration/">MCP로 툴 난립에서 벗어나는 법</a>에서 더 자세히 다뤘습니다. 요약하면, 우리 규칙 아래에서 우리 데이터에 접근할 수 있는 어시스턴트가 대개 데모가 더 멋진 어시스턴트를 이깁니다.</p>
+
+<h2 id="where-does-claude-for-marketing-fit-best">마케팅에서 Claude는 어디에 가장 잘 맞을까요?</h2>
+<p>Anthropic은 구조화된 반복 업무에 힘을 쏟아 왔습니다. 자사 <a href="https://claude.com/blog/how-anthropics-marketing-operations-team-uses-claude-cowork-to-automate-reporting-and-campaign-builds" rel="noopener" target="_blank">마케팅 운영팀</a>의 Claude 활용기를 보면, 자료를 모으고 검증하는 데 1~2일 걸리던 주간 지표 리포트가 이제 약 2시간이면 끝납니다. 예약된 작업이 회의록, Slack, 데이터 웨어하우스에서 데이터를 가져오고, 사람이 초안을 검토해 내러티브를 정하며, 별도의 교정 스킬이 보고된 모든 숫자를 검증된 출처와 대조합니다. 벤더가 자사 직원에 대해 쓴 사례이므로 벤치마크가 아니라 하나의 예시로 받아들이십시오.</p><p>올해 Claude가 가장 빠르게 움직인 영역은 기업용 기반 설비입니다. 2월 Anthropic은 <a href="https://claude.com/blog/cowork-plugins-across-enterprise" rel="noopener" target="_blank">프라이빗 플러그인 마켓플레이스</a>를 추가했습니다. 관리자가 스킬, 명령어, 커넥터를 패키지로 묶어 조직 전체에 배포할 수 있고, 허용할 MCP 커넥터를 통제하며, OpenTelemetry를 통해 사용량을 보고받을 수 있습니다. 8월에는 <a href="https://investor.salesforce.com/news/news-details/2026/Salesforce-and-Anthropic-Announce-Claudeforce-The-1-AI-Meets-the-1-AI-CRM/default.aspx" rel="noopener" target="_blank">Salesforce</a>가 관리자가 Claude에서 Salesforce를 한 번만 연결하면 인증과 권한이 중앙에서 관리되며, Claude가 이제 Slack의 기본 모델이 되었다고 발표했습니다.</p><p>그래서 Claude는 분석적·운영적 마케팅 업무, 즉 리포팅, 리서치 종합, 브리프, 긴 문서 작업에 유력한 후보입니다. 특히 커넥터를 통해 데이터에 접근할 수 있는 경우에 그렇습니다. 모든 마케터의 기본 어시스턴트가 되어야 하는지는 다음 두 질문에 달려 있습니다.</p>
+
+<h2 id="how-do-chatgpt-and-gemini-compare-for-marketing-teams">마케팅팀에게 ChatGPT와 Gemini는 어떻게 다를까요?</h2>
+<p>ChatGPT는 가장 넓은 기반을 갖고 있습니다. <a href="https://a16z.com/leaders-gainers-and-unexpected-winners-in-the-enterprise-ai-arms-race/" rel="noopener" target="_blank">a16z 데이터</a>에서 OpenAI는 운영 환경에서 가장 흔한 벤더였고, 채팅 어시스턴트 같은 범용 업무에서 앞섰습니다. 일상적인 마케팅 글쓰기와 아이디어 발상의 상당 부분이 바로 여기에 해당합니다. 많은 마케터가 ChatGPT로 AI를 처음 배웠기 때문에 교육 비용도 낮아집니다.</p><p>하지만 OpenAI 자체 자료에는 경고도 담겨 있습니다. <a href="https://fortune.com/2026/08/13/buried-in-openais-latest-research-no-correlation-between-ai-use-and-revenue-per-employee/" rel="noopener" target="_blank">Fortune</a>에 따르면 OpenAI의 69쪽짜리 기업 도입 보고서는 직원들의 출력 토큰과 직원 1인당 매출 사이에 의미 있는 연관이 없다는 점, 그리고 경력 초기 직원이 ChatGPT를 가장 많이 쓰고 고위직은 가장 적게 쓴다는 점을 확인했습니다. 마케팅 리더에게 이는 두 가지를 뜻합니다. 사용량이 아니라 성과를 측정해야 하고, 전략을 쓰는 사람들이 가치를 얻고 있다고 가정해서는 안 된다는 것입니다.</p><p>Gemini의 강점은 통합입니다. 4월 <a href="https://cloud.google.com/blog/products/ai-machine-learning/whats-new-in-gemini-enterprise" rel="noopener" target="_blank">Google Cloud</a>는 Gemini Enterprise의 새 기능을 발표했습니다. Google Workspace와 Microsoft 365를 넘나드는 오케스트레이션, 관리자가 자체 MCP 연결을 가져올 수 있는 옵션, 최소 권한 접근을 위한 에이전트 레지스트리와 에이전트별 ID, 그리고 브랜드 가이드라인 적용 같은 재사용 가능한 스킬 등입니다. 이미 Workspace와 Google의 광고·분석 스택 위에서 돌아가는 마케팅 조직이라면, 이런 업무 도구 적합성은 무시할 수 없는 논거입니다.</p><p>그 어느 것도 보편적인 승자를 만들어 내지는 않습니다. 후보 목록을 만들어 줄 뿐이며, 그래서 테스트가 중요합니다.</p>
+
+<h2 id="how-should-an-enterprise-marketing-team-run-a-fair-evaluatio">기업 마케팅팀은 공정한 평가를 어떻게 진행해야 할까요?</h2>
+<p>데모는 벤더가 보여 주고 싶은 것을 알려 줍니다. 구조화된 테스트는 팀이 실제로 얻게 될 것을 알려 줍니다.</p><ol><li><strong>실제 워크플로 세 개를 고르십시오.</strong> 예를 들어 월간 성과 내러티브, 리서치를 바탕으로 한 캠페인 브리프, 핵심 에셋의 3개 시장 현지화 같은 것입니다.</li><li><strong>점수 기준부터 합의하십시오.</strong> 브랜드·채널 리더가 블라인드로 평가한 품질, 승인 가능한 초안이 나오기까지 걸린 시간, 사실 오류 건수, 권한이 지켜졌는지 여부입니다.</li><li><strong>자사 데이터를 안전하게 쓰십시오.</strong> 각 어시스턴트를 같은 샌드박스나 민감하지 않은 실제 데이터 일부에 연결하되, 운영 환경에서 쓸 커넥터를 그대로 쓰십시오.</li><li><strong>첫날부터 IT, 법무, 구매 부서를 참여시키십시오.</strong> 데이터 보존, 자사 데이터의 학습 활용 여부, 감사 로그, 커넥터 승인 절차를 확인하십시오.</li><li><strong>지정된 테스터와 함께 4~6주간 진행하십시오.</strong> 직급에 따라 사용 패턴이 다르므로 고위직과 주니어를 섞으십시오.</li><li><strong>수정 내역을 기록하십시오.</strong> 테스터가 초안에 가한 수정은 각 어시스턴트가 우리 보이스와 사실관계에서 어디가 부족한지 보여 줍니다.</li><li><strong>승자가 아니라 역할을 정하십시오.</strong> 기본 어시스턴트를 지정하고, 특정 워크플로용 전문 어시스턴트를 승인하며, 허용되지 않는 것을 문서로 남기십시오.</li></ol><p>결과는 나뉠 것이라고 예상하십시오. 그 구분이 의도적이고 문서화되어 있다면 괜찮습니다.</p>
+
+<h2 id="how-do-we-govern-a-multi-model-marketing-team">멀티 모델 마케팅팀은 어떻게 관리해야 할까요?</h2>
+<p>벤더별로 정책을 만들지 말고, 모든 어시스턴트를 아우르는 정책 하나를 쓰십시오. 각 툴이 어떤 데이터에 접근할 수 있는지, 새 커넥터와 스킬은 누가 승인하는지, 발행 전에 사람이 검토해야 하는 것은 무엇인지, 사용량과 비용은 어떻게 보고하는지를 담아야 합니다.</p><p>공유 자산은 가능한 한 특정 벤더 밖에 두십시오. 브랜드 가이드라인, 승인된 표현, 어조 규칙, 프로세스 문서를 Claude, ChatGPT, Gemini 어디에나 불러올 수 있는 일반 파일로 작성해 두는 것입니다. 플러그인, 스킬, 에이전트 레지스트리는 배포를 쉽게 해 주지만, 진실의 원천은 우리가 갖고 있어야 합니다.</p><p>그다음 툴이 아니라 업무를 측정하십시오. 승인된 초안까지 걸린 시간, 오류율, 각 워크플로가 뒷받침하는 비즈니스 성과를 추적하십시오. <a href="/blog/ko/measure-ai-results-not-usage-agencies/">사용량이 아니라 AI 성과를 측정하는 법</a>에서 소개한 프레임워크는 인하우스 팀에도 그대로 적용할 수 있습니다.</p><p>마지막으로, 모든 어시스턴트에게 같은 시장 정보를 제공하십시오. 경쟁사·카테고리 인텔리전스는 흔히 가장 약한 입력값입니다. 각 툴은 공개된 웹 전반은 알지만 우리 카테고리는 거의 모릅니다. <a href="/#platform">Defy Monitor와 Defy MCP</a>는 바로 이 격차를 위해 만들어졌습니다. 우리 브랜드, 경쟁사, 카테고리의 게시물과 광고를 실시간으로 분류한 기록을 Claude 안에 넣어 주고, 모든 인사이트를 그 근거가 된 콘텐츠와 연결합니다.</p></div>
+<aside class="insight" aria-label="인사이트"><div class="eyebrow">인사이트</div><blockquote>어시스턴트는 에이전시를 고르듯 고르십시오. 쇼릴이 아니라 업무, 접근 권한, 계약으로 말입니다.</blockquote><p>모델 순위는 분기마다 바뀝니다. 대규모 마케팅 조직 안에서 어시스턴트가 안전하고 유용한지는 커넥터, 권한, 거버넌스가 결정합니다.</p></aside>
+<section class="prop" aria-label="Defy가 돕는 방법">
+<div class="ph"><div class="eyebrow">Defy Monitor · Defy MCP · Growth Studio</div><h2>Defy가 돕는 방법<span class="sq"></span></h2></div>
+<div class="pb prose"><p>Defy는 기업 마케팅팀의 AI 어시스턴트에 부족한 카테고리 인텔리전스를 제공하고, 이를 잘 활용할 운영 모델을 구축하도록 돕습니다.</p><ul><li><strong>Defy Monitor</strong>는 우리 브랜드, 경쟁사, 카테고리의 게시물과 광고를 수집해 각각이 무엇을 말하는지, 누구를 위한 것인지, 성과가 어땠는지 파악하고, 시장 지도를 실시간으로 유지합니다.</li><li><strong>Defy MCP</strong>를 사용하면 팀이 Claude 안에서 그 데이터에 무엇이든 물어볼 수 있고, 모든 인사이트는 그 근거가 된 실제 콘텐츠와 연결됩니다.</li><li><strong>Growth Studio 인소싱 지원</strong>은 스킬 작성, 에이전트 설정, 팀 교육을 맡아 어시스턴트가 우리 브랜드 규칙과 프로세스를 따르도록 합니다.</li><li><strong>Growth Studio 매니지드 서비스</strong>는 Defy Monitor를 팀의 Claude에 연결하고 팀원들과 함께 운영합니다.</li></ul><p>평가용 워크플로 세 개 중 하나를 골라, Claude를 통해 Defy Monitor로 실행했을 때와 현재 프로세스를 비교해 보도록 요청해 주십시오.</p></div>
+<div class="pa"><a data-defy-lead data-loc="article_prop" class="btn btn-r" href="mailto:talktous@defygroup.ai?subject=%EB%A7%88%EC%BC%80%ED%8C%85%EC%97%90%20Claude%2C%20ChatGPT%2C%20Gemini%20%EC%A4%91%20%EB%AC%B4%EC%97%87%EC%9D%84%20%EC%93%B8%EA%B9%8C%3F%20%EA%B8%B0%EC%97%85%20%EB%A7%88%EC%BC%80%ED%8C%85%ED%8C%80%EC%9D%98%20AI%20%EC%96%B4%EC%8B%9C%EC%8A%A4%ED%84%B4%ED%8A%B8%20%EC%84%A0%ED%83%9D%EB%B2%95" onclick="try{gtag('event','contact_click',{location:'article_prop',article:'D62'})}catch(e){}">대화 시작하기</a><a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'article_prop',article:'D62'})}catch(e){}">Defy 로그인</a></div>
+</section>
+<section class="faq" aria-label="자주 묻는 질문"><h2>자주 묻는 질문</h2><details open><summary>Claude는 마케팅팀에 적합할까요?</summary><p>Claude는 리포팅, 리서치 종합, 브리프, 긴 문서 같은 분석적·운영적 마케팅 업무에 유력한 선택지이며, 특히 커넥터로 데이터에 접근할 수 있을 때 그렇습니다. Anthropic은 기업용으로 프라이빗 플러그인 마켓플레이스와 중앙 커넥터 통제 기능을 추가했습니다. 기본 어시스턴트로 삼을지는 사용 중인 생산성 도구, 데이터 연결, 그리고 구조화된 테스트에서 자사 워크플로에 대해 보여 준 성능에 달려 있습니다.</p></details><details><summary>마케팅 부서는 AI 어시스턴트를 하나로 표준화해야 할까요?</summary><p>벤더가 아니라 정책을 표준화하십시오. 대부분의 대기업은 이미 여러 모델 계열을 쓰고 있고, 업무에 따라 맞는 어시스턴트가 다릅니다. 흔한 방식은 생산성 도구와 연결된 기본 어시스턴트 하나에, 특정 워크플로용으로 승인된 전문 어시스턴트를 더하는 것입니다. 일관되어야 하는 것은 데이터 접근 규칙, 검토 단계, 공유 브랜드 자산, 성과 측정 방식입니다.</p></details><details><summary>기업 마케팅에서 ChatGPT, Claude, Gemini는 어떻게 다를까요?</summary><p>모델 자체보다 주변 환경의 차이가 더 큽니다. ChatGPT는 기업 내 기반이 가장 넓고 일반적인 글쓰기와 아이디어 발상에 흔히 쓰입니다. Claude는 구조화된 업무, 플러그인, 커넥터에 집중해 왔습니다. Gemini의 강점은 Google Workspace 및 Google의 더 넓은 스택과의 통합입니다. 올바른 선택은 특정 벤치마크가 아니라 워크플로, 데이터 소스, 업무 도구, 거버넌스 요구에 달려 있습니다.</p></details><details><summary>AI 어시스턴트 평가에는 얼마나 걸려야 할까요?</summary><p>실제 워크플로 세 개를 지정된 테스터와 합의된 점수 기준으로 테스트한다면, 마케팅팀에는 보통 4~6주면 충분합니다. 더 짧은 시범 운영은 첫인상과 데모 품질을 측정하기 쉽고, 더 길면 결정 없이 비공식 사용으로 흘러갈 위험이 있습니다. 보안과 계약 검토가 병행되도록 처음부터 IT, 법무, 구매 부서를 참여시키십시오.</p></details><details><summary>기업 마케팅팀은 어떤 관리자 통제 기능을 요구해야 할까요?</summary><p>최소한 싱글 사인온과 중앙 사용자 계정 관리, 허용할 커넥터와 플러그인에 대한 관리자 통제, 기존 접근 권한을 그대로 반영하는 권한 체계, 감사 로그, 사용량·비용 리포팅, 그리고 데이터 보존과 자사 데이터의 학습 활용 여부에 대한 명확한 조건이 필요합니다. 에이전트의 경우 승인된 에이전트 레지스트리와, 각 에이전트가 필요한 접근 권한만 갖도록 하는 별도 ID가 있는지 확인하십시오.</p></details><details><summary>마케팅에서 AI 어시스턴트의 ROI는 어떻게 측정할까요?</summary><p>사용량이 아니라 워크플로를 측정하십시오. Fortune이 보도한 OpenAI의 자체 기업 보고서에서도 토큰 사용량과 직원 1인당 매출 사이에 의미 있는 연관은 없었습니다. 도입 전에 기록한 기준선과 비교해 승인된 초안까지 걸린 시간, 오류율, 재작업, 각 워크플로가 뒷받침하는 비즈니스 성과를 추적하십시오. 워크플로별로 보고하면 어떤 어시스턴트가 제 몫을 하는지 알 수 있습니다.</p></details></section>
+<section class="srcs"><h2>출처</h2><ol><li><a href="https://a16z.com/leaders-gainers-and-unexpected-winners-in-the-enterprise-ai-arms-race/" rel="noopener" target="_blank">Leaders, gainers and unexpected winners in the Enterprise AI arms race</a> — Andreessen Horowitz (a16z), 2026-01-30</li><li><a href="https://claude.com/blog/cowork-plugins-across-enterprise" rel="noopener" target="_blank">Cowork and plugins for teams across the enterprise</a> — Anthropic, 2026-02-24</li><li><a href="https://cloud.google.com/blog/products/ai-machine-learning/whats-new-in-gemini-enterprise" rel="noopener" target="_blank">Gemini Enterprise for the agentic task force: introducing long-running agents, agentic collaboration spaces, advanced governance, and more</a> — Google Cloud, 2026-04-22</li><li><a href="https://claude.com/blog/how-anthropics-marketing-operations-team-uses-claude-cowork-to-automate-reporting-and-campaign-builds" rel="noopener" target="_blank">How Anthropic&#39;s marketing operations team uses Claude to automate reporting and campaign builds</a> — Anthropic, 2026-07-08</li><li><a href="https://fortune.com/2026/08/13/buried-in-openais-latest-research-no-correlation-between-ai-use-and-revenue-per-employee/" rel="noopener" target="_blank">OpenAI&#39;s 69-page report on ChatGPT enterprise adoption doesn&#39;t address the biggest question: ROI</a> — Fortune, 2026-08-13</li><li><a href="https://investor.salesforce.com/news/news-details/2026/Salesforce-and-Anthropic-Announce-Claudeforce-The-1-AI-Meets-the-1-AI-CRM/default.aspx" rel="noopener" target="_blank">Salesforce and Anthropic Announce Claudeforce: The #1 AI Meets the #1 AI CRM</a> — Salesforce, 2026-08-26</li></ol></section>
+<p class="note"><b>이 글을 쓴 이유</b>8월 OpenAI의 기업 도입 보고서와 같은 달 말 발표된 Salesforce와 Anthropic의 파트너십으로 어시스턴트 선택이 다시 마케팅 리더들의 과제로 떠올랐습니다. 그래서 우리라면 어떻게 결정할지 정리했습니다.</p>
+</div>
+<aside class="side"><div class="side-in">
+<nav class="toc" aria-label="이 페이지의 내용"><h4>이 페이지의 내용</h4><a href="#is-there-one-best-ai-assistant-for-enterprise-marketing">기업 마케팅에 가장 좋은 AI 어시스턴트가 하나 있을까요?</a><a href="#what-should-marketing-teams-compare-beyond-model-quality">마케팅팀은 모델 품질 외에 무엇을 비교해야 할까요?</a><a href="#where-does-claude-for-marketing-fit-best">마케팅에서 Claude는 어디에 가장 잘 맞을까요?</a><a href="#how-do-chatgpt-and-gemini-compare-for-marketing-teams">마케팅팀에게 ChatGPT와 Gemini는 어떻게 다를까요?</a><a href="#how-should-an-enterprise-marketing-team-run-a-fair-evaluatio">기업 마케팅팀은 공정한 평가를 어떻게 진행해야 할까요?</a><a href="#how-do-we-govern-a-multi-model-marketing-team">멀티 모델 마케팅팀은 어떻게 관리해야 할까요?</a></nav>
+<div class="side-cta"><h4>Defy</h4><p>체급을 뛰어넘을 준비가 되셨습니까?</p><a data-defy-lead data-loc="article_side" class="btn btn-r" href="mailto:talktous@defygroup.ai">대화 시작하기</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener">Defy 로그인</a></div>
+</div></aside>
+</div>
+</article>
+<section class="related"><div class="wrap"><h2>저널의 다른 글<span class="sq"></span></h2>
+<div class="grid"><a class="card" href="/blog/ko/ai-content-labelling-brand-safety/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d68-768.webp"><img src="/assets/blog/hero/d68.jpg" alt="책상 위에 쌓인 인화 사진 더미를 찍은 흑백 사진. 맨 위 사진에 보석 감정용 루페가 놓여 있고, 한 사진의 모서리에 작은 빨간색 정사각형 스티커 하나가 붙어 있다." width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">엔터프라이즈 AI</div><h3>AI 브랜드 세이프티와 콘텐츠 라벨링: 기업 마케터가 알아야 할 것</h3><p>AI 라벨링, C2PA 콘텐츠 자격 증명, EU AI법, 딥페이크 위험에 대해 기업 마케터가 알아야 할 것.</p><div class="meta"><span>8분 분량</span></div></div></a><a class="card" href="/blog/ko/ai-creative-testing-pre-testing-scale/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d66-768.webp"><img src="/assets/blog/hero/d66.jpg" alt="암실 작업대 위 루페 아래에 밀착 인화지가 줄지어 놓인 흑백 사진. 한 프레임에 작은 빨간색 정사각형 스티커가 붙어 있다." width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">엔터프라이즈 AI</div><h3>기업 규모의 AI 크리에이티브 테스트: 집행 전에 먼저 검증하라</h3><p>기업 팀이 AI 크리에이티브 테스트와 어텐션 모델로 대규모 사전 테스트를 하는 법, 근거가 말해 주는 것, 그리고 판단이 남아야 할 곳.</p><div class="meta"><span>7분 분량</span></div></div></a><a class="card" href="/blog/ko/agentic-ai-enterprise-marketing-operating-model/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d64-768.webp"><img src="/assets/blog/hero/d64.jpg" alt="똑같은 고무 도장들이 줄지어 있고 서류 양식이 쌓인 긴 사무실 테이블을 찍은 흑백 사진. 양식 하나에 작은 빨간색 정사각형 타일이 표시되어 있고, 도장 옆에 손 하나가 놓여 있다." width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">엔터프라이즈 AI</div><h3>기업 마케팅의 에이전틱 AI: 에이전트와 사람을 위한 운영 모델</h3><p>기업 마케팅의 에이전틱 AI를 위한 운영 모델: 자율성 단계, 지정된 책임자, 감독 비용, 가치를 증명하는 지표.</p><div class="meta"><span>7분 분량</span></div></div></a></div>
+<a class="btn btn-o" href="/blog/ko/">← 저널로 돌아가기</a><div style="height:60px"></div>
+</div></section>
+</main>
+<section class="cta" aria-label="문의">
+<h2>체급을 뛰어넘을 준비가 되셨습니까?</h2>
+<p>대형 네트워크 에이전시들이 꽁꽁 감춰 온 인텔리전스 스택을 직접 확인해 보십시오. 영업 권유 없이, 편하게 대화만 나눕니다.</p>
+<div class="row"><a data-defy-lead data-loc="blog_cta" class="btn btn-w" href="mailto:talktous@defygroup.ai" onclick="try{gtag('event','contact_click',{location:'blog_cta'})}catch(e){}">대화 시작하기</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_cta'})}catch(e){}">Defy 로그인</a></div>
+</section>
+<footer class="df">
+<div class="wrap">
+<div class="df-grid">
+<div><img src="/assets/img/defy-logo-white.svg" alt="Defy" width="104" height="45"><p>체급 이상의 성과를 내는 에이전시를 위한 인사이트·자동화 플랫폼.</p></div>
+<div><h4>Defy</h4><a href="/#main">메인</a><a href="/#platform">플랫폼</a><a href="/#clients">고객사</a><a href="/#team">팀</a></div>
+<div class="df-langs"><h4>저널</h4><a href="/blog/" hreflang="en">English</a><a href="/blog/fr/" hreflang="fr">Français</a><a href="/blog/de/" hreflang="de">Deutsch</a><a href="/blog/es/" hreflang="es">Español</a><a href="/blog/pt/" hreflang="pt-BR">Português</a><a href="/blog/it/" hreflang="it">Italiano</a><a href="/blog/nl/" hreflang="nl">Nederlands</a><a href="/blog/pl/" hreflang="pl">Polski</a><a href="/blog/zh/" hreflang="zh-Hans">简体中文</a><a href="/blog/zh-hant/" hreflang="zh-Hant">繁體中文</a><a href="/blog/ja/" hreflang="ja">日本語</a><a href="/blog/ko/" hreflang="ko">한국어</a><a href="/blog/hi/" hreflang="hi">हिन्दी</a><a href="/blog/id/" hreflang="id">Bahasa Indonesia</a><a href="/blog/vi/" hreflang="vi">Tiếng Việt</a><a href="/blog/th/" hreflang="th">ไทย</a></div>
+<div><h4>문의</h4><a href="mailto:talktous@defygroup.ai">talktous@defygroup.ai</a><a href="https://cloud.defygroup.ai" rel="noopener">로그인</a><a href="/llms.txt">llms.txt</a><a href="/blog/ko/feed.xml">RSS</a></div>
+</div>
+<div class="df-bot"><span>© 2026 Defy Group Limited. 모든 권리 보유.</span><span>defygroup.ai</span></div>
+</div>
+</footer>
+<script id="lsw-js">document.addEventListener("click",function(e){document.querySelectorAll("details.lsw[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open")})});document.addEventListener("keydown",function(e){if(e.key==="Escape")document.querySelectorAll("details.lsw[open]").forEach(function(d){d.removeAttribute("open");d.querySelector("summary").focus()})});</script>
+<script src="/assets/js/defy-contact.js" defer></script>
+</body>
+</html>

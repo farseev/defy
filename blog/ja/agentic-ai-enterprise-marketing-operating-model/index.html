@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>マーケティングのエージェント型AI：運用モデルの作り方 | Defy</title>
+<meta name="description" content="マーケティングのエージェント型AIは試験導入から本番運用へ。役割、承認、監督コスト、投資対効果を示す指標を定める運用モデルを解説します。">
+<link rel="canonical" href="https://defygroup.ai/blog/ja/agentic-ai-enterprise-marketing-operating-model/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Prof. Aleks Farseev">
+<meta name="theme-color" content="#0a0a0a">
+<meta name="keywords" content="エージェント型AI, AIエージェント マーケティング, マーケティング AIエージェント 活用, ヒューマン・イン・ザ・ループ, AIガバナンス マーケティング, マーケティング 運用モデル, AIエージェント 自律性">
+<link rel="alternate" hreflang="en" href="https://defygroup.ai/blog/agentic-ai-enterprise-marketing-operating-model/">
+<link rel="alternate" hreflang="fr" href="https://defygroup.ai/blog/fr/agentic-ai-enterprise-marketing-operating-model/">
+<link rel="alternate" hreflang="de" href="https://defygroup.ai/blog/de/agentic-ai-enterprise-marketing-operating-model/">
+<link rel="alternate" hreflang="es" href="https://defygroup.ai/blog/es/agentic-ai-enterprise-marketing-operating-model/">
+<link rel="alternate" hreflang="pt-BR" href="https://defygroup.ai/blog/pt/agentic-ai-enterprise-marketing-operating-model/">
+<link rel="alternate" hreflang="it" href="https://defygroup.ai/blog/it/agentic-ai-enterprise-marketing-operating-model/">
+<link rel="alternate" hreflang="nl" href="https://defygroup.ai/blog/nl/agentic-ai-enterprise-marketing-operating-model/">
+<link rel="alternate" hreflang="pl" href="https://defygroup.ai/blog/pl/agentic-ai-enterprise-marketing-operating-model/">
+<link rel="alternate" hreflang="zh-Hans" href="https://defygroup.ai/blog/zh/agentic-ai-enterprise-marketing-operating-model/">
+<link rel="alternate" hreflang="zh-Hant" href="https://defygroup.ai/blog/zh-hant/agentic-ai-enterprise-marketing-operating-model/">
+<link rel="alternate" hreflang="ja" href="https://defygroup.ai/blog/ja/agentic-ai-enterprise-marketing-operating-model/">
+<link rel="alternate" hreflang="ko" href="https://defygroup.ai/blog/ko/agentic-ai-enterprise-marketing-operating-model/">
+<link rel="alternate" hreflang="hi" href="https://defygroup.ai/blog/hi/agentic-ai-enterprise-marketing-operating-model/">
+<link rel="alternate" hreflang="id" href="https://defygroup.ai/blog/id/agentic-ai-enterprise-marketing-operating-model/">
+<link rel="alternate" hreflang="vi" href="https://defygroup.ai/blog/vi/agentic-ai-enterprise-marketing-operating-model/">
+<link rel="alternate" hreflang="th" href="https://defygroup.ai/blog/th/agentic-ai-enterprise-marketing-operating-model/">
+<link rel="alternate" hreflang="x-default" href="https://defygroup.ai/blog/agentic-ai-enterprise-marketing-operating-model/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Defy">
+<meta property="og:url" content="https://defygroup.ai/blog/ja/agentic-ai-enterprise-marketing-operating-model/">
+<meta property="og:title" content="エンタープライズマーケティングのエージェント型AI：エージェントと人のための運用モデル">
+<meta property="og:description" content="マーケティングのエージェント型AIは試験導入から本番運用へ。役割、承認、監督コスト、投資対効果を示す指標を定める運用モデルを解説します。">
+<meta property="og:image" content="https://defygroup.ai/assets/blog/og/d64-ja.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="エンタープライズマーケティングのエージェント型AI：エージェントと人のための運用モデル">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="nl_NL">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:locale:alternate" content="th_TH">
+<meta property="article:published_time" content="2026-09-24T09:28:00+08:00">
+<meta property="article:modified_time" content="2026-09-24T09:28:00+08:00">
+<meta property="article:author" content="https://www.linkedin.com/in/aiprof/">
+<meta property="article:section" content="エンタープライズAI">
+<meta property="article:tag" content="エージェント型AI">
+<meta property="article:tag" content="運用モデル">
+<meta property="article:tag" content="ガバナンス">
+<meta property="article:tag" content="マーケティングオペレーション">
+<meta property="article:tag" content="効果測定">
+<meta property="article:publisher" content="https://defygroup.ai/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="エンタープライズマーケティングのエージェント型AI：エージェントと人のための運用モデル">
+<meta name="twitter:description" content="マーケティングのエージェント型AIは試験導入から本番運用へ。役割、承認、監督コスト、投資対効果を示す指標を定める運用モデルを解説します。">
+<meta name="twitter:image" content="https://defygroup.ai/assets/blog/og/d64-ja.jpg">
+<meta name="twitter:image:alt" content="エンタープライズマーケティングのエージェント型AI：エージェントと人のための運用モデル">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Defy Journal" href="/blog/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Defyジャーナル" href="/blog/ja/feed.xml">
+<link rel="alternate" type="text/plain" title="LLM index" href="/llms.txt">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LPDJLDH8ZT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LPDJLDH8ZT');
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,800;0,900;1,400;1,900&amp;family=DM+Sans:wght@400;500;700&amp;display=swap&amp;family=Noto+Sans+JP:wght@400;500;700&amp;family=Noto+Serif+JP:wght@700;900" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/defy-blog.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://defygroup.ai/blog/ja/agentic-ai-enterprise-marketing-operating-model/#article","url":"https://defygroup.ai/blog/ja/agentic-ai-enterprise-marketing-operating-model/","mainEntityOfPage":"https://defygroup.ai/blog/ja/agentic-ai-enterprise-marketing-operating-model/","headline":"エンタープライズマーケティングのエージェント型AI：エージェントと人のための運用モデル","alternativeHeadline":"マーケティングのエージェント型AI：運用モデルの作り方","description":"マーケティングのエージェント型AIは試験導入から本番運用へ。役割、承認、監督コスト、投資対効果を示す指標を定める運用モデルを解説します。","abstract":"エージェント型AIを、職務記述書、担当者、リスクに応じた承認レベルを持つ新しいタイプのチームメンバーとして扱いましょう。まずはリスクが低く件数の多い業務から任せ、人による修正をすべて記録し、根拠がそろったときにだけ自律性を高めます。利用量ではなく、監督コストと成果を対照群と比較して測定しなければ、コスト削減は実現しません。","image":["https://defygroup.ai/assets/blog/og/d64-ja.jpg","https://defygroup.ai/assets/blog/hero/d64.jpg"],"datePublished":"2026-09-24T09:28:00+08:00","dateModified":"2026-09-24T09:28:00+08:00","inLanguage":"ja","author":{"@type":"Person","name":"Prof. Aleks Farseev","jobTitle":"Defy 共同創業者兼CTO","url":"https://www.linkedin.com/in/aiprof/","sameAs":["https://www.linkedin.com/in/aiprof/"],"worksFor":{"@type":"Organization","@id":"https://defygroup.ai/#org","name":"Defy"}},"publisher":{"@type":"Organization","@id":"https://defygroup.ai/#org","name":"Defy","legalName":"Defy Group Limited","url":"https://defygroup.ai/","logo":{"@type":"ImageObject","url":"https://defygroup.ai/apple-touch-icon.png","width":180,"height":180}},"articleSection":"エンタープライズAI","keywords":"エージェント型AI, AIエージェント マーケティング, マーケティング AIエージェント 活用, ヒューマン・イン・ザ・ループ, AIガバナンス マーケティング, マーケティング 運用モデル, AIエージェント 自律性","wordCount":2869,"timeRequired":"PT7M","isPartOf":{"@type":"Blog","@id":"https://defygroup.ai/blog/ja/#blog","name":"Defy — Defyジャーナル"},"about":[{"@type":"Thing","name":"エージェント型AI"},{"@type":"Thing","name":"運用モデル"},{"@type":"Thing","name":"ガバナンス"},{"@type":"Thing","name":"マーケティングオペレーション"},{"@type":"Thing","name":"効果測定"}],"citation":[{"@type":"CreativeWork","name":"Moving the Agentic Marketing Transformation from Illusion to Reality","url":"https://www.bcg.com/publications/2026/making-the-agentic-marketing-transformation-a-reality","datePublished":"2026-06-15","publisher":{"@type":"Organization","name":"Boston Consulting Group"}},{"@type":"CreativeWork","name":"Gartner Survey Reveals Marketing Leaders Expect AI Automation of Marketing Work to Double by 2028","url":"https://www.gartner.com/en/newsroom/press-releases/2026-05-11-gartner-survey-reveals-marketing-leaders-expect-ai-automation-of-marketing-work-to-double-to-36-percent-by-2028","datePublished":"2026-05-11","publisher":{"@type":"Organization","name":"Gartner"}},{"@type":"CreativeWork","name":"Who owns agentic workflows? Agencies struggle to govern new tools as marketing budgets surge","url":"https://digiday.com/marketing/who-owns-agentic-workflows-agencies-struggle-to-govern-new-tools-as-marketing-budgets-surge/","datePublished":"2026-05-20","publisher":{"@type":"Organization","name":"Digiday"}},{"@type":"CreativeWork","name":"'Agentic with a small a': CMOs are adopting AI more slowly than it's evolving","url":"https://digiday.com/marketing/agentic-with-a-small-a-cmos-are-adopting-ai-more-slowly-than-its-evolving/","datePublished":"2026-02-18","publisher":{"@type":"Organization","name":"Digiday"}},{"@type":"CreativeWork","name":"Acquia Research Finds CMOs and CIOs Don't Agree on Who Leads Their Shared AI Decisions","url":"https://www.acquia.com/newsroom/press-releases/acquia-research-finds-cmos-and-cios-dont-agree-who-leads-their-shared-ai","datePublished":"2026-09-14","publisher":{"@type":"Organization","name":"Acquia"}}],"speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer-box",".takeaways"]},"translationOfWork":{"@id":"https://defygroup.ai/blog/agentic-ai-enterprise-marketing-operating-model/#article"},"audience":{"@type":"BusinessAudience","audienceType":"Enterprise marketing teams"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"ja","mainEntity":[{"@type":"Question","name":"マーケティングにおけるエージェント型AIとは何ですか？","acceptedAnswer":{"@type":"Answer","text":"マーケティングにおけるエージェント型AIとは、プロンプトに答えるだけでなく、目標を受け取り、手順を計画し、ツールを使い、人の関与が限られた状態でシステムをまたいで行動するAIシステムを指します。たとえば、オーディエンスを構築する、設定された範囲内で広告のバリエーションを配信する、競合をモニタリングする、パフォーマンスレポートを作成するといったエージェントです。アシスタントとの決定的な違いはエージェントが行動することであり、そのためオーナー、ルール、承認プロセスが必要になります。"}},{"@type":"Question","name":"AIエージェントにおけるヒューマン・イン・ザ・ループとは、どういう意味ですか？","acceptedAnswer":{"@type":"Answer","text":"ヒューマン・イン・ザ・ループとは、決められたタイミングで、人がエージェントの仕事を確認・承認したり、停止したりできることを意味します。一律のルールにすべきではありません。リスクが低く件数の多いタスクは、エージェントの信頼性が証明されれば、抜き取り確認と例外対応に移行できます。一方、ブランドのポジショニング、予算配分、規制対象となる表示は、エージェントの提案を材料にしながら、人が判断を下し続けるべきです。"}},{"@type":"Question","name":"マーケティングのAIエージェントのROIはどう測ればよいですか？","acceptedAnswer":{"@type":"Answer","text":"エージェントの仕事を、同じ仕事を従来の方法で行った場合と比べます。監督比率（アウトプット1件当たりの確認時間）、上書き率、エスカレーション率、サイクルタイム、そしてモデル、ライセンス、確認のコストを含む承認済みアウトプット1件当たりのコストを追跡します。そのうえで、事業成果を対照群と比較します。送信したプロンプト数や導入したエージェント数などの利用量の数値は活動を表すものであって投資対効果ではなく、財務責任者を納得させることはできません。"}},{"@type":"Question","name":"マーケティング部門では、誰がAIエージェントを担うべきですか？","acceptedAnswer":{"@type":"Answer","text":"各エージェントまたはエージェント型ワークフローには、そのブリーフ、ツール、パフォーマンス、自律レベルに責任を負う、名前の明確なエージェントオーナーが必要です。それに加えて、タスク単位の承認者、データ、開示、監査に関するルールを定めるガバナンスオーナー、そしてエージェントが参照する共有のブランドガイダンスを管理する担当者を置きます。BCGの2026年CMO調査も、こうした理由からAIプロダクトオーナーとAIガバナンスオーナーを置くことを推奨しています。"}},{"@type":"Question","name":"AIエージェントに決して任せるべきでないマーケティング業務は何ですか？","acceptedAnswer":{"@type":"Answer","text":"ブランド、法務、財務に大きな影響を及ぼす判断は、人が担うべきです。ブランドのポジショニング、市場間の予算配分、危機時のコミュニケーション、規制対象となる商品の表示、機微な個人データに関わるものすべてです。こうした判断についても、エージェントが根拠を準備し、選択肢を提案することはできます。判断基準はシンプルです。ミスが公の訂正や取締役会への説明を必要とするものなら、人が承認しましょう。"}},{"@type":"Question","name":"なぜマーケティングでは、AIエージェントの試験導入が拡大しないのですか？","acceptedAnswer":{"@type":"Answer","text":"多くの場合、確認作業がボトルネックになり、責任の所在が不明確で、基盤となるデータが分断されているからです。試験導入では1人がすべてを確認しますが、本番運用の件数になるとそれは破綻します。検索チームやソーシャルチームなど、ツールごとに配置されたエージェントには、端から端までを担うオーナーがいません。そして、分散した一貫性のないコンテンツを読み込むエージェントは、承認者が確認するのではなく、やり直さなければならない仕事を生み出します。"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Defy","item":"https://defygroup.ai/"},{"@type":"ListItem","position":2,"name":"ジャーナル","item":"https://defygroup.ai/blog/ja/"},{"@type":"ListItem","position":3,"name":"エンタープライズマーケティングのエージェント型AI：エージェントと人のための運用モデル","item":"https://defygroup.ai/blog/ja/agentic-ai-enterprise-marketing-operating-model/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">このページの内容</a>
+<header class="dh">
+<div class="wrap dh-in">
+<a class="dh-logo" href="/#main" aria-label="Defy — メイン"><img src="/assets/img/defy-logo-black.svg" alt="Defy" width="86" height="37"></a>
+<nav class="dh-nav" aria-label="メインナビゲーション">
+<a href="/#main">メイン</a>
+<a href="/#platform">プラットフォーム</a>
+<a href="/#clients">クライアント</a>
+<a href="/#team">チーム</a>
+<a href="/blog/ja/" class="on">ジャーナル</a>
+</nav>
+<div class="dh-r">
+<a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_header'})}catch(e){}">ログイン</a>
+<a data-defy-book data-loc="blog_header" class="btn btn-r" href="https://calendly.com/harry-defygroup/30min" target="_blank" rel="noopener" onclick="try{gtag('event','contact_click',{location:'blog_header'})}catch(e){}">デモを予約</a>
+<button class="menu" aria-label="メニュー" aria-expanded="false" onclick="var n=document.querySelector('.dh-nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">☰</button>
+</div>
+</div>
+</header>
+<main id="main">
+<article class="wrap" itemscope itemtype="https://schema.org/BlogPosting">
+<nav class="crumbs" aria-label="パンくずリスト"><a href="/#main">ホーム</a><span>/</span><a href="/blog/ja/">ジャーナル</a><span>/</span><span>エンタープライズAI</span></nav>
+<header class="a-head">
+<div class="eyebrow">エンタープライズAI</div>
+<h1 itemprop="headline">エンタープライズマーケティングのエージェント型AI：エージェントと人のための運用モデル<span class="sq"></span></h1>
+<p class="dek" itemprop="description">マーケティングのAIエージェントは、それを取り巻くルールよりも速く本番運用に移行しています。ガバナンスを混乱させずにエージェントに実務を担わせるための、役割、承認、指標の決め方を解説します。</p>
+<div class="a-meta">
+<span itemprop="author" itemscope itemtype="https://schema.org/Person"><b><a href="https://www.linkedin.com/in/aiprof/" rel="author noopener" target="_blank" itemprop="url"><span itemprop="name">Prof. Aleks Farseev</span></a></b> · <span itemprop="jobTitle">Defy 共同創業者兼CTO</span></span>
+<span>公開日 <time datetime="2026-09-24T09:28:00+08:00" itemprop="datePublished">2026年9月24日</time></span>
+<span>約7分で読めます</span>
+<span class="langs"><details class="lsw"><summary aria-label="言語: 日本語"><svg class="lsw-g" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span>日本語</span></summary><div class="lsw-p"><div class="lsw-h">他の言語で読む</div><a href="/blog/agentic-ai-enterprise-marketing-operating-model/" hreflang="en" lang="en">English</a><a href="/blog/fr/agentic-ai-enterprise-marketing-operating-model/" hreflang="fr" lang="fr">Français</a><a href="/blog/de/agentic-ai-enterprise-marketing-operating-model/" hreflang="de" lang="de">Deutsch</a><a href="/blog/es/agentic-ai-enterprise-marketing-operating-model/" hreflang="es" lang="es">Español</a><a href="/blog/pt/agentic-ai-enterprise-marketing-operating-model/" hreflang="pt-BR" lang="pt-BR">Português</a><a href="/blog/it/agentic-ai-enterprise-marketing-operating-model/" hreflang="it" lang="it">Italiano</a><a href="/blog/nl/agentic-ai-enterprise-marketing-operating-model/" hreflang="nl" lang="nl">Nederlands</a><a href="/blog/pl/agentic-ai-enterprise-marketing-operating-model/" hreflang="pl" lang="pl">Polski</a><a href="/blog/zh/agentic-ai-enterprise-marketing-operating-model/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="/blog/zh-hant/agentic-ai-enterprise-marketing-operating-model/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/blog/ja/agentic-ai-enterprise-marketing-operating-model/" hreflang="ja" lang="ja" aria-current="true">日本語</a><a href="/blog/ko/agentic-ai-enterprise-marketing-operating-model/" hreflang="ko" lang="ko">한국어</a><a href="/blog/hi/agentic-ai-enterprise-marketing-operating-model/" hreflang="hi" lang="hi">हिन्दी</a><a href="/blog/id/agentic-ai-enterprise-marketing-operating-model/" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/blog/vi/agentic-ai-enterprise-marketing-operating-model/" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/blog/th/agentic-ai-enterprise-marketing-operating-model/" hreflang="th" lang="th">ไทย</a></div></details></span>
+</div>
+</header>
+<figure class="hero-fig"><picture><source type="image/webp" srcset="/assets/blog/hero/d64-768.webp 768w, /assets/blog/hero/d64-1536.webp 1536w" sizes="(max-width:1300px) 100vw, 1176px"><img src="/assets/blog/hero/d64.jpg" alt="長いオフィステーブルの上に同じゴム印が何列も並び、紙の書類が積み重ねられたモノクロ写真。1枚の書類に小さな赤い正方形のタイルが置かれ、ゴム印のそばに手が添えられている。" width="1536" height="1024" fetchpriority="high" itemprop="image"></picture></figure>
+<div class="layout">
+<div class="col">
+<section class="qbox answer-box" aria-label="この記事が答える問い">
+<div class="eyebrow">この記事が答える問い</div>
+<p class="q">「ガバナンスを混乱させずに、エージェントに実務を担わせるには、エンタープライズのマーケティングチームでエージェント型AIをどう運用すればよいでしょうか？」</p>
+<p class="ans"><b>結論</b>エージェント型AIを、職務記述書、担当者、リスクに応じた承認レベルを持つ新しいタイプのチームメンバーとして扱いましょう。まずはリスクが低く件数の多い業務から任せ、人による修正をすべて記録し、根拠がそろったときにだけ自律性を高めます。利用量ではなく、監督コストと成果を対照群と比較して測定しなければ、コスト削減は実現しません。</p>
+</section>
+<section class="kt takeaways"><h2>この記事のポイント</h2><ul><li>BCGの2026年CMO調査では、エージェント主導のワークフローに移行したCMOは3分の1弱で、複数のエージェントが自律的に動くキャンペーンを運用しているのはわずか8%でした。</li><li>Gartnerによると、マーケティングリーダーは、AIによるマーケティング業務の自動化率が2026年の16%から2028年には36%に高まると見込んでいます。</li><li>Acquiaが委託した調査では、自社チームがAIの取り組みに実効性のあるガバナンスを組み込めると自信を持つCMOは41%にとどまりました。</li><li>ヒューマン・イン・ザ・ループは、部門全体で一律のルールにするのではなく、リスクと実績に基づいてタスクごとに設定すべきです。</li><li>エージェントを使い続ける価値があるかを決める指標は監督コストです。つまり、アウトプット1件当たりの確認時間を、そのタスクに以前かかっていた時間と比べます。</li></ul></section>
+<div class="prose" itemprop="articleBody"><p>エンタープライズマーケティングにおいて、エージェント型AIは試験導入の段階を抜け出しつつあります。かつては数通のメールを下書きする程度だったエージェントが、今ではオーディエンスを構築し、バリエーションを配信し、週次レポートを書いています。しかし、ほとんどのマーケティング組織は、誰がエージェントを監督するのか、エージェントが出すものを誰が承認するのか、エージェントが費用に見合っているかをどう判断するのかを決めていません。</p>
+<p>このギャップはデータにも表れています。<a href="https://www.bcg.com/publications/2026/making-the-agentic-marketing-transformation-a-reality" rel="noopener" target="_blank">BCG</a>の2026年CMO調査では、42%のCMOが今も生成AIを個別のタスクで人を支援するためだけに使っていると答え、エージェント主導のワークフローに移行したのは3分の1弱、複数のエージェントが自律的に動くキャンペーンを運用しているのは8%でした。一方、<a href="https://www.acquia.com/newsroom/press-releases/acquia-research-finds-cmos-and-cios-dont-agree-who-leads-their-shared-ai" rel="noopener" target="_blank">Acquia</a>が委託した調査では、自社チームがAIの取り組みに実効性のあるガバナンスを組み込めると自信を持つCMOは41%にすぎませんでした。テクノロジーは、それを取り巻く運用モデルよりも速く進んでいます。ここでは、エンタープライズの規模でも機能する運用モデルを紹介します。</p>
+
+<h2 id="what-does-agentic-ai-actually-change-in-a-marketing-team">エージェント型AIは、マーケティングチームの何を実際に変えるのでしょうか？</h2>
+<p>アシスタントは、尋ねられたときに答えます。エージェントは目標を受け取り、手順を計画し、ツールを使い、仕事が終わるか行き詰まるまでシステムをまたいで行動します。これにより、仕事の単位はタスクから成果へと移り、人の役割は仕事をすることから、仕事を定義し、確認し、次に何をするかを決めることへと移ります。</p>
+<p>この変化の規模は、これから大きくなります。<a href="https://www.gartner.com/en/newsroom/press-releases/2026-05-11-gartner-survey-reveals-marketing-leaders-expect-ai-automation-of-marketing-work-to-double-to-36-percent-by-2028" rel="noopener" target="_blank">Gartner</a>の調査に回答したマーケティングリーダーは、AIによって自動化されるマーケティング業務の割合が、2026年の16%から2028年には36%に高まると見込んでいます。自動化が1ポイント増えるごとに、誰かが指示を出し、確認し、責任を負わなければならない仕事が増えるのです。</p>
+<p>現在、ほとんどのチームは人がしっかりと主導権を握っています。<a href="https://digiday.com/marketing/agentic-with-a-small-a-cmos-are-adopting-ai-more-slowly-than-its-evolving/" rel="noopener" target="_blank">Digiday</a>は2月、あるホールディングカンパニーでは今もプロセスの約85%に人が関わっていると報じました。人がブリーフを起こし、実行の舵を取り、最終判断を下しているのです。出発点としては妥当です。しかし、そこにとどまるのは高くつきます。エージェントによるコスト削減は、人がエージェントの仕事をやり直すのをやめたときに初めて実現するからです。</p>
+
+<h2 id="why-do-marketing-ai-agents-stall-between-pilot-and-productio">なぜマーケティングのAIエージェントは、試験導入から本番運用への移行で停滞するのでしょうか？</h2>
+<p>主な原因は監督コストです。試験導入では、熱心な担当者1人がすべてのアウトプットを確認するので、結果は素晴らしく見えます。本番運用になると件数は10倍に増え、その担当者は本来の業務に戻り、確認作業がボトルネックになります。エージェントの仕事を確認するのに、自分でやるのと同じだけ時間がかかるなら、何も自動化されていません。仕事が移動しただけです。</p>
+<p>2つ目の原因は、責任の所在です。<a href="https://digiday.com/marketing/who-owns-agentic-workflows-agencies-struggle-to-govern-new-tools-as-marketing-budgets-surge/" rel="noopener" target="_blank">Digiday</a>によると、ブランドやエージェンシーはエージェント型のワークフローをケースごとに管理しており、エージェンシーはAIツールをチームごとに割り当てています。Performance Maxは検索チーム、Advantage+はソーシャル広告チームといった具合です。端から端までのフローを誰も担っていないため、エージェントにより多くの責任を任せてよい時期も、逆に責任を減らすべき時期も、誰も判断できません。</p>
+<p>3つ目は基盤です。Acquiaの調査では、61%のCMOが、自社のコンテンツが多数のシステムに分散しているため唯一の信頼できる情報源がないと答え、自社のスタックが今すぐエージェントを稼働させられる状態にあると答えたのは40%だけでした。この調査はベンダーの委託によるもので、米国、英国、フランスのCMOとCIO 500人を対象としているため、正確な数値は慎重に扱ってください。それでも、その傾向はマーケティングオペレーションの責任者の多くが実感しているものと一致します。エージェントの一貫性は、エージェントが読み込むデータやブランドルールの一貫性を超えられないのです。</p>
+
+<h2 id="how-much-human-in-the-loop-do-ai-agents-in-marketing-need">マーケティングのAIエージェントには、どの程度のヒューマン・イン・ザ・ループが必要でしょうか？</h2>
+<p>現在よりは少なく、ベンダーが言うよりは多く必要です。ヒューマン・イン・ザ・ループは、部門全体で1つの設定ではありません。エージェントが間違えたときに何が起こるか、そして間違えないという根拠がどれだけあるかに基づいて、タスクごとに調整するダイヤルです。</p>
+<div class="tw"><table><thead><tr><th>レベル</th><th>エージェントに許されること</th><th>人の役割</th><th>代表的なマーケティング業務</th><th>レベルを上げるための根拠</th></tr></thead><tbody>
+<tr><td>1. 下書き</td><td>下書きを作成する。公開や支出は一切しない</td><td>すべてのアウトプットを編集・承認する</td><td>ブリーフの下書き、コピーのバリエーション、レポートの初稿</td><td>一定数のアウトプットにわたって修正率が下がり、低い水準を保つ</td></tr>
+<tr><td>2. 範囲内で実行</td><td>予算、オーディエンス、ブランドについて事前に合意したルールの範囲内で実行する</td><td>ルールを承認し、アウトプットを抜き取りで確認する</td><td>上限内での入札調整、リサイズ、タグ付け、キャンペーンの命名体系</td><td>1四半期にわたり上書きが少なく、ポリシー違反がない</td></tr>
+<tr><td>3. 実行して報告</td><td>端から端まで実行し、事後に報告する</td><td>例外に対処し、サンプルを監査する</td><td>常時稼働のレポーティング、異常検知アラート、定型的なライフサイクルメール</td><td>監査で問題がなく、成果が対照群と比べて維持されている</td></tr>
+<tr><td>4. 助言のみ</td><td>根拠を添えて提案する</td><td>判断する</td><td>ポジショニング、市場間の予算配分、危機対応、規制対象となる表示</td><td>レベルは上げない</td></tr>
+</tbody></table></div>
+<p>この表のポイントは、自律性は根拠によって獲得するものであり、取り消すこともできるという点です。ブランドルールに違反したエージェントは、原因が解消されるまでレベルを1段階下げます。新入社員の決裁権限と同じ考え方です。</p>
+
+<h2 id="who-should-own-an-ai-agent-in-an-enterprise-marketing-team">エンタープライズのマーケティングチームでは、誰がAIエージェントを担うべきでしょうか？</h2>
+<p>特定の人を、意図的に決めるべきです。<a href="https://www.bcg.com/publications/2026/making-the-agentic-marketing-transformation-a-reality" rel="noopener" target="_blank">BCG</a>は、エージェントが支援するワークフローを設計・管理するAIプロダクトオーナーと、テクノロジーや分析のチームと協力してガードレールを設定するAIガバナンスオーナーを置くことを推奨しています。実際には、エンタープライズのマーケティングチームには、名前の明確な4つの役割が必要です。</p>
+<ul><li><strong>エージェントオーナー。</strong>1つのエージェントまたはワークフローについて、そのブリーフ、ツール、パフォーマンス、自律レベルに責任を負います。</li>
+<li><strong>承認者。</strong>レベル1と2のアウトプットを承認します。職位ではなくタスクとリスクで割り当てましょう。そうしないと、すべての承認がディレクターの机に積み上がります。</li>
+<li><strong>ガバナンスオーナー。</strong>データアクセス、開示、監査証跡、決して委任しないことなど、すべてのエージェントに適用されるルールを担います。</li>
+<li><strong>ブランドルールの管理者。</strong>エージェントが参照するブランドガイダンス、メッセージのガードレール、信頼できる情報源を一元的に管理します。BCGはこれをブランドインテリジェンス層と呼んでいます。</li></ul>
+<p>役割が明確になれば、現場の緊張も和らぎます。<a href="https://www.gartner.com/en/newsroom/press-releases/2026-05-11-gartner-survey-reveals-marketing-leaders-expect-ai-automation-of-marketing-work-to-double-to-36-percent-by-2028" rel="noopener" target="_blank">Gartner</a>の調査では、80%のCMOが、従業員の恐れや不安がAIの試行の障壁になっていると答えています。新しいプロセスの中で自分の判断がどこに位置づけられるかが見えれば、人々の不安は和らぎます。AIを<a href="/blog/ja/stop-making-ai-everyones-job-builders-users-approvers/">全員の仕事</a>にすべきでない理由については以前にも書きましたが、同じ考え方がエージェントにも当てはまります。</p>
+
+<h2 id="how-do-i-move-a-marketing-agent-from-pilot-to-production">マーケティングのエージェントを、試験導入から本番運用へどう移行させればよいでしょうか？</h2>
+<p>試用期間付きで人を採用するように扱いましょう。ほとんどのマーケティングワークフローでは、次の手順が有効です。</p>
+<ol><li><strong>ツールではなくワークフローを選ぶ。</strong>週次のパフォーマンスレポートやクリエイティブのリサイズなど、件数が多くリスクの低いプロセスを1つ選び、端から端までを図にします。</li>
+<li><strong>職務記述書を書く。</strong>目標、インプット、エージェントが取ってよい行動、その限度、そして立ち止まって確認を求めるべきタイミングを明記します。</li>
+<li><strong>ベースラインを測る。</strong>現在の人によるプロセスにかかる時間、コスト、ミスの頻度を記録し、比較の基準を用意します。</li>
+<li><strong>担当の承認者を決めてレベル1から始める。</strong>すべての修正と却下を記録します。その記録が学習データになり、根拠になります。</li>
+<li><strong>監督のコストを算出する。</strong>モデルやライセンスの費用とあわせて、アウトプット1件当たりの確認時間を追跡します。これが、エージェントを使い続ける価値があるかを決める数値です。</li>
+<li><strong>根拠に基づいて昇格させる。</strong>合意した基準を1サイクル通して満たした場合にだけレベルを上げ、誰がその変更を承認したかを記録します。</li>
+<li><strong>停止ボタンと監査証跡を用意する。</strong>チームの誰もがエージェントを一時停止できるようにし、すべての行動をインプットと承認までたどれるようにします。</li></ol>
+<p>お金がより速く動くメディアバイイングのエージェントについては、<a href="/blog/ja/agentic-media-human-in-the-loop/">ヒューマン・イン・ザ・ループを維持する</a>方法を解説した記事でさらに詳しく取り上げています。</p>
+
+<h2 id="which-metrics-show-whether-agentic-ai-is-paying-off">エージェント型AIが成果を上げているかは、どの指標でわかるのでしょうか？</h2>
+<p>利用量の数値ではわかりません。プロンプトの数、導入したエージェントの数、ツールの利用時間は活動を表すもので、価値を表すものではありません。エージェントの運用モデルで重要な指標は次のとおりです。</p>
+<ul><li><strong>監督比率：</strong>アウトプット1件当たりの確認時間を、そのタスクに以前かかっていた時間と比べたもの。着実に下がっていくべきです。</li>
+<li><strong>上書き率：</strong>人が大幅に修正した、または却下したアウトプットの割合。</li>
+<li><strong>エスカレーション率：</strong>エージェントが立ち止まって確認を求める頻度と、それが適切なタイミングだったかどうか。</li>
+<li><strong>サイクルタイム：</strong>ブリーフから配信まで、あるいはデータから意思決定までの時間。</li>
+<li><strong>承認済みアウトプット1件当たりのコスト：</strong>モデル、ライセンス、人による確認のコストの合計。</li>
+<li><strong>対照群と比較した成果：</strong>同じ仕事を従来の方法で行った場合と比べた事業成果。</li></ul>
+<p>取締役会はこれを求めてくるでしょう。<a href="https://www.acquia.com/newsroom/press-releases/acquia-research-finds-cmos-and-cios-dont-agree-who-leads-their-shared-ai" rel="noopener" target="_blank">Acquia</a>の調査では、43%のCMOが、AIの投資対効果を証明できないことを、2027年に自身の立場を脅かす最大の要因に挙げています。対照群の設定方法については、<a href="/blog/ja/measure-ai-results-not-usage-agencies/">利用量ではなくAIの成果を測る</a>ためのガイドで解説しています。</p>
+
+<h2 id="where-should-enterprise-marketing-teams-start-with-agentic-a">エンタープライズのマーケティングチームは、エージェント型AIをどこから始めるべきでしょうか？</h2>
+<p>書くエージェントの前に、読むエージェントから始めましょう。モニタリング、競合分析、レポーティングは、件数が多く、ブランドリスクが低く、確認も容易です。そのため、エージェントが実際のキャンペーンに触れる前に、信頼、役割、指標を築くうえで最もコストのかからない場所になります。</p>
+<p>こうしたエージェントは、基盤の問題も解決します。カテゴリーについて共有された最新の情報をもとにブリーフを下書きするエージェントなら、承認者がすばやく確認できるものを作ります。5つのスプレッドシートをもとに作業するエージェントは、承認者がやり直さなければならないものを作ります。</p>
+<p>私たちが<a href="/#platform">Defyプラットフォーム</a>で提供しようとしているのは、まさにこの層です。Defy Monitorは、自社ブランド、競合、カテゴリーの投稿と広告を分類し、常に最新の状態で把握します。Defy MCPを使えば、チームとエージェントがClaudeの中でそのデータに問いかけることができ、すべての回答はその根拠となるコンテンツにリンクしています。何を使うにせよ、原則は変わりません。エージェントには引用できる根拠を、人にはアウトプットを信頼できる理由を与えれば、監督コストは下がり始めます。</p></div>
+<aside class="insight" aria-label="インサイト"><div class="eyebrow">インサイト</div><blockquote>エージェントの仕事を確認するのに、自分でやるのと同じだけ時間がかかるなら、それは自動化ではない。仕事を移動させただけだ。</blockquote><p>エージェントでコストを削減できるのは、監督の負担が時間とともに小さくなる場合だけです。そのためには、自律性を一律に与えたり取り上げたりするのではなく、タスクごとに根拠をもって獲得させる必要があります。</p></aside>
+<section class="prop" aria-label="Defyができること">
+<div class="ph"><div class="eyebrow">Defy Monitor・Defy MCP・Growth Studio</div><h2>Defyができること<span class="sq"></span></h2></div>
+<div class="pb prose"><p>Defyは、エンタープライズのマーケティングチームに、エージェントと承認者が必要とする、根拠にリンクしたカテゴリーの共通ビューを提供し、それを活用するためのスキルとエージェントの構築を支援します。</p><ul><li><strong>Defy Monitor</strong>は、自社ブランド、競合、カテゴリーの投稿と広告を取り込み、投稿タイプ、エンゲージメント、オーディエンス、ナラティブで分類するので、エージェントは1つの最新の情報源から読み込めます。</li><li><strong>Defy MCP</strong>を使えば、チームとエージェントがClaudeの中でそのデータに何でも問いかけられます。すべてのインサイトが根拠となる実際のコンテンツにリンクしているため、確認も速くなります。</li><li><strong>Growth Studioのインソーシング支援</strong>では、スキルの作成、エージェントの設定、チームの研修を行い、エージェントを借りるのではなく、自社の人材がエージェントを所有できるようにします。</li><li><strong>Growth Studioのマネージドサービス</strong>は、Defy Monitorを貴社チームのClaudeに接続し、構築期間中のサポートを望むチームには、ストラテジストやクリエイターも伴走します。</li></ul><p>どのエージェントに予算を与えるよりも先に、週次の競合レポートなど読み取り専用のワークフローを1つ選び、上記の7つのステップで運用してみてください。</p></div>
+<div class="pa"><a data-defy-lead data-loc="article_prop" class="btn btn-r" href="mailto:talktous@defygroup.ai?subject=%E3%82%A8%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%97%E3%83%A9%E3%82%A4%E3%82%BA%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%81%AE%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E5%9E%8BAI%EF%BC%9A%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E3%81%A8%E4%BA%BA%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E9%81%8B%E7%94%A8%E3%83%A2%E3%83%87%E3%83%AB" onclick="try{gtag('event','contact_click',{location:'article_prop',article:'D64'})}catch(e){}">相談してみる</a><a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'article_prop',article:'D64'})}catch(e){}">Defyにログイン</a></div>
+</section>
+<section class="faq" aria-label="よくある質問"><h2>よくある質問</h2><details open><summary>マーケティングにおけるエージェント型AIとは何ですか？</summary><p>マーケティングにおけるエージェント型AIとは、プロンプトに答えるだけでなく、目標を受け取り、手順を計画し、ツールを使い、人の関与が限られた状態でシステムをまたいで行動するAIシステムを指します。たとえば、オーディエンスを構築する、設定された範囲内で広告のバリエーションを配信する、競合をモニタリングする、パフォーマンスレポートを作成するといったエージェントです。アシスタントとの決定的な違いはエージェントが行動することであり、そのためオーナー、ルール、承認プロセスが必要になります。</p></details><details><summary>AIエージェントにおけるヒューマン・イン・ザ・ループとは、どういう意味ですか？</summary><p>ヒューマン・イン・ザ・ループとは、決められたタイミングで、人がエージェントの仕事を確認・承認したり、停止したりできることを意味します。一律のルールにすべきではありません。リスクが低く件数の多いタスクは、エージェントの信頼性が証明されれば、抜き取り確認と例外対応に移行できます。一方、ブランドのポジショニング、予算配分、規制対象となる表示は、エージェントの提案を材料にしながら、人が判断を下し続けるべきです。</p></details><details><summary>マーケティングのAIエージェントのROIはどう測ればよいですか？</summary><p>エージェントの仕事を、同じ仕事を従来の方法で行った場合と比べます。監督比率（アウトプット1件当たりの確認時間）、上書き率、エスカレーション率、サイクルタイム、そしてモデル、ライセンス、確認のコストを含む承認済みアウトプット1件当たりのコストを追跡します。そのうえで、事業成果を対照群と比較します。送信したプロンプト数や導入したエージェント数などの利用量の数値は活動を表すものであって投資対効果ではなく、財務責任者を納得させることはできません。</p></details><details><summary>マーケティング部門では、誰がAIエージェントを担うべきですか？</summary><p>各エージェントまたはエージェント型ワークフローには、そのブリーフ、ツール、パフォーマンス、自律レベルに責任を負う、名前の明確なエージェントオーナーが必要です。それに加えて、タスク単位の承認者、データ、開示、監査に関するルールを定めるガバナンスオーナー、そしてエージェントが参照する共有のブランドガイダンスを管理する担当者を置きます。BCGの2026年CMO調査も、こうした理由からAIプロダクトオーナーとAIガバナンスオーナーを置くことを推奨しています。</p></details><details><summary>AIエージェントに決して任せるべきでないマーケティング業務は何ですか？</summary><p>ブランド、法務、財務に大きな影響を及ぼす判断は、人が担うべきです。ブランドのポジショニング、市場間の予算配分、危機時のコミュニケーション、規制対象となる商品の表示、機微な個人データに関わるものすべてです。こうした判断についても、エージェントが根拠を準備し、選択肢を提案することはできます。判断基準はシンプルです。ミスが公の訂正や取締役会への説明を必要とするものなら、人が承認しましょう。</p></details><details><summary>なぜマーケティングでは、AIエージェントの試験導入が拡大しないのですか？</summary><p>多くの場合、確認作業がボトルネックになり、責任の所在が不明確で、基盤となるデータが分断されているからです。試験導入では1人がすべてを確認しますが、本番運用の件数になるとそれは破綻します。検索チームやソーシャルチームなど、ツールごとに配置されたエージェントには、端から端までを担うオーナーがいません。そして、分散した一貫性のないコンテンツを読み込むエージェントは、承認者が確認するのではなく、やり直さなければならない仕事を生み出します。</p></details></section>
+<section class="srcs"><h2>出典</h2><ol><li><a href="https://www.bcg.com/publications/2026/making-the-agentic-marketing-transformation-a-reality" rel="noopener" target="_blank">Moving the Agentic Marketing Transformation from Illusion to Reality</a> — Boston Consulting Group, 2026-06-15</li><li><a href="https://www.gartner.com/en/newsroom/press-releases/2026-05-11-gartner-survey-reveals-marketing-leaders-expect-ai-automation-of-marketing-work-to-double-to-36-percent-by-2028" rel="noopener" target="_blank">Gartner Survey Reveals Marketing Leaders Expect AI Automation of Marketing Work to Double by 2028</a> — Gartner, 2026-05-11</li><li><a href="https://digiday.com/marketing/who-owns-agentic-workflows-agencies-struggle-to-govern-new-tools-as-marketing-budgets-surge/" rel="noopener" target="_blank">Who owns agentic workflows? Agencies struggle to govern new tools as marketing budgets surge</a> — Digiday, 2026-05-20</li><li><a href="https://digiday.com/marketing/agentic-with-a-small-a-cmos-are-adopting-ai-more-slowly-than-its-evolving/" rel="noopener" target="_blank">&#39;Agentic with a small a&#39;: CMOs are adopting AI more slowly than it&#39;s evolving</a> — Digiday, 2026-02-18</li><li><a href="https://www.acquia.com/newsroom/press-releases/acquia-research-finds-cmos-and-cios-dont-agree-who-leads-their-shared-ai" rel="noopener" target="_blank">Acquia Research Finds CMOs and CIOs Don&#39;t Agree on Who Leads Their Shared AI Decisions</a> — Acquia, 2026-09-14</li></ol></section>
+<p class="note"><b>この記事を書いた理由</b>マーケティングチームの3分の1がすでにエージェント主導のワークフローを運用しているというBCGの調査結果に続き、9月にはAIガバナンスに対するCMOの自信に関する調査が発表されました。多くの組織が誰が監督するかを決める前に、エージェントが本番運用に入りつつあることが示されたため、この記事を書きました。</p>
+</div>
+<aside class="side"><div class="side-in">
+<nav class="toc" aria-label="このページの内容"><h4>このページの内容</h4><a href="#what-does-agentic-ai-actually-change-in-a-marketing-team">エージェント型AIは、マーケティングチームの何を実際に変えるのでしょうか？</a><a href="#why-do-marketing-ai-agents-stall-between-pilot-and-productio">なぜマーケティングのAIエージェントは、試験導入から本番運用への移行で停滞するのでしょうか？</a><a href="#how-much-human-in-the-loop-do-ai-agents-in-marketing-need">マーケティングのAIエージェントには、どの程度のヒューマン・イン・ザ・ループが必要でしょうか？</a><a href="#who-should-own-an-ai-agent-in-an-enterprise-marketing-team">エンタープライズのマーケティングチームでは、誰がAIエージェントを担うべきでしょうか？</a><a href="#how-do-i-move-a-marketing-agent-from-pilot-to-production">マーケティングのエージェントを、試験導入から本番運用へどう移行させればよいでしょうか？</a><a href="#which-metrics-show-whether-agentic-ai-is-paying-off">エージェント型AIが成果を上げているかは、どの指標でわかるのでしょうか？</a><a href="#where-should-enterprise-marketing-teams-start-with-agentic-a">エンタープライズのマーケティングチームは、エージェント型AIをどこから始めるべきでしょうか？</a></nav>
+<div class="side-cta"><h4>Defy</h4><p>規模の壁を越えて戦う準備はできていますか？</p><a data-defy-lead data-loc="article_side" class="btn btn-r" href="mailto:talktous@defygroup.ai">相談してみる</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener">Defyにログイン</a></div>
+</div></aside>
+</div>
+</article>
+<section class="related"><div class="wrap"><h2>ジャーナルの他の記事<span class="sq"></span></h2>
+<div class="grid"><a class="card" href="/blog/ja/ai-content-labelling-brand-safety/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d68-768.webp"><img src="/assets/blog/hero/d68.jpg" alt="机の上に積まれたプリント写真のモノクロ写真。一番上のプリントには宝石用のルーペが置かれ、1枚の写真の隅にだけ小さな赤い正方形のシールが貼られている。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">エンタープライズAI</div><h3>AIとブランドセーフティ、コンテンツ表示：エンタープライズのマーケターが知っておくべきこと</h3><p>AIコンテンツの表示、C2PAのContent Credentials、EU AI法、ディープフェイクのリスクについて、エンタープライズのマーケターが知っておくべきこと。</p><div class="meta"><span>約8分で読めます</span></div></div></a><a class="card" href="/blog/ja/ai-creative-testing-pre-testing-scale/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d66-768.webp"><img src="/assets/blog/hero/d66.jpg" alt="暗室の作業台の上で、ルーペの下にコンタクトシートのプリントが何列も並ぶモノクロ写真。1つのコマに小さな赤い正方形のシールが貼られている。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">エンタープライズAI</div><h3>エンタープライズ規模のAIクリエイティブテスト：広告費を投じる前に事前検証を</h3><p>エンタープライズのチームがAIクリエイティブテストとアテンションモデルを使って大規模に事前検証する方法、エビデンスが示すこと、そして人の判断が欠かせない領域。</p><div class="meta"><span>約7分で読めます</span></div></div></a><a class="card" href="/blog/ja/chatgpt-claude-gemini-enterprise-marketing-teams/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d62-768.webp"><img src="/assets/blog/hero/d62.jpg" alt="木製の会議テーブルの上、閉じた革のフォルダーの横に置かれた3本の異なる鍵のモノクロ写真。そのうち1本には小さな赤い正方形のキータグが付いている。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">エンタープライズAI</div><h3>マーケティングにClaude、ChatGPT、Gemini？エンタープライズチームのためのAIアシスタントの選び方</h3><p>企業のマーケティングチームがClaude、ChatGPT、Geminiを選ぶ方法。ベンチマークではなく、ワークフロー、データアクセス、管理機能、コネクターで判断します。</p><div class="meta"><span>約7分で読めます</span></div></div></a></div>
+<a class="btn btn-o" href="/blog/ja/">← ジャーナル一覧に戻る</a><div style="height:60px"></div>
+</div></section>
+</main>
+<section class="cta" aria-label="お問い合わせ">
+<h2>規模の壁を越えて戦う準備はできていますか？</h2>
+<p>大手エージェンシーネットワークが門外不出にしてきたインテリジェンス基盤をご覧ください。売り込みはしません。まずはお話ししましょう。</p>
+<div class="row"><a data-defy-lead data-loc="blog_cta" class="btn btn-w" href="mailto:talktous@defygroup.ai" onclick="try{gtag('event','contact_click',{location:'blog_cta'})}catch(e){}">相談してみる</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_cta'})}catch(e){}">Defyにログイン</a></div>
+</section>
+<footer class="df">
+<div class="wrap">
+<div class="df-grid">
+<div><img src="/assets/img/defy-logo-white.svg" alt="Defy" width="104" height="45"><p>規模の壁を越えて戦うエージェンシーのための、インサイトと自動化のプラットフォーム。</p></div>
+<div><h4>Defy</h4><a href="/#main">メイン</a><a href="/#platform">プラットフォーム</a><a href="/#clients">クライアント</a><a href="/#team">チーム</a></div>
+<div class="df-langs"><h4>ジャーナル</h4><a href="/blog/" hreflang="en">English</a><a href="/blog/fr/" hreflang="fr">Français</a><a href="/blog/de/" hreflang="de">Deutsch</a><a href="/blog/es/" hreflang="es">Español</a><a href="/blog/pt/" hreflang="pt-BR">Português</a><a href="/blog/it/" hreflang="it">Italiano</a><a href="/blog/nl/" hreflang="nl">Nederlands</a><a href="/blog/pl/" hreflang="pl">Polski</a><a href="/blog/zh/" hreflang="zh-Hans">简体中文</a><a href="/blog/zh-hant/" hreflang="zh-Hant">繁體中文</a><a href="/blog/ja/" hreflang="ja">日本語</a><a href="/blog/ko/" hreflang="ko">한국어</a><a href="/blog/hi/" hreflang="hi">हिन्दी</a><a href="/blog/id/" hreflang="id">Bahasa Indonesia</a><a href="/blog/vi/" hreflang="vi">Tiếng Việt</a><a href="/blog/th/" hreflang="th">ไทย</a></div>
+<div><h4>お問い合わせ</h4><a href="mailto:talktous@defygroup.ai">talktous@defygroup.ai</a><a href="https://cloud.defygroup.ai" rel="noopener">ログイン</a><a href="/llms.txt">llms.txt</a><a href="/blog/ja/feed.xml">RSS</a></div>
+</div>
+<div class="df-bot"><span>© 2026 Defy Group Limited　無断転載・複製を禁じます。</span><span>defygroup.ai</span></div>
+</div>
+</footer>
+<script id="lsw-js">document.addEventListener("click",function(e){document.querySelectorAll("details.lsw[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open")})});document.addEventListener("keydown",function(e){if(e.key==="Escape")document.querySelectorAll("details.lsw[open]").forEach(function(d){d.removeAttribute("open");d.querySelector("summary").focus()})});</script>
+<script src="/assets/js/defy-contact.js" defer></script>
+</body>
+</html>

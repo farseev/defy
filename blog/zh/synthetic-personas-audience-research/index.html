@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>合成用户画像：何时有用，何时误导 | Defy</title>
+<meta name="description" content="合成用户画像让受众研究更快，但新研究揭示了它们与真实人群的偏差。企业团队该如何验证和治理它们。">
+<link rel="canonical" href="https://defygroup.ai/blog/zh/synthetic-personas-audience-research/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Dr. C. Daniel Onishchenko">
+<meta name="theme-color" content="#0a0a0a">
+<meta name="keywords" content="合成用户画像, 合成数据 营销, AI 受众研究, AI 消费者洞察, 合成受访者, 数字孪生 用户研究, 市场调研 验证">
+<link rel="alternate" hreflang="en" href="https://defygroup.ai/blog/synthetic-personas-audience-research/">
+<link rel="alternate" hreflang="fr" href="https://defygroup.ai/blog/fr/synthetic-personas-audience-research/">
+<link rel="alternate" hreflang="de" href="https://defygroup.ai/blog/de/synthetic-personas-audience-research/">
+<link rel="alternate" hreflang="es" href="https://defygroup.ai/blog/es/synthetic-personas-audience-research/">
+<link rel="alternate" hreflang="pt-BR" href="https://defygroup.ai/blog/pt/synthetic-personas-audience-research/">
+<link rel="alternate" hreflang="it" href="https://defygroup.ai/blog/it/synthetic-personas-audience-research/">
+<link rel="alternate" hreflang="nl" href="https://defygroup.ai/blog/nl/synthetic-personas-audience-research/">
+<link rel="alternate" hreflang="pl" href="https://defygroup.ai/blog/pl/synthetic-personas-audience-research/">
+<link rel="alternate" hreflang="zh-Hans" href="https://defygroup.ai/blog/zh/synthetic-personas-audience-research/">
+<link rel="alternate" hreflang="zh-Hant" href="https://defygroup.ai/blog/zh-hant/synthetic-personas-audience-research/">
+<link rel="alternate" hreflang="ja" href="https://defygroup.ai/blog/ja/synthetic-personas-audience-research/">
+<link rel="alternate" hreflang="ko" href="https://defygroup.ai/blog/ko/synthetic-personas-audience-research/">
+<link rel="alternate" hreflang="hi" href="https://defygroup.ai/blog/hi/synthetic-personas-audience-research/">
+<link rel="alternate" hreflang="id" href="https://defygroup.ai/blog/id/synthetic-personas-audience-research/">
+<link rel="alternate" hreflang="vi" href="https://defygroup.ai/blog/vi/synthetic-personas-audience-research/">
+<link rel="alternate" hreflang="th" href="https://defygroup.ai/blog/th/synthetic-personas-audience-research/">
+<link rel="alternate" hreflang="x-default" href="https://defygroup.ai/blog/synthetic-personas-audience-research/">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Defy">
+<meta property="og:url" content="https://defygroup.ai/blog/zh/synthetic-personas-audience-research/">
+<meta property="og:title" content="企业受众研究中的合成用户画像：哪里有帮助，哪里会误导">
+<meta property="og:description" content="合成用户画像让受众研究更快，但新研究揭示了它们与真实人群的偏差。企业团队该如何验证和治理它们。">
+<meta property="og:image" content="https://defygroup.ai/assets/blog/og/d80-zh-hans.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="企业受众研究中的合成用户画像：哪里有帮助，哪里会误导">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="nl_NL">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:locale:alternate" content="th_TH">
+<meta property="article:published_time" content="2026-11-11T10:20:00+08:00">
+<meta property="article:modified_time" content="2026-11-11T10:20:00+08:00">
+<meta property="article:author" content="https://www.linkedin.com/in/kairos-labs/">
+<meta property="article:section" content="企业级 AI">
+<meta property="article:tag" content="合成数据">
+<meta property="article:tag" content="受众研究">
+<meta property="article:tag" content="治理">
+<meta property="article:tag" content="效果衡量">
+<meta property="article:tag" content="企业营销">
+<meta property="article:publisher" content="https://defygroup.ai/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="企业受众研究中的合成用户画像：哪里有帮助，哪里会误导">
+<meta name="twitter:description" content="合成用户画像让受众研究更快，但新研究揭示了它们与真实人群的偏差。企业团队该如何验证和治理它们。">
+<meta name="twitter:image" content="https://defygroup.ai/assets/blog/og/d80-zh-hans.jpg">
+<meta name="twitter:image:alt" content="企业受众研究中的合成用户画像：哪里有帮助，哪里会误导">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Defy Journal" href="/blog/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Defy 洞察" href="/blog/zh/feed.xml">
+<link rel="alternate" type="text/plain" title="LLM index" href="/llms.txt">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LPDJLDH8ZT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LPDJLDH8ZT');
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,800;0,900;1,400;1,900&family=DM+Sans:wght@400;500;700&display=swap&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@700;900" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/defy-blog.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://defygroup.ai/blog/zh/synthetic-personas-audience-research/#article","url":"https://defygroup.ai/blog/zh/synthetic-personas-audience-research/","mainEntityOfPage":"https://defygroup.ai/blog/zh/synthetic-personas-audience-research/","headline":"企业受众研究中的合成用户画像：哪里有帮助，哪里会误导","alternativeHeadline":"合成用户画像：何时有用，何时误导","description":"合成用户画像让受众研究更快，但新研究揭示了它们与真实人群的偏差。企业团队该如何验证和治理它们。","abstract":"可以信任合成用户画像快速提出和缩小假设范围，但不能用它取代对真实人群的测量。今年的独立研究发现，AI 受访者与人类调查结果相差两位数百分点，会抹平少数派观点，而且在营销人员最关心的细分人群上误差最大。用你自己的第一方数据为其打底，拿过去的研究做回测，涉及真金白银的决策则留给来自真人的证据。","image":["https://defygroup.ai/assets/blog/og/d80-zh-hans.jpg","https://defygroup.ai/assets/blog/hero/d80.jpg"],"datePublished":"2026-11-11T10:20:00+08:00","dateModified":"2026-11-11T10:20:00+08:00","inLanguage":"zh-Hans","author":{"@type":"Person","name":"Dr. C. Daniel Onishchenko","jobTitle":"Defy 研究与数据科学负责人","url":"https://www.linkedin.com/in/kairos-labs/","sameAs":["https://www.linkedin.com/in/kairos-labs/"],"worksFor":{"@type":"Organization","@id":"https://defygroup.ai/#org","name":"Defy"}},"publisher":{"@type":"Organization","@id":"https://defygroup.ai/#org","name":"Defy","legalName":"Defy Group Limited","url":"https://defygroup.ai/","logo":{"@type":"ImageObject","url":"https://defygroup.ai/apple-touch-icon.png","width":180,"height":180}},"articleSection":"企业级 AI","keywords":"合成用户画像, 合成数据 营销, AI 受众研究, AI 消费者洞察, 合成受访者, 数字孪生 用户研究, 市场调研 验证","wordCount":1636,"timeRequired":"PT6M","isPartOf":{"@type":"Blog","@id":"https://defygroup.ai/blog/zh/#blog","name":"Defy — Defy 洞察"},"about":[{"@type":"Thing","name":"合成数据"},{"@type":"Thing","name":"受众研究"},{"@type":"Thing","name":"治理"},{"@type":"Thing","name":"效果衡量"},{"@type":"Thing","name":"企业营销"}],"citation":[{"@type":"CreativeWork","name":"Can AI Stand In for Human Survey-Takers? Not Really","url":"https://www.pewresearch.org/data-labs/2026-09-30/can-ai-stand-in-for-human-survey-takers-not-really/","datePublished":"2026-09-30","publisher":{"@type":"Organization","name":"Pew Research Center"}},{"@type":"CreativeWork","name":"Synthetic respondents can't replace human measurement, finds Prolific study","url":"https://www.research-live.com/article/news/synthetic-respondents-cant-replace-human-measurement-finds-prolific-study/id/5152227","datePublished":"2026-08-24","publisher":{"@type":"Organization","name":"Research Live"}},{"@type":"CreativeWork","name":"Synthetic Customers Earn Their Stripes","url":"https://www.bain.com/insights/synthetic-customers-earn-their-stripes/","datePublished":"2026-05-04","publisher":{"@type":"Organization","name":"Bain & Company"}},{"@type":"CreativeWork","name":"Media Buying Briefing: Synthetic audience adoption by agencies and clients takes off","url":"https://digiday.com/media-buying/media-buying-briefing-synthetic-audience-adoption-by-agencies-and-clients-takes-off/","datePublished":"2026-10-12","publisher":{"@type":"Organization","name":"Digiday"}},{"@type":"CreativeWork","name":"Synthetic audiences fall short: What marketers need to know","url":"https://www.marketingdive.com/news/synthetic-audiences-fall-short-what-marketers-need-to-know/833664/","datePublished":"2026-11-10","publisher":{"@type":"Organization","name":"Marketing Dive"}},{"@type":"CreativeWork","name":"Research Teams Not Using AI are Four Times More Likely to Lose Organizational Influence","url":"https://www.qualtrics.com/news/research-teams-not-using-ai-are-four-times-more-likely-lose-organizational-influence/","datePublished":"2025-11-17","publisher":{"@type":"Organization","name":"Qualtrics"}}],"speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer-box",".takeaways"]},"translationOfWork":{"@id":"https://defygroup.ai/blog/synthetic-personas-audience-research/#article"},"audience":{"@type":"BusinessAudience","audienceType":"Enterprise marketing teams"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"zh-Hans","mainEntity":[{"@type":"Question","name":"营销中的合成用户画像是什么？","acceptedAnswer":{"@type":"Answer","text":"合成用户画像是一个被设定为以某类客户身份作答的 AI 模型。简单版本是给大语言模型一段人口统计描述；更高级的版本通常称为数字孪生，基于企业自己的调研、CRM 和交易数据构建。营销人员用它们来测试概念、信息和定价思路，比与真人开展实地调研更快、更便宜。"}},{"@type":"Question","name":"合成用户画像有多准确？","acceptedAnswer":{"@type":"Answer","text":"准确度因数据打底和任务不同而差异很大。Pew Research Center发现，在近 300 个问题上，AI 受访者与人类调查结果平均相差 12 个百分点，部分细分人群误差更大。Bain 报告的一次回测中，基于受访者层面数据构建的数字孪生复现了此前一项研究约 90% 的关键结果。经过数据打底和验证的用户画像，表现远好于通用画像。"}},{"@type":"Question","name":"合成用户画像能取代传统市场调研吗？","acceptedAnswer":{"@type":"Answer","text":"对于涉及真实预算的决策，不能。现有证据显示，合成受访者会抹平少数派观点，在细分人群上出现漂移，而且在 Prolific 的研究中没有任何方法能比得上第二组真人样本。它们最适合用来快速提出和筛选假设，让人工研究集中在最重要的问题和出错代价最高的决策上。"}},{"@type":"Question","name":"如何验证合成用户画像？","acceptedAnswer":{"@type":"Answer","text":"把一项已完成的人类研究在合成样本上重新跑一遍，逐题比较答案。不仅看首选是否一致，还要衡量答案分布相差多远，并按每个优先细分报告误差。在合成研究的同时持续保留一个小规模真人对照组，把产出标注为假设，并在模型或市场变化时重复回测。"}},{"@type":"Question","name":"合成用户画像应该基于哪些数据构建？","acceptedAnswer":{"@type":"Answer","text":"尽可能使用你自己的第一方数据：过去的调查答卷、CRM 和交易记录、细分研究、客户访谈，以及真实受众发布和回应内容的证据。Bain 指出，专有数据比模型选择更重要。仅基于公开人口统计数据构建的用户画像，往往会给出刻板的答案，在小众或难以触达的细分人群上尤其如此。"}},{"@type":"Question","name":"在大型营销团队中，合成研究应该由谁负责？","acceptedAnswer":{"@type":"Answer","text":"应由洞察或研究职能负责，营销运营和法务提供意见。职责包括：决定合成证据可以支持哪些决策，维护记录数据来源和验证得分的用户画像登记册，以及为创意测试制定规则，避免团队只是针对模拟样本的偏好做优化。"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Defy","item":"https://defygroup.ai/"},{"@type":"ListItem","position":2,"name":"洞察","item":"https://defygroup.ai/blog/zh/"},{"@type":"ListItem","position":3,"name":"企业受众研究中的合成用户画像：哪里有帮助，哪里会误导","item":"https://defygroup.ai/blog/zh/synthetic-personas-audience-research/"}]}</script>
+
+</head>
+<body>
+<a class="skip" href="#main">本页目录</a>
+<header class="dh">
+  <div class="wrap dh-in">
+    <a class="dh-logo" href="/#main" aria-label="Defy — 首页"><img src="/assets/img/defy-logo-black.svg" alt="Defy" width="86" height="37"></a>
+    <nav class="dh-nav" aria-label="Primary">
+      <a href="/#main">首页</a>
+      <a href="/#platform">平台</a>
+      <a href="/#clients">客户</a>
+      <a href="/#team">团队</a>
+      <a href="/blog/zh/" class="on">洞察</a>
+    </nav>
+    <div class="dh-r">
+      <a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_header'})}catch(e){}">登录</a>
+      <a data-defy-book data-loc="blog_header" class="btn btn-r" href="https://calendly.com/harry-defygroup/30min" target="_blank" rel="noopener" onclick="try{gtag('event','contact_click',{location:'blog_header'})}catch(e){}">预约演示</a>
+      <button class="menu" aria-label="Menu" aria-expanded="false" onclick="var n=document.querySelector('.dh-nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">☰</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<article class="wrap" itemscope itemtype="https://schema.org/BlogPosting">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/#main">首页</a><span>/</span><a href="/blog/zh/">洞察</a><span>/</span><span>企业级 AI</span></nav>
+  <header class="a-head">
+    <div class="eyebrow">企业级 AI</div>
+    <h1 itemprop="headline">企业受众研究中的合成用户画像：哪里有帮助，哪里会误导<span class="sq"></span></h1>
+    <p class="dek" itemprop="description">合成用户画像能把一个月的受众研究压缩到一个下午。最新证据表明，它们擅长提出假设，却不擅长验证假设。</p>
+    <div class="a-meta">
+      <span itemprop="author" itemscope itemtype="https://schema.org/Person"><b><a href="https://www.linkedin.com/in/kairos-labs/" rel="author noopener" target="_blank" itemprop="url"><span itemprop="name">Dr. C. Daniel Onishchenko</span></a></b> · <span itemprop="jobTitle">Defy 研究与数据科学负责人</span></span>
+      <span>发布于 <time datetime="2026-11-11T10:20:00+08:00" itemprop="datePublished">2026年11月11日</time></span>
+      <span>6 分钟阅读</span>
+      <span class="langs"><details class="lsw"><summary aria-label="语言: 简体中文"><svg class="lsw-g" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span>简体中文</span></summary><div class="lsw-p"><div class="lsw-h">其他语言版本</div><a href="/blog/synthetic-personas-audience-research/" hreflang="en" lang="en">English</a><a href="/blog/fr/synthetic-personas-audience-research/" hreflang="fr" lang="fr">Français</a><a href="/blog/de/synthetic-personas-audience-research/" hreflang="de" lang="de">Deutsch</a><a href="/blog/es/synthetic-personas-audience-research/" hreflang="es" lang="es">Español</a><a href="/blog/pt/synthetic-personas-audience-research/" hreflang="pt-BR" lang="pt-BR">Português</a><a href="/blog/it/synthetic-personas-audience-research/" hreflang="it" lang="it">Italiano</a><a href="/blog/nl/synthetic-personas-audience-research/" hreflang="nl" lang="nl">Nederlands</a><a href="/blog/pl/synthetic-personas-audience-research/" hreflang="pl" lang="pl">Polski</a><a href="/blog/zh/synthetic-personas-audience-research/" hreflang="zh-Hans" lang="zh-Hans" aria-current="true">简体中文</a><a href="/blog/zh-hant/synthetic-personas-audience-research/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/blog/ja/synthetic-personas-audience-research/" hreflang="ja" lang="ja">日本語</a><a href="/blog/ko/synthetic-personas-audience-research/" hreflang="ko" lang="ko">한국어</a><a href="/blog/hi/synthetic-personas-audience-research/" hreflang="hi" lang="hi">हिन्दी</a><a href="/blog/id/synthetic-personas-audience-research/" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/blog/vi/synthetic-personas-audience-research/" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/blog/th/synthetic-personas-audience-research/" hreflang="th" lang="th">ไทย</a></div></details></span>
+    </div>
+  </header>
+  <figure class="hero-fig"><picture><source type="image/webp" srcset="/assets/blog/hero/d80-768.webp 768w, /assets/blog/hero/d80-1536.webp 1536w" sizes="(max-width:1300px) 100vw, 1176px"><img src="/assets/blog/hero/d80.jpg" alt="黑白照片：工作台上一排一模一样的木制美术人偶，其中一个挂着一枚红色小方形标签。" width="1536" height="1024" fetchpriority="high" itemprop="image"></picture></figure>
+  <div class="layout">
+    <div class="col">
+      <section class="qbox answer-box" aria-label="这篇文章回答的问题">
+        <div class="eyebrow">这篇文章回答的问题</div>
+        <p class="q">“企业受众研究能信任合成用户画像吗？怎样使用才不会被误导？”</p>
+        <p class="ans"><b>简短回答</b>可以信任合成用户画像快速提出和缩小假设范围，但不能用它取代对真实人群的测量。今年的独立研究发现，AI 受访者与人类调查结果相差两位数百分点，会抹平少数派观点，而且在营销人员最关心的细分人群上误差最大。用你自己的第一方数据为其打底，拿过去的研究做回测，涉及真金白银的决策则留给来自真人的证据。</p>
+      </section>
+      <section class="kt takeaways"><h2>要点速览</h2><ul><li>合成用户画像最适合用来提出假设、排定优先级，任何涉及预算的结论都应由真实客户来确认。</li><li>Pew Research Center发现，在近 300 个问题上，AI 生成的调查答案与人类结果平均相差 12 个百分点。</li><li>Research Live 报道的一项 Prolific 研究发现，与直接让模型给出总体分布相比，基于人口统计特征的用户画像使分布误差增至约三倍。</li><li>Bain 报告称，基于受访者层面历史数据构建的数字孪生，复现了此前一项联合分析研究约 90% 的关键结果，说明数据打底比模型本身更重要。</li><li>验证应检验答案分布和细分人群，而不只是看合成样本是否选出了与人类相同的胜出方案。</li></ul></section>
+      <div class="prose" itemprop="articleBody"><p>合成用户画像已经从大会演示走进了采购订单。代理商如今针对模拟人群做媒介规划，品牌在 AI 构建的客户样本上测试信息，调研供应商则出售整个细分人群的数字孪生。对于预算持平、又被要求加快节奏的企业营销团队来说，它的吸引力显而易见。</p><p>风险也同样明显。合成用户画像能随时流利地回答每一个问题，还不用支付实地调研费。这种流利很容易被误当成准确。今年出现了首批大规模独立测试，衡量这些工具与真实人群的偏差有多大，结果清楚地回答了它们在运营模式中应处于什么位置。</p>
+
+<h2 id="what-are-synthetic-personas-and-why-are-enterprise-teams-ado">什么是合成用户画像？为什么企业团队现在纷纷采用？</h2>
+<p>合成用户画像是一个经过提示或训练、以某类客户的身份作答的 AI 模型。简单的版本，是告诉一个大语言模型“你是一位住在曼彻斯特、34 岁的家长”。严肃的版本，则是基于你自己的调研、交易和 CRM 数据构建的数字孪生，经过调校以复现真实细分人群的行为。</p><p>采用速度很快。<a href="https://digiday.com/media-buying/media-buying-briefing-synthetic-audience-adoption-by-agencies-and-clients-takes-off/" rel="noopener" target="_blank">Digiday</a> 10 月报道，Goodway Group 正在媒介规划中使用由美国、英国和德国消费者组成的合成人群，而 Magnum、Vans 和 Kenvue 则把合成用户画像用于产品开发和策略制定。Kenvue 旗下的 Aveeno Body 表示，一份过去需要约 30 天的策略简报，现在只用了三天。研究人员也在行动：在 <a href="https://www.qualtrics.com/news/research-teams-not-using-ai-are-four-times-more-likely-lose-organizational-influence/" rel="noopener" target="_blank">Qualtrics</a> 对 3,000 多名市场研究专业人士的调查中，已采用合成数据的人里有 45% 称其为最可靠的数据来源，排在在线样本库之前。</p><p>最后这个数字是热衷者的自我报告，恰恰是那种需要检验的信心。速度是真实的，答案对不对则是另一个问题。</p>
+
+<h2 id="how-accurate-are-synthetic-personas-compared-with-real-respo">与真实受访者相比，合成用户画像有多准确？</h2>
+<p>没有它们表现出来的那么自信。9 月，<a href="https://www.pewresearch.org/data-labs/2026-09-30/can-ai-stand-in-for-human-survey-takers-not-really/" rel="noopener" target="_blank">Pew Research Center</a>发布了一项测试：在近 300 个问题上用 AI 模型替代其“美国趋势样本库”的受访者。AI 估计值平均偏差 12 个百分点，约 28% 的问题偏差超过 15 个百分点。</p><p>有三种模式值得每一位洞察负责人警惕：</p><ul><li><strong>细分人群更差。</strong>部分群体的误差比整体样本更大，包括共和党人（16.1 个百分点）和黑人成年人（15.1 个百分点）。</li><li><strong>多样性消失了。</strong>近一半的问题中，至少有一个选项没有任何 AI 受访者选择。模型把多数派观点当作近乎普遍的看法：它们估计 97% 的西班牙裔成年人至少有一定可能关注世界杯，而实际比例是 43%。</li><li><strong>误差无法预测。</strong>偏差因模型和时事而异，所以上个季度准确的用户画像，这个季度可能就错了。</li></ul><p>Pew 的结论毫不客气：报告标题问 AI 能否替代人类调查受访者，答案是“其实不能”。民意调查不同于品牌研究，但这些失效模式可以直接套用。营销细分本身就是细分人群，而有价值的洞察往往藏在被模型抹平的少数派观点里。</p>
+
+<h2 id="why-dont-richer-more-detailed-personas-fix-the-problem">为什么更丰富、更详细的用户画像解决不了问题？</h2>
+<p>直觉告诉我们，细节越多应该越真实，证据却并非如此。<a href="https://www.research-live.com/article/news/synthetic-respondents-cant-replace-human-measurement-finds-prolific-study/id/5152227" rel="noopener" target="_blank">Research Live</a> 报道了 Prolific 的一篇预印本论文：研究者先调查了 996 名美国参与者，再用细节程度逐步增加的模拟受访者去复现他们的答案。</p><p>用人口统计画像模拟个体——这是最常见的做法——与直接让模型给出总体分布相比，分布误差增至约三倍。加入真实访谈记录，能把用户画像塌缩成刻板答案的倾向减半，但仍然比不过不加任何背景信息的基线。让每个用户画像给出概率分布、而不是被迫选一个答案，可将误差降低 35% 到 48%。没有任何方法能比得上第二组真人样本。</p><p>研究还发现，在复现分布方面最差的方法，在预测最受欢迎答案方面却名列前茅。这对企业团队很重要，因为许多供应商的验证只检查合成样本是否选出了与人类相同的胜出概念。一个样本可以通过这项测试，却误判了每种观点有多少人持有、持有得有多坚定。在看到结果之前就选定验证指标，否则你会选那个让结果好看的。</p>
+
+<h2 id="where-do-synthetic-personas-genuinely-help-in-ai-audience-re">合成用户画像在 AI 受众研究中真正有用的地方在哪里？</h2>
+<p>在问题是方向性的、出错代价低、且用户画像以你自有数据为基础的地方。<a href="https://www.bain.com/insights/synthetic-customers-earn-their-stripes/" rel="noopener" target="_blank">Bain</a> 报告了一次回测：基于受访者层面历史数据构建的数字孪生，复现了此前一项大型联合分析研究约 90% 的关键结果，包括最具影响力的产品功能和正确的上市决策。它的建议是增强而非取代人工研究，并指出专有的第一方数据比模型选择更重要。</p><div class="tw"><table><thead><tr><th>使用场景</th><th>是否适合合成用户画像</th><th>行动前的验证</th></tr></thead><tbody><tr><td>筛选早期概念和信息</td><td>适合：把二十个创意缩小到五个</td><td>用真实客户测试候选名单</td></tr><tr><td>演练销售或利益相关方对话</td><td>适合：风险低、反馈快</td><td>轻度验证；对照通话记录检查</td></tr><tr><td>延伸过去的联合分析或定价研究</td><td>基于该研究数据构建时较合理</td><td>用预留结果进行回测</td></tr><tr><td>估算细分人群规模或份额</td><td>不适合：分布会漂移</td><td>必须使用真实样本</td></tr><tr><td>了解新的或难以触达的受众</td><td>较弱：可用于打底的数据最少</td><td>与真人开展定性研究</td></tr><tr><td>支出的最终是否决策</td><td>不适用</td><td>真人证据和市场实测</td></tr></tbody></table></div><p>规律很一致：离你现有的客户越远、离涉及预算的决策越近，合成答案能承载的分量就越小。我们在<a href="/blog/zh/synthetic-audiences-agencies-validation/">代理商如何让合成受众保持诚实</a>一文中探讨过代理商这一侧的情况。</p>
+
+<h2 id="how-should-we-validate-synthetic-personas-against-real-data">我们该如何用真实数据验证合成用户画像？</h2>
+<p>把验证视为能力的一部分，而不是一次性的供应商检查。给洞察团队或营销运营团队的一套实用步骤：</p><ol><li><strong>先打底，再提示。</strong>用你自己的调研、CRM、交易和社交数据构建用户画像，并记录每个画像所依据的数据来源。</li><li><strong>拿过去的研究回测。</strong>把一项已完成的人类研究在合成样本上重新跑一遍，逐题比较结果，然后再把它用于新工作。</li><li><strong>给分布打分，而不只看胜出者。</strong>衡量合成答案的分布与人类分布相差多远，同时看首选是否一致。</li><li><strong>检查你的目标细分人群。</strong>按每个优先细分单独报告误差；总体数字可能掩盖巨大的偏差。</li><li><strong>保留真人对照组。</strong>持续在合成研究的同时投放一个小规模真实样本，让漂移尽早显现。</li><li><strong>给每项产出贴上标签。</strong>在演示文稿和看板中把合成研究的发现标注为假设，以免有人把它当作实测事实引用。</li><li><strong>定期更新并重新测试。</strong>市场变化时重建用户画像，每次模型变更后都重复回测。</li></ol>
+
+<h2 id="who-should-own-synthetic-personas-in-the-marketing-operating">在营销运营模式中，合成用户画像应该由谁负责？</h2>
+<p>由洞察职能负责，并明确决策权限。如果没有负责人，合成研究会作为快速得到答案的捷径在品牌和媒介团队中蔓延，其产出开始出现在商业论证里，却没有任何关于它们如何产生的记录。</p><p>有三项治理要点值得写下来。第一，哪些决策可以单靠合成证据支持，哪些必须有真人数据。第二，建立用户画像登记册，记录每个画像的数据来源、最近一次验证得分和背后的模型。第三，为创意工作定一条规则。Mark Himmelsbach 在 <a href="https://www.marketingdive.com/news/synthetic-audiences-fall-short-what-marketers-need-to-know/833664/" rel="noopener" target="_blank">Marketing Dive</a> 撰文警告：如果团队必须在模拟样本上拿高分才能获批，他们就会学会迎合样本的偏好，作品也会向平均水平漂移。应该留一部分预算给模型不喜欢的创意。</p><p>数据打底是另一半。用户画像的质量取决于其背后的证据，而关于真实受众的最佳证据很多是公开的：你的客户和竞争对手的客户在发布、分享和回应什么。<a href="/#platform">Defy</a> 让这些证据保持结构化、可查询，从而在任何人据此行动之前，把合成假设与真实人群实际说过的话进行核对。想从更宏观的角度了解同一问题，请参阅<a href="/blog/zh/respondent-free-research-synthetic-personas/">无受访者研究</a>。</p></div>
+      <aside class="insight" aria-label="核心洞察"><div class="eyebrow">核心洞察</div><blockquote>合成用户画像，是一条通往“自信的平庸”的捷径。</blockquote><p>语言模型倾向于最常见的答案，所以它们快速而流利，却往往抹去了少数派观点，而差异化的洞察通常就藏在那里。</p></aside>
+      <section class="prop" aria-label="Defy 如何帮助您">
+        <div class="ph"><div class="eyebrow">Defy Monitor · Defy MCP · Growth Studio</div><h2>Defy 如何帮助您<span class="sq"></span></h2></div>
+        <div class="pb prose"><p>Defy 为企业营销团队的受众工作提供一个有据可依、可供核查的证据基础，让合成假设可以对照真实人群发布和回应的内容进行检验。</p><ul><li><strong>Defy Monitor</strong> 收录你的品牌、竞争对手和所在品类的帖子与广告，理解每条内容在说什么、面向谁、效果如何，并按帖子类型、互动、受众和叙事进行分类。</li><li><strong>Defy MCP</strong> 让团队在 Claude 里就这些数据随意提问，每条洞察都链接回背后的真实内容，让验证和审计追踪切实可行。</li><li><strong>Growth Studio 内部化赋能</strong>帮助你的团队编写技能、配置智能体并培训员工，让合成研究在受治理的工作流中运行。</li><li><strong>Growth Studio 托管服务</strong>把 Defy Monitor 接入你团队的 Claude，并加入策略师和创意人员与你一起推进工作。</li></ul><p>挑一项已完成的研究，在你的合成样本上重新跑一遍，然后带着发现的差距来和我们聊聊，如何用真实受众证据为用户画像打底。</p></div>
+        <div class="pa"><a data-defy-lead data-loc="article_prop" class="btn btn-r" href="mailto:talktous@defygroup.ai?subject=%E4%BC%81%E4%B8%9A%E5%8F%97%E4%BC%97%E7%A0%94%E7%A9%B6%E4%B8%AD%E7%9A%84%E5%90%88%E6%88%90%E7%94%A8%E6%88%B7%E7%94%BB%E5%83%8F%EF%BC%9A%E5%93%AA%E9%87%8C%E6%9C%89%E5%B8%AE%E5%8A%A9%EF%BC%8C%E5%93%AA%E9%87%8C%E4%BC%9A%E8%AF%AF%E5%AF%BC" onclick="try{gtag('event','contact_click',{location:'article_prop',article:'D80'})}catch(e){}">开始对话</a><a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'article_prop',article:'D80'})}catch(e){}">登录 Defy</a></div>
+      </section>
+      <section class="faq" aria-label="常见问题"><h2>常见问题</h2><details open><summary>营销中的合成用户画像是什么？</summary><p>合成用户画像是一个被设定为以某类客户身份作答的 AI 模型。简单版本是给大语言模型一段人口统计描述；更高级的版本通常称为数字孪生，基于企业自己的调研、CRM 和交易数据构建。营销人员用它们来测试概念、信息和定价思路，比与真人开展实地调研更快、更便宜。</p></details><details><summary>合成用户画像有多准确？</summary><p>准确度因数据打底和任务不同而差异很大。Pew Research Center发现，在近 300 个问题上，AI 受访者与人类调查结果平均相差 12 个百分点，部分细分人群误差更大。Bain 报告的一次回测中，基于受访者层面数据构建的数字孪生复现了此前一项研究约 90% 的关键结果。经过数据打底和验证的用户画像，表现远好于通用画像。</p></details><details><summary>合成用户画像能取代传统市场调研吗？</summary><p>对于涉及真实预算的决策，不能。现有证据显示，合成受访者会抹平少数派观点，在细分人群上出现漂移，而且在 Prolific 的研究中没有任何方法能比得上第二组真人样本。它们最适合用来快速提出和筛选假设，让人工研究集中在最重要的问题和出错代价最高的决策上。</p></details><details><summary>如何验证合成用户画像？</summary><p>把一项已完成的人类研究在合成样本上重新跑一遍，逐题比较答案。不仅看首选是否一致，还要衡量答案分布相差多远，并按每个优先细分报告误差。在合成研究的同时持续保留一个小规模真人对照组，把产出标注为假设，并在模型或市场变化时重复回测。</p></details><details><summary>合成用户画像应该基于哪些数据构建？</summary><p>尽可能使用你自己的第一方数据：过去的调查答卷、CRM 和交易记录、细分研究、客户访谈，以及真实受众发布和回应内容的证据。Bain 指出，专有数据比模型选择更重要。仅基于公开人口统计数据构建的用户画像，往往会给出刻板的答案，在小众或难以触达的细分人群上尤其如此。</p></details><details><summary>在大型营销团队中，合成研究应该由谁负责？</summary><p>应由洞察或研究职能负责，营销运营和法务提供意见。职责包括：决定合成证据可以支持哪些决策，维护记录数据来源和验证得分的用户画像登记册，以及为创意测试制定规则，避免团队只是针对模拟样本的偏好做优化。</p></details></section>
+      <section class="srcs"><h2>参考来源</h2><ol><li><a href="https://www.pewresearch.org/data-labs/2026-09-30/can-ai-stand-in-for-human-survey-takers-not-really/" rel="noopener" target="_blank">Can AI Stand In for Human Survey-Takers? Not Really</a> — Pew Research Center, 2026-09-30</li><li><a href="https://www.research-live.com/article/news/synthetic-respondents-cant-replace-human-measurement-finds-prolific-study/id/5152227" rel="noopener" target="_blank">Synthetic respondents can&#39;t replace human measurement, finds Prolific study</a> — Research Live, 2026-08-24</li><li><a href="https://www.bain.com/insights/synthetic-customers-earn-their-stripes/" rel="noopener" target="_blank">Synthetic Customers Earn Their Stripes</a> — Bain &amp; Company, 2026-05-04</li><li><a href="https://digiday.com/media-buying/media-buying-briefing-synthetic-audience-adoption-by-agencies-and-clients-takes-off/" rel="noopener" target="_blank">Media Buying Briefing: Synthetic audience adoption by agencies and clients takes off</a> — Digiday, 2026-10-12</li><li><a href="https://www.marketingdive.com/news/synthetic-audiences-fall-short-what-marketers-need-to-know/833664/" rel="noopener" target="_blank">Synthetic audiences fall short: What marketers need to know</a> — Marketing Dive, 2026-11-10</li><li><a href="https://www.qualtrics.com/news/research-teams-not-using-ai-are-four-times-more-likely-lose-organizational-influence/" rel="noopener" target="_blank">Research Teams Not Using AI are Four Times More Likely to Lose Organizational Influence</a> — Qualtrics, 2025-11-17</li></ol></section>
+      <p class="note"><b>我们为什么写这篇</b>Pew 9 月对 AI 调查受访者的测试和 Prolific 的用户画像研究发布之际，正值代理商和品牌开始大规模采购合成受众，企业客户也开始问我们：到底该在多大程度上信任它们。</p>
+    </div>
+    <aside class="side"><div class="side-in">
+      <nav class="toc" aria-label="本页目录"><h4>本页目录</h4><a href="#what-are-synthetic-personas-and-why-are-enterprise-teams-ado">什么是合成用户画像？为什么企业团队现在纷纷采用？</a><a href="#how-accurate-are-synthetic-personas-compared-with-real-respo">与真实受访者相比，合成用户画像有多准确？</a><a href="#why-dont-richer-more-detailed-personas-fix-the-problem">为什么更丰富、更详细的用户画像解决不了问题？</a><a href="#where-do-synthetic-personas-genuinely-help-in-ai-audience-re">合成用户画像在 AI 受众研究中真正有用的地方在哪里？</a><a href="#how-should-we-validate-synthetic-personas-against-real-data">我们该如何用真实数据验证合成用户画像？</a><a href="#who-should-own-synthetic-personas-in-the-marketing-operating">在营销运营模式中，合成用户画像应该由谁负责？</a></nav>
+      <div class="side-cta"><h4>Defy</h4><p>准备好以小博大了吗？</p><a data-defy-lead data-loc="article_side" class="btn btn-r" href="mailto:talktous@defygroup.ai">开始对话</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener">登录 Defy</a></div>
+    </div></aside>
+  </div>
+</article>
+<section class="related"><div class="wrap"><h2>更多洞察<span class="sq"></span></h2>
+  <div class="grid"><a class="card" href="/blog/zh/ai-governance-marketing-teams/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d82-768.webp"><img src="/assets/blog/hero/d82.jpg" alt="黑白照片：一张整洁的书桌上，一张纸被长尾夹夹着，旁边放着一支笔，纸角贴着一张红色小方形便利贴。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">企业级 AI</div><h3>营销团队的 AI 治理：一份大家真正会遵守的实用政策</h3><p>一页纸的营销 AI 政策：欧盟《人工智能法》有哪些要求、何时需要标识 AI 内容，以及如何在不拖慢进度的前提下审批工作。</p><div class="meta"><span>7 分钟阅读</span></div></div></a><a class="card" href="/blog/zh/ai-transformation-marketing-roles-skills/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d78-768.webp"><img src="/assets/blog/hero/d78.jpg" alt="黑白照片：一架旧木梯斜靠在刷白的墙上，最下面几级横档缺失，梯脚旁的地面上有一块红色小方砖。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">企业级 AI</div><h3>营销职能的 AI 转型：岗位、技能与新的组织架构图</h3><p>AI 转型如何改变营销岗位：入门工作缩减、构建者与审批者、关键技能，以及真正见效的技能提升。</p><div class="meta"><span>6 分钟阅读</span></div></div></a><a class="card" href="/blog/zh/ai-media-buying-black-box-control/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d76-768.webp"><img src="/assets/blog/hero/d76.jpg" alt="黑白照片：一双手把索引卡塞进工作台上一台老式金属分拣机的槽口，卡片中夹着一张红色小方卡。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">企业级 AI</div><h3>企业 AI 媒介购买：如何掌控“黑箱”</h3><p>AI 媒介购买决定出价和版位。企业团队可以通过转化信号、创意、排除设置和增量测试守住控制权。</p><div class="meta"><span>7 分钟阅读</span></div></div></a></div>
+  <a class="btn btn-o" href="/blog/zh/">← 返回洞察首页</a><div style="height:60px"></div>
+</div></section>
+</main>
+<section class="cta" aria-label="Contact">
+  <h2>准备好以小博大了吗？</h2>
+  <p>来看看大型广告集团秘而不宣的智能体系。不推销——只聊聊。</p>
+  <div class="row"><a data-defy-lead data-loc="blog_cta" class="btn btn-w" href="mailto:talktous@defygroup.ai" onclick="try{gtag('event','contact_click',{location:'blog_cta'})}catch(e){}">开始对话</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_cta'})}catch(e){}">登录 Defy</a></div>
+</section>
+<footer class="df">
+  <div class="wrap">
+    <div class="df-grid">
+      <div><img src="/assets/img/defy-logo-white.svg" alt="Defy" width="104" height="45"><p>The insight &amp; automation platform for agencies that punch above their weight.</p></div>
+      <div><h4>Defy</h4><a href="/#main">首页</a><a href="/#platform">平台</a><a href="/#clients">客户</a><a href="/#team">团队</a></div>
+      <div class="df-langs"><h4>洞察</h4><a href="/blog/" hreflang="en">English</a><a href="/blog/fr/" hreflang="fr">Français</a><a href="/blog/de/" hreflang="de">Deutsch</a><a href="/blog/es/" hreflang="es">Español</a><a href="/blog/pt/" hreflang="pt-BR">Português</a><a href="/blog/it/" hreflang="it">Italiano</a><a href="/blog/nl/" hreflang="nl">Nederlands</a><a href="/blog/pl/" hreflang="pl">Polski</a><a href="/blog/zh/" hreflang="zh-Hans">简体中文</a><a href="/blog/zh-hant/" hreflang="zh-Hant">繁體中文</a><a href="/blog/ja/" hreflang="ja">日本語</a><a href="/blog/ko/" hreflang="ko">한국어</a><a href="/blog/hi/" hreflang="hi">हिन्दी</a><a href="/blog/id/" hreflang="id">Bahasa Indonesia</a><a href="/blog/vi/" hreflang="vi">Tiếng Việt</a><a href="/blog/th/" hreflang="th">ไทย</a></div>
+      <div><h4>联系</h4><a href="mailto:talktous@defygroup.ai">talktous@defygroup.ai</a><a href="https://cloud.defygroup.ai" rel="noopener">登录</a><a href="/llms.txt">llms.txt</a><a href="/blog/feed.xml">RSS</a></div>
+    </div>
+    <div class="df-bot"><span>© 2026 Defy Group Limited. 保留所有权利。</span><span>defygroup.ai</span></div>
+  </div>
+</footer>
+<script id="lsw-js">document.addEventListener("click",function(e){document.querySelectorAll("details.lsw[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open")})});document.addEventListener("keydown",function(e){if(e.key==="Escape")document.querySelectorAll("details.lsw[open]").forEach(function(d){d.removeAttribute("open");d.querySelector("summary").focus()})});</script>
+<script src="/assets/js/defy-contact.js" defer></script>
+</body>
+</html>

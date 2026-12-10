@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大規模 AI 個人化，又不失去顧客信任 | Defy</title>
+<meta name="description" content="AI 個人化如今能觸及每一位顧客，但信任才是極限。企業團隊如何運用第一方資料、同意機制、防護規則和測試來擴大規模。">
+<link rel="canonical" href="https://defygroup.ai/blog/zh-hant/ai-personalization-at-scale-trust/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Dr. C. Daniel Onishchenko">
+<meta name="theme-color" content="#0a0a0a">
+<meta name="keywords" content="AI 個人化, 大規模個人化, 第一方資料, CDP 顧客資料平台 AI, 同意管理, AI 行銷治理, 顧客信任">
+<link rel="alternate" hreflang="en" href="https://defygroup.ai/blog/ai-personalization-at-scale-trust/">
+<link rel="alternate" hreflang="fr" href="https://defygroup.ai/blog/fr/ai-personalization-at-scale-trust/">
+<link rel="alternate" hreflang="de" href="https://defygroup.ai/blog/de/ai-personalization-at-scale-trust/">
+<link rel="alternate" hreflang="es" href="https://defygroup.ai/blog/es/ai-personalization-at-scale-trust/">
+<link rel="alternate" hreflang="pt-BR" href="https://defygroup.ai/blog/pt/ai-personalization-at-scale-trust/">
+<link rel="alternate" hreflang="it" href="https://defygroup.ai/blog/it/ai-personalization-at-scale-trust/">
+<link rel="alternate" hreflang="nl" href="https://defygroup.ai/blog/nl/ai-personalization-at-scale-trust/">
+<link rel="alternate" hreflang="pl" href="https://defygroup.ai/blog/pl/ai-personalization-at-scale-trust/">
+<link rel="alternate" hreflang="zh-Hans" href="https://defygroup.ai/blog/zh/ai-personalization-at-scale-trust/">
+<link rel="alternate" hreflang="zh-Hant" href="https://defygroup.ai/blog/zh-hant/ai-personalization-at-scale-trust/">
+<link rel="alternate" hreflang="ja" href="https://defygroup.ai/blog/ja/ai-personalization-at-scale-trust/">
+<link rel="alternate" hreflang="ko" href="https://defygroup.ai/blog/ko/ai-personalization-at-scale-trust/">
+<link rel="alternate" hreflang="hi" href="https://defygroup.ai/blog/hi/ai-personalization-at-scale-trust/">
+<link rel="alternate" hreflang="id" href="https://defygroup.ai/blog/id/ai-personalization-at-scale-trust/">
+<link rel="alternate" hreflang="vi" href="https://defygroup.ai/blog/vi/ai-personalization-at-scale-trust/">
+<link rel="alternate" hreflang="th" href="https://defygroup.ai/blog/th/ai-personalization-at-scale-trust/">
+<link rel="alternate" hreflang="x-default" href="https://defygroup.ai/blog/ai-personalization-at-scale-trust/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Defy">
+<meta property="og:url" content="https://defygroup.ai/blog/zh-hant/ai-personalization-at-scale-trust/">
+<meta property="og:title" content="大規模推動 AI 個人化，又不失去顧客的信任">
+<meta property="og:description" content="AI 個人化如今能觸及每一位顧客，但信任才是極限。企業團隊如何運用第一方資料、同意機制、防護規則和測試來擴大規模。">
+<meta property="og:image" content="https://defygroup.ai/assets/blog/og/d72-zh-hant.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="大規模推動 AI 個人化，又不失去顧客的信任">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="nl_NL">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:locale:alternate" content="th_TH">
+<meta property="article:published_time" content="2026-10-18T08:24:00+08:00">
+<meta property="article:modified_time" content="2026-10-18T08:24:00+08:00">
+<meta property="article:author" content="https://www.linkedin.com/in/kairos-labs/">
+<meta property="article:section" content="企業級 AI">
+<meta property="article:tag" content="個人化">
+<meta property="article:tag" content="顧客信任">
+<meta property="article:tag" content="資料與同意">
+<meta property="article:tag" content="治理">
+<meta property="article:publisher" content="https://defygroup.ai/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="大規模推動 AI 個人化，又不失去顧客的信任">
+<meta name="twitter:description" content="AI 個人化如今能觸及每一位顧客，但信任才是極限。企業團隊如何運用第一方資料、同意機制、防護規則和測試來擴大規模。">
+<meta name="twitter:image" content="https://defygroup.ai/assets/blog/og/d72-zh-hant.jpg">
+<meta name="twitter:image:alt" content="大規模推動 AI 個人化，又不失去顧客的信任">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Defy Journal" href="/blog/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Defy 洞察" href="/blog/zh-hant/feed.xml">
+<link rel="alternate" type="text/plain" title="LLM index" href="/llms.txt">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LPDJLDH8ZT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LPDJLDH8ZT');
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,800;0,900;1,400;1,900&amp;family=DM+Sans:wght@400;500;700&amp;display=swap&amp;family=Noto+Sans+TC:wght@400;500;700&amp;family=Noto+Serif+TC:wght@700;900" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/defy-blog.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://defygroup.ai/blog/zh-hant/ai-personalization-at-scale-trust/#article","url":"https://defygroup.ai/blog/zh-hant/ai-personalization-at-scale-trust/","mainEntityOfPage":"https://defygroup.ai/blog/zh-hant/ai-personalization-at-scale-trust/","headline":"大規模推動 AI 個人化，又不失去顧客的信任","alternativeHeadline":"大規模 AI 個人化，又不失去顧客信任","description":"AI 個人化如今能觸及每一位顧客，但信任才是極限。企業團隊如何運用第一方資料、同意機制、防護規則和測試來擴大規模。","abstract":"AI 個人化能擴大到什麼程度，取決於顧客看得見多少價值、對背後的資料有多信任。以在清楚同意下蒐集的第一方資料為基礎，說明顧客為什麼會看到這些內容，不讓敏感的推論進入自動化目標設定，並在重要之處標示 AI。接著讓每一段旅程都與保留對照組比較測試，並在追蹤轉換的同時追蹤退出、取消訂閱和客訴。","image":["https://defygroup.ai/assets/blog/og/d72-zh-hant.jpg","https://defygroup.ai/assets/blog/hero/d72.jpg"],"datePublished":"2026-10-18T08:24:00+08:00","dateModified":"2026-10-18T08:24:00+08:00","inLanguage":"zh-Hant","author":{"@type":"Person","name":"Dr. C. Daniel Onishchenko","jobTitle":"Defy 研究與資料科學負責人","url":"https://www.linkedin.com/in/kairos-labs/","sameAs":["https://www.linkedin.com/in/kairos-labs/"],"worksFor":{"@type":"Organization","@id":"https://defygroup.ai/#org","name":"Defy"}},"publisher":{"@type":"Organization","@id":"https://defygroup.ai/#org","name":"Defy","legalName":"Defy Group Limited","url":"https://defygroup.ai/","logo":{"@type":"ImageObject","url":"https://defygroup.ai/apple-touch-icon.png","width":180,"height":180}},"articleSection":"企業級 AI","keywords":"AI 個人化, 大規模個人化, 第一方資料, CDP 顧客資料平台 AI, 同意管理, AI 行銷治理, 顧客信任","wordCount":1692,"timeRequired":"PT7M","isPartOf":{"@type":"Blog","@id":"https://defygroup.ai/blog/zh-hant/#blog","name":"Defy — Defy 洞察"},"about":[{"@type":"Thing","name":"個人化"},{"@type":"Thing","name":"顧客信任"},{"@type":"Thing","name":"資料與同意"},{"@type":"Thing","name":"治理"}],"citation":[{"@type":"CreativeWork","name":"Gartner Marketing Survey Finds 35% of Consumers Rely on Influencers Less Due to AI","url":"https://www.gartner.com/en/newsroom/press-releases/2026-09-22-gartner-marketing-survuey-finds-35-percent-of-consumers-rely-on-influencers-less-due-to-ai","datePublished":"2026-09-22","publisher":{"@type":"Organization","name":"Gartner"}},{"@type":"CreativeWork","name":"Gartner Marketing Survey Finds 50% of Consumers Prefer Brands That Avoid Using GenAI in Consumer-Facing Content","url":"https://www.gartner.com/en/newsroom/press-releases/2026-03-16-gartner-marketing-survey-finds-50-percent-of-consumers-prefer-brands-that-avoid-using-genai-in-consumer-facing-content0","datePublished":"2026-03-16","publisher":{"@type":"Organization","name":"Gartner"}},{"@type":"CreativeWork","name":"Gartner Predicts 60% of Brands Will Use Agentic AI to Deliver Streamlined One-to-One Interactions by 2028","url":"https://www.gartner.com/en/newsroom/press-releases/2026-01-15-gartner-predicts-60-percent-of-brands-will-use-agentic-ai-to-deliver-streamlined-one-to-one-interactions-by-2028","datePublished":"2026-01-15","publisher":{"@type":"Organization","name":"Gartner"}},{"@type":"CreativeWork","name":"In the AI Era, Trust Scarcity Is Rewriting the Rules of Brand Growth","url":"https://www.gartner.com/en/newsroom/press-releases/2026-05-12-in-the-ai-era-trust-scarcity-is-rewriting-the-rules-of-brand-growth","datePublished":"2026-05-12","publisher":{"@type":"Organization","name":"Gartner"}},{"@type":"CreativeWork","name":"Amperity Research Finds AI Is Rewriting the Rules of Consumer Loyalty","url":"https://amperity.com/announcements/amperity-research-finds-ai-is-rewriting-the-rules-of-consumer-loyalty","datePublished":"2026-06-17","publisher":{"@type":"Organization","name":"Amperity"}},{"@type":"CreativeWork","name":"The surprising economics of B2B growth: The new survival threshold—and what it takes to thrive","url":"https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-surprising-economics-of-b2b-growth-the-new-survival-threshold-and-what-it-takes-to-thrive","datePublished":"2026-05-28","publisher":{"@type":"Organization","name":"McKinsey & Company"}}],"speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer-box",".takeaways"]},"translationOfWork":{"@id":"https://defygroup.ai/blog/ai-personalization-at-scale-trust/#article"},"audience":{"@type":"BusinessAudience","audienceType":"Enterprise marketing teams"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"zh-Hant","mainEntity":[{"@type":"Question","name":"什麼是行銷中的 AI 個人化？","acceptedAnswer":{"@type":"Answer","text":"AI 個人化運用機器學習和生成式 AI，針對個別顧客或小型分眾量身調整內容、優惠、時機和通路。預測模型判斷每個人可能想要什麼，生成式模型則產出各種版本。在企業規模下，它可涵蓋電子郵件、廣告、網站、App 和客服。它的限制與其說來自技術，不如說來自資料品質、同意機制和顧客信任。"}},{"@type":"Question","name":"為什麼顧客會覺得某些個人化令人毛骨悚然？","acceptedAnswer":{"@type":"Answer","text":"當個人化暴露出品牌知道顧客並未有意分享的事情，或觸及健康、金錢或人生大事等敏感領域時，就會讓人覺得毛骨悚然。Amperity 2026 年的調查發現，58% 的美國消費者在遇到侵入性個人化後，較不可能選擇該品牌。根據顧客明確告知的偏好做個人化，並說明推薦背後的原因，可以減少這種反應。"}},{"@type":"Question","name":"顧客資料平台在 AI 個人化中扮演什麼角色？","acceptedAnswer":{"@type":"Answer","text":"顧客資料平台把第一方資料整合成 AI 模型和通路都能使用的顧客檔案。就信任而言，它最重要的工作是讓同意和目的資訊跟著資料走，讓每一個分眾、模型和訊息都尊重每位顧客的同意範圍。一個能整合檔案、卻在過程中遺失同意狀態的 CDP，只會增加風險，而不是降低風險。"}},{"@type":"Question","name":"品牌應該標示 AI 生成的個人化內容嗎？","acceptedAnswer":{"@type":"Answer","text":"在對顧客可能重要的地方，應該。在 Gartner 的一份消費者調查中，78% 的受訪者認為明確標示 AI 生成內容是維持信任非常重要或最重要的因素。標示對助理、對話，以及顧客可能以為是真人撰寫的內容最為重要。請在各通路議定一致的標示慣例，而不是交由各團隊自行決定。"}},{"@type":"Question","name":"如何衡量個人化是否正在損害信任？","acceptedAnswer":{"@type":"Answer","text":"在商業訊號旁邊追蹤信任訊號。有用的衡量項目包括退出率和取消訂閱率、客訴、偏好設定中心的變更，以及撤回同意的顧客比例，並全部與接受非個人化體驗的保留對照組比較。如果轉換上升而這些訊號惡化，代表這段旅程正在預支未來的互動，應在擴大規模之前先加以調整。"}},{"@type":"Question","name":"只用第一方資料能做到大規模個人化嗎？","acceptedAnswer":{"@type":"Answer","text":"對多數企業旅程來說可以。購買紀錄、站內行為、明確告知的偏好和客服互動，都能在不依賴第三方追蹤的情況下，支撐相關的推薦、時機和內容。限制通常在於資料品質，以及跨系統整合資料。在第一方資料不足之處，可以先用品類和受眾研究支撐分眾層級的個人化，直到顧客分享更多資訊。"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Defy","item":"https://defygroup.ai/"},{"@type":"ListItem","position":2,"name":"洞察","item":"https://defygroup.ai/blog/zh-hant/"},{"@type":"ListItem","position":3,"name":"大規模推動 AI 個人化，又不失去顧客的信任","item":"https://defygroup.ai/blog/zh-hant/ai-personalization-at-scale-trust/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">本頁目錄</a>
+<header class="dh">
+<div class="wrap dh-in">
+<a class="dh-logo" href="/#main" aria-label="Defy — 首頁"><img src="/assets/img/defy-logo-black.svg" alt="Defy" width="86" height="37"></a>
+<nav class="dh-nav" aria-label="Primary">
+<a href="/#main">首頁</a>
+<a href="/#platform">平臺</a>
+<a href="/#clients">客戶</a>
+<a href="/#team">團隊</a>
+<a href="/blog/zh-hant/" class="on">洞察</a>
+</nav>
+<div class="dh-r">
+<a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_header'})}catch(e){}">登入</a>
+<a data-defy-book data-loc="blog_header" class="btn btn-r" href="https://calendly.com/harry-defygroup/30min" target="_blank" rel="noopener" onclick="try{gtag('event','contact_click',{location:'blog_header'})}catch(e){}">預約演示</a>
+<button class="menu" aria-label="Menu" aria-expanded="false" onclick="var n=document.querySelector('.dh-nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">☰</button>
+</div>
+</div>
+</header>
+<main id="main">
+<article class="wrap" itemscope itemtype="https://schema.org/BlogPosting">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/#main">首頁</a><span>/</span><a href="/blog/zh-hant/">洞察</a><span>/</span><span>企業級 AI</span></nav>
+<header class="a-head">
+<div class="eyebrow">企業級 AI</div>
+<h1 itemprop="headline">大規模推動 AI 個人化，又不失去顧客的信任<span class="sq"></span></h1>
+<p class="dek" itemprop="description">生成式 AI 讓一對一行銷的製作成本變得很低，但顧客已對 AI 內容感到厭倦，也越來越在意自己的資料如何被使用。以下說明如何擴大個人化規模，同時保住他們的信任。</p>
+<div class="a-meta">
+<span itemprop="author" itemscope itemtype="https://schema.org/Person"><b><a href="https://www.linkedin.com/in/kairos-labs/" rel="author noopener" target="_blank" itemprop="url"><span itemprop="name">Dr. C. Daniel Onishchenko</span></a></b> · <span itemprop="jobTitle">Defy 研究與資料科學負責人</span></span>
+<span>釋出於 <time datetime="2026-10-18T08:24:00+08:00" itemprop="datePublished">2026年10月18日</time></span>
+<span>7 分鐘閱讀</span>
+<span class="langs"><details class="lsw"><summary aria-label="語言: 繁體中文"><svg class="lsw-g" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span>繁體中文</span></summary><div class="lsw-p"><div class="lsw-h">其他語言版本</div><a href="/blog/ai-personalization-at-scale-trust/" hreflang="en" lang="en">English</a><a href="/blog/fr/ai-personalization-at-scale-trust/" hreflang="fr" lang="fr">Français</a><a href="/blog/de/ai-personalization-at-scale-trust/" hreflang="de" lang="de">Deutsch</a><a href="/blog/es/ai-personalization-at-scale-trust/" hreflang="es" lang="es">Español</a><a href="/blog/pt/ai-personalization-at-scale-trust/" hreflang="pt-BR" lang="pt-BR">Português</a><a href="/blog/it/ai-personalization-at-scale-trust/" hreflang="it" lang="it">Italiano</a><a href="/blog/nl/ai-personalization-at-scale-trust/" hreflang="nl" lang="nl">Nederlands</a><a href="/blog/pl/ai-personalization-at-scale-trust/" hreflang="pl" lang="pl">Polski</a><a href="/blog/zh/ai-personalization-at-scale-trust/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="/blog/zh-hant/ai-personalization-at-scale-trust/" hreflang="zh-Hant" lang="zh-Hant" aria-current="true">繁體中文</a><a href="/blog/ja/ai-personalization-at-scale-trust/" hreflang="ja" lang="ja">日本語</a><a href="/blog/ko/ai-personalization-at-scale-trust/" hreflang="ko" lang="ko">한국어</a><a href="/blog/hi/ai-personalization-at-scale-trust/" hreflang="hi" lang="hi">हिन्दी</a><a href="/blog/id/ai-personalization-at-scale-trust/" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/blog/vi/ai-personalization-at-scale-trust/" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/blog/th/ai-personalization-at-scale-trust/" hreflang="th" lang="th">ไทย</a></div></details></span>
+</div>
+</header>
+<figure class="hero-fig"><picture><source type="image/webp" srcset="/assets/blog/hero/d72-768.webp 768w, /assets/blog/hero/d72-1536.webp 1536w" sizes="(max-width:1300px) 100vw, 1176px"><img src="/assets/blog/hero/d72.jpg" alt="黑白照片：裁縫工作檯上放著捲尺、裁縫粉片和紙型，還有一小塊紅色方形布料樣本。" width="1536" height="1024" fetchpriority="high" itemprop="image"></picture></figure>
+<div class="layout">
+<div class="col">
+<section class="qbox answer-box" aria-label="這篇文章回答的問題">
+<div class="eyebrow">這篇文章回答的問題</div>
+<p class="q">“我們如何在各個通路擴大 AI 個人化的規模，又不失去顧客的信任？”</p>
+<p class="ans"><b>簡短回答</b>AI 個人化能擴大到什麼程度，取決於顧客看得見多少價值、對背後的資料有多信任。以在清楚同意下蒐集的第一方資料為基礎，說明顧客為什麼會看到這些內容，不讓敏感的推論進入自動化目標設定，並在重要之處標示 AI。接著讓每一段旅程都與保留對照組比較測試，並在追蹤轉換的同時追蹤退出、取消訂閱和客訴。</p>
+</section>
+<section class="kt takeaways"><h2>要點速覽</h2><ul><li>Gartner 發現，57% 的美國消費者表示 AI 生成的品牌內容讓他們整體上更不信任品牌訊息。</li><li>在 Amperity 2026 年的調查中，58% 的美國消費者表示令人不舒服的個人化讓他們較不可能選擇該品牌，而 78% 在信任資料使用方式時會更積極互動。</li><li>在顧客明確告訴你的資訊上做最顯眼的個人化，並說明每項推薦背後的原因。</li><li>為每一條個人化防護規則指定負責人和測試方式，從同意檢查到緊急停止開關都一樣。</li><li>每一個轉換指標都要搭配一個信任指標，例如退出率、取消訂閱或客訴。</li></ul></section>
+<div class="prose" itemprop="articleBody"><p>AI 個人化承諾讓每位顧客都收到量身打造的訊息。生成式模型能為一封電子郵件、一則廣告或一個到達頁面寫出上千個版本，代理式工具則能決定每個人看到哪一個。對大規模個人化而言，技術已不再是限制，信任才是。</p><p>顧客對 AI 製作的內容日益厭倦，也越來越留意自己的資料如何被使用。對企業行銷團隊來說，這改變了問題本身。問題不再是「我們能個人化到什麼程度？」，而是「顧客能接受什麼？我們又要如何證明自己沒有越界？」本文涵蓋價值交換、同意與資料基礎，以及讓大型團隊能做個人化、又不耗盡辛苦累積之信任的防護規則和測試。</p>
+
+<h2 id="why-are-customers-wary-of-ai-personalization-right-now">為什麼顧客現在對 AI 個人化心存戒備？</h2>
+<p>因為他們看到大量的 AI 內容，而且大多不喜歡。<a href="https://www.gartner.com/en/newsroom/press-releases/2026-09-22-gartner-marketing-survuey-finds-35-percent-of-consumers-rely-on-influencers-less-due-to-ai" rel="noopener" target="_blank">Gartner</a> 在 9 月發表一份針對 1,006 名美國消費者的調查，發現 65% 認為品牌製作了太多 AI 生成的行銷內容，57% 表示 AI 生成的品牌內容讓他們整體上更不信任品牌訊息。今年稍早，<a href="https://www.gartner.com/en/newsroom/press-releases/2026-03-16-gartner-marketing-survey-finds-50-percent-of-consumers-prefer-brands-that-avoid-using-genai-in-consumer-facing-content0" rel="noopener" target="_blank">Gartner</a> 也指出，一半的美國消費者寧可選擇在面向消費者的內容中不使用生成式 AI 的品牌，68% 經常懷疑自己看到的內容是否真實。</p><p>英國的情況也指向同一方向。<a href="https://www.gartner.com/en/newsroom/press-releases/2026-05-12-in-the-ai-era-trust-scarcity-is-rewriting-the-rules-of-brand-growth" rel="noopener" target="_blank">Gartner</a> 發現，60% 的英國消費者信任大品牌，低於 2021 年的 70%。</p><p>這些都不代表顧客排斥相關性，而是代表他們現在同時從兩個面向評判個人化：這對我有用嗎？我相信它的製作方式嗎？一則根據某人上個月購買紀錄發出的提醒，兩關都能通過。一則提到對方從未有意分享之事、語氣又有點不對勁的生成訊息，則兩關都過不了。</p><p>Gartner 的 Emily Weiss 這樣總結：「行銷人員應該把生成式 AI 視為一項信任決策，就像它是一項技術決策一樣。」對個人化來說，信任決策要擺在前面。</p>
+
+<h2 id="what-makes-personalisation-feel-helpful-rather-than-creepy">什麼樣的個人化讓人覺得貼心，而不是毛骨悚然？</h2>
+<p>看得見的價值交換。當顧客能看到自己給出了什麼、換回了什麼，並且知道自己本可以拒絕時，他們就會接受個人化。當個人化暴露出品牌知道某些他們並未有意分享的事情時，他們就會排斥。</p><p>顧客資料平台供應商 <a href="https://amperity.com/announcements/amperity-research-finds-ai-is-rewriting-the-rules-of-consumer-loyalty" rel="noopener" target="_blank">Amperity</a> 的研究呈現了這種拉鋸。在其 2026 年 5 月對 1,000 名美國消費者的調查中，72% 表示個人化體驗在選擇品牌時很重要，但 58% 表示侵入性或令人不舒服的個人化會讓他們較不可能選擇該品牌。而 78% 表示，當他們信任自己資料的使用方式時，更可能與個人化體驗互動。</p><p>幾條經驗法則可以區分兩者：</p><ul><li><strong>明確告知勝過推論得出。</strong>在顧客告訴你的資訊上做最顯眼的個人化，例如偏好、尺寸和興趣；對你推論出來的資訊則要更謹慎。</li><li><strong>說明原因。</strong>「因為你買了跑鞋」讓人安心；一則看不出理由的推薦，感覺像是監視。</li><li><strong>遠離敏感推論。</strong>健康、財務煩惱和人生大事，除非顧客明確選擇加入，否則不應進入自動化目標設定。</li><li><strong>讓品牌語氣保持可辨識。</strong>生成的文案在大規模下會走樣，而聽起來不像你品牌的個人化，會抵銷它所增加的相關性。</li></ul>
+
+<h2 id="how-do-first-party-data-and-consent-support-personalisation">第一方資料和同意機制如何支撐大規模個人化？</h2>
+<p>它們是基礎，而不是文書作業。隨著第三方訊號越來越難使用，多數企業的個人化如今都建立在第一方資料上：顧客在你的網站和 App 上做了什麼、買了什麼，以及直接告訴你什麼。只有當這些資料是在顧客理解的同意下蒐集，而且你的系統記得每個人同意了什麼時，它才是資產。</p><p>這正是顧客資料平台 AI 成為助力或負債的分水嶺。一個能整合個人檔案、卻無法把同意狀態傳遞到每個模型、分眾和通路的 CDP，會在大規模下製造風險。每一項新的 AI 資料用途，都應該對照顧客當初同意的目的加以檢查。</p><p>無論如何，投資都在往這個方向走。<a href="https://www.gartner.com/en/newsroom/press-releases/2026-01-15-gartner-predicts-60-percent-of-brands-will-use-agentic-ai-to-deliver-streamlined-one-to-one-interactions-by-2028" rel="noopener" target="_blank">Gartner</a> 預測，到 2028 年將有 60% 的品牌使用代理式 AI 提供流暢的一對一互動，並將強健的資料治理和清楚標示 AI 生成內容列為品牌必須具備的條件。在 Gartner 一份相關的消費者調查中，78% 的受訪者認為明確標示 AI 內容是維持信任非常重要或最重要的因素。在 B2B 方面，<a href="https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-surprising-economics-of-b2b-growth-the-new-survival-threshold-and-what-it-takes-to-thrive" rel="noopener" target="_blank">McKinsey</a> 2026 年的 B2B Pulse 研究發現，市場領先者部署一對一個人化的可能性是落後者的四倍，分別為 20% 和 5%。</p><p>規模化無論如何都會到來。它能否建立信任，取決於底下的基礎。我們先前的<a href="/blog/zh-hant/ad-personalisation-without-third-party-data/">不靠第三方資料的個人化廣告</a>一文，更詳細地探討了目標設定的部分。</p>
+
+<h2 id="what-guardrails-should-govern-ai-personalisation-in-a-large">大型組織應該用哪些防護規則來治理 AI 個人化？</h2>
+<p>只有當每一條防護規則都有負責人和測試方式，而不只是政策文件中的一行字時，它才會發揮作用。以下是我們預期大型行銷組織在擴大規模前應議定的一組規則：</p><div class="tw"><table><thead><tr><th>防護規則</th><th>實務上的意義</th><th>負責人</th><th>如何測試</th></tr></thead><tbody><tr><td>目的限制</td><td>每個資料欄位只用於顧客同意的目的</td><td>資料保護主管與行銷營運</td><td>每季對照同意紀錄稽核現行分眾</td></tr><tr><td>敏感類別</td><td>未經明確選擇加入，不得針對健康、財務或人生大事進行自動化目標設定</td><td>法務與品牌</td><td>上線前審查分眾定義和提示詞</td></tr><tr><td>AI 標示</td><td>在重要之處，顧客能分辨內容或助理是否由 AI 生成</td><td>品牌與顧客體驗</td><td>走一遍主要旅程，找出未標示的 AI 接觸點</td></tr><tr><td>品牌語氣與宣稱</td><td>生成的版本維持在語氣規範和核准宣稱的範圍內</td><td>品牌團隊</td><td>每週對照禁用宣稱清單抽樣審閱</td></tr><tr><td>可解釋性</td><td>每項推薦都能提出一個淺白且真實的理由</td><td>產品與 CRM</td><td>抽查所陳述的理由是否與實際使用的資料相符</td></tr><tr><td>緊急停止開關</td><td>任何活動或模型都能迅速暫停</td><td>行銷營運</td><td>重大上線前進行暫停演練</td></tr></tbody></table></div><p>讓清單短到大家記得住。六條經過測試的防護規則，勝過三十條只存在於簡報裡的規則。</p>
+
+<h2 id="how-do-you-roll-out-ai-personalisation-at-scale-without-losi">如何大規模推行 AI 個人化，又不失去信任？</h2>
+<p>一次一段旅程，並從一開始就內建信任測試。</p><ol><li><strong>從顧客的問題出發。</strong>挑選一段相關性明顯對顧客有幫助的旅程，例如補貨提醒或新手引導，而不是主要對你有幫助的旅程。</li><li><strong>盤點資料與同意。</strong>列出這個使用情境需要的每個欄位、它的來源，以及顧客同意了什麼。刪除任何你無法說明正當性的東西。</li><li><strong>用一句話寫出價值交換。</strong>「你告訴我們 X，我們為你做 Y。」如果你寫不出來，顧客也不會看見。</li><li><strong>分派防護規則。</strong>套用上表，每一行都指定一位負責人。</li><li><strong>與保留對照組比較測試。</strong>讓一組控制組維持非個人化的體驗，誠實地衡量提升幅度。</li><li><strong>在營收之外衡量信任訊號。</strong>追蹤退出、取消訂閱、客訴和偏好設定中心的變更，而不只是點擊和轉換。</li><li><strong>只在信任維持時擴大規模。</strong>等信任訊號在一個完整週期內保持穩定，再擴展到新的通路或受眾。</li></ol>
+
+<h2 id="how-should-you-measure-whether-personalisation-builds-or-spe">該如何衡量個人化是在累積信任，還是在消耗信任？</h2>
+<p>每一個商業指標都搭配一個信任指標。轉換提升告訴你，一段個人化旅程在這一季有效；退出率、取消訂閱、客訴，以及更改偏好設定的顧客比例，則告訴你它明年是否依然有效。如果提升幅度上升，退出率也在攀升，你就是在預支未來的注意力。</p><p><a href="https://www.gartner.com/en/newsroom/press-releases/2026-05-12-in-the-ai-era-trust-scarcity-is-rewriting-the-rules-of-brand-growth" rel="noopener" target="_blank">Gartner</a> 關於信任的指引主張採用人機協作的治理：稽核人在哪些地方監督、補充或推翻 AI，並找出只有人才能改變顧客想法的關鍵時刻。就個人化而言，這意味著由人負責規則、敏感邊界和上報處理，而由 AI 處理大量工作。</p><p>觀察市場也很值得，不要只看自己的資料。競爭對手的個人化活動以及大眾對它們的反應，是顧客覺得哪些貼心、哪些冒犯的早期訊號。<a href="/#platform">Defy</a> 維持一份即時、分類好的品牌、競品和品類內容全貌，讓團隊在擴大自己的規模之前，就能看出哪些敘事和格式能在哪些受眾身上獲得互動。如果你在缺乏顧客資料的情況下起步，我們的<a href="/blog/zh-hant/cold-start-ad-personalisation-public-personas/">沒有使用者資料也能做廣告個人化</a>一文是很有用的參考。</p></div>
+<aside class="insight" aria-label="核心洞察"><div class="eyebrow">核心洞察</div><blockquote>個人化在賺進營收之前，會先消耗信任。兩者都要編列預算。</blockquote><p>每一則個人化訊息，都在動用顧客對你如何使用其資料的信心。只衡量營收面，會把成本藏起來，直到退出和客訴讓它浮上檯面。</p></aside>
+<section class="prop" aria-label="Defy 如何幫助您">
+<div class="ph"><div class="eyebrow">Defy Monitor · Defy MCP · Growth Studio</div><h2>Defy 如何幫助您<span class="sq"></span></h2></div>
+<div class="pb prose"><p>Defy 協助企業行銷團隊，讓個人化建立在真實受眾反應的證據之上，並提供可追溯、可查核的洞察。</p><ul><li><strong>Defy Monitor</strong> 收錄你的品牌、競爭對手和所屬品類的貼文與廣告，並依貼文類型、互動、受眾和敘事分類。</li><li><strong>Defy MCP</strong> 讓團隊在 Claude 裡就這些資料提出任何問題，每一則洞察都連回背後的真實內容。</li><li><strong>Growth Studio 內部化賦能</strong>涵蓋技能撰寫、代理設定和團隊培訓，讓個人化工作在你自己的治理範圍內運作。</li><li><strong>Growth Studio 代管服務</strong>把 Defy Monitor 接入你團隊的 Claude，並由真正的策略師、設計師和創意人員把發現轉化為活動。</li></ul><p>挑一段旅程，用一句話寫出它的價值交換，並在擴大規模之前，先看看競爭對手在同一個時刻做了什麼。</p></div>
+<div class="pa"><a data-defy-lead data-loc="article_prop" class="btn btn-r" href="mailto:talktous@defygroup.ai?subject=%E5%A4%A7%E8%A6%8F%E6%A8%A1%E6%8E%A8%E5%8B%95%20AI%20%E5%80%8B%E4%BA%BA%E5%8C%96%EF%BC%8C%E5%8F%88%E4%B8%8D%E5%A4%B1%E5%8E%BB%E9%A1%A7%E5%AE%A2%E7%9A%84%E4%BF%A1%E4%BB%BB" onclick="try{gtag('event','contact_click',{location:'article_prop',article:'D72'})}catch(e){}">開始對話</a><a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'article_prop',article:'D72'})}catch(e){}">登入 Defy</a></div>
+</section>
+<section class="faq" aria-label="常見問題"><h2>常見問題</h2><details open><summary>什麼是行銷中的 AI 個人化？</summary><p>AI 個人化運用機器學習和生成式 AI，針對個別顧客或小型分眾量身調整內容、優惠、時機和通路。預測模型判斷每個人可能想要什麼，生成式模型則產出各種版本。在企業規模下，它可涵蓋電子郵件、廣告、網站、App 和客服。它的限制與其說來自技術，不如說來自資料品質、同意機制和顧客信任。</p></details><details><summary>為什麼顧客會覺得某些個人化令人毛骨悚然？</summary><p>當個人化暴露出品牌知道顧客並未有意分享的事情，或觸及健康、金錢或人生大事等敏感領域時，就會讓人覺得毛骨悚然。Amperity 2026 年的調查發現，58% 的美國消費者在遇到侵入性個人化後，較不可能選擇該品牌。根據顧客明確告知的偏好做個人化，並說明推薦背後的原因，可以減少這種反應。</p></details><details><summary>顧客資料平台在 AI 個人化中扮演什麼角色？</summary><p>顧客資料平台把第一方資料整合成 AI 模型和通路都能使用的顧客檔案。就信任而言，它最重要的工作是讓同意和目的資訊跟著資料走，讓每一個分眾、模型和訊息都尊重每位顧客的同意範圍。一個能整合檔案、卻在過程中遺失同意狀態的 CDP，只會增加風險，而不是降低風險。</p></details><details><summary>品牌應該標示 AI 生成的個人化內容嗎？</summary><p>在對顧客可能重要的地方，應該。在 Gartner 的一份消費者調查中，78% 的受訪者認為明確標示 AI 生成內容是維持信任非常重要或最重要的因素。標示對助理、對話，以及顧客可能以為是真人撰寫的內容最為重要。請在各通路議定一致的標示慣例，而不是交由各團隊自行決定。</p></details><details><summary>如何衡量個人化是否正在損害信任？</summary><p>在商業訊號旁邊追蹤信任訊號。有用的衡量項目包括退出率和取消訂閱率、客訴、偏好設定中心的變更，以及撤回同意的顧客比例，並全部與接受非個人化體驗的保留對照組比較。如果轉換上升而這些訊號惡化，代表這段旅程正在預支未來的互動，應在擴大規模之前先加以調整。</p></details><details><summary>只用第一方資料能做到大規模個人化嗎？</summary><p>對多數企業旅程來說可以。購買紀錄、站內行為、明確告知的偏好和客服互動，都能在不依賴第三方追蹤的情況下，支撐相關的推薦、時機和內容。限制通常在於資料品質，以及跨系統整合資料。在第一方資料不足之處，可以先用品類和受眾研究支撐分眾層級的個人化，直到顧客分享更多資訊。</p></details></section>
+<section class="srcs"><h2>參考來源</h2><ol><li><a href="https://www.gartner.com/en/newsroom/press-releases/2026-09-22-gartner-marketing-survuey-finds-35-percent-of-consumers-rely-on-influencers-less-due-to-ai" rel="noopener" target="_blank">Gartner Marketing Survey Finds 35% of Consumers Rely on Influencers Less Due to AI</a> — Gartner, 2026-09-22</li><li><a href="https://www.gartner.com/en/newsroom/press-releases/2026-03-16-gartner-marketing-survey-finds-50-percent-of-consumers-prefer-brands-that-avoid-using-genai-in-consumer-facing-content0" rel="noopener" target="_blank">Gartner Marketing Survey Finds 50% of Consumers Prefer Brands That Avoid Using GenAI in Consumer-Facing Content</a> — Gartner, 2026-03-16</li><li><a href="https://www.gartner.com/en/newsroom/press-releases/2026-01-15-gartner-predicts-60-percent-of-brands-will-use-agentic-ai-to-deliver-streamlined-one-to-one-interactions-by-2028" rel="noopener" target="_blank">Gartner Predicts 60% of Brands Will Use Agentic AI to Deliver Streamlined One-to-One Interactions by 2028</a> — Gartner, 2026-01-15</li><li><a href="https://www.gartner.com/en/newsroom/press-releases/2026-05-12-in-the-ai-era-trust-scarcity-is-rewriting-the-rules-of-brand-growth" rel="noopener" target="_blank">In the AI Era, Trust Scarcity Is Rewriting the Rules of Brand Growth</a> — Gartner, 2026-05-12</li><li><a href="https://amperity.com/announcements/amperity-research-finds-ai-is-rewriting-the-rules-of-consumer-loyalty" rel="noopener" target="_blank">Amperity Research Finds AI Is Rewriting the Rules of Consumer Loyalty</a> — Amperity, 2026-06-17</li><li><a href="https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-surprising-economics-of-b2b-growth-the-new-survival-threshold-and-what-it-takes-to-thrive" rel="noopener" target="_blank">The surprising economics of B2B growth: The new survival threshold—and what it takes to thrive</a> — McKinsey &amp; Company, 2026-05-28</li></ol></section>
+<p class="note"><b>我們為什麼寫這篇</b>Gartner 在 9 月的調查發現，多數美國消費者認為品牌製作了太多 AI 生成的內容；而就在此時，企業團隊正被要求在每個通路推出 AI 個人化，因此我們寫下這篇文章。</p>
+</div>
+<aside class="side"><div class="side-in">
+<nav class="toc" aria-label="本頁目錄"><h4>本頁目錄</h4><a href="#why-are-customers-wary-of-ai-personalization-right-now">為什麼顧客現在對 AI 個人化心存戒備？</a><a href="#what-makes-personalisation-feel-helpful-rather-than-creepy">什麼樣的個人化讓人覺得貼心，而不是毛骨悚然？</a><a href="#how-do-first-party-data-and-consent-support-personalisation">第一方資料和同意機制如何支撐大規模個人化？</a><a href="#what-guardrails-should-govern-ai-personalisation-in-a-large">大型組織應該用哪些防護規則來治理 AI 個人化？</a><a href="#how-do-you-roll-out-ai-personalisation-at-scale-without-losi">如何大規模推行 AI 個人化，又不失去信任？</a><a href="#how-should-you-measure-whether-personalisation-builds-or-spe">該如何衡量個人化是在累積信任，還是在消耗信任？</a></nav>
+<div class="side-cta"><h4>Defy</h4><p>準備好以小博大了嗎？</p><a data-defy-lead data-loc="article_side" class="btn btn-r" href="mailto:talktous@defygroup.ai">開始對話</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener">登入 Defy</a></div>
+</div></aside>
+</div>
+</article>
+<section class="related"><div class="wrap"><h2>更多洞察<span class="sq"></span></h2>
+<div class="grid"><a class="card" href="/blog/zh-hant/marketing-mix-modelling-ai-era/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d74-768.webp"><img src="/assets/blog/hero/d74.jpg" alt="黑白照片：木桌上放著一台老式天平，旁邊散落著小黃銅砝碼，其中一個砝碼被一塊紅色方形小積木取代。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">企業級 AI</div><h3>AI 時代的行銷組合模型：點擊消失後，該如何衡量</h3><p>點擊消失之際，行銷組合模型重回主流。如何把開源 MMM、增量測試和 AI 整合成一套系統。</p><div class="meta"><span>7 分鐘閱讀</span></div></div></a><a class="card" href="/blog/zh-hant/ai-sales-agents-b2b-marketing-handoff/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d70-768.webp"><img src="/assets/blog/hero/d70.jpg" alt="黑白照片：田徑跑道上兩隻手正在交接接力棒，白色跑道線上躺著一塊紅色方形小磁磚。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">企業級 AI</div><h3>B2B 的 AI 銷售代理：重建行銷與業務之間的交接</h3><p>AI 銷售代理和 AI SDR 在 B2B 中能幫上什麼忙、哪些環節必須由人負責，以及如何重建行銷與業務之間的交接。</p><div class="meta"><span>7 分鐘閱讀</span></div></div></a><a class="card" href="/blog/zh-hant/ai-content-labelling-brand-safety/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d68-768.webp"><img src="/assets/blog/hero/d68.jpg" alt="黑白照片：桌上放著一疊沖印照片，最上面一張擱著一枚珠寶放大鏡，其中一張照片的角落貼著一張紅色方形小貼紙。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">企業級 AI</div><h3>AI 品牌安全與內容標示：企業行銷人員必須知道的事</h3><p>企業行銷人員需要了解的 AI 標示、C2PA 內容憑證、歐盟 AI 法案與深偽風險。</p><div class="meta"><span>8 分鐘閱讀</span></div></div></a></div>
+<a class="btn btn-o" href="/blog/zh-hant/">← 返回洞察首頁</a><div style="height:60px"></div>
+</div></section>
+</main>
+<section class="cta" aria-label="Contact">
+<h2>準備好以小博大了嗎？</h2>
+<p>來看看大型廣告集團秘而不宣的智慧體系。不推銷——只聊聊。</p>
+<div class="row"><a data-defy-lead data-loc="blog_cta" class="btn btn-w" href="mailto:talktous@defygroup.ai" onclick="try{gtag('event','contact_click',{location:'blog_cta'})}catch(e){}">開始對話</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_cta'})}catch(e){}">登入 Defy</a></div>
+</section>
+<footer class="df">
+<div class="wrap">
+<div class="df-grid">
+<div><img src="/assets/img/defy-logo-white.svg" alt="Defy" width="104" height="45"><p>The insight &amp; automation platform for agencies that punch above their weight.</p></div>
+<div><h4>Defy</h4><a href="/#main">首頁</a><a href="/#platform">平臺</a><a href="/#clients">客戶</a><a href="/#team">團隊</a></div>
+<div class="df-langs"><h4>洞察</h4><a href="/blog/" hreflang="en">English</a><a href="/blog/fr/" hreflang="fr">Français</a><a href="/blog/de/" hreflang="de">Deutsch</a><a href="/blog/es/" hreflang="es">Español</a><a href="/blog/pt/" hreflang="pt-BR">Português</a><a href="/blog/it/" hreflang="it">Italiano</a><a href="/blog/nl/" hreflang="nl">Nederlands</a><a href="/blog/pl/" hreflang="pl">Polski</a><a href="/blog/zh/" hreflang="zh-Hans">简体中文</a><a href="/blog/zh-hant/" hreflang="zh-Hant">繁體中文</a><a href="/blog/ja/" hreflang="ja">日本語</a><a href="/blog/ko/" hreflang="ko">한국어</a><a href="/blog/hi/" hreflang="hi">हिन्दी</a><a href="/blog/id/" hreflang="id">Bahasa Indonesia</a><a href="/blog/vi/" hreflang="vi">Tiếng Việt</a><a href="/blog/th/" hreflang="th">ไทย</a></div>
+<div><h4>聯絡</h4><a href="mailto:talktous@defygroup.ai">talktous@defygroup.ai</a><a href="https://cloud.defygroup.ai" rel="noopener">登入</a><a href="/llms.txt">llms.txt</a><a href="/blog/feed.xml">RSS</a></div>
+</div>
+<div class="df-bot"><span>© 2026 Defy Group Limited. 保留所有權利。</span><span>defygroup.ai</span></div>
+</div>
+</footer>
+<script id="lsw-js">document.addEventListener("click",function(e){document.querySelectorAll("details.lsw[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open")})});document.addEventListener("keydown",function(e){if(e.key==="Escape")document.querySelectorAll("details.lsw[open]").forEach(function(d){d.removeAttribute("open");d.querySelector("summary").focus()})});</script>
+<script src="/assets/js/defy-contact.js" defer></script>
+</body>
+</html>

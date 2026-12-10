@@ -32,3 +32,11 @@ All articles are dated 16 Oct 2026, the day they were produced. To stagger publi
 - Footer email links stay plain `mailto:`. Without JavaScript, the header button falls back to the Calendly page and the others to email.
 - Code: `/assets/js/defy-contact.js` (one script, no dependencies). Mark any element with `data-defy-lead` (form) or `data-defy-book` (calendar), plus optional `data-loc`, to reuse it. Deep links `#talk` and `#book` open the popups.
 - New GA events: `lead_form_open`, `generate_lead` (form sent), `book_call_click`, `book_call_open`, `book_call_scheduled` (Calendly booking confirmed). `contact_click` is unchanged.
+
+## 30 new articles for SMEs and enterprise teams (11 Dec 2026)
+- **D61–D90**, 15 for SMEs (section "SME growth") and 15 for enterprise marketing teams ("Enterprise AI"), on recent AI marketing trends and how AI is changing marketing work. Topics were chosen from Google Ads Keyword Planner and Google Trends (e.g. AI agents for small business, AI CRM, AI customer segmentation, enterprise AI, agentic AI, generative/answer engine optimization, Model Context Protocol, AI governance, marketing mix modelling, zero-click search).
+- Published every 3 days from 15 Sep to 11 Dec 2026. Every cited source is dated on or before its article's date.
+- Bylines with Person schema and LinkedIn links: Prof. Aleks Farseev (co-founder & CTO), Dr. C. Daniel Onishchenko (Head of Research & Data Science), Harry Sharpe (Sales Executive), Kaitlin Khu (Operations).
+- All 16 languages (480 pages), same template, GA, contact popups, canonical, hreflang, Open Graph/Twitter cards, BlogPosting + FAQPage + BreadcrumbList JSON-LD, speakable, answer-first layout, FAQ, sources.
+- New hero images (`/assets/blog/hero/d61–d90`, made with ElevenLabs in the house style) and 480 share images (`/assets/blog/og/d61–d90-<lang>.jpg`).
+- All 16 journal hubs: 90 articles, newest (D90) featured, new **SME growth** and **Enterprise AI** filters. RSS feeds, `sitemap.xml` (+480 URLs with hreflang and images), `llms.txt` and `llms-full.txt` updated.

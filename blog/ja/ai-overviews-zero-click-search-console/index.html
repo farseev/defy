@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ゼロクリック検索：Search ConsoleのAIクリック | Defy</title>
+<meta name="description" content="Search ConsoleでAIによる概要とAIモードのクリック数とCTRが見られるようになりました。ゼロクリック検索時代のデータの読み方と経営陣への報告方法を解説します。">
+<link rel="canonical" href="https://defygroup.ai/blog/ja/ai-overviews-zero-click-search-console/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Dr. C. Daniel Onishchenko">
+<meta name="theme-color" content="#0a0a0a">
+<meta name="keywords" content="ゼロクリック検索, AIによる概要 SEO, AIモード SEO, Search Console AI クリック, オーガニック CTR, 生成AI パフォーマンスレポート, SEO レポート">
+<link rel="alternate" hreflang="en" href="https://defygroup.ai/blog/ai-overviews-zero-click-search-console/">
+<link rel="alternate" hreflang="fr" href="https://defygroup.ai/blog/fr/ai-overviews-zero-click-search-console/">
+<link rel="alternate" hreflang="de" href="https://defygroup.ai/blog/de/ai-overviews-zero-click-search-console/">
+<link rel="alternate" hreflang="es" href="https://defygroup.ai/blog/es/ai-overviews-zero-click-search-console/">
+<link rel="alternate" hreflang="pt-BR" href="https://defygroup.ai/blog/pt/ai-overviews-zero-click-search-console/">
+<link rel="alternate" hreflang="it" href="https://defygroup.ai/blog/it/ai-overviews-zero-click-search-console/">
+<link rel="alternate" hreflang="nl" href="https://defygroup.ai/blog/nl/ai-overviews-zero-click-search-console/">
+<link rel="alternate" hreflang="pl" href="https://defygroup.ai/blog/pl/ai-overviews-zero-click-search-console/">
+<link rel="alternate" hreflang="zh-Hans" href="https://defygroup.ai/blog/zh/ai-overviews-zero-click-search-console/">
+<link rel="alternate" hreflang="zh-Hant" href="https://defygroup.ai/blog/zh-hant/ai-overviews-zero-click-search-console/">
+<link rel="alternate" hreflang="ja" href="https://defygroup.ai/blog/ja/ai-overviews-zero-click-search-console/">
+<link rel="alternate" hreflang="ko" href="https://defygroup.ai/blog/ko/ai-overviews-zero-click-search-console/">
+<link rel="alternate" hreflang="hi" href="https://defygroup.ai/blog/hi/ai-overviews-zero-click-search-console/">
+<link rel="alternate" hreflang="id" href="https://defygroup.ai/blog/id/ai-overviews-zero-click-search-console/">
+<link rel="alternate" hreflang="vi" href="https://defygroup.ai/blog/vi/ai-overviews-zero-click-search-console/">
+<link rel="alternate" hreflang="th" href="https://defygroup.ai/blog/th/ai-overviews-zero-click-search-console/">
+<link rel="alternate" hreflang="x-default" href="https://defygroup.ai/blog/ai-overviews-zero-click-search-console/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Defy">
+<meta property="og:url" content="https://defygroup.ai/blog/ja/ai-overviews-zero-click-search-console/">
+<meta property="og:title" content="ゼロクリック検索：大企業のチームはAIによる概要とAIモードのクリックをどう読むべきか">
+<meta property="og:description" content="Search ConsoleでAIによる概要とAIモードのクリック数とCTRが見られるようになりました。ゼロクリック検索時代のデータの読み方と経営陣への報告方法を解説します。">
+<meta property="og:image" content="https://defygroup.ai/assets/blog/og/d90-ja.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ゼロクリック検索：大企業のチームはAIによる概要とAIモードのクリックをどう読むべきか">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="nl_NL">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:locale:alternate" content="th_TH">
+<meta property="article:published_time" content="2026-12-11T08:30:00+08:00">
+<meta property="article:modified_time" content="2026-12-11T08:30:00+08:00">
+<meta property="article:author" content="https://www.linkedin.com/in/kairos-labs/">
+<meta property="article:section" content="エンタープライズAI">
+<meta property="article:tag" content="検索">
+<meta property="article:tag" content="AIによる概要">
+<meta property="article:tag" content="効果測定">
+<meta property="article:tag" content="Search Console">
+<meta property="article:tag" content="エンタープライズAI">
+<meta property="article:publisher" content="https://defygroup.ai/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ゼロクリック検索：大企業のチームはAIによる概要とAIモードのクリックをどう読むべきか">
+<meta name="twitter:description" content="Search ConsoleでAIによる概要とAIモードのクリック数とCTRが見られるようになりました。ゼロクリック検索時代のデータの読み方と経営陣への報告方法を解説します。">
+<meta name="twitter:image" content="https://defygroup.ai/assets/blog/og/d90-ja.jpg">
+<meta name="twitter:image:alt" content="ゼロクリック検索：大企業のチームはAIによる概要とAIモードのクリックをどう読むべきか">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Defy Journal" href="/blog/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Defyジャーナル" href="/blog/ja/feed.xml">
+<link rel="alternate" type="text/plain" title="LLM index" href="/llms.txt">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LPDJLDH8ZT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LPDJLDH8ZT');
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,800;0,900;1,400;1,900&amp;family=DM+Sans:wght@400;500;700&amp;display=swap&amp;family=Noto+Sans+JP:wght@400;500;700&amp;family=Noto+Serif+JP:wght@700;900" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/defy-blog.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://defygroup.ai/blog/ja/ai-overviews-zero-click-search-console/#article","url":"https://defygroup.ai/blog/ja/ai-overviews-zero-click-search-console/","mainEntityOfPage":"https://defygroup.ai/blog/ja/ai-overviews-zero-click-search-console/","headline":"ゼロクリック検索：大企業のチームはAIによる概要とAIモードのクリックをどう読むべきか","alternativeHeadline":"ゼロクリック検索：Search ConsoleのAIクリック","description":"Search ConsoleでAIによる概要とAIモードのクリック数とCTRが見られるようになりました。ゼロクリック検索時代のデータの読み方と経営陣への報告方法を解説します。","abstract":"新しいAIのクリック数とCTRは、追加の流入ではなく既存の検索流入の一部として扱い、トピックごとの表示回数やインプレッションシェアと合わせて読みましょう。GoogleはAIによる概要とAIモードをまとめて集計し、個別のクエリではなくクエリグループを表示するため、このデータはキーワード単位の目標ではなく、傾向とトピックのカバー状況の把握に使います。経営陣には、AIでの可視性、AI経由のクリック率、事業成果を、今設定したベースラインと比べて並べて報告しましょう。","image":["https://defygroup.ai/assets/blog/og/d90-ja.jpg","https://defygroup.ai/assets/blog/hero/d90.jpg"],"datePublished":"2026-12-11T08:30:00+08:00","dateModified":"2026-12-11T08:30:00+08:00","inLanguage":"ja","author":{"@type":"Person","name":"Dr. C. Daniel Onishchenko","jobTitle":"Defy リサーチ＆データサイエンス責任者","url":"https://www.linkedin.com/in/kairos-labs/","sameAs":["https://www.linkedin.com/in/kairos-labs/"],"worksFor":{"@type":"Organization","@id":"https://defygroup.ai/#org","name":"Defy"}},"publisher":{"@type":"Organization","@id":"https://defygroup.ai/#org","name":"Defy","legalName":"Defy Group Limited","url":"https://defygroup.ai/","logo":{"@type":"ImageObject","url":"https://defygroup.ai/apple-touch-icon.png","width":180,"height":180}},"articleSection":"エンタープライズAI","keywords":"ゼロクリック検索, AIによる概要 SEO, AIモード SEO, Search Console AI クリック, オーガニック CTR, 生成AI パフォーマンスレポート, SEO レポート","wordCount":2430,"timeRequired":"PT6M","isPartOf":{"@type":"Blog","@id":"https://defygroup.ai/blog/ja/#blog","name":"Defy — Defyジャーナル"},"about":[{"@type":"Thing","name":"検索"},{"@type":"Thing","name":"AIによる概要"},{"@type":"Thing","name":"効果測定"},{"@type":"Thing","name":"Search Console"},{"@type":"Thing","name":"エンタープライズAI"}],"citation":[{"@type":"CreativeWork","name":"Deeper insights into your Search generative AI and property group performance in Search Console","url":"https://developers.google.com/search/blog/2026/12/search-generative-ai-insights","datePublished":"2026-12-01","publisher":{"@type":"Organization","name":"Google Search Central"}},{"@type":"CreativeWork","name":"Google now shows websites how many clicks its AI answers send","url":"https://ppc.land/google-now-shows-websites-how-many-clicks-its-ai-answers-send/","datePublished":"2026-12-01","publisher":{"@type":"Organization","name":"PPC Land"}},{"@type":"CreativeWork","name":"Introducing Search Generative AI performance reports in Search Console","url":"https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports","datePublished":"2026-06-03","publisher":{"@type":"Organization","name":"Google Search Central"}},{"@type":"CreativeWork","name":"In 2026, Less than One Third of Google Searches Still Send a Click","url":"https://sparktoro.com/blog/in-2026-less-than-one-third-of-google-searches-still-send-a-click/","datePublished":"2026-06-08","publisher":{"@type":"Organization","name":"SparkToro"}},{"@type":"CreativeWork","name":"AIO Impact on Google CTR: 2026 Update","url":"https://www.seerinteractive.com/insights/aio-impact-on-google-ctr-2026-update","datePublished":"2026-04-24","publisher":{"@type":"Organization","name":"Seer Interactive"}}],"speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer-box",".takeaways"]},"translationOfWork":{"@id":"https://defygroup.ai/blog/ai-overviews-zero-click-search-console/#article"},"audience":{"@type":"BusinessAudience","audienceType":"Enterprise marketing teams"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"ja","mainEntity":[{"@type":"Question","name":"Search ConsoleでAIによる概要からのクリックは見られますか？","acceptedAnswer":{"@type":"Answer","text":"見られます。2026年12月1日以降、Search Consoleの生成AIパフォーマンスレポートには、表示回数と並んでクリック数と平均CTRが含まれています。対象は、検索におけるAIによる概要とAIモード、そしてDiscoverの生成AI機能です。データは、メインの検索パフォーマンスレポートと同じように、ページ、国、デバイス、日付で絞り込めます。"}},{"@type":"Question","name":"Search ConsoleでAIによる概要とAIモードを分けて見ることはできますか？","acceptedAnswer":{"@type":"Answer","text":"現時点ではできません。検索結果の生成AIレポートはAIによる概要とAIモードをまとめて扱っており、Googleの発表に関する報道でも、2つの表示面が分けられていないことが指摘されています。それぞれを分けて把握する必要がある場合は、優先クエリについての自社でのテストやサードパーティのツールに頼る必要があります。"}},{"@type":"Question","name":"AIのクリックは、通常のSearch Consoleのクリック数に含まれていますか？","acceptedAnswer":{"@type":"Answer","text":"含まれています。Googleによると、生成AI機能のデータは全体の検索パフォーマンスレポートに含まれています。生成AIレポートは、その部分を切り出して別に確認できるようにしたものです。AIのクリックをオーガニックのクリックの合計に加えると二重計上になるため、検索流入に占める割合として報告しましょう。"}},{"@type":"Question","name":"ゼロクリック検索とは何ですか？","acceptedAnswer":{"@type":"Answer","text":"ゼロクリック検索とは、答えが検索結果ページやAIの要約に表示されるため、ユーザーがどのウェブサイトも訪れずに終わる検索のことです。SparkToroはSimilarwebのデータを用いて、2026年初めの米国のGoogle検索の68%がこのように終わったと推計しています。2024年の約60%から増えています。"}},{"@type":"Question","name":"Search Consoleで個別のAIクエリが見られないのはなぜですか？","acceptedAnswer":{"@type":"Answer","text":"Googleによると、AIによる検索は長く、会話的で、一度きりのものが多いため、個別のクエリを表示するとプライバシー基準に反するからです。代わりに、インサイトレポートが似たクエリをトピックごとにグループ化し、グループごとの表示回数とインプレッションシェアを表示します。シェアは20ポイント刻みで、表示回数が100を超えるグループについてのみ表示されます。"}},{"@type":"Question","name":"AIによる概要は、オーガニックのクリック率を下げるのですか？","acceptedAnswer":{"@type":"Answer","text":"研究によると、下げることが多いようです。Seer Interactiveが53ブランドを分析したところ、2026年2月のオーガニックCTRは、AIによる概要が表示されたクエリでは2.36%、表示されなかったクエリでは3.82%でした。概要の中で引用されたブランドは、引用されなかったブランドよりクリック率が高かったため、引用されることには今も意味があります。"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Defy","item":"https://defygroup.ai/"},{"@type":"ListItem","position":2,"name":"ジャーナル","item":"https://defygroup.ai/blog/ja/"},{"@type":"ListItem","position":3,"name":"ゼロクリック検索：大企業のチームはAIによる概要とAIモードのクリックをどう読むべきか","item":"https://defygroup.ai/blog/ja/ai-overviews-zero-click-search-console/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">このページの内容</a>
+<header class="dh">
+<div class="wrap dh-in">
+<a class="dh-logo" href="/#main" aria-label="Defy — メイン"><img src="/assets/img/defy-logo-black.svg" alt="Defy" width="86" height="37"></a>
+<nav class="dh-nav" aria-label="メインナビゲーション">
+<a href="/#main">メイン</a>
+<a href="/#platform">プラットフォーム</a>
+<a href="/#clients">クライアント</a>
+<a href="/#team">チーム</a>
+<a href="/blog/ja/" class="on">ジャーナル</a>
+</nav>
+<div class="dh-r">
+<a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_header'})}catch(e){}">ログイン</a>
+<a data-defy-book data-loc="blog_header" class="btn btn-r" href="https://calendly.com/harry-defygroup/30min" target="_blank" rel="noopener" onclick="try{gtag('event','contact_click',{location:'blog_header'})}catch(e){}">デモを予約</a>
+<button class="menu" aria-label="メニュー" aria-expanded="false" onclick="var n=document.querySelector('.dh-nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">☰</button>
+</div>
+</div>
+</header>
+<main id="main">
+<article class="wrap" itemscope itemtype="https://schema.org/BlogPosting">
+<nav class="crumbs" aria-label="パンくずリスト"><a href="/#main">ホーム</a><span>/</span><a href="/blog/ja/">ジャーナル</a><span>/</span><span>エンタープライズAI</span></nav>
+<header class="a-head">
+<div class="eyebrow">エンタープライズAI</div>
+<h1 itemprop="headline">ゼロクリック検索：大企業のチームはAIによる概要とAIモードのクリックをどう読むべきか<span class="sq"></span></h1>
+<p class="dek" itemprop="description">GoogleはついにSearch Consoleの生成AIレポートにクリック数とCTRを加えました。数字は役に立ちますが、読み違えやすく、大企業のSEOレポートが伝えるべき内容を変えるものでもあります。</p>
+<div class="a-meta">
+<span itemprop="author" itemscope itemtype="https://schema.org/Person"><b><a href="https://www.linkedin.com/in/kairos-labs/" rel="author noopener" target="_blank" itemprop="url"><span itemprop="name">Dr. C. Daniel Onishchenko</span></a></b> · <span itemprop="jobTitle">Defy リサーチ＆データサイエンス責任者</span></span>
+<span>公開日 <time datetime="2026-12-11T08:30:00+08:00" itemprop="datePublished">2026年12月11日</time></span>
+<span>約6分で読めます</span>
+<span class="langs"><details class="lsw"><summary aria-label="言語: 日本語"><svg class="lsw-g" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span>日本語</span></summary><div class="lsw-p"><div class="lsw-h">他の言語で読む</div><a href="/blog/ai-overviews-zero-click-search-console/" hreflang="en" lang="en">English</a><a href="/blog/fr/ai-overviews-zero-click-search-console/" hreflang="fr" lang="fr">Français</a><a href="/blog/de/ai-overviews-zero-click-search-console/" hreflang="de" lang="de">Deutsch</a><a href="/blog/es/ai-overviews-zero-click-search-console/" hreflang="es" lang="es">Español</a><a href="/blog/pt/ai-overviews-zero-click-search-console/" hreflang="pt-BR" lang="pt-BR">Português</a><a href="/blog/it/ai-overviews-zero-click-search-console/" hreflang="it" lang="it">Italiano</a><a href="/blog/nl/ai-overviews-zero-click-search-console/" hreflang="nl" lang="nl">Nederlands</a><a href="/blog/pl/ai-overviews-zero-click-search-console/" hreflang="pl" lang="pl">Polski</a><a href="/blog/zh/ai-overviews-zero-click-search-console/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="/blog/zh-hant/ai-overviews-zero-click-search-console/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/blog/ja/ai-overviews-zero-click-search-console/" hreflang="ja" lang="ja" aria-current="true">日本語</a><a href="/blog/ko/ai-overviews-zero-click-search-console/" hreflang="ko" lang="ko">한국어</a><a href="/blog/hi/ai-overviews-zero-click-search-console/" hreflang="hi" lang="hi">हिन्दी</a><a href="/blog/id/ai-overviews-zero-click-search-console/" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/blog/vi/ai-overviews-zero-click-search-console/" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/blog/th/ai-overviews-zero-click-search-console/" hreflang="th" lang="th">ไทย</a></div></details></span>
+</div>
+</header>
+<figure class="hero-fig"><picture><source type="image/webp" srcset="/assets/blog/hero/d90-768.webp 768w, /assets/blog/hero/d90-1536.webp 1536w" sizes="(max-width:1300px) 100vw, 1176px"><img src="/assets/blog/hero/d90.jpg" alt="夜の静かな店のショーウィンドウの前を通行人のシルエットが通り過ぎていくモノクロ写真。ウィンドウの内側に小さな赤い正方形のカードが1枚立てかけられている。" width="1536" height="1024" fetchpriority="high" itemprop="image"></picture></figure>
+<div class="layout">
+<div class="col">
+<section class="qbox answer-box" aria-label="この記事が答える問い">
+<div class="eyebrow">この記事が答える問い</div>
+<p class="q">「ゼロクリック検索が増える中、Search Consoleに新たに加わったAIによる概要とAIモードのクリックをどう読み、経営陣にどう報告すべきでしょうか？」</p>
+<p class="ans"><b>結論</b>新しいAIのクリック数とCTRは、追加の流入ではなく既存の検索流入の一部として扱い、トピックごとの表示回数やインプレッションシェアと合わせて読みましょう。GoogleはAIによる概要とAIモードをまとめて集計し、個別のクエリではなくクエリグループを表示するため、このデータはキーワード単位の目標ではなく、傾向とトピックのカバー状況の把握に使います。経営陣には、AIでの可視性、AI経由のクリック率、事業成果を、今設定したベースラインと比べて並べて報告しましょう。</p>
+</section>
+<section class="kt takeaways"><h2>この記事のポイント</h2><ul><li>2026年12月1日以降、GoogleのSearch Consoleの生成AIレポートでは、表示回数だけでなく、検索とDiscoverのAI機能からのクリック数と平均CTRも表示されるようになりました。</li><li>Googleによると、AI機能のデータは既にメインの検索パフォーマンスレポートに含まれています。AI経由のクリックは検索流入の一部であり、上乗せされるものではありません。</li><li>SparkToroがSimilarwebのデータを用いて分析したところ、2026年初めの米国のGoogle検索の68%はクリックなしで終わっており、2024年の約60%から増えています。</li><li>AIによる概要とAIモードはまとめて報告され、個別のAIクエリはクエリグループに置き換えられています。このデータはキーワード目標ではなく、傾向とトピックの分析に向いています。</li><li>大企業のSEOレポートでは今後、AIでの可視性、AI経由のクリック率、事業成果を分けて示し、最初の数週間のデータからベースラインを設定すべきです。</li></ul></section>
+<div class="prose" itemprop="articleBody"><p>この2年間、大企業のSEOチームは片手を縛られたままゼロクリック検索について議論してきました。一部のクエリでオーガニックのクリックが減っていることは見えても、GoogleのAIによる回答がどれだけの流入を送っているのかを直接確認する手段はありませんでした。12月1日、それが変わりました。<a href="https://developers.google.com/search/blog/2026/12/search-generative-ai-insights" rel="noopener" target="_blank">Google</a>は、検索におけるAIによる概要とAIモード、そしてDiscoverのAI機能を対象とするSearch Consoleの生成AIパフォーマンスレポートに、クリック数と平均CTRを追加したのです。</p><p>ほとんどの組織にとって、これはAIのクリックに関する初めての公式な数字です。だからこそ価値があり、同時に誤用もしやすいのです。その読み方、含まれないもの、そして経営陣が行動に移せる形にする方法を解説します。</p>
+
+<h2 id="what-did-google-add-to-search-console-for-ai-overviews-and-a">GoogleはAIによる概要とAIモードについて、Search Consoleに何を追加したのでしょうか？</h2>
+<p>12月のアップデートは、Googleが6月に初めて公開したレポートを発展させたものです。当初の<a href="https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports" rel="noopener" target="_blank">生成AIパフォーマンスレポート</a>では、ページ、国、デバイス、日付別の表示回数しか見られず、8月31日にすべてのウェブサイトに提供されました。12月のリリースでは、次の4つが追加されました。</p><ul><li><strong>AIのクリック数とCTR。</strong>検索とDiscoverの生成AIレポートで、表示回数と並んで合計クリック数と平均CTRが表示されるようになりました。メインの検索パフォーマンスレポートと同じ切り替えやフィルタが使えます。</li><li><strong>AIクエリグループとインプレッションシェア。</strong>インサイトレポートの新しいカードでは、似たAIクエリを「上位」「上昇傾向」「下降傾向」のグループにまとめ、それぞれのインプレッションシェアを表示します。段階的に展開されています。</li><li><strong>プラットフォームのプロパティ。</strong>確認済みのYouTube、Instagram、TikTok、Xのプロパティにも同じAIレポートが提供されます。</li><li><strong>プロパティグループ。</strong>関連するウェブとソーシャルのプロパティをまとめて表示し、検索流入の合計とAIのパフォーマンスを1つの概要で確認できます。こちらもまず一部のユーザーに展開されています。</li></ul><p>Googleは、AIクエリの多くが一度きりの独自のものであり、プライバシー基準に反するため、個別のAIクエリは公開できないとしています。クエリグループはその代替です。</p>
+
+<h2 id="how-big-is-zero-click-search-for-enterprise-sites-now">大企業のサイトにとって、ゼロクリック検索の規模は今どれほどなのでしょうか？</h2>
+<p>SEOの評価方法を変えなければならないほどです。<a href="https://sparktoro.com/blog/in-2026-less-than-one-third-of-google-searches-still-send-a-click/" rel="noopener" target="_blank">SparkToro</a>はSimilarwebのパネルデータを用いて、2026年1～4月の米国のGoogle検索の68%が、どのウェブサイトへのクリックもなく終わったと推計しました。2024年の約60%から増えています。同じ期間に、何らかのクリックにつながった検索は4分の1近く減りました。</p><p>AIによる概要もその一因です。<a href="https://www.seerinteractive.com/insights/aio-impact-on-google-ctr-2026-update" rel="noopener" target="_blank">Seer Interactive</a>が53ブランド、550万件のクエリを分析したところ、2026年2月のオーガニックCTRは、AIによる概要が表示されたクエリでは2.36%、表示されなかったクエリでは3.82%でした。概要の中で引用されることは効果がありました。2025年12月、AIによる概要で引用されたブランドのオーガニックCTRは0.95%で、引用されなかったブランドは0.55%でした。</p><p>AIモードは、今のところ量の面ではより小さな要因です。SparkToroは、2026年初めの時点で検索の0.34%と推計しています。AIモードが重要なのは別の理由からです。AIモードの回答はより長く会話的になりがちなので、自社ブランドが登場するかどうかは、掲載順位ではなくトピックのカバー状況の問題になるのです。</p><p>これらを合わせると、表示回数が増えればいずれクリックも増えるという従来の前提は、増え続ける一部のクエリではもはや成り立ちません。</p>
+
+<h2 id="how-should-we-read-ai-clicks-and-ctr-in-search-console">Search ConsoleのAIのクリック数とCTRは、どう読めばよいでしょうか？</h2>
+<p>次の4点を押さえておけば、経営陣向けのスライドで生じる混乱の多くを防げます。</p><p><strong>AIのクリックは追加の流入ではない。</strong>Googleの6月の投稿によると、AI機能のデータは既に全体の検索パフォーマンスレポートに含まれています。新しいビューは既存の検索クリックの一部を切り出したものであり、それをオーガニックの合計に加えると二重計上になります。</p><p><strong>AIによる概要とAIモードはまとめて集計される。</strong>Googleの発表とトレーニング動画を検証した<a href="https://ppc.land/google-now-shows-websites-how-many-clicks-its-ai-answers-send/" rel="noopener" target="_blank">PPC Land</a>によると、レポートでは2つの表示面が分けられていません。変化のうちどれだけがそれぞれによるものかは、まだ分かりません。</p><p><strong>表示回数は、リンクが実際に画面に表示されたことを意味する。</strong>PPC Landによると、Googleの動画では、検索の表示回数はリンクが表示されたときにだけカウントされ、そのためにユーザーがセクションを展開する必要がある場合もあると説明されています。そのため、AIのCTRは従来の青いリンクのCTRとそのまま比較することはできません。</p><p><strong>キーワードではなくトピック。</strong>クエリグループと20ポイント刻みのインプレッションシェアは、表示回数が100を超えるグループにのみ表示され、トピックの傾向をつかむために作られています。キーワード単位の目標には使えません。また、表は1,000行が上限なので、大規模なサイトでは定期的にエクスポートし、ページの種類やセクションごとにパターンを見ましょう。</p>
+
+<h2 id="what-can-the-ai-performance-report-tell-you-and-what-cant-it">AIパフォーマンスレポートで分かること、分からないことは何でしょうか？</h2>
+<p>関係者への説明では、各指標をその限界と並べて示すのが簡単です。</p><div class="tw"><table><thead><tr><th>指標</th><th>分かること</th><th>分からないこと</th><th>最適な使い方</th></tr></thead><tbody><tr><td>AIの表示回数</td><td>自社のページがAI機能にどれだけ表示されたか</td><td>回答の中の自社の部分が読まれたかどうか</td><td>ページの種類別・市場別の可視性の推移</td></tr><tr><td>AIのクリック数</td><td>AI機能を起点とした訪問</td><td>どの表示面（AIによる概要かAIモードか）から来たか</td><td>検索流入のうちAI経由で訪れた割合</td></tr><tr><td>AIのCTR</td><td>AIの表示回数に占めるクリックの割合</td><td>従来のオーガニックCTRとの同条件での比較</td><td>引用されたときにクリックを獲得できるページの発見</td></tr><tr><td>クエリグループ</td><td>AIの回答に自社が登場するトピック</td><td>個別のクエリや正確な文言</td><td>コンテンツ計画とギャップ分析</td></tr><tr><td>インプレッションシェア</td><td>あるトピックのAIの回答における自社の存在感（段階表示）</td><td>競合のシェアや正確な割合</td><td>優先トピックのカバー状況の追跡</td></tr><tr><td>プロパティグループ</td><td>ウェブとソーシャルをまとめた検索とAIのパフォーマンス</td><td>コンバージョンや売上</td><td>経営陣向けのブランド単位のビュー</td></tr></tbody></table></div><p>どの行にも売上は出てきません。それは引き続き、自社のアナリティクスとCRMから得る必要があります。</p>
+
+<h2 id="how-does-zero-click-search-change-enterprise-seo-measurement">ゼロクリック検索は、大企業のSEOの効果測定をどう変えるのでしょうか？</h2>
+<p>成功の単位を、クリックから回答へと移します。検索の大半がGoogle上で完結する世界では、大企業は3つの別々のことを知る必要があります。重視するトピックのAIの回答に自社が登場しているか、その登場が訪問を生んでいるか、そしてその訪問が事業に何かをもたらしているかです。</p><p>これはオペレーティングモデルにも影響します。プロパティグループによって、ブランドのウェブサイトとYouTubeやInstagramでの存在感が同じAIのビューに並ぶため、コンテンツ、SEO、ソーシャル、ブランドの各チームは今や1つの成果を共有することになります。レポーティングもそれに合わせる必要があり、チャネルごとに別々のダッシュボードを作る従来の習慣は妨げになります。<a href="/blog/ja/measure-cross-platform-engagement-agencies/">プラットフォームをまたいだエンゲージメントの測定</a>については、別の記事で詳しく書いています。</p><p>ガバナンスも必要です。どの数字を公式とするか、誰が定義を管理するか、どのくらいの頻度でベースラインをリセットするかを、一度で決めておきましょう。そうしなければ、各チームが自分たちの仕事を良く見せるAIの指標を選び、経営陣は同じ話の5つのバージョンを受け取ることになります。結論は元データまでたどれるべきです。この点については、<a href="/blog/ja/ai-data-analysis-verifiable-conclusions/">検証可能なAI分析</a>についての記事で取り上げています。</p>
+
+<h2 id="how-should-we-report-ai-search-performance-to-the-board">AI検索のパフォーマンスを経営陣にどう報告すべきでしょうか？</h2>
+<p>短く、一貫性を持たせ、データで示せないことについては正直に伝えましょう。</p><ol><li><strong>今すぐベースラインを設定する。</strong>誰かが最適化を始める前に、最初の数週間分のAIのクリック数、表示回数、CTRを、ページの種類別・市場別にエクスポートします。</li><li><strong>AIは合計ではなく割合で報告する。</strong>AIのクリックを検索クリックに占める割合として示し、誰もオーガニック流入に二重に加えないようにします。</li><li><strong>優先トピックを10個選ぶ。</strong>最も価値の高い製品やサービスに対応するクエリグループについて、AIのインプレッションシェアを追跡します。</li><li><strong>成果と結び付ける。</strong>Search Consoleがカバーするのはクリックまでなので、AI経由のランディングページを、自社のアナリティクスでコンバージョンやパイプラインと結び付けます。</li><li><strong>可視性と流入を分ける。</strong>一方が上がり、もう一方が下がることもあるため、AIの回答への登場とそこからの訪問を2つの行に分けて報告します。</li><li><strong>注意点は一度だけ説明する。</strong>AIの表示面がまとめて集計されること、シェアが段階表示であること、クエリがグループ化されていることは、四半期ごとに新たな議論にするのではなく、定型の脚注に記載します。</li><li><strong>四半期ごとに見直す。</strong>Googleは今も機能を追加し続けているので、レポートが変わったら定義を見直します。</li></ol><p>Search Consoleがカバーするのは自社のプロパティです。競合の側面については、<a href="/#platform">Defyプラットフォーム</a>が、競合とカテゴリーがソーシャルと広告で何を発信しているかを追跡し、チームがClaudeの中でそれに問いかけられるようにしています。すべての答えは、元のコンテンツにリンクされています。</p></div>
+<aside class="insight" aria-label="インサイト"><div class="eyebrow">インサイト</div><blockquote>ゼロクリック検索では、回答に登場することとクリックされることは別の成果だ。2つの行に分けて報告しよう。</blockquote><p>AIでの可視性が上がる一方で、流入が下がることもあります。検索が機能しているかを判断するには、経営陣はその両方と、残ったクリックの価値を見る必要があります。</p></aside>
+<section class="prop" aria-label="Defyができること">
+<div class="ph"><div class="eyebrow">Defy Monitor・Defy MCP・Growth Studio</div><h2>Defyができること<span class="sq"></span></h2></div>
+<div class="pb prose"><p>Defyは、Search Consoleでは得られない競合とカテゴリーのビューを大企業のマーケティングチームに提供し、社員が自ら運用できるレポーティングとAIワークフローの構築を支援します。</p><ul><li><strong>Defy Monitor</strong>は、自社ブランド、競合、カテゴリーの投稿と広告を取り込み、投稿タイプ、エンゲージメント、オーディエンス、ナラティブごとに分類し、市場のマップを常に最新の状態で保ちます。</li><li><strong>Defy MCP</strong>を使えば、SEO、コンテンツ、ブランドの各チームはClaudeの中でそのデータに何でも問いかけられます。すべてのインサイトは、その背後にある実際のコンテンツにリンクされています。</li><li><strong>Growth Studioのインソーシング支援</strong>は、スキルの作成、エージェントの設定、人材の研修を支援し、AI検索のレポーティングを社内で構築できるようにします。</li><li><strong>Growth Studioのマネージドサービス</strong>は、その能力が育つまでの間、Defy Monitorをチームが使うClaudeに接続します。</li></ul><p>最初の1か月分のAIのクリックをエクスポートし、優先トピックを10個書き出してください。その横に競合のビューを加えるお手伝いをします。</p></div>
+<div class="pa"><a data-defy-lead data-loc="article_prop" class="btn btn-r" href="mailto:talktous@defygroup.ai?subject=%E3%82%BC%E3%83%AD%E3%82%AF%E3%83%AA%E3%83%83%E3%82%AF%E6%A4%9C%E7%B4%A2%EF%BC%9A%E5%A4%A7%E4%BC%81%E6%A5%AD%E3%81%AE%E3%83%81%E3%83%BC%E3%83%A0%E3%81%AFAI%E3%81%AB%E3%82%88%E3%82%8B%E6%A6%82%E8%A6%81%E3%81%A8AI%E3%83%A2%E3%83%BC%E3%83%89%E3%81%AE%E3%82%AF%E3%83%AA%E3%83%83%E3%82%AF%E3%82%92%E3%81%A9%E3%81%86%E8%AA%AD%E3%82%80%E3%81%B9%E3%81%8D%E3%81%8B" onclick="try{gtag('event','contact_click',{location:'article_prop',article:'D90'})}catch(e){}">相談してみる</a><a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'article_prop',article:'D90'})}catch(e){}">Defyにログイン</a></div>
+</section>
+<section class="faq" aria-label="よくある質問"><h2>よくある質問</h2><details open><summary>Search ConsoleでAIによる概要からのクリックは見られますか？</summary><p>見られます。2026年12月1日以降、Search Consoleの生成AIパフォーマンスレポートには、表示回数と並んでクリック数と平均CTRが含まれています。対象は、検索におけるAIによる概要とAIモード、そしてDiscoverの生成AI機能です。データは、メインの検索パフォーマンスレポートと同じように、ページ、国、デバイス、日付で絞り込めます。</p></details><details><summary>Search ConsoleでAIによる概要とAIモードを分けて見ることはできますか？</summary><p>現時点ではできません。検索結果の生成AIレポートはAIによる概要とAIモードをまとめて扱っており、Googleの発表に関する報道でも、2つの表示面が分けられていないことが指摘されています。それぞれを分けて把握する必要がある場合は、優先クエリについての自社でのテストやサードパーティのツールに頼る必要があります。</p></details><details><summary>AIのクリックは、通常のSearch Consoleのクリック数に含まれていますか？</summary><p>含まれています。Googleによると、生成AI機能のデータは全体の検索パフォーマンスレポートに含まれています。生成AIレポートは、その部分を切り出して別に確認できるようにしたものです。AIのクリックをオーガニックのクリックの合計に加えると二重計上になるため、検索流入に占める割合として報告しましょう。</p></details><details><summary>ゼロクリック検索とは何ですか？</summary><p>ゼロクリック検索とは、答えが検索結果ページやAIの要約に表示されるため、ユーザーがどのウェブサイトも訪れずに終わる検索のことです。SparkToroはSimilarwebのデータを用いて、2026年初めの米国のGoogle検索の68%がこのように終わったと推計しています。2024年の約60%から増えています。</p></details><details><summary>Search Consoleで個別のAIクエリが見られないのはなぜですか？</summary><p>Googleによると、AIによる検索は長く、会話的で、一度きりのものが多いため、個別のクエリを表示するとプライバシー基準に反するからです。代わりに、インサイトレポートが似たクエリをトピックごとにグループ化し、グループごとの表示回数とインプレッションシェアを表示します。シェアは20ポイント刻みで、表示回数が100を超えるグループについてのみ表示されます。</p></details><details><summary>AIによる概要は、オーガニックのクリック率を下げるのですか？</summary><p>研究によると、下げることが多いようです。Seer Interactiveが53ブランドを分析したところ、2026年2月のオーガニックCTRは、AIによる概要が表示されたクエリでは2.36%、表示されなかったクエリでは3.82%でした。概要の中で引用されたブランドは、引用されなかったブランドよりクリック率が高かったため、引用されることには今も意味があります。</p></details></section>
+<section class="srcs"><h2>出典</h2><ol><li><a href="https://developers.google.com/search/blog/2026/12/search-generative-ai-insights" rel="noopener" target="_blank">Deeper insights into your Search generative AI and property group performance in Search Console</a> — Google Search Central, 2026-12-01</li><li><a href="https://ppc.land/google-now-shows-websites-how-many-clicks-its-ai-answers-send/" rel="noopener" target="_blank">Google now shows websites how many clicks its AI answers send</a> — PPC Land, 2026-12-01</li><li><a href="https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports" rel="noopener" target="_blank">Introducing Search Generative AI performance reports in Search Console</a> — Google Search Central, 2026-06-03</li><li><a href="https://sparktoro.com/blog/in-2026-less-than-one-third-of-google-searches-still-send-a-click/" rel="noopener" target="_blank">In 2026, Less than One Third of Google Searches Still Send a Click</a> — SparkToro, 2026-06-08</li><li><a href="https://www.seerinteractive.com/insights/aio-impact-on-google-ctr-2026-update" rel="noopener" target="_blank">AIO Impact on Google CTR: 2026 Update</a> — Seer Interactive, 2026-04-24</li></ol></section>
+<p class="note"><b>この記事を書いた理由</b>Googleは2026年12月1日、Search ConsoleにAIのクリック数、CTR、クエリグループ、プロパティグループを追加し、AIによる概要とAIモードがどれだけの流入をもたらしているかを、大企業のチームが初めて公式に確認できるようにしました。そのデータが経営陣向けの資料に載る前に、正しく読み解けるよう、この記事を書きました。</p>
+</div>
+<aside class="side"><div class="side-in">
+<nav class="toc" aria-label="このページの内容"><h4>このページの内容</h4><a href="#what-did-google-add-to-search-console-for-ai-overviews-and-a">GoogleはAIによる概要とAIモードについて、Search Consoleに何を追加したのでしょうか？</a><a href="#how-big-is-zero-click-search-for-enterprise-sites-now">大企業のサイトにとって、ゼロクリック検索の規模は今どれほどなのでしょうか？</a><a href="#how-should-we-read-ai-clicks-and-ctr-in-search-console">Search ConsoleのAIのクリック数とCTRは、どう読めばよいでしょうか？</a><a href="#what-can-the-ai-performance-report-tell-you-and-what-cant-it">AIパフォーマンスレポートで分かること、分からないことは何でしょうか？</a><a href="#how-does-zero-click-search-change-enterprise-seo-measurement">ゼロクリック検索は、大企業のSEOの効果測定をどう変えるのでしょうか？</a><a href="#how-should-we-report-ai-search-performance-to-the-board">AI検索のパフォーマンスを経営陣にどう報告すべきでしょうか？</a></nav>
+<div class="side-cta"><h4>Defy</h4><p>規模の壁を越えて戦う準備はできていますか？</p><a data-defy-lead data-loc="article_side" class="btn btn-r" href="mailto:talktous@defygroup.ai">相談してみる</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener">Defyにログイン</a></div>
+</div></aside>
+</div>
+</article>
+<section class="related"><div class="wrap"><h2>ジャーナルの他の記事<span class="sq"></span></h2>
+<div class="grid"><a class="card" href="/blog/ja/enterprise-ai-marketing-returns-gap/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d88-768.webp"><img src="/assets/blog/hero/d88.jpg" alt="長い役員会議室のテーブルの上に、未開封の配送用の箱がきちんと積み上げられているモノクロ写真。一番手前の箱に小さな赤い正方形の付箋が貼られている。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">エンタープライズAI</div><h3>マーケティングにおけるエンタープライズAI：投資が急増する一方で、成果を上げる企業が少ない理由</h3><p>AI投資は5倍に増えたものの、それを利益に結び付けられる企業はわずかです。マーケティングの成果が遅れる理由と、ギャップを埋める4つの対策を解説します。</p><div class="meta"><span>約7分で読めます</span></div></div></a><a class="card" href="/blog/ja/model-context-protocol-marketing-data/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d86-768.webp"><img src="/assets/blog/hero/d86.jpg" alt="木製のキーボードのフックに古い真鍮の鍵が一列に掛けられているモノクロ写真。そのうちの1本だけに小さな赤い正方形のタグが付いている。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">エンタープライズAI</div><h3>マーケティングのためのModel Context Protocol（MCP）：AIアシスタントを自社データに安全に接続する</h3><p>マーケティングリーダーのための、MCPのやさしい解説。何をつなぐのか、新たなリスク、そして導入前に決めておくべき権限モデルを紹介します。</p><div class="meta"><span>約7分で読めます</span></div></div></a><a class="card" href="/blog/ja/generative-engine-optimization-enterprise-brand-accuracy/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d84-768.webp"><img src="/assets/blog/hero/d84.jpg" alt="テーブルの上に複数の手鏡が並べられ、それぞれが同じ光景をわずかに異なる角度で映しているモノクロ写真。鏡の間のテーブルに小さな赤い正方形のタイルが置かれている。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">エンタープライズAI</div><h3>大企業ブランドのためのGEO（生成エンジン最適化）：AIが自社について語る内容を管理する</h3><p>ChatGPT、Gemini、Claude、Perplexityが自社について語る内容を、大企業ブランドがどう監査・改善すべきか、そして誰がその仕事を担うべきかを解説します。</p><div class="meta"><span>約7分で読めます</span></div></div></a></div>
+<a class="btn btn-o" href="/blog/ja/">← ジャーナル一覧に戻る</a><div style="height:60px"></div>
+</div></section>
+</main>
+<section class="cta" aria-label="お問い合わせ">
+<h2>規模の壁を越えて戦う準備はできていますか？</h2>
+<p>大手エージェンシーネットワークが門外不出にしてきたインテリジェンス基盤をご覧ください。売り込みはしません。まずはお話ししましょう。</p>
+<div class="row"><a data-defy-lead data-loc="blog_cta" class="btn btn-w" href="mailto:talktous@defygroup.ai" onclick="try{gtag('event','contact_click',{location:'blog_cta'})}catch(e){}">相談してみる</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_cta'})}catch(e){}">Defyにログイン</a></div>
+</section>
+<footer class="df">
+<div class="wrap">
+<div class="df-grid">
+<div><img src="/assets/img/defy-logo-white.svg" alt="Defy" width="104" height="45"><p>規模の壁を越えて戦うエージェンシーのための、インサイトと自動化のプラットフォーム。</p></div>
+<div><h4>Defy</h4><a href="/#main">メイン</a><a href="/#platform">プラットフォーム</a><a href="/#clients">クライアント</a><a href="/#team">チーム</a></div>
+<div class="df-langs"><h4>ジャーナル</h4><a href="/blog/" hreflang="en">English</a><a href="/blog/fr/" hreflang="fr">Français</a><a href="/blog/de/" hreflang="de">Deutsch</a><a href="/blog/es/" hreflang="es">Español</a><a href="/blog/pt/" hreflang="pt-BR">Português</a><a href="/blog/it/" hreflang="it">Italiano</a><a href="/blog/nl/" hreflang="nl">Nederlands</a><a href="/blog/pl/" hreflang="pl">Polski</a><a href="/blog/zh/" hreflang="zh-Hans">简体中文</a><a href="/blog/zh-hant/" hreflang="zh-Hant">繁體中文</a><a href="/blog/ja/" hreflang="ja">日本語</a><a href="/blog/ko/" hreflang="ko">한국어</a><a href="/blog/hi/" hreflang="hi">हिन्दी</a><a href="/blog/id/" hreflang="id">Bahasa Indonesia</a><a href="/blog/vi/" hreflang="vi">Tiếng Việt</a><a href="/blog/th/" hreflang="th">ไทย</a></div>
+<div><h4>お問い合わせ</h4><a href="mailto:talktous@defygroup.ai">talktous@defygroup.ai</a><a href="https://cloud.defygroup.ai" rel="noopener">ログイン</a><a href="/llms.txt">llms.txt</a><a href="/blog/ja/feed.xml">RSS</a></div>
+</div>
+<div class="df-bot"><span>© 2026 Defy Group Limited　無断転載・複製を禁じます。</span><span>defygroup.ai</span></div>
+</div>
+</footer>
+<script id="lsw-js">document.addEventListener("click",function(e){document.querySelectorAll("details.lsw[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open")})});document.addEventListener("keydown",function(e){if(e.key==="Escape")document.querySelectorAll("details.lsw[open]").forEach(function(d){d.removeAttribute("open");d.querySelector("summary").focus()})});</script>
+<script src="/assets/js/defy-contact.js" defer></script>
+</body>
+</html>

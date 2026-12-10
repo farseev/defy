@@ -1,0 +1,761 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+<title>Defy — Das Defy Journal</title>
+<link>https://defygroup.ai/blog/de/</link>
+<description>Praxisnotizen zu Agenturökonomie, KI-Einführung und Insight-Handwerk – für unabhängige Agenturen und Inhouse-Teams.</description>
+<language>de</language>
+<lastBuildDate>Fri, 11 Dec 2026 08:30:00 +0800</lastBuildDate>
+<atom:link href="https://defygroup.ai/blog/de/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Zero-Click-Suche: So sollten Unternehmen Klicks aus AI Overviews und AI Mode lesen</title>
+<link>https://defygroup.ai/blog/de/ai-overviews-zero-click-search-console/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-overviews-zero-click-search-console/</guid>
+<description>Die Search Console zeigt jetzt Klicks und CTR aus AI Overviews und AI Mode. So lesen Sie die Daten in der Zero-Click-Suche und berichten sie dem Vorstand.</description>
+<category>KI im Unternehmen</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Fri, 11 Dec 2026 08:30:00 +0800</pubDate>
+</item>
+<item>
+<title>KI-Shopping-Agenten kaufen zunehmend in kleinen Onlineshops ein. Ist Ihrer bereit?</title>
+<link>https://defygroup.ai/blog/de/prepare-small-online-store-ai-shopping-agents/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/prepare-small-online-store-ai-shopping-agents/</guid>
+<description>KI-Shopping-Agenten prägten rund ein Viertel der Onlineumsätze der Cyber Week 2026. Was kleine Shops jetzt angehen sollten: Produktdaten, Richtlinien, Checkout.</description>
+<category>Wachstum für KMU</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Tue, 08 Dec 2026 10:23:00 +0800</pubDate>
+</item>
+<item>
+<title>KI im Unternehmensmarketing: warum die Ausgaben explodieren, während so wenige Erträge sehen</title>
+<link>https://defygroup.ai/blog/de/enterprise-ai-marketing-returns-gap/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/enterprise-ai-marketing-returns-gap/</guid>
+<description>Die KI-Ausgaben von Unternehmen lagen 2026 bei rund 177 Mrd. $, doch kaum jemand sieht sie in der GuV. Warum Marketing hinterherhinkt und wie Sie gegensteuern.</description>
+<category>KI im Unternehmen</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Sat, 05 Dec 2026 09:16:00 +0800</pubDate>
+</item>
+<item>
+<title>KI-Workflow-Automatisierung im Marketing kleiner Unternehmen: was Sie zuerst automatisieren sollten</title>
+<link>https://defygroup.ai/blog/de/ai-workflow-automation-small-business-marketing/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-workflow-automation-small-business-marketing/</guid>
+<description>KI-Workflow-Automatisierung im KMU-Marketing: was Sie zuerst automatisieren, wo ein Mensch freigeben muss und wie Sie einen Workflow in einer Woche einrichten.</description>
+<category>Wachstum für KMU</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Wed, 02 Dec 2026 08:09:00 +0800</pubDate>
+</item>
+<item>
+<title>Model Context Protocol im Marketing: KI-Assistenten sicher mit Ihren Daten verbinden</title>
+<link>https://defygroup.ai/blog/de/model-context-protocol-marketing-data/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/model-context-protocol-marketing-data/</guid>
+<description>Model Context Protocol im Marketing: wie MCP KI-Assistenten mit Martech-Daten verbindet, welche Risiken es birgt und welche Rechte vor dem Rollout nötig sind.</description>
+<category>KI im Unternehmen</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Sun, 29 Nov 2026 10:02:00 +0800</pubDate>
+</item>
+<item>
+<title>KI-CRM für kleine Unternehmen: was es wirklich leistet und ob sich ein Wechsel lohnt</title>
+<link>https://defygroup.ai/blog/de/ai-crm-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-crm-small-business/</guid>
+<description>Was ein KI-CRM für KMU wirklich leistet: welche Funktionen Zeit sparen, wo KI-Vertriebsagenten und Lead-Scoring nicht reichen, plus Checkliste vor dem Wechsel.</description>
+<category>Wachstum für KMU</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Thu, 26 Nov 2026 09:55:00 +0800</pubDate>
+</item>
+<item>
+<title>Generative Engine Optimization für Unternehmensmarken: So steuern Sie, was KI über Sie sagt</title>
+<link>https://defygroup.ai/blog/de/generative-engine-optimization-enterprise-brand-accuracy/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/generative-engine-optimization-enterprise-brand-accuracy/</guid>
+<description>Generative Engine Optimization für Marken: warum Earned Media KI-Zitate treibt, wie Sie Markenfakten in KI-Antworten prüfen und wer dafür zuständig ist.</description>
+<category>KI im Unternehmen</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Mon, 23 Nov 2026 08:48:00 +0800</pubDate>
+</item>
+<item>
+<title>KI im E-Mail-Marketing für kleine Unternehmen: weniger schreiben, besser versenden</title>
+<link>https://defygroup.ai/blog/de/ai-email-marketing-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-email-marketing-small-business/</guid>
+<description>KI im E-Mail-Marketing für KMU: Entwürfe, Betreffzeilen und Segmente mit KI, menschliche Prüfung und Zustellbarkeit im Griff, während KI ins Postfach zieht.</description>
+<category>Wachstum für KMU</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Fri, 20 Nov 2026 10:41:00 +0800</pubDate>
+</item>
+<item>
+<title>KI-Governance für Marketingteams: eine praxistaugliche Richtlinie, an die sich alle halten</title>
+<link>https://defygroup.ai/blog/de/ai-governance-marketing-teams/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-governance-marketing-teams/</guid>
+<description>KI-Governance im Marketing nach dem EU AI Act: eine einseitige Richtlinie zu Freigaben, Kennzeichnung, Daten und Dienstleistern, die im Alltag genutzt wird.</description>
+<category>KI im Unternehmen</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Tue, 17 Nov 2026 09:34:00 +0800</pubDate>
+</item>
+<item>
+<title>Answer Engine Optimization für kleine Unternehmen: So empfehlen KI-Assistenten Ihr Geschäft</title>
+<link>https://defygroup.ai/blog/de/answer-engine-optimization-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/answer-engine-optimization-small-business/</guid>
+<description>Answer Engine Optimization für KMU: wie ChatGPT und Google AI Overviews lokale Firmen auswählen – und fünf Dinge, die Sie diesen Monat selbst steuern können.</description>
+<category>Wachstum für KMU</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Sat, 14 Nov 2026 08:27:00 +0800</pubDate>
+</item>
+<item>
+<title>Synthetische Personas in der Zielgruppenforschung von Unternehmen: wo sie helfen und wo sie in die Irre führen</title>
+<link>https://defygroup.ai/blog/de/synthetic-personas-audience-research/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/synthetic-personas-audience-research/</guid>
+<description>Synthetische Personas beschleunigen die Zielgruppenforschung, doch neue Studien zeigen, wo sie von echten Menschen abweichen. So validieren Unternehmen sie.</description>
+<category>KI im Unternehmen</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Wed, 11 Nov 2026 10:20:00 +0800</pubDate>
+</item>
+<item>
+<title>KI-Leadgenerierung für kleine Unternehmen: mehr Kunden, ohne zum Spam zu werden</title>
+<link>https://defygroup.ai/blog/de/ai-lead-generation-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-lead-generation-small-business/</guid>
+<description>KI-Leadgenerierung hilft KMU, schneller zu antworten und besser zu qualifizieren: wo KI-Vertriebsagenten nützen, wo sie schaden und wie Sie sich schützen.</description>
+<category>Wachstum für KMU</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Sun, 08 Nov 2026 09:13:00 +0800</pubDate>
+</item>
+<item>
+<title>KI-Transformation der Marketingfunktion: Rollen, Skills und das neue Organigramm</title>
+<link>https://defygroup.ai/blog/de/ai-transformation-marketing-roles-skills/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-transformation-marketing-roles-skills/</guid>
+<description>KI-Transformation verändert Marketingteams: Was aus Einstiegsjobs wird, welche neuen Rollen und Skills Sie brauchen und wie Weiterbildung wirklich greift.</description>
+<category>KI im Unternehmen</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Thu, 05 Nov 2026 08:06:00 +0800</pubDate>
+</item>
+<item>
+<title>KI-Kundensegmentierung für kleine Unternehmen – mit den Daten, die Sie schon haben</title>
+<link>https://defygroup.ai/blog/de/ai-customer-segmentation-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-customer-segmentation-small-business/</guid>
+<description>KI-Kundensegmentierung für KMU: Bestellhistorie, E-Mail-Interaktion und Bewertungen, die Sie bereits haben, ergeben an einem Nachmittag nützliche Segmente.</description>
+<category>Wachstum für KMU</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Mon, 02 Nov 2026 10:59:00 +0800</pubDate>
+</item>
+<item>
+<title>KI-Mediaeinkauf im Unternehmen: So behalten Sie die Kontrolle über die Blackbox</title>
+<link>https://defygroup.ai/blog/de/ai-media-buying-black-box-control/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-media-buying-black-box-control/</guid>
+<description>KI-Mediaeinkauf legt Gebote, Platzierungen und Zielgruppen für Sie fest. Diese Inputs, Leitplanken und Tests kontrollieren Unternehmen weiterhin selbst.</description>
+<category>KI im Unternehmen</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Fri, 30 Oct 2026 09:52:00 +0800</pubDate>
+</item>
+<item>
+<title>KI-Social-Media-Marketing für kleine Teams: Social Search, Serien und menschlich bleiben</title>
+<link>https://defygroup.ai/blog/de/ai-social-media-marketing-small-teams/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-social-media-marketing-small-teams/</guid>
+<description>KI-Social-Media-Marketing für kleine Teams: in der Social Search gefunden werden, Kurzvideos als Serie planen und KI nutzen, ohne Reichweite zu verlieren.</description>
+<category>Wachstum für KMU</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Tue, 27 Oct 2026 08:45:00 +0800</pubDate>
+</item>
+<item>
+<title>Marketing-Mix-Modellierung im KI-Zeitalter: So messen Sie, wenn die Klicks verschwinden</title>
+<link>https://defygroup.ai/blog/de/marketing-mix-modelling-ai-era/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/marketing-mix-modelling-ai-era/</guid>
+<description>Marketing-Mix-Modellierung ist zurück, weil KI-Suche und Datenschutz Klicks tilgen. Wie Open-Source-MMM, Inkrementalitätstests und KI zusammenpassen.</description>
+<category>KI im Unternehmen</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Sat, 24 Oct 2026 10:38:00 +0800</pubDate>
+</item>
+<item>
+<title>KI-Einsatz in kleinen Unternehmen: Die meisten nutzen KI, wenige haben sie verankert</title>
+<link>https://defygroup.ai/blog/de/ai-adoption-small-business-integration-gap/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-adoption-small-business-integration-gap/</guid>
+<description>Der KI-Einsatz in KMU ist hoch, doch nur etwa jede siebte Firma hat KI in Kernabläufe integriert. Warum Zeit statt Budget die Lücke ist – plus 90-Tage-Plan.</description>
+<category>Wachstum für KMU</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Wed, 21 Oct 2026 09:31:00 +0800</pubDate>
+</item>
+<item>
+<title>KI-Personalisierung im großen Stil, ohne das Vertrauen der Kunden zu verlieren</title>
+<link>https://defygroup.ai/blog/de/ai-personalization-at-scale-trust/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-personalization-at-scale-trust/</guid>
+<description>KI-Personalisierung erreicht jeden Kunden, doch Vertrauen setzt die Grenze. So skalieren Konzerne mit First-Party-Daten, Einwilligung, Leitplanken und Tests.</description>
+<category>KI im Unternehmen</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Sun, 18 Oct 2026 08:24:00 +0800</pubDate>
+</item>
+<item>
+<title>Braucht Ihr kleines Unternehmen einen KI-Chatbot für die Website?</title>
+<link>https://defygroup.ai/blog/de/ai-chatbot-for-small-business-website/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-chatbot-for-small-business-website/</guid>
+<description>Ein KI-Chatbot für die Website beantwortet FAQs, nimmt Buchungen an und qualifiziert Leads. Wann er KMU hilft, wann er schadet und wie Sie ihn einrichten.</description>
+<category>Wachstum für KMU</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Thu, 15 Oct 2026 10:17:00 +0800</pubDate>
+</item>
+<item>
+<title>KI-Vertriebsagenten im B2B: die Übergabe zwischen Marketing und Vertrieb neu aufbauen</title>
+<link>https://defygroup.ai/blog/de/ai-sales-agents-b2b-marketing-handoff/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-sales-agents-b2b-marketing-handoff/</guid>
+<description>KI-Vertriebsagenten recherchieren, fassen nach und qualifizieren, doch Käufer prüfen KI-Antworten mit Menschen. So bauen Sie die B2B-Übergabe neu auf.</description>
+<category>KI im Unternehmen</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Mon, 12 Oct 2026 09:10:00 +0800</pubDate>
+</item>
+<item>
+<title>So messen Sie den KI-ROI im Marketing kleiner Unternehmen</title>
+<link>https://defygroup.ai/blog/de/ai-marketing-roi-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-marketing-roi-small-business/</guid>
+<description>So messen Sie den KI-ROI im Marketing kleiner Unternehmen: Ausgangsbasis festlegen, Zeitersparnis, Kosten pro Ergebnis und Umsatzsignale erfassen.</description>
+<category>Wachstum für KMU</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Fri, 09 Oct 2026 08:03:00 +0800</pubDate>
+</item>
+<item>
+<title>Brand Safety und KI-Kennzeichnung: Was Marketingverantwortliche im Konzern wissen müssen</title>
+<link>https://defygroup.ai/blog/de/ai-content-labelling-brand-safety/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-content-labelling-brand-safety/</guid>
+<description>Brand Safety mit KI heißt: eigene KI-Inhalte kennzeichnen und sich vor Deepfakes schützen. Was EU AI Act, Google, IAB und C2PA für Konzernteams bedeuten.</description>
+<category>KI im Unternehmen</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Tue, 06 Oct 2026 10:56:00 +0800</pubDate>
+</item>
+<item>
+<title>KI-Werbung für kleine Unternehmen: Performance Max und Advantage+ mit kleinem Budget zum Laufen bringen</title>
+<link>https://defygroup.ai/blog/de/ai-ads-small-business-performance-max-advantage-plus/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-ads-small-business-performance-max-advantage-plus/</guid>
+<description>KI-Werbung wie Performance Max und Meta Advantage+ funktioniert auch mit kleinem Budget. So setzen Sie Ziel, Budget, Kreation und Tracking richtig auf.</description>
+<category>Wachstum für KMU</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Sat, 03 Oct 2026 09:49:00 +0800</pubDate>
+</item>
+<item>
+<title>KI-Creative-Testing im Konzernmaßstab: vortesten, bevor Sie Budget ausgeben</title>
+<link>https://defygroup.ai/blog/de/ai-creative-testing-pre-testing-scale/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-creative-testing-pre-testing-scale/</guid>
+<description>KI-Creative-Testing bewertet Hunderte Anzeigen vor dem Mediaeinsatz. Wie genau es ist, wo Attention-Modelle schwächeln und wie Sie ein Programm aufsetzen.</description>
+<category>KI im Unternehmen</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Wed, 30 Sep 2026 08:42:00 +0800</pubDate>
+</item>
+<item>
+<title>KI-Marketing-Tools für kleine Unternehmen: ein schlanker Stack, der sich selbst bezahlt</title>
+<link>https://defygroup.ai/blog/de/ai-marketing-tools-small-business-lean-stack/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-marketing-tools-small-business-lean-stack/</guid>
+<description>Welche KI-Marketing-Tools braucht ein KMU? Vier oder fünf nach Aufgabe wählen, kostenlos testen, die Monatsrechnung deckeln und verbinden, was bleibt.</description>
+<category>Wachstum für KMU</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Sun, 27 Sep 2026 10:35:00 +0800</pubDate>
+</item>
+<item>
+<title>Agentic AI im Konzernmarketing: ein Betriebsmodell für KI-Agenten und Menschen</title>
+<link>https://defygroup.ai/blog/de/agentic-ai-enterprise-marketing-operating-model/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/agentic-ai-enterprise-marketing-operating-model/</guid>
+<description>Agentic AI wechselt im Marketing vom Pilot in den Betrieb. Ein Betriebsmodell für Rollen, Freigaben, Prüfaufwand und Kennzahlen, die den Nutzen belegen.</description>
+<category>KI im Unternehmen</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Thu, 24 Sep 2026 09:28:00 +0800</pubDate>
+</item>
+<item>
+<title>KI-Content-Erstellung für kleine Unternehmen, ohne wie alle anderen zu klingen</title>
+<link>https://defygroup.ai/blog/de/ai-content-creation-small-business-without-generic/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-content-creation-small-business-without-generic/</guid>
+<description>KI-Content lässt kleine Unternehmen gleich klingen. Mit Stilleitfaden, echter Kundensprache und konsequentem Redigieren bleiben Sie unverwechselbar.</description>
+<category>Wachstum für KMU</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Mon, 21 Sep 2026 08:21:00 +0800</pubDate>
+</item>
+<item>
+<title>Claude fürs Marketing, ChatGPT oder Gemini? KI-Assistenten für Marketingteams im Konzern auswählen</title>
+<link>https://defygroup.ai/blog/de/chatgpt-claude-gemini-enterprise-marketing-teams/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/chatgpt-claude-gemini-enterprise-marketing-teams/</guid>
+<description>Claude fürs Marketing, ChatGPT oder Gemini? Wie Marketingteams im Konzern KI-Assistenten nach Workflow, Datenzugriff, Admin-Kontrollen und Konnektoren bewerten.</description>
+<category>KI im Unternehmen</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Fri, 18 Sep 2026 10:14:00 +0800</pubDate>
+</item>
+<item>
+<title>Eine KI-Marketing-Strategie für kleine Unternehmen: der 90-Tage-Plan</title>
+<link>https://defygroup.ai/blog/de/ai-marketing-strategy-small-business-90-days/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-marketing-strategy-small-business-90-days/</guid>
+<description>KI-Marketing-Strategie für KMU in 90 Tagen: Zeitfresser erfassen, zwei Workflows automatisieren, Budget klein halten und an einer echten Ausgangsbasis messen.</description>
+<category>Wachstum für KMU</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Tue, 15 Sep 2026 09:07:00 +0800</pubDate>
+</item>
+<item>
+<title>Was in der Agentur automatisieren: drei Fragen, die Sie zuerst beantworten sollten</title>
+<link>https://defygroup.ai/blog/de/before-you-automate-three-questions-agencies/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/before-you-automate-three-questions-agencies/</guid>
+<description>Fragen Sie vor jeder Automatisierung: Wie komplex ist die Entscheidung, wie viel Schaden kann ein schlechter Output anrichten, welches messbare Ergebnis verbessert sich? Ein Leitfaden für Agenturen.</description>
+<category>KI-Transformation</category>
+<pubDate>Fri, 16 Oct 2026 14:00:00 +0800</pubDate>
+</item>
+<item>
+<title>KI-Readiness-Check für Agenturen: Warum Ihre schwächste Dimension entscheidet</title>
+<link>https://defygroup.ai/blog/de/agency-ai-readiness-four-dimensions/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/agency-ai-readiness-four-dimensions/</guid>
+<description>Kontext, Menschen, Prozess, Plattform: ein praxisnaher KI-Readiness-Check für Agenturen – und warum KI-Kurse allein Ihr schwächstes Glied nicht stärken.</description>
+<category>KI-Transformation</category>
+<pubDate>Fri, 16 Oct 2026 13:53:00 +0800</pubDate>
+</item>
+<item>
+<title>KI-Widerstand in Agenturen ist ein Standardproblem, kein Personalproblem</title>
+<link>https://defygroup.ai/blog/de/ai-resistance-standards-not-people/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-resistance-standards-not-people/</guid>
+<description>Ihre besten Leute wehren sich nicht gegen KI, sondern gegen schlechten Output. Warum KI-Widerstand in Agenturen auf eine Qualitätslücke hinweist und wie Sie sie ohne Burnout schließen.</description>
+<category>Talente &amp; Kultur</category>
+<pubDate>Fri, 16 Oct 2026 13:46:00 +0800</pubDate>
+</item>
+<item>
+<title>KI-Strategie für Agenturen: Bauen Sie nicht, was Meta und Google automatisieren</title>
+<link>https://defygroup.ai/blog/de/dont-build-what-platforms-automate-agencies/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/dont-build-what-platforms-automate-agencies/</guid>
+<description>Meta und Google automatisieren Targeting, Anzeigenerstellung und Kampagnen-Setup. Die klügere KI-Strategie: Tools kaufen, dort punkten, wo Urteilskraft das Produkt ist.</description>
+<category>KI-Transformation</category>
+<pubDate>Fri, 16 Oct 2026 13:39:00 +0800</pubDate>
+</item>
+<item>
+<title>KI-Kennzahlen für Agenturen: Warum Kunden für Ergebnisse zahlen, nicht für Nutzung</title>
+<link>https://defygroup.ai/blog/de/measure-ai-results-not-usage-agencies/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/measure-ai-results-not-usage-agencies/</guid>
+<description>Lizenzen, Agents und generierte Assets sind Eitelkeitszahlen. Die KI-Kennzahlen, die Kunden zählen: Kosten pro Output, Tempo, Fehlerquote und Profit.</description>
+<category>Agenturökonomie</category>
+<pubDate>Fri, 16 Oct 2026 13:32:00 +0800</pubDate>
+</item>
+<item>
+<title>KI-ROI in einer Agentur messen: Erfolg definieren, bevor Sie ausrollen</title>
+<link>https://defygroup.ai/blog/de/define-success-before-deploying-ai-agency/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/define-success-before-deploying-ai-agency/</guid>
+<description>Baseline, Ziel, Test, Review: So messen Agenturen den KI-ROI, rechnen Prüfzeit und KI-Drag mit ein und erkennen, ob sich Automatisierung wirklich lohnt.</description>
+<category>Agenturökonomie</category>
+<pubDate>Fri, 16 Oct 2026 13:25:00 +0800</pubDate>
+</item>
+<item>
+<title>Closed-Loop-KI für Agenturen: von elf Tools zu einer gemeinsamen Ebene</title>
+<link>https://defygroup.ai/blog/de/one-shared-layer-agency-ai-closed-loop/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/one-shared-layer-agency-ai-closed-loop/</guid>
+<description>Elf Tools, zwanzig Owner, nichts geteilt? So bauen Agenturen ein Closed-Loop-KI-System: gemeinsame Ebene aus Memory, Skills, Workflow und Freigaben.</description>
+<category>KI-Transformation</category>
+<pubDate>Fri, 16 Oct 2026 13:18:00 +0800</pubDate>
+</item>
+<item>
+<title>KI-Rollen in Agenturen: KI ist nicht jedermanns Job</title>
+<link>https://defygroup.ai/blog/de/stop-making-ai-everyones-job-builders-users-approvers/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/stop-making-ai-everyones-job-builders-users-approvers/</guid>
+<description>Nicht jeder muss KI bauen. Wie Builder, Anwender und Freigeber Qualität, Karrieren und Jobs sichern, während KI die Agenturarbeit verändert.</description>
+<category>Talente &amp; Kultur</category>
+<pubDate>Fri, 16 Oct 2026 13:11:00 +0800</pubDate>
+</item>
+<item>
+<title>AI-native Agentur: Tempo ist kein Fortschritt – diese 5 Stufen schon</title>
+<link>https://defygroup.ai/blog/de/speed-is-not-progress-ai-native-agencies/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/speed-is-not-progress-ai-native-agencies/</guid>
+<description>Was eine AI-native Agentur wirklich ist, die fünf Stufen der KI-Einführung und warum die meisten bei der Stufe stoppen sollten, die ihren Engpass löst.</description>
+<category>KI-Transformation</category>
+<pubDate>Fri, 16 Oct 2026 13:04:00 +0800</pubDate>
+</item>
+<item>
+<title>KI-Einführung in Agenturen: den echten Workflow dokumentieren, bevor Sie automatisieren</title>
+<link>https://defygroup.ai/blog/de/ai-bad-process-document-workflows-first/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-bad-process-document-workflows-first/</guid>
+<description>KI auf einem schlechten Prozess macht ihn nur schneller schlecht. So erfassen Agenturen ihren echten Workflow, finden den Engpass und automatisieren erst dann.</description>
+<category>KI-Transformation</category>
+<pubDate>Fri, 16 Oct 2026 12:57:00 +0800</pubDate>
+</item>
+<item>
+<title>KI und Konsumentenverhalten: Warum Agenturen ihre Insights neu aufbauen müssen</title>
+<link>https://defygroup.ai/blog/de/ki-konsumentenverhalten-agentur-insights/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ki-konsumentenverhalten-agentur-insights/</guid>
+<description>Wie KI das Konsumentenverhalten verändert und warum Agenturen ihre Insights neu aufbauen sollten: drei Verschiebungen, eine Datenfalle, ein 6-Schritte-Plan.</description>
+<category>Insight &amp; Strategie</category>
+<pubDate>Fri, 16 Oct 2026 12:50:00 +0800</pubDate>
+</item>
+<item>
+<title>Cold-Start-Problem: Werbung personalisieren, wenn Ihnen Nutzerdaten fehlen</title>
+<link>https://defygroup.ai/blog/de/cold-start-personalisierung-personas/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/cold-start-personalisierung-personas/</guid>
+<description>Cold-Start-Problem in der Werbung lösen: Wie Sie neue Nutzer ohne Drittanbieterdaten personalisiert ansprechen – mit Personas aus öffentlichen Inhalten.</description>
+<category>Insight &amp; Strategie</category>
+<pubDate>Fri, 16 Oct 2026 12:43:00 +0800</pubDate>
+</item>
+<item>
+<title>Weihnachtsgeschäft 2026: Social Listening als Frühwarnsystem für Agenturen</title>
+<link>https://defygroup.ai/blog/de/weihnachtsgeschaeft-social-listening-agenturen/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/weihnachtsgeschaeft-social-listening-agenturen/</guid>
+<description>Social Listening im Weihnachtsgeschäft: Welche Signale Agenturen jetzt beobachten sollten, um Q4-Budgets zu schützen – mit Signal-Tabelle und 6-Schritte-Plan.</description>
+<category>Insight &amp; Strategie</category>
+<pubDate>Fri, 16 Oct 2026 12:36:00 +0800</pubDate>
+</item>
+<item>
+<title>KI-Tools für Agenturen: Mit MCP raus aus dem Tool-Wildwuchs</title>
+<link>https://defygroup.ai/blog/de/ki-tools-agentur-integration-mcp/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ki-tools-agentur-integration-mcp/</guid>
+<description>KI-Tools für Agenturen richtig integrieren: warum Tool-Wildwuchs Zeit kostet, was MCP ändert und wie Sie in sechs Schritten einen schlanken KI-Stack aufbauen.</description>
+<category>KI-Transformation</category>
+<pubDate>Fri, 16 Oct 2026 12:29:00 +0800</pubDate>
+</item>
+<item>
+<title>Abrechnungsmodelle für Agenturen: KI fair bepreisen, statt Marge zu verschenken</title>
+<link>https://defygroup.ai/blog/de/agentur-abrechnungsmodelle-ki/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/agentur-abrechnungsmodelle-ki/</guid>
+<description>Abrechnungsmodelle für Agenturen im KI-Zeitalter: warum Sie Effizienzgewinne nicht verschenken sollten und welche Preismodelle Ihre Marge schützen.</description>
+<category>Agenturökonomie</category>
+<pubDate>Fri, 16 Oct 2026 12:22:00 +0800</pubDate>
+</item>
+<item>
+<title>Das Leistungsangebot Ihrer Agentur schärfen: Was Sie wann einstellen sollten</title>
+<link>https://defygroup.ai/blog/de/when-to-stop-an-agency-service/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/when-to-stop-an-agency-service/</guid>
+<description>Agenturangebot schärfen: Woran Sie erkennen, dass eine Leistung ausgedient hat, ein Sechs-Schritte-Vorgehen und die Daten, die Sie vorab prüfen.</description>
+<category>Agenturökonomie</category>
+<pubDate>Fri, 16 Oct 2026 12:15:00 +0800</pubDate>
+</item>
+<item>
+<title>Cross-Platform-Engagement messen: Zeit, die Agentur-Tabelle in Rente zu schicken</title>
+<link>https://defygroup.ai/blog/de/measure-cross-platform-engagement-agencies/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/measure-cross-platform-engagement-agencies/</guid>
+<description>Cross-Platform-Engagement verlässlich messen: einheitliche Definitionen, normalisierte Metriken, ein Sportbeispiel und Kriterien für die Tool-Wahl.</description>
+<category>Insight &amp; Strategie</category>
+<pubDate>Fri, 16 Oct 2026 12:08:00 +0800</pubDate>
+</item>
+<item>
+<title>Hochstapler-Syndrom in Agenturen: Selbstvertrauen im KI-Zeitalter zurückgewinnen</title>
+<link>https://defygroup.ai/blog/de/imposter-syndrome-agencies-ai-era/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/imposter-syndrome-agencies-ai-era/</guid>
+<description>Hochstapler-Syndrom in Agenturen: Warum KI Selbstzweifel nährt, besonders bei Juniors, und wie Sie Selbstvertrauen auf Belege statt auf Bluff gründen.</description>
+<category>Talente &amp; Kultur</category>
+<pubDate>Fri, 16 Oct 2026 12:01:00 +0800</pubDate>
+</item>
+<item>
+<title>Forschung ohne Befragte: Sind synthetische Personas Versprechen oder Trugbild?</title>
+<link>https://defygroup.ai/blog/de/respondent-free-research-synthetic-personas/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/respondent-free-research-synthetic-personas/</guid>
+<description>Synthetische Personas und Forschung ohne Befragte: Was sie für Generationen-Insights taugen, wo sie scheitern und wie Sie sie in der Realität verankern.</description>
+<category>Insight &amp; Strategie</category>
+<pubDate>Fri, 16 Oct 2026 11:54:00 +0800</pubDate>
+</item>
+<item>
+<title>Mediaagenturen und KI: Was die neue Ära für Unabhängige bedeutet</title>
+<link>https://defygroup.ai/blog/de/media-agencies-new-ai-era-independents/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/media-agencies-new-ai-era-independents/</guid>
+<description>KI komprimiert die Umsetzung, der Wert von Mediaagenturen wandert zur Beratung. Was das für unabhängige Agenturen heißt und wo der Einstieg lohnt.</description>
+<category>Agenturtypen</category>
+<pubDate>Fri, 16 Oct 2026 11:47:00 +0800</pubDate>
+</item>
+<item>
+<title>Agenturvergütung: So belegen Sie Ihren Wert mit Social Data</title>
+<link>https://defygroup.ai/blog/de/agency-remuneration-social-data-proof-of-value/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/agency-remuneration-social-data-proof-of-value/</guid>
+<description>Die französische AACC will die Agenturvergütung vom Zeitaufwand lösen. So machen Sie Social Data Schritt für Schritt zum nachvollziehbaren Wertbeleg.</description>
+<category>Agenturökonomie</category>
+<pubDate>Fri, 16 Oct 2026 11:40:00 +0800</pubDate>
+</item>
+<item>
+<title>Engagement-Kennzahlen, die Kunden schätzen (und die, die nur Fassade sind)</title>
+<link>https://defygroup.ai/blog/de/engagement-metrics-clients-value/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/engagement-metrics-clients-value/</guid>
+<description>Welche Engagement-Kennzahlen zählen für Kunden? Vanity Metrics von Ergebnissen trennen, Plattformen vergleichen, Reports mit Entscheidungsnutzen bauen.</description>
+<category>Werbewirkung</category>
+<pubDate>Fri, 16 Oct 2026 11:33:00 +0800</pubDate>
+</item>
+<item>
+<title>Black Friday für Agenturen: Reporting automatisieren, Zeit für Optimierung gewinnen</title>
+<link>https://defygroup.ai/blog/de/black-friday-agencies-automate-reporting/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/black-friday-agencies-automate-reporting/</guid>
+<description>Sechs Wochen bis Black Friday 2026. Der Plan für Agenturen: Reporting und Alerts automatisieren und dem Team Freiraum für die Optimierung im Peak geben.</description>
+<category>KI-Transformation</category>
+<pubDate>Fri, 16 Oct 2026 11:26:00 +0800</pubDate>
+</item>
+<item>
+<title>B2B-Content-Marketing, bei dem Entscheider nicht einschlafen</title>
+<link>https://defygroup.ai/blog/de/b2b-content-marketing-that-engages/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/b2b-content-marketing-that-engages/</guid>
+<description>B2B-Content muss nicht trocken sein: Setzen Sie bei den echten Spannungsfeldern der Käufer, testen Sie Konzepte vorab und gewinnen Sie qualifizierte Leads.</description>
+<category>Werbewirkung</category>
+<pubDate>Fri, 16 Oct 2026 11:19:00 +0800</pubDate>
+</item>
+<item>
+<title>KI und das Ende des Holding-Modells: Lehren für unabhängige Agenturen</title>
+<link>https://defygroup.ai/blog/de/ai-holding-company-model-independent-agencies/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-holding-company-model-independent-agencies/</guid>
+<description>WPP-Stellenabbau und schrumpfende Agenturhonorare: KI verändert die Holdings. Was sich ändert und wie unabhängige Agenturen mit KI Boden gutmachen.</description>
+<category>Agenturökonomie</category>
+<pubDate>Fri, 16 Oct 2026 11:12:00 +0800</pubDate>
+</item>
+<item>
+<title>Fragmentierte Mediennutzung: Ihre Zielgruppe jenseits von Dashboards verstehen</title>
+<link>https://defygroup.ai/blog/de/fragmented-media-consumption-audience-data/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/fragmented-media-consumption-audience-data/</guid>
+<description>Fragmentierte Mediennutzung verstreut Daten über alle Kanäle. So führen Sie Zielgruppendaten zu Personas und Spannungsfeldern zusammen.</description>
+<category>Insight &amp; Strategie</category>
+<pubDate>Fri, 16 Oct 2026 11:05:00 +0800</pubDate>
+</item>
+<item>
+<title>Agenturpitches in Brasilien: Die neuen Regeln belohnen, wer Belege mitbringt</title>
+<link>https://defygroup.ai/blog/de/brazil-agency-pitches-category-intelligence/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/brazil-agency-pitches-category-intelligence/</guid>
+<description>Brasiliens Abracom/ABA-Leitfaden für Agenturpitches umfasst jetzt 10 Schritte. So gewinnen Sie den Pitch mit Verbraucherverhalten und Kategoriedaten.</description>
+<category>Neugeschäft</category>
+<pubDate>Fri, 16 Oct 2026 10:58:00 +0800</pubDate>
+</item>
+<item>
+<title>Markendifferenzierung mit KI: Wie Sie nicht wie Ihre Wettbewerber klingen</title>
+<link>https://defygroup.ai/blog/de/brand-differentiation-ai-without-sounding-generic/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/brand-differentiation-ai-without-sounding-generic/</guid>
+<description>Markendifferenzierung mit KI: Wie Sie kartieren, was Ihre Kategorie schon sagt, freie Territorien finden und Ideen testen, bevor Mediabudget fließt.</description>
+<category>Werbewirkung</category>
+<pubDate>Fri, 16 Oct 2026 10:51:00 +0800</pubDate>
+</item>
+<item>
+<title>Agentur-Burnout: weniger Routinearbeit, mehr Zeit für Kreativität</title>
+<link>https://defygroup.ai/blog/de/agency-burnout-automate-repetitive-work/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/agency-burnout-automate-repetitive-work/</guid>
+<description>Burnout in Agenturen: kreativen Druck von Routinelast trennen, Aufgaben automatisieren und mit einem Fünf-Schritte-Plan das Team entlasten.</description>
+<category>Talente &amp; Kultur</category>
+<pubDate>Fri, 16 Oct 2026 10:44:00 +0800</pubDate>
+</item>
+<item>
+<title>Zölle und Marketingstrategie: Wie Sie Botschaften und Budgets neu austarieren</title>
+<link>https://defygroup.ai/blog/de/tariffs-marketing-strategy-messages-budgets/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/tariffs-marketing-strategy-messages-budgets/</guid>
+<description>Zölle und Marketingstrategie: Auswirkungen auf Ihre Kategorie lesen, Botschaften je Markt neu aufsetzen und Budget umschichten, ohne zu erstarren.</description>
+<category>Insight &amp; Strategie</category>
+<pubDate>Fri, 16 Oct 2026 10:37:00 +0800</pubDate>
+</item>
+<item>
+<title>Social Listening für Agenturen: warum der Quartalsreport schon zu spät kommt</title>
+<link>https://defygroup.ai/blog/de/continuous-social-listening-agencies/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/continuous-social-listening-agencies/</guid>
+<description>Social Listening für Agenturen: Wie Sie vom Quartalsreport zum kontinuierlichen Tracking von Konsumententrends kommen, mit einer Methode in sechs Schritten.</description>
+<category>Insight &amp; Strategie</category>
+<pubDate>Fri, 16 Oct 2026 10:30:00 +0800</pubDate>
+</item>
+<item>
+<title>KI-Datenanalyse im Marketing: Schlussfolgerungen, die Ihre Kunden überprüfen können</title>
+<link>https://defygroup.ai/blog/de/ai-data-analysis-verifiable-conclusions/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-data-analysis-verifiable-conclusions/</guid>
+<description>Best Practice für KI-Datenanalyse im Marketing: Silos aufbrechen und Kunden überprüfbare Schlussfolgerungen liefern, Schritt für Schritt mit Checkliste.</description>
+<category>KI-Transformation</category>
+<pubDate>Fri, 16 Oct 2026 10:23:00 +0800</pubDate>
+</item>
+<item>
+<title>KI für unabhängige Agenturen: warum sie fusionieren und was sich ändert</title>
+<link>https://defygroup.ai/blog/de/independent-agency-consolidation-spain-ai/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/independent-agency-consolidation-spain-ai/</guid>
+<description></description>
+<category>Agenturökonomie</category>
+<pubDate>Fri, 16 Oct 2026 10:16:00 +0800</pubDate>
+</item>
+<item>
+<title>Personalisierte Werbung ohne Vertrauensverlust: ein Leitfaden für Agenturen</title>
+<link>https://defygroup.ai/blog/de/ad-personalisation-without-third-party-data/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ad-personalisation-without-third-party-data/</guid>
+<description>Werbung für Nischenzielgruppen wie Frauenfußball-Fans personalisieren, ohne Third-Party-Daten und ohne das Vertrauen der Community zu verspielen.</description>
+<category>Werbewirkung</category>
+<pubDate>Fri, 16 Oct 2026 10:09:00 +0800</pubDate>
+</item>
+<item>
+<title>KI-Mediaplanung: von der Demografie zu den echten Spannungsfeldern der Konsumenten</title>
+<link>https://defygroup.ai/blog/de/media-planning-real-personas-ai/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/media-planning-real-personas-ai/</guid>
+<description>Mit KI-Mediaplanung von der Demografie zu den echten Spannungsfeldern Ihrer Zielgruppe: eine Methode in sieben Schritten plus Vergleichstabelle.</description>
+<category>Insight &amp; Strategie</category>
+<pubDate>Fri, 16 Oct 2026 10:02:00 +0800</pubDate>
+</item>
+<item>
+<title>Mediennutzungsdaten Singapur: Wem Sie trauen können, wenn Netzwerke schrumpfen</title>
+<link>https://defygroup.ai/blog/de/apac-agencies-market-intelligence/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/apac-agencies-market-intelligence/</guid>
+<description>Wo Sie Mediennutzungsdaten für Singapur finden, welchen Quellen Sie wofür trauen können und wie Unabhängige Marktintelligenz ohne Netzwerk aufbauen.</description>
+<category>Insight &amp; Strategie</category>
+<pubDate>Fri, 16 Oct 2026 09:55:00 +0800</pubDate>
+</item>
+<item>
+<title>Wie KI jeden Typ von Marketingagentur trifft: von Kreativ bis Influencer</title>
+<link>https://defygroup.ai/blog/de/how-ai-disrupts-each-agency-type/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/how-ai-disrupts-each-agency-type/</guid>
+<description>Wie KI Kreativ-, Media-, CRM-, PR- und Influencer-Agenturen verändert: Welche Aufgaben zuerst wegfallen, was wertvoller wird und welche Tools sich lohnen.</description>
+<category>Agenturtypen</category>
+<pubDate>Fri, 16 Oct 2026 09:48:00 +0800</pubDate>
+</item>
+<item>
+<title>KI-Content-Erstellung: ein Qualitäts-Framework für Agenturen</title>
+<link>https://defygroup.ai/blog/de/ai-content-quality-framework-agencies/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-content-quality-framework-agencies/</guid>
+<description>KI-Content-Best-Practices: ein Sieben-Gates-Framework, das die Markenstimme schützt, Menschen in Schlüsselentscheidungen hält und vor dem Media-Spend testet.</description>
+<category>Werbewirkung</category>
+<pubDate>Fri, 16 Oct 2026 09:41:00 +0800</pubDate>
+</item>
+<item>
+<title>KI-Marketing-Fallstudien mit echten Zahlen – und was sie auslassen</title>
+<link>https://defygroup.ai/blog/de/ai-driven-agency-case-studies/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-driven-agency-case-studies/</guid>
+<description>Wenige KI-Marketing-Fallstudien halten stand. Wir zeigen die mit echten Zahlen, etwa 8,5 % prognostiziertem Plus, und wie Sie den Rest beurteilen.</description>
+<category>KI-Transformation</category>
+<pubDate>Fri, 16 Oct 2026 09:34:00 +0800</pubDate>
+</item>
+<item>
+<title>KI-native Marketingorganisationen: Was Kunden weiterhin bei Agenturen kaufen</title>
+<link>https://defygroup.ai/blog/de/ai-native-marketing-organization-agencies/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-native-marketing-organization-agencies/</guid>
+<description>Liquid Death will ein großes Budget mit zwei Personen und einem KI-System der Agentur steuern. Was KI-native Marketingorganisationen von Agenturen brauchen.</description>
+<category>KI-Transformation</category>
+<pubDate>Fri, 16 Oct 2026 09:27:00 +0800</pubDate>
+</item>
+<item>
+<title>Pitch-Strategie für Agenturen: Gewinnen mit einem 48-Stunden-Insight-Sprint zur Kategorie</title>
+<link>https://defygroup.ai/blog/de/win-agency-pitches-ai-category-insight/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/win-agency-pitches-ai-category-insight/</guid>
+<description>Pitch-Strategie konkret: ein 48-Stunden-Sprint zu Wettbewerber-Ads, Spannungsfeldern und dem freien Ansatz – und was Publicis' Weg zu den CEOs bedeutet.</description>
+<category>Neugeschäft</category>
+<pubDate>Fri, 16 Oct 2026 09:20:00 +0800</pubDate>
+</item>
+<item>
+<title>Marketing-ROI optimieren, wenn globale Kampagnen hinter den Erwartungen bleiben</title>
+<link>https://defygroup.ai/blog/de/global-vs-local-campaign-budget/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/global-vs-local-campaign-budget/</guid>
+<description>Marketing-ROI steigern, indem Sie zuerst den kreativen Fit klären: was neue Forschung zu global vs. lokal bedeutet, eine Markttabelle und sieben Schritte.</description>
+<category>Werbewirkung</category>
+<pubDate>Fri, 16 Oct 2026 09:13:00 +0800</pubDate>
+</item>
+<item>
+<title>Kosten der KI-Videoproduktion: Warum günstigere Frames das Budget nicht schrumpfen lassen</title>
+<link>https://defygroup.ai/blog/de/ai-video-production-agency-economics/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/ai-video-production-agency-economics/</guid>
+<description>KI senkt die Kosten pro Frame, nicht das Budget. Wo die echten Einsparungen liegen, warum Kunden mehr verlangen und wie Agenturen KI-Video bepreisen.</description>
+<category>Agenturökonomie</category>
+<pubDate>Fri, 16 Oct 2026 09:06:00 +0800</pubDate>
+</item>
+<item>
+<title>Gen Z erreichen: Planen Sie mit Communities statt mit Geburtsjahrgängen</title>
+<link>https://defygroup.ai/blog/de/gen-z-persona-clustering/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/gen-z-persona-clustering/</guid>
+<description>Altersgruppen briefen niemanden. Wie Agenturen die Gen Z erreichen, indem sie echte Gespräche zu Personas clustern – mit sieben Schritten und Beispiel.</description>
+<category>Insight &amp; Strategie</category>
+<pubDate>Fri, 16 Oct 2026 08:59:00 +0800</pubDate>
+</item>
+<item>
+<title>Retail-Media-Netzwerke und Agenturen: Wem gehört das Budget wirklich?</title>
+<link>https://defygroup.ai/blog/de/retail-media-agency-ownership/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/retail-media-agency-ownership/</guid>
+<description>Bei Retail Media ringen Media-, Commerce-, Performance- und Creator-Agenturen um dasselbe Budget. Wer den Kanal führen sollte und wie Unabhängige gewinnen.</description>
+<category>Agenturtypen</category>
+<pubDate>Fri, 16 Oct 2026 08:52:00 +0800</pubDate>
+</item>
+<item>
+<title>Ersetzt KI Marketingagenturen? Warum die Rechnung selten aufgeht</title>
+<link>https://defygroup.ai/blog/de/will-ai-replace-agencies/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/will-ai-replace-agencies/</guid>
+<description>Ersetzt KI Marketingagenturen? Die echten Kosten von KI plus Inhouse-Stelle, welche Agenturaufgaben KI übernehmen sollte und was Menschen braucht.</description>
+<category>KI-Transformation</category>
+<pubDate>Fri, 16 Oct 2026 08:45:00 +0800</pubDate>
+</item>
+<item>
+<title>Agenturkonsolidierung oder Roster? Was StarKist und ServiceNow zeigen</title>
+<link>https://defygroup.ai/blog/de/agency-consolidation-vs-roster/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/agency-consolidation-vs-roster/</guid>
+<description>Agenturkonsolidierung oder Spezialisten-Roster? Was StarKists Wechsel zu Tombras und Stagwells ServiceNow-Etat über große Etatgewinne verraten.</description>
+<category>Neugeschäft</category>
+<pubDate>Fri, 16 Oct 2026 08:38:00 +0800</pubDate>
+</item>
+<item>
+<title>Unabhängige Agentur vs. Holding: Wie unabhängige Agenturen bei Daten mithalten</title>
+<link>https://defygroup.ai/blog/de/independent-agencies-vs-holding-company-data/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/independent-agencies-vs-holding-company-data/</guid>
+<description>Unabhängige Agentur vs. Holding: wo Networks bei Daten noch vorn liegen, wo Unabhängige gleichziehen können und ein 90-Tage-Plan zum Aufholen.</description>
+<category>Agenturtypen</category>
+<pubDate>Fri, 16 Oct 2026 08:31:00 +0800</pubDate>
+</item>
+<item>
+<title>Influencer-Marketing-Reporting: Warum es zum neuen Schlachtfeld für Agenturen wird</title>
+<link>https://defygroup.ai/blog/de/influencer-agency-reporting-automation/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/influencer-agency-reporting-automation/</guid>
+<description>Influencer-Marketing-Reporting mit ROI-Nachweis, auch bei Dutzenden Nano-Influencern: Kennzahlen, Vertrauenssignale und was sich automatisieren lässt.</description>
+<category>Werbewirkung</category>
+<pubDate>Fri, 16 Oct 2026 08:24:00 +0800</pubDate>
+</item>
+<item>
+<title>Zielgruppenanalyse-Tools: Was Planner zuerst automatisieren sollten</title>
+<link>https://defygroup.ai/blog/de/future-of-strategy-planners-automate/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/future-of-strategy-planners-automate/</guid>
+<description>Welche Zielgruppenanalyse-Tools sollten Planner zuerst automatisieren? Prioritäten, Checkliste für die Tool-Auswahl und was menschlich bleiben muss.</description>
+<category>Insight &amp; Strategie</category>
+<pubDate>Fri, 16 Oct 2026 08:17:00 +0800</pubDate>
+</item>
+<item>
+<title>Agentische KI in der Werbung ohne Angst vor Agenten, die aus dem Ruder laufen: So bleibt der Mensch im Loop</title>
+<link>https://defygroup.ai/blog/de/agentic-media-human-in-the-loop/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/agentic-media-human-in-the-loop/</guid>
+<description>Agentische KI erobert die Werbung. So halten Agenturen Menschen im Loop: Freigabeschwellen, benannte Verantwortliche, menschliche Kontrolle der Botschaft.</description>
+<category>KI-Transformation</category>
+<pubDate>Fri, 16 Oct 2026 08:10:00 +0800</pubDate>
+</item>
+<item>
+<title>Synthetische Zielgruppen sind im Kommen. So halten Agenturen sie ehrlich</title>
+<link>https://defygroup.ai/blog/de/synthetic-audiences-agencies-validation/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/synthetic-audiences-agencies-validation/</guid>
+<description>Synthetische Zielgruppen halten Einzug in die Agenturplanung. Wo sie verlässlich sind, wo sie täuschen – und sechs Schritte, um jeden Befund zu prüfen.</description>
+<category>Insight &amp; Strategie</category>
+<pubDate>Fri, 16 Oct 2026 08:03:00 +0800</pubDate>
+</item>
+<item>
+<title>Das Sprint-Modell für Agenturen: Wie Sie schnell arbeiten, ohne die Strategie zu opfern</title>
+<link>https://defygroup.ai/blog/de/agency-sprint-model-speed-strategy/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/agency-sprint-model-speed-strategy/</guid>
+<description>Das Sprint-Modell verkauft Tempo. So arbeiten Agenturen schnell, ohne die Strategie zu opfern: Quartals-Rückgrat, frische Evidenz, automatisierte Routine.</description>
+<category>Agenturtypen</category>
+<pubDate>Fri, 16 Oct 2026 07:56:00 +0800</pubDate>
+</item>
+<item>
+<title>Kreativ-Pretests: So beenden Sie den Krieg zwischen Kreativität und Performance</title>
+<link>https://defygroup.ai/blog/de/creativity-vs-performance-pre-testing/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/creativity-vs-performance-pre-testing/</guid>
+<description>Pretests beenden den Streit Kreativität vs. Performance: Konzepte vor dem Mediaeinsatz bewerten, mutige Ideen schützen, Menschen entscheiden lassen.</description>
+<category>Werbewirkung</category>
+<pubDate>Fri, 16 Oct 2026 07:49:00 +0800</pubDate>
+</item>
+<item>
+<title>KI-Marketing-Tools für Agenturen: Bauen Sie einen Stack, keine Einkaufsliste</title>
+<link>https://defygroup.ai/blog/de/agency-ai-stack-integration/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/agency-ai-stack-integration/</guid>
+<description>So wählen Sie KI-Marketing-Tools für Ihre Agentur, die sich in bestehende Systeme einfügen: Bewertungscheckliste, Sieben-Schritte-Plan, Vertragstipps.</description>
+<category>KI-Transformation</category>
+<pubDate>Fri, 16 Oct 2026 07:42:00 +0800</pubDate>
+</item>
+<item>
+<title>Markendifferenzierung: den Ansatz finden, den Ihre Kategorie übersieht</title>
+<link>https://defygroup.ai/blog/de/escape-creative-sameness-category-intelligence/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/escape-creative-sameness-category-intelligence/</guid>
+<description>Sir John Hegarty nennt Marketing „repetitiv, klischeehaft, langweilig“. Markendifferenzierung heißt: Kategorie kartieren, freien Ansatz finden.</description>
+<category>Werbewirkung</category>
+<pubDate>Fri, 16 Oct 2026 07:35:00 +0800</pubDate>
+</item>
+<item>
+<title>Dashboard-Flut im Marketing: Warum Agenturen Logins gegen Fragen tauschen</title>
+<link>https://defygroup.ai/blog/de/agency-dashboard-fatigue-ai-questions/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/agency-dashboard-fatigue-ai-questions/</guid>
+<description>Zu viele Dashboards, zu wenig Erkenntnis? Woher die Dashboard-Flut kommt – und wie Sie Logins in sechs Schritten durch klare Fragen ersetzen.</description>
+<category>KI-Transformation</category>
+<pubDate>Fri, 16 Oct 2026 07:28:00 +0800</pubDate>
+</item>
+<item>
+<title>Media-ROI gegenüber Kunden belegen: Warum MMM zurück ist und was Sie zeigen sollten</title>
+<link>https://defygroup.ai/blog/de/proving-media-roi-agencies-mmm/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/proving-media-roi-agencies-mmm/</guid>
+<description>Plattform-ROAS überzeugt Kunden nicht mehr. Wie Agenturen Media-ROI mit Marketing-Mix-Modellierung, Experimenten und Belegen für das Warum nachweisen.</description>
+<category>Werbewirkung</category>
+<pubDate>Fri, 16 Oct 2026 07:21:00 +0800</pubDate>
+</item>
+<item>
+<title>Ergebnisbasierte Agenturvergütung: die Kennzahlen jenseits von ROAS und CPA</title>
+<link>https://defygroup.ai/blog/de/beyond-roas-cpa-outcome-based-agency-pay/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/beyond-roas-cpa-outcome-based-agency-pay/</guid>
+<description>Zeitbasierte Agenturvergütung: nur noch 17 % der Modelle. Welche KPIs jenseits von ROAS und CPA ergebnisbasierte Honorare tragen – und wie Sie starten.</description>
+<category>Agenturökonomie</category>
+<pubDate>Fri, 16 Oct 2026 07:14:00 +0800</pubDate>
+</item>
+<item>
+<title>KI und Agenturjobs: So bauen Sie die Karriereleiter für Juniors neu</title>
+<link>https://defygroup.ai/blog/de/agency-entry-level-talent-ai/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/de/agency-entry-level-talent-ai/</guid>
+<description>Weil KI Junior-Arbeit übernimmt, stellen Agenturen kaum noch Absolventen ein. Was die Daten zeigen und wie Einstiegsrollen auf Urteilskraft setzen.</description>
+<category>Talente &amp; Kultur</category>
+<pubDate>Fri, 16 Oct 2026 07:07:00 +0800</pubDate>
+</item>
+</channel>
+</rss>

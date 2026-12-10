@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIパーソナライゼーション：顧客の信頼を守る拡大法 | Defy</title>
+<meta name="description" content="AIパーソナライゼーションは全顧客に届くようになりましたが、限界を決めるのは信頼です。ファーストパーティデータ、同意、ガードレール、テストで拡大する方法を解説します。">
+<link rel="canonical" href="https://defygroup.ai/blog/ja/ai-personalization-at-scale-trust/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Dr. C. Daniel Onishchenko">
+<meta name="theme-color" content="#0a0a0a">
+<meta name="keywords" content="AIパーソナライゼーション, パーソナライズ マーケティング 大規模, ファーストパーティデータ, CDP AI 活用, 同意管理, AIマーケティング ガバナンス, 顧客の信頼">
+<link rel="alternate" hreflang="en" href="https://defygroup.ai/blog/ai-personalization-at-scale-trust/">
+<link rel="alternate" hreflang="fr" href="https://defygroup.ai/blog/fr/ai-personalization-at-scale-trust/">
+<link rel="alternate" hreflang="de" href="https://defygroup.ai/blog/de/ai-personalization-at-scale-trust/">
+<link rel="alternate" hreflang="es" href="https://defygroup.ai/blog/es/ai-personalization-at-scale-trust/">
+<link rel="alternate" hreflang="pt-BR" href="https://defygroup.ai/blog/pt/ai-personalization-at-scale-trust/">
+<link rel="alternate" hreflang="it" href="https://defygroup.ai/blog/it/ai-personalization-at-scale-trust/">
+<link rel="alternate" hreflang="nl" href="https://defygroup.ai/blog/nl/ai-personalization-at-scale-trust/">
+<link rel="alternate" hreflang="pl" href="https://defygroup.ai/blog/pl/ai-personalization-at-scale-trust/">
+<link rel="alternate" hreflang="zh-Hans" href="https://defygroup.ai/blog/zh/ai-personalization-at-scale-trust/">
+<link rel="alternate" hreflang="zh-Hant" href="https://defygroup.ai/blog/zh-hant/ai-personalization-at-scale-trust/">
+<link rel="alternate" hreflang="ja" href="https://defygroup.ai/blog/ja/ai-personalization-at-scale-trust/">
+<link rel="alternate" hreflang="ko" href="https://defygroup.ai/blog/ko/ai-personalization-at-scale-trust/">
+<link rel="alternate" hreflang="hi" href="https://defygroup.ai/blog/hi/ai-personalization-at-scale-trust/">
+<link rel="alternate" hreflang="id" href="https://defygroup.ai/blog/id/ai-personalization-at-scale-trust/">
+<link rel="alternate" hreflang="vi" href="https://defygroup.ai/blog/vi/ai-personalization-at-scale-trust/">
+<link rel="alternate" hreflang="th" href="https://defygroup.ai/blog/th/ai-personalization-at-scale-trust/">
+<link rel="alternate" hreflang="x-default" href="https://defygroup.ai/blog/ai-personalization-at-scale-trust/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Defy">
+<meta property="og:url" content="https://defygroup.ai/blog/ja/ai-personalization-at-scale-trust/">
+<meta property="og:title" content="顧客の信頼を失わずにAIパーソナライゼーションを大規模に展開する方法">
+<meta property="og:description" content="AIパーソナライゼーションは全顧客に届くようになりましたが、限界を決めるのは信頼です。ファーストパーティデータ、同意、ガードレール、テストで拡大する方法を解説します。">
+<meta property="og:image" content="https://defygroup.ai/assets/blog/og/d72-ja.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="顧客の信頼を失わずにAIパーソナライゼーションを大規模に展開する方法">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="nl_NL">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:locale:alternate" content="th_TH">
+<meta property="article:published_time" content="2026-10-18T08:24:00+08:00">
+<meta property="article:modified_time" content="2026-10-18T08:24:00+08:00">
+<meta property="article:author" content="https://www.linkedin.com/in/kairos-labs/">
+<meta property="article:section" content="エンタープライズAI">
+<meta property="article:tag" content="パーソナライゼーション">
+<meta property="article:tag" content="顧客の信頼">
+<meta property="article:tag" content="データと同意">
+<meta property="article:tag" content="ガバナンス">
+<meta property="article:publisher" content="https://defygroup.ai/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="顧客の信頼を失わずにAIパーソナライゼーションを大規模に展開する方法">
+<meta name="twitter:description" content="AIパーソナライゼーションは全顧客に届くようになりましたが、限界を決めるのは信頼です。ファーストパーティデータ、同意、ガードレール、テストで拡大する方法を解説します。">
+<meta name="twitter:image" content="https://defygroup.ai/assets/blog/og/d72-ja.jpg">
+<meta name="twitter:image:alt" content="顧客の信頼を失わずにAIパーソナライゼーションを大規模に展開する方法">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Defy Journal" href="/blog/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Defyジャーナル" href="/blog/ja/feed.xml">
+<link rel="alternate" type="text/plain" title="LLM index" href="/llms.txt">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LPDJLDH8ZT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LPDJLDH8ZT');
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,800;0,900;1,400;1,900&amp;family=DM+Sans:wght@400;500;700&amp;display=swap&amp;family=Noto+Sans+JP:wght@400;500;700&amp;family=Noto+Serif+JP:wght@700;900" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/defy-blog.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://defygroup.ai/blog/ja/ai-personalization-at-scale-trust/#article","url":"https://defygroup.ai/blog/ja/ai-personalization-at-scale-trust/","mainEntityOfPage":"https://defygroup.ai/blog/ja/ai-personalization-at-scale-trust/","headline":"顧客の信頼を失わずにAIパーソナライゼーションを大規模に展開する方法","alternativeHeadline":"AIパーソナライゼーション：顧客の信頼を守る拡大法","description":"AIパーソナライゼーションは全顧客に届くようになりましたが、限界を決めるのは信頼です。ファーストパーティデータ、同意、ガードレール、テストで拡大する方法を解説します。","abstract":"AIパーソナライゼーションは、顧客がその価値を実感でき、その裏にあるデータを信頼できる範囲でのみ拡大しましょう。明確な同意を得て収集したファーストパーティデータを土台にし、なぜその内容が表示されるのかを説明し、機微な推測は自動ターゲティングから外し、重要な場面ではAIであることを表示します。そのうえで、すべてのカスタマージャーニーをホールドアウト群と比較してテストし、コンバージョンとあわせて、オプトアウトや苦情を追跡しましょう。","image":["https://defygroup.ai/assets/blog/og/d72-ja.jpg","https://defygroup.ai/assets/blog/hero/d72.jpg"],"datePublished":"2026-10-18T08:24:00+08:00","dateModified":"2026-10-18T08:24:00+08:00","inLanguage":"ja","author":{"@type":"Person","name":"Dr. C. Daniel Onishchenko","jobTitle":"Defy リサーチ＆データサイエンス責任者","url":"https://www.linkedin.com/in/kairos-labs/","sameAs":["https://www.linkedin.com/in/kairos-labs/"],"worksFor":{"@type":"Organization","@id":"https://defygroup.ai/#org","name":"Defy"}},"publisher":{"@type":"Organization","@id":"https://defygroup.ai/#org","name":"Defy","legalName":"Defy Group Limited","url":"https://defygroup.ai/","logo":{"@type":"ImageObject","url":"https://defygroup.ai/apple-touch-icon.png","width":180,"height":180}},"articleSection":"エンタープライズAI","keywords":"AIパーソナライゼーション, パーソナライズ マーケティング 大規模, ファーストパーティデータ, CDP AI 活用, 同意管理, AIマーケティング ガバナンス, 顧客の信頼","wordCount":2667,"timeRequired":"PT7M","isPartOf":{"@type":"Blog","@id":"https://defygroup.ai/blog/ja/#blog","name":"Defy — Defyジャーナル"},"about":[{"@type":"Thing","name":"パーソナライゼーション"},{"@type":"Thing","name":"顧客の信頼"},{"@type":"Thing","name":"データと同意"},{"@type":"Thing","name":"ガバナンス"}],"citation":[{"@type":"CreativeWork","name":"Gartner Marketing Survey Finds 35% of Consumers Rely on Influencers Less Due to AI","url":"https://www.gartner.com/en/newsroom/press-releases/2026-09-22-gartner-marketing-survuey-finds-35-percent-of-consumers-rely-on-influencers-less-due-to-ai","datePublished":"2026-09-22","publisher":{"@type":"Organization","name":"Gartner"}},{"@type":"CreativeWork","name":"Gartner Marketing Survey Finds 50% of Consumers Prefer Brands That Avoid Using GenAI in Consumer-Facing Content","url":"https://www.gartner.com/en/newsroom/press-releases/2026-03-16-gartner-marketing-survey-finds-50-percent-of-consumers-prefer-brands-that-avoid-using-genai-in-consumer-facing-content0","datePublished":"2026-03-16","publisher":{"@type":"Organization","name":"Gartner"}},{"@type":"CreativeWork","name":"Gartner Predicts 60% of Brands Will Use Agentic AI to Deliver Streamlined One-to-One Interactions by 2028","url":"https://www.gartner.com/en/newsroom/press-releases/2026-01-15-gartner-predicts-60-percent-of-brands-will-use-agentic-ai-to-deliver-streamlined-one-to-one-interactions-by-2028","datePublished":"2026-01-15","publisher":{"@type":"Organization","name":"Gartner"}},{"@type":"CreativeWork","name":"In the AI Era, Trust Scarcity Is Rewriting the Rules of Brand Growth","url":"https://www.gartner.com/en/newsroom/press-releases/2026-05-12-in-the-ai-era-trust-scarcity-is-rewriting-the-rules-of-brand-growth","datePublished":"2026-05-12","publisher":{"@type":"Organization","name":"Gartner"}},{"@type":"CreativeWork","name":"Amperity Research Finds AI Is Rewriting the Rules of Consumer Loyalty","url":"https://amperity.com/announcements/amperity-research-finds-ai-is-rewriting-the-rules-of-consumer-loyalty","datePublished":"2026-06-17","publisher":{"@type":"Organization","name":"Amperity"}},{"@type":"CreativeWork","name":"The surprising economics of B2B growth: The new survival threshold—and what it takes to thrive","url":"https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-surprising-economics-of-b2b-growth-the-new-survival-threshold-and-what-it-takes-to-thrive","datePublished":"2026-05-28","publisher":{"@type":"Organization","name":"McKinsey & Company"}}],"speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer-box",".takeaways"]},"translationOfWork":{"@id":"https://defygroup.ai/blog/ai-personalization-at-scale-trust/#article"},"audience":{"@type":"BusinessAudience","audienceType":"Enterprise marketing teams"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"ja","mainEntity":[{"@type":"Question","name":"マーケティングにおけるAIパーソナライゼーションとは何ですか？","acceptedAnswer":{"@type":"Answer","text":"AIパーソナライゼーションとは、機械学習と生成AIを使って、コンテンツ、オファー、タイミング、チャネルを個々の顧客や小さなセグメントに合わせることです。予測モデルが各人が何を求めていそうかを判断し、生成モデルがバリエーションを作ります。エンタープライズの規模では、メール、広告、ウェブサイト、アプリ、サービスまでをカバーできます。その限界を決めるのは、テクノロジーよりも、データの質、同意、顧客の信頼です。"}},{"@type":"Question","name":"なぜ顧客は一部のパーソナライゼーションを気味悪く感じるのですか？","acceptedAnswer":{"@type":"Answer","text":"パーソナライゼーションが気味悪く感じられるのは、ブランドが、顧客がそれと知って共有したわけではない事柄を知っていることが露呈したとき、あるいは健康、お金、ライフイベントなどの機微な領域に触れたときです。Amperityの2026年の調査では、米国の消費者の58%が、踏み込みすぎたパーソナライゼーションの後、そのブランドを選ぶ可能性が下がったと答えました。申告された好みに基づいてパーソナライズし、おすすめの理由を説明すれば、こうした反応を抑えられます。"}},{"@type":"Question","name":"AIパーソナライゼーションにおいて、カスタマーデータプラットフォームはどんな役割を果たしますか？","acceptedAnswer":{"@type":"Answer","text":"カスタマーデータプラットフォームは、ファーストパーティデータを、AIモデルやチャネルが使える顧客プロファイルに統合します。信頼の面で最も重要な役割は、同意と目的の情報をデータとあわせて引き継ぎ、すべてのセグメント、モデル、メッセージが各顧客の同意内容を尊重するようにすることです。プロファイルを統合しても途中で同意の状態を失うCDPは、リスクを減らすどころか増やしてしまいます。"}},{"@type":"Question","name":"ブランドは、AIで生成したパーソナライズコンテンツに表示を付けるべきですか？","acceptedAnswer":{"@type":"Answer","text":"顧客にとって重要になりうる場面では、付けるべきです。Gartnerの消費者調査では、回答者の78%が、AI生成コンテンツの明示的な表示を、信頼を維持するうえで非常に重要、または最も重要な要素と評価しました。表示が最も重要なのは、アシスタント、チャット、そして顧客が人が書いたと思い込みかねないコンテンツです。各チームに任せるのではなく、チャネル横断で一貫した表示のルールを合意しましょう。"}},{"@type":"Question","name":"パーソナライゼーションが信頼を損なっているかどうかは、どう測ればよいですか？","acceptedAnswer":{"@type":"Answer","text":"商業的なシグナルと並べて、信頼のシグナルを追跡しましょう。有用な指標には、オプトアウト率や配信停止率、苦情、プリファレンスセンターでの設定変更、同意を撤回した顧客の割合などがあり、いずれもパーソナライズしていない体験を受けるホールドアウト群と比較します。コンバージョンが上がる一方でこれらのシグナルが悪化しているなら、そのジャーニーは将来のエンゲージメントを前借りしているので、拡大する前に調整すべきです。"}},{"@type":"Question","name":"ファーストパーティデータだけで、大規模なパーソナライゼーションはできますか？","acceptedAnswer":{"@type":"Answer","text":"エンタープライズのジャーニーの多くでは可能です。購入履歴、サイト上の行動、申告された好み、サービスでのやり取りがあれば、サードパーティのトラッキングなしに、関連性の高いおすすめ、タイミング、コンテンツを実現できます。制約となるのは、たいていデータの質と、システムをまたいでデータを結びつけることです。ファーストパーティデータが乏しい場合は、顧客がより多くを共有してくれるまで、カテゴリーやオーディエンスの調査をもとにセグメント単位でパーソナライズできます。"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Defy","item":"https://defygroup.ai/"},{"@type":"ListItem","position":2,"name":"ジャーナル","item":"https://defygroup.ai/blog/ja/"},{"@type":"ListItem","position":3,"name":"顧客の信頼を失わずにAIパーソナライゼーションを大規模に展開する方法","item":"https://defygroup.ai/blog/ja/ai-personalization-at-scale-trust/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">このページの内容</a>
+<header class="dh">
+<div class="wrap dh-in">
+<a class="dh-logo" href="/#main" aria-label="Defy — メイン"><img src="/assets/img/defy-logo-black.svg" alt="Defy" width="86" height="37"></a>
+<nav class="dh-nav" aria-label="メインナビゲーション">
+<a href="/#main">メイン</a>
+<a href="/#platform">プラットフォーム</a>
+<a href="/#clients">クライアント</a>
+<a href="/#team">チーム</a>
+<a href="/blog/ja/" class="on">ジャーナル</a>
+</nav>
+<div class="dh-r">
+<a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_header'})}catch(e){}">ログイン</a>
+<a data-defy-book data-loc="blog_header" class="btn btn-r" href="https://calendly.com/harry-defygroup/30min" target="_blank" rel="noopener" onclick="try{gtag('event','contact_click',{location:'blog_header'})}catch(e){}">デモを予約</a>
+<button class="menu" aria-label="メニュー" aria-expanded="false" onclick="var n=document.querySelector('.dh-nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">☰</button>
+</div>
+</div>
+</header>
+<main id="main">
+<article class="wrap" itemscope itemtype="https://schema.org/BlogPosting">
+<nav class="crumbs" aria-label="パンくずリスト"><a href="/#main">ホーム</a><span>/</span><a href="/blog/ja/">ジャーナル</a><span>/</span><span>エンタープライズAI</span></nav>
+<header class="a-head">
+<div class="eyebrow">エンタープライズAI</div>
+<h1 itemprop="headline">顧客の信頼を失わずにAIパーソナライゼーションを大規模に展開する方法<span class="sq"></span></h1>
+<p class="dek" itemprop="description">生成AIによって、1対1のマーケティングは安く作れるようになりました。一方で、顧客はAIコンテンツに飽き始め、自分のデータがどう使われているかに目を光らせています。顧客の信頼を保ちながらパーソナライゼーションを拡大する方法を紹介します。</p>
+<div class="a-meta">
+<span itemprop="author" itemscope itemtype="https://schema.org/Person"><b><a href="https://www.linkedin.com/in/kairos-labs/" rel="author noopener" target="_blank" itemprop="url"><span itemprop="name">Dr. C. Daniel Onishchenko</span></a></b> · <span itemprop="jobTitle">Defy リサーチ＆データサイエンス責任者</span></span>
+<span>公開日 <time datetime="2026-10-18T08:24:00+08:00" itemprop="datePublished">2026年10月18日</time></span>
+<span>約7分で読めます</span>
+<span class="langs"><details class="lsw"><summary aria-label="言語: 日本語"><svg class="lsw-g" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span>日本語</span></summary><div class="lsw-p"><div class="lsw-h">他の言語で読む</div><a href="/blog/ai-personalization-at-scale-trust/" hreflang="en" lang="en">English</a><a href="/blog/fr/ai-personalization-at-scale-trust/" hreflang="fr" lang="fr">Français</a><a href="/blog/de/ai-personalization-at-scale-trust/" hreflang="de" lang="de">Deutsch</a><a href="/blog/es/ai-personalization-at-scale-trust/" hreflang="es" lang="es">Español</a><a href="/blog/pt/ai-personalization-at-scale-trust/" hreflang="pt-BR" lang="pt-BR">Português</a><a href="/blog/it/ai-personalization-at-scale-trust/" hreflang="it" lang="it">Italiano</a><a href="/blog/nl/ai-personalization-at-scale-trust/" hreflang="nl" lang="nl">Nederlands</a><a href="/blog/pl/ai-personalization-at-scale-trust/" hreflang="pl" lang="pl">Polski</a><a href="/blog/zh/ai-personalization-at-scale-trust/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="/blog/zh-hant/ai-personalization-at-scale-trust/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/blog/ja/ai-personalization-at-scale-trust/" hreflang="ja" lang="ja" aria-current="true">日本語</a><a href="/blog/ko/ai-personalization-at-scale-trust/" hreflang="ko" lang="ko">한국어</a><a href="/blog/hi/ai-personalization-at-scale-trust/" hreflang="hi" lang="hi">हिन्दी</a><a href="/blog/id/ai-personalization-at-scale-trust/" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/blog/vi/ai-personalization-at-scale-trust/" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/blog/th/ai-personalization-at-scale-trust/" hreflang="th" lang="th">ไทย</a></div></details></span>
+</div>
+</header>
+<figure class="hero-fig"><picture><source type="image/webp" srcset="/assets/blog/hero/d72-768.webp 768w, /assets/blog/hero/d72-1536.webp 1536w" sizes="(max-width:1300px) 100vw, 1176px"><img src="/assets/blog/hero/d72.jpg" alt="仕立て屋の作業台に、メジャー、チャコ、型紙が並ぶモノクロ写真。小さな赤い正方形の生地見本が1枚置かれている。" width="1536" height="1024" fetchpriority="high" itemprop="image"></picture></figure>
+<div class="layout">
+<div class="col">
+<section class="qbox answer-box" aria-label="この記事が答える問い">
+<div class="eyebrow">この記事が答える問い</div>
+<p class="q">「顧客の信頼を失わずに、AIパーソナライゼーションをチャネル横断で拡大するにはどうすればよいでしょうか？」</p>
+<p class="ans"><b>結論</b>AIパーソナライゼーションは、顧客がその価値を実感でき、その裏にあるデータを信頼できる範囲でのみ拡大しましょう。明確な同意を得て収集したファーストパーティデータを土台にし、なぜその内容が表示されるのかを説明し、機微な推測は自動ターゲティングから外し、重要な場面ではAIであることを表示します。そのうえで、すべてのカスタマージャーニーをホールドアウト群と比較してテストし、コンバージョンとあわせて、オプトアウトや苦情を追跡しましょう。</p>
+</section>
+<section class="kt takeaways"><h2>この記事のポイント</h2><ul><li>Gartnerによると、米国の消費者の57%が、AIで生成されたブランドコンテンツによって、ブランドのメッセージ全般への信頼が下がったと答えています。</li><li>Amperityの2026年の調査では、米国の消費者の58%が、気味の悪いパーソナライゼーションによってブランドを選ぶ可能性が下がると答えた一方、78%は、データの使われ方を信頼できればより積極的に関わると答えました。</li><li>最も目に見える形でのパーソナライゼーションは、顧客自身が伝えてくれた情報に基づいて行い、各おすすめの理由を示しましょう。</li><li>同意の確認から緊急停止スイッチまで、パーソナライゼーションのすべてのガードレールに担当者とテストを割り当てましょう。</li><li>コンバージョンの指標には必ず、オプトアウト、配信停止、苦情などの信頼の指標を組み合わせましょう。</li></ul></section>
+<div class="prose" itemprop="articleBody"><p>AIパーソナライゼーションは、すべての顧客にぴったり合ったメッセージを届けることを約束します。生成モデルはメール、広告、ランディングページを1,000通りも書くことができ、エージェント型のツールは、一人ひとりがどれを目にするかを決めることができます。大規模なパーソナライゼーションにとって、もはや制約はテクノロジーではありません。信頼です。</p><p>顧客はAIで作られたコンテンツに飽き始め、自分のデータがどう使われているかに、より注意を払うようになっています。エンタープライズのマーケティングチームにとって、これは問いそのものを変えます。もはや「どこまでパーソナライズできるか？」ではなく、「顧客は何を受け入れるのか、そして自社がその範囲内にとどまっていることをどう証明するのか？」が問われているのです。本記事では、価値の交換、同意とデータの基盤、そして大規模なチームが築いてきた信頼を使い果たすことなくパーソナライズするためのガードレールとテストを取り上げます。</p>
+
+<h2 id="why-are-customers-wary-of-ai-personalization-right-now">なぜ今、顧客はAIパーソナライゼーションを警戒しているのでしょうか？</h2>
+<p>大量のAIコンテンツを目にしながら、その多くを好ましく思っていないからです。<a href="https://www.gartner.com/en/newsroom/press-releases/2026-09-22-gartner-marketing-survuey-finds-35-percent-of-consumers-rely-on-influencers-less-due-to-ai" rel="noopener" target="_blank">Gartner</a>が9月に発表した、米国の消費者1,006人を対象とした調査では、65%がブランドはAI生成のマーケティングコンテンツを作りすぎていると考えており、57%が、AIで生成されたブランドコンテンツによってブランドのメッセージ全般への信頼が下がったと答えました。今年初めにも<a href="https://www.gartner.com/en/newsroom/press-releases/2026-03-16-gartner-marketing-survey-finds-50-percent-of-consumers-prefer-brands-that-avoid-using-genai-in-consumer-facing-content0" rel="noopener" target="_blank">Gartner</a>は、米国の消費者の半数が、消費者向けコンテンツで生成AIを使わないブランドと取引したいと考えており、68%が目にするコンテンツが本物かどうかを頻繁に疑問に思っていると報告しています。</p><p>英国も同じ方向を示しています。<a href="https://www.gartner.com/en/newsroom/press-releases/2026-05-12-in-the-ai-era-trust-scarcity-is-rewriting-the-rules-of-brand-growth" rel="noopener" target="_blank">Gartner</a>によると、大手ブランドを信頼している英国の消費者は60%で、2021年の70%から低下しました。</p><p>これは、顧客が関連性を拒んでいるという意味ではありません。顧客が今、パーソナライゼーションを2つの観点から同時に判断しているということです。自分にとって役に立つか、そしてそれがどう作られたかを信じられるか、です。先月の購入に基づくリマインダーは、どちらのテストにも合格します。本人がそれと知って共有したわけではない事柄に触れ、どこかぎこちない語り口で生成されたメッセージは、どちらにも不合格です。</p><p>GartnerのEmily Weiss氏は、「マーケターは生成AIを、テクノロジーの判断であると同時に信頼の判断として扱うべきです」とまとめています。パーソナライゼーションにおいては、信頼の判断が先です。</p>
+
+<h2 id="what-makes-personalisation-feel-helpful-rather-than-creepy">パーソナライゼーションが気味悪いではなく役立つと感じられるのは、何が違うのでしょうか？</h2>
+<p>目に見える価値の交換です。顧客がパーソナライゼーションを受け入れるのは、自分が何を提供し、見返りに何を得て、断ることもできたとわかるときです。ブランドが、本人がそれと知って共有したわけではない事柄を知っていることが露呈すると、顧客はそれを拒みます。</p><p>カスタマーデータプラットフォームのベンダーである<a href="https://amperity.com/announcements/amperity-research-finds-ai-is-rewriting-the-rules-of-consumer-loyalty" rel="noopener" target="_blank">Amperity</a>の調査は、このバランスを示しています。米国の消費者1,000人を対象とした2026年5月の調査では、72%がブランドを選ぶうえでパーソナライズされた体験が重要だと答えた一方、58%が、踏み込みすぎた、あるいは気味の悪いパーソナライゼーションによって、そのブランドを選ぶ可能性が下がると答えました。そして78%が、データの使われ方を信頼できるなら、パーソナライズされた体験により積極的に関わると答えています。</p><p>両者を分けるいくつかの目安があります。</p><ul><li><strong>推測より申告。</strong>最も目に見える形でのパーソナライゼーションは、好み、サイズ、興味など、顧客自身が伝えてくれた情報に基づいて行い、推測した情報についてはより慎重に扱います。</li><li><strong>理由を説明する。</strong>「ランニングシューズをご購入いただいたので」と示せば安心感を与えます。理由の見えないおすすめは、監視されているように感じられます。</li><li><strong>機微な推測には近づかない。</strong>健康、お金の悩み、ライフイベントは、顧客が明示的にオプトインしない限り、自動ターゲティングから外しましょう。</li><li><strong>ブランドの語り口を保つ。</strong>生成されたコピーは大規模になるほどぶれていきます。ブランドらしくないパーソナライゼーションは、それが加えた関連性を台無しにします。</li></ul>
+
+<h2 id="how-do-first-party-data-and-consent-support-personalisation">ファーストパーティデータと同意は、大規模なパーソナライゼーションをどう支えるのでしょうか？</h2>
+<p>それらは事務手続きではなく、土台です。サードパーティのシグナルが使いにくくなるなか、エンタープライズのパーソナライゼーションの多くは今やファーストパーティデータで動いています。顧客が自社のサイトやアプリで何をし、何を購入し、自社に直接何を伝えたかです。そのデータが資産になるのは、顧客が理解したうえでの同意を得て収集され、各人が何に同意したかを自社のシステムが記憶している場合だけです。</p><p>カスタマーデータプラットフォーム（CDP）のAIが真価を発揮するか、それとも負債になるかは、ここで決まります。プロファイルを統合しても、同意の状態をすべてのモデル、セグメント、チャネルに引き継げないCDPは、大規模なリスクを生みます。データをAIで新たに活用するたびに、顧客が同意した目的に照らして確認すべきです。</p><p>いずれにしても、投資はこの方向に向かっています。<a href="https://www.gartner.com/en/newsroom/press-releases/2026-01-15-gartner-predicts-60-percent-of-brands-will-use-agentic-ai-to-deliver-streamlined-one-to-one-interactions-by-2028" rel="noopener" target="_blank">Gartner</a>は、2028年までに60%のブランドがエージェント型AIを使って効率化された1対1のやり取りを提供するようになると予測しており、ブランドが整えるべきものとして、強固なデータガバナンスとAI生成コンテンツの明確な表示を挙げています。関連するGartnerの消費者調査では、回答者の78%が、AIコンテンツの明示的な表示を、信頼を保つうえで非常に重要、または最も重要な要素と評価しました。BtoBでは、<a href="https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-surprising-economics-of-b2b-growth-the-new-survival-threshold-and-what-it-takes-to-thrive" rel="noopener" target="_blank">McKinsey</a>の2026年B2B Pulse調査によると、市場のリーダー企業が1対1のパーソナライゼーションを展開している割合は出遅れた企業の4倍で、20%対5%でした。</p><p>いずれにせよ、規模の拡大はやってきます。それが信頼を築くかどうかは、その土台にあるものによって決まります。ターゲティングの面については、以前の記事<a href="/blog/ja/ad-personalisation-without-third-party-data/">サードパーティデータなしのパーソナライズ広告</a>で詳しく取り上げています。</p>
+
+<h2 id="what-guardrails-should-govern-ai-personalisation-in-a-large">大規模な組織では、AIパーソナライゼーションをどのようなガードレールで統制すべきでしょうか？</h2>
+<p>ガードレールが機能するのは、ポリシー文書の1行にとどまらず、それぞれに担当者とテストがある場合です。大規模なマーケティング組織が拡大前に合意しておくべきだと私たちが考えるのは、次の一連のガードレールです。</p><div class="tw"><table><thead><tr><th>ガードレール</th><th>実務上の意味</th><th>担当者</th><th>テスト方法</th></tr></thead><tbody><tr><td>目的の制限</td><td>各データ項目は、顧客が同意した目的にのみ使用する</td><td>データ保護の責任者とマーケティングオペレーション</td><td>稼働中のセグメントを同意記録と照合する四半期ごとの監査</td></tr><tr><td>機微なカテゴリー</td><td>明示的なオプトインなしに、健康、財務、ライフイベントで自動ターゲティングを行わない</td><td>法務とブランド</td><td>公開前にセグメントの定義とプロンプトを確認する</td></tr><tr><td>AIの表示</td><td>重要な場面では、コンテンツやアシスタントがAIによるものだと顧客がわかる</td><td>ブランドとカスタマーエクスペリエンス</td><td>主要なジャーニーをたどり、表示のないAIの接点を探す</td></tr><tr><td>ブランドの語り口と訴求表現</td><td>生成されたバリエーションが、トーンと承認済みの訴求表現の範囲内にとどまる</td><td>ブランドチーム</td><td>禁止表現リストに照らした毎週のサンプル確認</td></tr><tr><td>説明可能性</td><td>すべてのおすすめについて、平易で正しい理由を示せる</td><td>プロダクトとCRM</td><td>示された理由が使用したデータと一致しているかを抜き取りで確認する</td></tr><tr><td>緊急停止スイッチ</td><td>どのキャンペーンやモデルもすばやく一時停止できる</td><td>マーケティングオペレーション</td><td>大型施策の前に一時停止の訓練を行う</td></tr></tbody></table></div><p>リストは、人が覚えていられる程度に短くしておきましょう。テストされている6つのガードレールは、スライド資料の中にしかない30のガードレールに勝ります。</p>
+
+<h2 id="how-do-you-roll-out-ai-personalisation-at-scale-without-losi">信頼を失わずにAIパーソナライゼーションを大規模に展開するには、どうすればよいでしょうか？</h2>
+<p>1つのジャーニーずつ、最初から信頼のテストを組み込んで進めましょう。</p><ol><li><strong>顧客の課題から始める。</strong>主に自社の役に立つジャーニーではなく、補充のリマインダーやオンボーディングなど、関連性が明らかに顧客の役に立つジャーニーを選びます。</li><li><strong>データと同意を整理する。</strong>そのユースケースに必要なすべての項目と、その出どころ、顧客が何に同意したかを一覧にします。正当化できないものは外します。</li><li><strong>価値の交換を1文で書く。</strong>「お客様がXを教えてくだされば、私たちはYをします」。それが書けないなら、顧客にもそれは見えません。</li><li><strong>ガードレールを割り当てる。</strong>上の表を適用し、各行に担当者を決めます。</li><li><strong>ホールドアウト群と比較してテストする。</strong>対照群にはパーソナライズしていない体験を提供し、効果の上昇分を正直に測定します。</li><li><strong>売上とあわせて信頼のシグナルを測る。</strong>クリックやコンバージョンだけでなく、オプトアウト、配信停止、苦情、プリファレンスセンターでの設定変更を追跡します。</li><li><strong>信頼が保たれているときだけ拡大する。</strong>信頼のシグナルが1サイクルを通して安定してから、新しいチャネルやオーディエンスに広げます。</li></ol>
+
+<h2 id="how-should-you-measure-whether-personalisation-builds-or-spe">パーソナライゼーションが信頼を築いているのか、使い果たしているのかは、どう測ればよいでしょうか？</h2>
+<p>すべての商業的な指標に、信頼の指標を組み合わせましょう。コンバージョンの上昇は、パーソナライズしたジャーニーが今四半期に機能していることを教えてくれます。オプトアウト率、配信停止、苦情、設定を変更した顧客の割合は、それが来年も機能するかどうかを教えてくれます。効果が上がる一方でオプトアウトが増えているなら、将来の関心を前借りしていることになります。</p><p>信頼に関する<a href="https://www.gartner.com/en/newsroom/press-releases/2026-05-12-in-the-ai-era-trust-scarcity-is-rewriting-the-rules-of-brand-growth" rel="noopener" target="_blank">Gartner</a>のガイダンスは、ヒューマン・イン・ザ・ループのガバナンスを提唱しています。人がAIを監督し、補い、上書きする場面を監査し、人にしか顧客の考えを変えられない瞬間を洗い出すことです。パーソナライゼーションにおいては、ルール、機微な境界領域、エスカレーションを人が担い、量はAIがこなすということです。</p><p>自社のデータだけでなく、市場に目を向けることも有益です。競合のパーソナライズされたキャンペーンと、それに対する世間の反応は、顧客が何を役立つと感じ、何を押しつけがましいと感じるかを示す早期のシグナルです。<a href="/#platform">Defy</a>は、ブランド、競合、カテゴリーのコンテンツを分類し、常に最新の状態で把握しているので、チームは自社の施策を拡大する前に、どのナラティブやフォーマットがどのオーディエンスからエンゲージメントを得ているかを確認できます。顧客データがあまりない状態から始める場合は、<a href="/blog/ja/cold-start-ad-personalisation-public-personas/">ユーザーデータなしで広告をパーソナライズする</a>方法を解説した記事もあわせてお読みください。</p></div>
+<aside class="insight" aria-label="インサイト"><div class="eyebrow">インサイト</div><blockquote>パーソナライゼーションは、売上を生む前に信頼を使う。両方の予算を立てよう。</blockquote><p>パーソナライズされたメッセージはすべて、自社がデータをどう使うかに対する顧客の信頼を引き出して成り立っています。売上の面だけを測っていると、オプトアウトや苦情として表面化するまで、そのコストは見えません。</p></aside>
+<section class="prop" aria-label="Defyができること">
+<div class="ph"><div class="eyebrow">Defy Monitor・Defy MCP・Growth Studio</div><h2>Defyができること<span class="sq"></span></h2></div>
+<div class="pb prose"><p>Defyは、エンタープライズのマーケティングチームが、実際のオーディエンスが何に反応するかについてのエビデンスに基づいてパーソナライゼーションを行えるよう支援します。インサイトは、人がたどって確認できるものです。</p><ul><li><strong>Defy Monitor</strong>は、自社ブランド、競合、カテゴリーの投稿と広告を取り込み、投稿タイプ、エンゲージメント、オーディエンス、ナラティブで分類します。</li><li><strong>Defy MCP</strong>を使えば、チームはClaudeの中でそのデータに何でも問いかけられます。すべてのインサイトは、その根拠となる実際のコンテンツにリンクしています。</li><li><strong>Growth Studioのインソーシング支援</strong>では、スキルの作成、エージェントの設定、チームの研修を行い、パーソナライゼーションの業務を自社のガバナンスの中で運用できるようにします。</li><li><strong>Growth Studioのマネージドサービス</strong>は、Defy Monitorを貴社チームのClaudeに接続し、実際のストラテジスト、デザイナー、クリエイターが発見をキャンペーンに変えます。</li></ul><p>ジャーニーを1つ選び、その価値の交換を1文で書き、拡大する前に、同じタイミングで競合が何をしているかを確認してください。</p></div>
+<div class="pa"><a data-defy-lead data-loc="article_prop" class="btn btn-r" href="mailto:talktous@defygroup.ai?subject=%E9%A1%A7%E5%AE%A2%E3%81%AE%E4%BF%A1%E9%A0%BC%E3%82%92%E5%A4%B1%E3%82%8F%E3%81%9A%E3%81%ABAI%E3%83%91%E3%83%BC%E3%82%BD%E3%83%8A%E3%83%A9%E3%82%A4%E3%82%BC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%92%E5%A4%A7%E8%A6%8F%E6%A8%A1%E3%81%AB%E5%B1%95%E9%96%8B%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95" onclick="try{gtag('event','contact_click',{location:'article_prop',article:'D72'})}catch(e){}">相談してみる</a><a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'article_prop',article:'D72'})}catch(e){}">Defyにログイン</a></div>
+</section>
+<section class="faq" aria-label="よくある質問"><h2>よくある質問</h2><details open><summary>マーケティングにおけるAIパーソナライゼーションとは何ですか？</summary><p>AIパーソナライゼーションとは、機械学習と生成AIを使って、コンテンツ、オファー、タイミング、チャネルを個々の顧客や小さなセグメントに合わせることです。予測モデルが各人が何を求めていそうかを判断し、生成モデルがバリエーションを作ります。エンタープライズの規模では、メール、広告、ウェブサイト、アプリ、サービスまでをカバーできます。その限界を決めるのは、テクノロジーよりも、データの質、同意、顧客の信頼です。</p></details><details><summary>なぜ顧客は一部のパーソナライゼーションを気味悪く感じるのですか？</summary><p>パーソナライゼーションが気味悪く感じられるのは、ブランドが、顧客がそれと知って共有したわけではない事柄を知っていることが露呈したとき、あるいは健康、お金、ライフイベントなどの機微な領域に触れたときです。Amperityの2026年の調査では、米国の消費者の58%が、踏み込みすぎたパーソナライゼーションの後、そのブランドを選ぶ可能性が下がったと答えました。申告された好みに基づいてパーソナライズし、おすすめの理由を説明すれば、こうした反応を抑えられます。</p></details><details><summary>AIパーソナライゼーションにおいて、カスタマーデータプラットフォームはどんな役割を果たしますか？</summary><p>カスタマーデータプラットフォームは、ファーストパーティデータを、AIモデルやチャネルが使える顧客プロファイルに統合します。信頼の面で最も重要な役割は、同意と目的の情報をデータとあわせて引き継ぎ、すべてのセグメント、モデル、メッセージが各顧客の同意内容を尊重するようにすることです。プロファイルを統合しても途中で同意の状態を失うCDPは、リスクを減らすどころか増やしてしまいます。</p></details><details><summary>ブランドは、AIで生成したパーソナライズコンテンツに表示を付けるべきですか？</summary><p>顧客にとって重要になりうる場面では、付けるべきです。Gartnerの消費者調査では、回答者の78%が、AI生成コンテンツの明示的な表示を、信頼を維持するうえで非常に重要、または最も重要な要素と評価しました。表示が最も重要なのは、アシスタント、チャット、そして顧客が人が書いたと思い込みかねないコンテンツです。各チームに任せるのではなく、チャネル横断で一貫した表示のルールを合意しましょう。</p></details><details><summary>パーソナライゼーションが信頼を損なっているかどうかは、どう測ればよいですか？</summary><p>商業的なシグナルと並べて、信頼のシグナルを追跡しましょう。有用な指標には、オプトアウト率や配信停止率、苦情、プリファレンスセンターでの設定変更、同意を撤回した顧客の割合などがあり、いずれもパーソナライズしていない体験を受けるホールドアウト群と比較します。コンバージョンが上がる一方でこれらのシグナルが悪化しているなら、そのジャーニーは将来のエンゲージメントを前借りしているので、拡大する前に調整すべきです。</p></details><details><summary>ファーストパーティデータだけで、大規模なパーソナライゼーションはできますか？</summary><p>エンタープライズのジャーニーの多くでは可能です。購入履歴、サイト上の行動、申告された好み、サービスでのやり取りがあれば、サードパーティのトラッキングなしに、関連性の高いおすすめ、タイミング、コンテンツを実現できます。制約となるのは、たいていデータの質と、システムをまたいでデータを結びつけることです。ファーストパーティデータが乏しい場合は、顧客がより多くを共有してくれるまで、カテゴリーやオーディエンスの調査をもとにセグメント単位でパーソナライズできます。</p></details></section>
+<section class="srcs"><h2>出典</h2><ol><li><a href="https://www.gartner.com/en/newsroom/press-releases/2026-09-22-gartner-marketing-survuey-finds-35-percent-of-consumers-rely-on-influencers-less-due-to-ai" rel="noopener" target="_blank">Gartner Marketing Survey Finds 35% of Consumers Rely on Influencers Less Due to AI</a> — Gartner, 2026-09-22</li><li><a href="https://www.gartner.com/en/newsroom/press-releases/2026-03-16-gartner-marketing-survey-finds-50-percent-of-consumers-prefer-brands-that-avoid-using-genai-in-consumer-facing-content0" rel="noopener" target="_blank">Gartner Marketing Survey Finds 50% of Consumers Prefer Brands That Avoid Using GenAI in Consumer-Facing Content</a> — Gartner, 2026-03-16</li><li><a href="https://www.gartner.com/en/newsroom/press-releases/2026-01-15-gartner-predicts-60-percent-of-brands-will-use-agentic-ai-to-deliver-streamlined-one-to-one-interactions-by-2028" rel="noopener" target="_blank">Gartner Predicts 60% of Brands Will Use Agentic AI to Deliver Streamlined One-to-One Interactions by 2028</a> — Gartner, 2026-01-15</li><li><a href="https://www.gartner.com/en/newsroom/press-releases/2026-05-12-in-the-ai-era-trust-scarcity-is-rewriting-the-rules-of-brand-growth" rel="noopener" target="_blank">In the AI Era, Trust Scarcity Is Rewriting the Rules of Brand Growth</a> — Gartner, 2026-05-12</li><li><a href="https://amperity.com/announcements/amperity-research-finds-ai-is-rewriting-the-rules-of-consumer-loyalty" rel="noopener" target="_blank">Amperity Research Finds AI Is Rewriting the Rules of Consumer Loyalty</a> — Amperity, 2026-06-17</li><li><a href="https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-surprising-economics-of-b2b-growth-the-new-survival-threshold-and-what-it-takes-to-thrive" rel="noopener" target="_blank">The surprising economics of B2B growth: The new survival threshold—and what it takes to thrive</a> — McKinsey &amp; Company, 2026-05-28</li></ol></section>
+<p class="note"><b>この記事を書いた理由</b>米国の消費者の大半が、ブランドはAI生成コンテンツを作りすぎていると考えているという9月のGartnerの調査結果を受けて、この記事を書きました。ちょうど、エンタープライズのチームがあらゆるチャネルでAIパーソナライゼーションの展開を求められている時期です。</p>
+</div>
+<aside class="side"><div class="side-in">
+<nav class="toc" aria-label="このページの内容"><h4>このページの内容</h4><a href="#why-are-customers-wary-of-ai-personalization-right-now">なぜ今、顧客はAIパーソナライゼーションを警戒しているのでしょうか？</a><a href="#what-makes-personalisation-feel-helpful-rather-than-creepy">パーソナライゼーションが気味悪いではなく役立つと感じられるのは、何が違うのでしょうか？</a><a href="#how-do-first-party-data-and-consent-support-personalisation">ファーストパーティデータと同意は、大規模なパーソナライゼーションをどう支えるのでしょうか？</a><a href="#what-guardrails-should-govern-ai-personalisation-in-a-large">大規模な組織では、AIパーソナライゼーションをどのようなガードレールで統制すべきでしょうか？</a><a href="#how-do-you-roll-out-ai-personalisation-at-scale-without-losi">信頼を失わずにAIパーソナライゼーションを大規模に展開するには、どうすればよいでしょうか？</a><a href="#how-should-you-measure-whether-personalisation-builds-or-spe">パーソナライゼーションが信頼を築いているのか、使い果たしているのかは、どう測ればよいでしょうか？</a></nav>
+<div class="side-cta"><h4>Defy</h4><p>規模の壁を越えて戦う準備はできていますか？</p><a data-defy-lead data-loc="article_side" class="btn btn-r" href="mailto:talktous@defygroup.ai">相談してみる</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener">Defyにログイン</a></div>
+</div></aside>
+</div>
+</article>
+<section class="related"><div class="wrap"><h2>ジャーナルの他の記事<span class="sq"></span></h2>
+<div class="grid"><a class="card" href="/blog/ja/marketing-mix-modelling-ai-era/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d74-768.webp"><img src="/assets/blog/hero/d74.jpg" alt="木製のテーブルの上に置かれた古い天秤のモノクロ写真。そばには小さな真鍮の分銅が散らばり、そのうちの1つが小さな赤い正方形のブロックに置き換えられている。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">エンタープライズAI</div><h3>AI時代のマーケティング・ミックス・モデリング：クリックが消えたとき、どう測定するか</h3><p>クリックが消えるなか、マーケティング・ミックス・モデリングが復活しています。オープンソースのMMM、インクリメンタリティテスト、AIを1つのシステムに統合する方法。</p><div class="meta"><span>約7分で読めます</span></div></div></a><a class="card" href="/blog/ja/ai-sales-agents-b2b-marketing-handoff/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d70-768.webp"><img src="/assets/blog/hero/d70.jpg" alt="陸上トラックでリレーのバトンを受け渡す2つの手のモノクロ写真。白いレーンのラインの上に小さな赤い正方形のタイルが置かれている。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">エンタープライズAI</div><h3>BtoBのAIセールスエージェント：マーケティングと営業の引き継ぎを再構築する</h3><p>BtoBでAIセールスエージェントやAI SDRが役立つところ、人が担い続けるべきところ、そしてマーケティングと営業の引き継ぎを再構築する方法。</p><div class="meta"><span>約7分で読めます</span></div></div></a><a class="card" href="/blog/ja/ai-content-labelling-brand-safety/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d68-768.webp"><img src="/assets/blog/hero/d68.jpg" alt="机の上に積まれたプリント写真のモノクロ写真。一番上のプリントには宝石用のルーペが置かれ、1枚の写真の隅にだけ小さな赤い正方形のシールが貼られている。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">エンタープライズAI</div><h3>AIとブランドセーフティ、コンテンツ表示：エンタープライズのマーケターが知っておくべきこと</h3><p>AIコンテンツの表示、C2PAのContent Credentials、EU AI法、ディープフェイクのリスクについて、エンタープライズのマーケターが知っておくべきこと。</p><div class="meta"><span>約8分で読めます</span></div></div></a></div>
+<a class="btn btn-o" href="/blog/ja/">← ジャーナル一覧に戻る</a><div style="height:60px"></div>
+</div></section>
+</main>
+<section class="cta" aria-label="お問い合わせ">
+<h2>規模の壁を越えて戦う準備はできていますか？</h2>
+<p>大手エージェンシーネットワークが門外不出にしてきたインテリジェンス基盤をご覧ください。売り込みはしません。まずはお話ししましょう。</p>
+<div class="row"><a data-defy-lead data-loc="blog_cta" class="btn btn-w" href="mailto:talktous@defygroup.ai" onclick="try{gtag('event','contact_click',{location:'blog_cta'})}catch(e){}">相談してみる</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_cta'})}catch(e){}">Defyにログイン</a></div>
+</section>
+<footer class="df">
+<div class="wrap">
+<div class="df-grid">
+<div><img src="/assets/img/defy-logo-white.svg" alt="Defy" width="104" height="45"><p>規模の壁を越えて戦うエージェンシーのための、インサイトと自動化のプラットフォーム。</p></div>
+<div><h4>Defy</h4><a href="/#main">メイン</a><a href="/#platform">プラットフォーム</a><a href="/#clients">クライアント</a><a href="/#team">チーム</a></div>
+<div class="df-langs"><h4>ジャーナル</h4><a href="/blog/" hreflang="en">English</a><a href="/blog/fr/" hreflang="fr">Français</a><a href="/blog/de/" hreflang="de">Deutsch</a><a href="/blog/es/" hreflang="es">Español</a><a href="/blog/pt/" hreflang="pt-BR">Português</a><a href="/blog/it/" hreflang="it">Italiano</a><a href="/blog/nl/" hreflang="nl">Nederlands</a><a href="/blog/pl/" hreflang="pl">Polski</a><a href="/blog/zh/" hreflang="zh-Hans">简体中文</a><a href="/blog/zh-hant/" hreflang="zh-Hant">繁體中文</a><a href="/blog/ja/" hreflang="ja">日本語</a><a href="/blog/ko/" hreflang="ko">한국어</a><a href="/blog/hi/" hreflang="hi">हिन्दी</a><a href="/blog/id/" hreflang="id">Bahasa Indonesia</a><a href="/blog/vi/" hreflang="vi">Tiếng Việt</a><a href="/blog/th/" hreflang="th">ไทย</a></div>
+<div><h4>お問い合わせ</h4><a href="mailto:talktous@defygroup.ai">talktous@defygroup.ai</a><a href="https://cloud.defygroup.ai" rel="noopener">ログイン</a><a href="/llms.txt">llms.txt</a><a href="/blog/ja/feed.xml">RSS</a></div>
+</div>
+<div class="df-bot"><span>© 2026 Defy Group Limited　無断転載・複製を禁じます。</span><span>defygroup.ai</span></div>
+</div>
+</footer>
+<script id="lsw-js">document.addEventListener("click",function(e){document.querySelectorAll("details.lsw[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open")})});document.addEventListener("keydown",function(e){if(e.key==="Escape")document.querySelectorAll("details.lsw[open]").forEach(function(d){d.removeAttribute("open");d.querySelector("summary").focus()})});</script>
+<script src="/assets/js/defy-contact.js" defer></script>
+</body>
+</html>

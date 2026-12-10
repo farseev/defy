@@ -1,0 +1,761 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+<title>Defy — El blog de Defy</title>
+<link>https://defygroup.ai/blog/es/</link>
+<description>Apuntes sobre la economía de las agencias, la adopción de IA y el oficio del insight, escritos para agencias independientes y equipos in-house.</description>
+<language>es</language>
+<lastBuildDate>Fri, 11 Dec 2026 08:30:00 +0800</lastBuildDate>
+<atom:link href="https://defygroup.ai/blog/es/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Búsquedas sin clic: cómo deben interpretar los equipos de gran empresa los clics de AI Overviews y AI Mode</title>
+<link>https://defygroup.ai/blog/es/ai-overviews-zero-click-search-console/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/ai-overviews-zero-click-search-console/</guid>
+<description>Search Console ya muestra clics y CTR de AI Overviews y AI Mode. Cómo leer estos datos en la era de las búsquedas sin clic y cómo presentarlos a la dirección.</description>
+<category>IA empresarial</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Fri, 11 Dec 2026 08:30:00 +0800</pubDate>
+</item>
+<item>
+<title>Los agentes de compra con IA empiezan a comprar en pequeñas tiendas online. ¿Está lista la tuya?</title>
+<link>https://defygroup.ai/blog/es/prepare-small-online-store-ai-shopping-agents/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/prepare-small-online-store-ai-shopping-agents/</guid>
+<description>Los agentes de compra con IA influyeron en un cuarto de las ventas online de la Cyber Week 2026. Qué debe arreglar tu tienda: datos, políticas y checkout.</description>
+<category>Crecimiento de pymes</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Tue, 08 Dec 2026 10:23:00 +0800</pubDate>
+</item>
+<item>
+<title>IA empresarial en marketing: por qué el gasto se dispara mientras tan pocos ven retorno</title>
+<link>https://defygroup.ai/blog/es/enterprise-ai-marketing-returns-gap/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/enterprise-ai-marketing-returns-gap/</guid>
+<description>IA empresarial: el gasto rondó los 177.000 millones de dólares en 2026, pero pocas firmas ven retorno. Por qué marketing va por detrás y cómo corregirlo.</description>
+<category>IA empresarial</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Sat, 05 Dec 2026 09:16:00 +0800</pubDate>
+</item>
+<item>
+<title>Automatización de flujos de trabajo con IA en el marketing de una pyme: qué automatizar primero</title>
+<link>https://defygroup.ai/blog/es/ai-workflow-automation-small-business-marketing/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/ai-workflow-automation-small-business-marketing/</guid>
+<description>Automatización de flujos con IA en el marketing de una pyme: qué automatizar primero, dónde debe aprobar una persona y cómo montar un flujo en una semana.</description>
+<category>Crecimiento de pymes</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Wed, 02 Dec 2026 08:09:00 +0800</pubDate>
+</item>
+<item>
+<title>Model Context Protocol en marketing: cómo conectar asistentes de IA a tus datos de forma segura</title>
+<link>https://defygroup.ai/blog/es/model-context-protocol-marketing-data/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/model-context-protocol-marketing-data/</guid>
+<description>Qué significa el Model Context Protocol para marketing: cómo conecta la IA con tus datos de martech, sus riesgos y qué permisos fijar antes de desplegarlo.</description>
+<category>IA empresarial</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Sun, 29 Nov 2026 10:02:00 +0800</pubDate>
+</item>
+<item>
+<title>CRM con IA para pymes: qué hace realmente y si merece la pena cambiar</title>
+<link>https://defygroup.ai/blog/es/ai-crm-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/ai-crm-small-business/</guid>
+<description>Qué hace de verdad un CRM con IA en una pyme: funciones que ahorran tiempo, límites de los agentes de ventas y el lead scoring, y qué revisar antes de cambiar.</description>
+<category>Crecimiento de pymes</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Thu, 26 Nov 2026 09:55:00 +0800</pubDate>
+</item>
+<item>
+<title>Optimización para motores generativos en grandes marcas: cómo gestionar lo que la IA dice de ti</title>
+<link>https://defygroup.ai/blog/es/generative-engine-optimization-enterprise-brand-accuracy/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/generative-engine-optimization-enterprise-brand-accuracy/</guid>
+<description>Optimización para motores generativos en grandes marcas: por qué los medios ganados pesan en las citas de la IA, cómo auditarlas y quién se encarga.</description>
+<category>IA empresarial</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Mon, 23 Nov 2026 08:48:00 +0800</pubDate>
+</item>
+<item>
+<title>Email marketing con IA para pymes: escribe menos, envía mejor</title>
+<link>https://defygroup.ai/blog/es/ai-email-marketing-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/ai-email-marketing-small-business/</guid>
+<description>Email marketing con IA para pymes: IA para borradores, asuntos y segmentos, revisión humana y buena entregabilidad ahora que la IA llega al buzón.</description>
+<category>Crecimiento de pymes</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Fri, 20 Nov 2026 10:41:00 +0800</pubDate>
+</item>
+<item>
+<title>Gobernanza de IA para equipos de marketing: una política práctica que la gente cumpla de verdad</title>
+<link>https://defygroup.ai/blog/es/ai-governance-marketing-teams/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/ai-governance-marketing-teams/</guid>
+<description>Gobernanza de IA para equipos de marketing tras la Ley de IA de la UE: una política de una página sobre aprobaciones, avisos, datos y proveedores que sí se usa.</description>
+<category>IA empresarial</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Tue, 17 Nov 2026 09:34:00 +0800</pubDate>
+</item>
+<item>
+<title>Optimización para motores de respuesta en pymes: cómo conseguir que los asistentes de IA te recomienden</title>
+<link>https://defygroup.ai/blog/es/answer-engine-optimization-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/answer-engine-optimization-small-business/</guid>
+<description>Optimización para motores de respuesta (AEO) en pymes: cómo eligen ChatGPT y AI Overviews a los negocios locales y cinco cosas que puedes controlar este mes.</description>
+<category>Crecimiento de pymes</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Sat, 14 Nov 2026 08:27:00 +0800</pubDate>
+</item>
+<item>
+<title>Personas sintéticas en la investigación de audiencias de la gran empresa: dónde ayudan y dónde engañan</title>
+<link>https://defygroup.ai/blog/es/synthetic-personas-audience-research/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/synthetic-personas-audience-research/</guid>
+<description>Las personas sintéticas aceleran la investigación de audiencias, pero nuevos estudios muestran dónde se alejan de la gente real. Cómo validarlas y gobernarlas.</description>
+<category>IA empresarial</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Wed, 11 Nov 2026 10:20:00 +0800</pubDate>
+</item>
+<item>
+<title>Captación de clientes con IA para pymes: más clientes sin convertirte en spam</title>
+<link>https://defygroup.ai/blog/es/ai-lead-generation-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/ai-lead-generation-small-business/</guid>
+<description>Captación de clientes con IA para pymes: responde antes y cualifica mejor. Dónde ayudan los agentes de ventas con IA, dónde fallan y cómo proteger tu email.</description>
+<category>Crecimiento de pymes</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Sun, 08 Nov 2026 09:13:00 +0800</pubDate>
+</item>
+<item>
+<title>Transformación con IA de la función de marketing: roles, habilidades y el nuevo organigrama</title>
+<link>https://defygroup.ai/blog/es/ai-transformation-marketing-roles-skills/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/ai-transformation-marketing-roles-skills/</guid>
+<description>La transformación con IA está cambiando los equipos de marketing. Qué pasa con los puestos júnior, qué roles y habilidades necesitas y cómo formar de verdad.</description>
+<category>IA empresarial</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Thu, 05 Nov 2026 08:06:00 +0800</pubDate>
+</item>
+<item>
+<title>Segmentación de clientes con IA para pymes, con los datos que ya tienes</title>
+<link>https://defygroup.ai/blog/es/ai-customer-segmentation-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/ai-customer-segmentation-small-business/</guid>
+<description>Segmentación de clientes con IA para pymes: usa los pedidos, los datos de email y las reseñas que ya tienes para crear segmentos útiles en una tarde.</description>
+<category>Crecimiento de pymes</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Mon, 02 Nov 2026 10:59:00 +0800</pubDate>
+</item>
+<item>
+<title>Compra de medios con IA en la gran empresa: cómo mantener el control de la caja negra</title>
+<link>https://defygroup.ai/blog/es/ai-media-buying-black-box-control/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/ai-media-buying-black-box-control/</guid>
+<description>La compra de medios con IA ya fija pujas, ubicaciones y audiencias por ti. Estas son las palancas que los equipos de gran empresa siguen controlando hoy.</description>
+<category>IA empresarial</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Fri, 30 Oct 2026 09:52:00 +0800</pubDate>
+</item>
+<item>
+<title>Marketing en redes sociales con IA para equipos pequeños: búsqueda social, series y un toque humano</title>
+<link>https://defygroup.ai/blog/es/ai-social-media-marketing-small-teams/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/ai-social-media-marketing-small-teams/</guid>
+<description>Marketing en redes sociales con IA para equipos pequeños: cómo aparecer en la búsqueda social, planificar vídeo corto en series y usar IA sin perder alcance.</description>
+<category>Crecimiento de pymes</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Tue, 27 Oct 2026 08:45:00 +0800</pubDate>
+</item>
+<item>
+<title>Marketing mix modeling en la era de la IA: cómo medir cuando desaparecen los clics</title>
+<link>https://defygroup.ai/blog/es/marketing-mix-modelling-ai-era/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/marketing-mix-modelling-ai-era/</guid>
+<description>El marketing mix modeling vuelve mientras la búsqueda con IA y la privacidad borran los clics. Cómo unir MMM abierto, tests de incrementalidad e IA.</description>
+<category>IA empresarial</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Sat, 24 Oct 2026 10:38:00 +0800</pubDate>
+</item>
+<item>
+<title>Adopción de la IA en las pymes: casi todos la usan, pocos la han integrado</title>
+<link>https://defygroup.ai/blog/es/ai-adoption-small-business-integration-gap/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/ai-adoption-small-business-integration-gap/</guid>
+<description>La adopción de la IA en las pymes es alta, pero solo una de cada siete la ha integrado de verdad. Por qué el freno es el tiempo, y un plan de 90 días.</description>
+<category>Crecimiento de pymes</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Wed, 21 Oct 2026 09:31:00 +0800</pubDate>
+</item>
+<item>
+<title>Personalización con IA a escala sin perder la confianza del cliente</title>
+<link>https://defygroup.ai/blog/es/ai-personalization-at-scale-trust/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/ai-personalization-at-scale-trust/</guid>
+<description>La personalización con IA ya llega a cada cliente, pero el límite es la confianza. Cómo escalarla con datos propios, consentimiento, salvaguardas y tests.</description>
+<category>IA empresarial</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Sun, 18 Oct 2026 08:24:00 +0800</pubDate>
+</item>
+<item>
+<title>¿Necesita tu pyme un chatbot con IA en su web?</title>
+<link>https://defygroup.ai/blog/es/ai-chatbot-for-small-business-website/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/ai-chatbot-for-small-business-website/</guid>
+<description>Un chatbot con IA para tu web resuelve dudas, gestiona reservas y cualifica contactos. Cuándo ayuda a una pyme, cuándo perjudica y cómo configurarlo.</description>
+<category>Crecimiento de pymes</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Thu, 15 Oct 2026 10:17:00 +0800</pubDate>
+</item>
+<item>
+<title>Agentes de ventas con IA en B2B: cómo reconstruir el relevo entre marketing y ventas</title>
+<link>https://defygroup.ai/blog/es/ai-sales-agents-b2b-marketing-handoff/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/ai-sales-agents-b2b-marketing-handoff/</guid>
+<description>Los agentes de ventas con IA investigan, hacen seguimiento y cualifican, pero el comprador verifica con personas. Cómo rehacer el relevo marketing-ventas.</description>
+<category>IA empresarial</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Mon, 12 Oct 2026 09:10:00 +0800</pubDate>
+</item>
+<item>
+<title>Cómo medir el ROI de la IA en el marketing de una pyme</title>
+<link>https://defygroup.ai/blog/es/ai-marketing-roi-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/ai-marketing-roi-small-business/</guid>
+<description>Cómo medir el ROI de la IA en el marketing de una pyme: fija una referencia, mide horas ahorradas, coste por pieza y ventas, y evita métricas de vanidad.</description>
+<category>Crecimiento de pymes</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Fri, 09 Oct 2026 08:03:00 +0800</pubDate>
+</item>
+<item>
+<title>Seguridad de marca e IA y etiquetado de contenidos: lo que deben saber los equipos de marketing corporativos</title>
+<link>https://defygroup.ai/blog/es/ai-content-labelling-brand-safety/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/ai-content-labelling-brand-safety/</guid>
+<description>La seguridad de marca con IA implica etiquetar tu contenido de IA y protegerte de los deepfakes. Qué suponen la Ley de IA de la UE, Google, IAB y C2PA.</description>
+<category>IA empresarial</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Tue, 06 Oct 2026 10:56:00 +0800</pubDate>
+</item>
+<item>
+<title>Anuncios con IA para pymes: cómo hacer que Performance Max y Advantage+ funcionen con poco presupuesto</title>
+<link>https://defygroup.ai/blog/es/ai-ads-small-business-performance-max-advantage-plus/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/ai-ads-small-business-performance-max-advantage-plus/</guid>
+<description>Anuncios con IA para pymes: Performance Max y Advantage+ con poco presupuesto. Cómo fijar objetivo, presupuesto, creatividades y medición, y cuándo intervenir.</description>
+<category>Crecimiento de pymes</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Sat, 03 Oct 2026 09:49:00 +0800</pubDate>
+</item>
+<item>
+<title>Testeo creativo con IA a escala corporativa: haz el pretest antes de invertir</title>
+<link>https://defygroup.ai/blog/es/ai-creative-testing-pre-testing-scale/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/ai-creative-testing-pre-testing-scale/</guid>
+<description>El testeo creativo con IA puntúa cientos de anuncios antes de invertir en medios: su precisión, los límites de la atención y cómo diseñar un programa.</description>
+<category>IA empresarial</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Wed, 30 Sep 2026 08:42:00 +0800</pubDate>
+</item>
+<item>
+<title>Herramientas de marketing con IA para pymes: un stack ligero que se paga solo</title>
+<link>https://defygroup.ai/blog/es/ai-marketing-tools-small-business-lean-stack/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/ai-marketing-tools-small-business-lean-stack/</guid>
+<description>¿Qué herramientas de marketing con IA necesita una pyme? Elige cuatro o cinco por tarea, empieza gratis, limita la factura y conecta lo que conserves.</description>
+<category>Crecimiento de pymes</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Sun, 27 Sep 2026 10:35:00 +0800</pubDate>
+</item>
+<item>
+<title>IA agéntica en el marketing corporativo: un modelo operativo para agentes y personas</title>
+<link>https://defygroup.ai/blog/es/agentic-ai-enterprise-marketing-operating-model/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/agentic-ai-enterprise-marketing-operating-model/</guid>
+<description>La IA agéntica pasa del piloto a producción en marketing. Un modelo operativo de funciones, aprobaciones, coste de supervisión y métricas que prueban su valor.</description>
+<category>IA empresarial</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Thu, 24 Sep 2026 09:28:00 +0800</pubDate>
+</item>
+<item>
+<title>Creación de contenido con IA para pymes sin sonar como todos los demás</title>
+<link>https://defygroup.ai/blog/es/ai-content-creation-small-business-without-generic/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/ai-content-creation-small-business-without-generic/</guid>
+<description>La creación de contenido con IA hace que las pymes suenen igual. Usa una guía de voz, palabras de tus clientes y una buena edición, y sabe qué no automatizar.</description>
+<category>Crecimiento de pymes</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Mon, 21 Sep 2026 08:21:00 +0800</pubDate>
+</item>
+<item>
+<title>¿Claude para marketing, ChatGPT o Gemini? Cómo elegir asistentes de IA para equipos corporativos</title>
+<link>https://defygroup.ai/blog/es/chatgpt-claude-gemini-enterprise-marketing-teams/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/chatgpt-claude-gemini-enterprise-marketing-teams/</guid>
+<description>¿Claude para marketing, ChatGPT o Gemini? Cómo deben valorar los equipos corporativos los asistentes de IA: flujos, acceso a datos, controles y conectores.</description>
+<category>IA empresarial</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Fri, 18 Sep 2026 10:14:00 +0800</pubDate>
+</item>
+<item>
+<title>Una estrategia de marketing con IA para pymes: un plan de 90 días</title>
+<link>https://defygroup.ai/blog/es/ai-marketing-strategy-small-business-90-days/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/ai-marketing-strategy-small-business-90-days/</guid>
+<description>Diseña tu estrategia de marketing con IA en 90 días: registra el tiempo del dueño, automatiza dos flujos, gasta poco y mide frente a una referencia real.</description>
+<category>Crecimiento de pymes</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Tue, 15 Sep 2026 09:07:00 +0800</pubDate>
+</item>
+<item>
+<title>Qué automatizar en una agencia: tres preguntas antes de empezar</title>
+<link>https://defygroup.ai/blog/es/before-you-automate-three-questions-agencies/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/before-you-automate-three-questions-agencies/</guid>
+<description>Antes de automatizar nada, pregúntate qué complejidad tiene la decisión, cuánto daño puede causar un mal resultado y qué resultado medible mejora. Guía para agencias.</description>
+<category>Transformación con IA</category>
+<pubDate>Fri, 16 Oct 2026 14:00:00 +0800</pubDate>
+</item>
+<item>
+<title>Evaluación de madurez en IA para agencias: decide tu dimensión más débil</title>
+<link>https://defygroup.ai/blog/es/agency-ai-readiness-four-dimensions/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/agency-ai-readiness-four-dimensions/</guid>
+<description>Contexto, personas, procesos y plataforma: una evaluación práctica de madurez en IA para agencias y por qué los cursos de IA por sí solos no arreglan tu eslabón más débil.</description>
+<category>Transformación con IA</category>
+<pubDate>Fri, 16 Oct 2026 13:53:00 +0800</pubDate>
+</item>
+<item>
+<title>La resistencia a la IA en agencias es un problema de estándares, no de personas</title>
+<link>https://defygroup.ai/blog/es/ai-resistance-standards-not-people/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/ai-resistance-standards-not-people/</guid>
+<description>Tus mejores profesionales no rechazan la IA, sino su mala calidad. Qué revela la resistencia a la IA en agencias y cómo resolverla sin agotar al equipo.</description>
+<category>Talento y cultura</category>
+<pubDate>Fri, 16 Oct 2026 13:46:00 +0800</pubDate>
+</item>
+<item>
+<title>Estrategia de IA para agencias: no construyas lo que Meta y Google van a automatizar</title>
+<link>https://defygroup.ai/blog/es/dont-build-what-platforms-automate-agencies/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/dont-build-what-platforms-automate-agencies/</guid>
+<description>Meta y Google automatizan segmentación, anuncios y campañas. Estrategia de IA: compra herramientas y compite donde tu criterio es el producto.</description>
+<category>Transformación con IA</category>
+<pubDate>Fri, 16 Oct 2026 13:39:00 +0800</pubDate>
+</item>
+<item>
+<title>Métricas de IA para agencias: por qué los clientes pagan por resultados, no por uso</title>
+<link>https://defygroup.ai/blog/es/measure-ai-results-not-usage-agencies/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/measure-ai-results-not-usage-agencies/</guid>
+<description>Licencias, agentes y piezas generadas son métricas de vanidad. Las que valoran los clientes: coste por entregable, rapidez, tasa de error y beneficio.</description>
+<category>Economía de agencias</category>
+<pubDate>Fri, 16 Oct 2026 13:32:00 +0800</pubDate>
+</item>
+<item>
+<title>Cómo medir el ROI de la IA en una agencia: define el éxito antes de implantarla</title>
+<link>https://defygroup.ai/blog/es/define-success-before-deploying-ai-agency/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/define-success-before-deploying-ai-agency/</guid>
+<description>Línea base, objetivo, prueba y revisión: cómo medir el ROI de la IA en tu agencia, contar el tiempo de revisión y saber si la automatización compensa.</description>
+<category>Economía de agencias</category>
+<pubDate>Fri, 16 Oct 2026 13:25:00 +0800</pubDate>
+</item>
+<item>
+<title>IA de circuito cerrado para agencias: de once herramientas a una capa compartida</title>
+<link>https://defygroup.ai/blog/es/one-shared-layer-agency-ai-closed-loop/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/one-shared-layer-agency-ai-closed-loop/</guid>
+<description>¿Once herramientas, veinte responsables, nada compartido? Crea una IA de circuito cerrado con una capa común: memoria, habilidades, flujo y aprobaciones.</description>
+<category>Transformación con IA</category>
+<pubDate>Fri, 16 Oct 2026 13:18:00 +0800</pubDate>
+</item>
+<item>
+<title>Roles de IA en agencias: deja de hacer de la IA tarea de todos</title>
+<link>https://defygroup.ai/blog/es/stop-making-ai-everyones-job-builders-users-approvers/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/stop-making-ai-everyones-job-builders-users-approvers/</guid>
+<description>No todo tu equipo necesita construir IA. Cómo constructores, usuarios y aprobadores protegen la calidad, las carreras y el empleo en la agencia.</description>
+<category>Talento y cultura</category>
+<pubDate>Fri, 16 Oct 2026 13:11:00 +0800</pubDate>
+</item>
+<item>
+<title>Agencia AI-native: por qué la velocidad no es progreso y qué 5 niveles sí lo son</title>
+<link>https://defygroup.ai/blog/es/speed-is-not-progress-ai-native-agencies/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/speed-is-not-progress-ai-native-agencies/</guid>
+<description>Qué es de verdad una agencia AI-native, los cinco niveles de adopción de IA y por qué conviene parar en el nivel que resuelve tu cuello de botella.</description>
+<category>Transformación con IA</category>
+<pubDate>Fri, 16 Oct 2026 13:04:00 +0800</pubDate>
+</item>
+<item>
+<title>Adopción de IA en agencias: documenta el flujo real antes de automatizar</title>
+<link>https://defygroup.ai/blog/es/ai-bad-process-document-workflows-first/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/ai-bad-process-document-workflows-first/</guid>
+<description>La IA aplicada a un mal proceso solo lo hace más rápido. Cómo mapear el flujo real, hallar el cuello de botella y solo entonces decidir qué automatizar.</description>
+<category>Transformación con IA</category>
+<pubDate>Fri, 16 Oct 2026 12:57:00 +0800</pubDate>
+</item>
+<item>
+<title>IA y comportamiento del consumidor: por qué las agencias deben reconstruir su trabajo de insight</title>
+<link>https://defygroup.ai/blog/es/ai-consumer-behaviour-rebuild-agency-insights/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/ai-consumer-behaviour-rebuild-agency-insights/</guid>
+<description>Cómo cambia la IA el comportamiento del consumidor y por qué las agencias deben rehacer su insight: tres cambios, una trampa y seis pasos.</description>
+<category>Insight y estrategia</category>
+<pubDate>Fri, 16 Oct 2026 12:50:00 +0800</pubDate>
+</item>
+<item>
+<title>El problema del arranque en frío: cómo personalizar anuncios cuando no tienes datos del usuario</title>
+<link>https://defygroup.ai/blog/es/cold-start-ad-personalisation-public-personas/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/cold-start-ad-personalisation-public-personas/</guid>
+<description>Arranque en frío en publicidad: cómo personalizar para usuarios nuevos sin datos de terceros, con buyer personas creados a partir de contenido público.</description>
+<category>Insight y estrategia</category>
+<pubDate>Fri, 16 Oct 2026 12:43:00 +0800</pubDate>
+</item>
+<item>
+<title>Navidad 2026: el social listening como sistema de alerta temprana para agencias</title>
+<link>https://defygroup.ai/blog/es/christmas-2026-social-listening-early-warning/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/christmas-2026-social-listening-early-warning/</guid>
+<description>Social listening en Navidad: las señales que las agencias deben vigilar ya para proteger el Q4, con tabla de señales y plan en seis pasos.</description>
+<category>Insight y estrategia</category>
+<pubDate>Fri, 16 Oct 2026 12:36:00 +0800</pubDate>
+</item>
+<item>
+<title>Herramientas de IA para agencias: cómo MCP te saca de la maraña de herramientas</title>
+<link>https://defygroup.ai/blog/es/ai-tools-agencies-mcp-integration/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/ai-tools-agencies-mcp-integration/</guid>
+<description>Herramientas de IA para agencias bien integradas: por qué la dispersión hace perder tiempo, qué cambia MCP y cómo montar un stack ligero en seis pasos.</description>
+<category>Transformación con IA</category>
+<pubDate>Fri, 16 Oct 2026 12:29:00 +0800</pubDate>
+</item>
+<item>
+<title>Modelos de honorarios para agencias con IA: cobra con justicia, no regales tu margen</title>
+<link>https://defygroup.ai/blog/es/agency-pricing-models-fair-ai-pricing/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/agency-pricing-models-fair-ai-pricing/</guid>
+<description>Honorarios de agencia en la era de la IA: por qué no regalar tus ganancias de eficiencia y qué estructuras de tarifas protegen tu margen.</description>
+<category>Economía de agencias</category>
+<pubDate>Fri, 16 Oct 2026 12:22:00 +0800</pubDate>
+</item>
+<item>
+<title>Acotar la oferta de servicios de tu agencia: qué dejar y cuándo</title>
+<link>https://defygroup.ai/blog/es/when-to-stop-an-agency-service/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/when-to-stop-an-agency-service/</guid>
+<description>Acotar la oferta de tu agencia: señales de que un servicio ha agotado su recorrido, un método en seis pasos y los datos que revisar antes de decidir.</description>
+<category>Economía de agencias</category>
+<pubDate>Fri, 16 Oct 2026 12:15:00 +0800</pubDate>
+</item>
+<item>
+<title>Medir el engagement multiplataforma: hora de jubilar la hoja de cálculo de la agencia</title>
+<link>https://defygroup.ai/blog/es/measure-cross-platform-engagement-agencies/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/measure-cross-platform-engagement-agencies/</guid>
+<description>Mide el engagement multiplataforma con fiabilidad: definiciones comunes, métricas normalizadas, un caso deportivo y cómo elegir herramientas.</description>
+<category>Insight y estrategia</category>
+<pubDate>Fri, 16 Oct 2026 12:08:00 +0800</pubDate>
+</item>
+<item>
+<title>Síndrome del impostor en agencias: recuperar la confianza en la era de la IA</title>
+<link>https://defygroup.ai/blog/es/imposter-syndrome-agencies-ai-era/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/imposter-syndrome-agencies-ai-era/</guid>
+<description>Síndrome del impostor en agencias: por qué la IA alimenta la duda, sobre todo en juniors, y cómo basar la confianza en evidencias y no en fanfarronería.</description>
+<category>Talento y cultura</category>
+<pubDate>Fri, 16 Oct 2026 12:01:00 +0800</pubDate>
+</item>
+<item>
+<title>Investigación sin encuestados: ¿son las personas sintéticas promesa o espejismo?</title>
+<link>https://defygroup.ai/blog/es/respondent-free-research-synthetic-personas/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/respondent-free-research-synthetic-personas/</guid>
+<description>Personas sintéticas e investigación sin encuestados: qué valen para el insight generacional, dónde se quedan cortas y cómo anclarlas en la realidad.</description>
+<category>Insight y estrategia</category>
+<pubDate>Fri, 16 Oct 2026 11:54:00 +0800</pubDate>
+</item>
+<item>
+<title>Agencias de medios e IA: qué supone la nueva era para las independientes</title>
+<link>https://defygroup.ai/blog/es/media-agencies-new-ai-era-independents/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/media-agencies-new-ai-era-independents/</guid>
+<description>Agencias de medios e IA: la ejecución se comprime y el valor sube hacia el asesoramiento. Qué cambia para las independientes y por dónde empezar.</description>
+<category>Tipos de agencia</category>
+<pubDate>Fri, 16 Oct 2026 11:47:00 +0800</pubDate>
+</item>
+<item>
+<title>Remuneración de agencias: cómo demostrar tu valor con datos sociales</title>
+<link>https://defygroup.ai/blog/es/agency-remuneration-social-data-proof-of-value/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/agency-remuneration-social-data-proof-of-value/</guid>
+<description>La AACC de Francia quiere superar el pago por tiempo dedicado. Cómo convertir los datos sociales en una prueba de valor trazable, paso a paso.</description>
+<category>Economía de agencias</category>
+<pubDate>Fri, 16 Oct 2026 11:40:00 +0800</pubDate>
+</item>
+<item>
+<title>Métricas de engagement que valoran los clientes (y las que son pura fachada)</title>
+<link>https://defygroup.ai/blog/es/engagement-metrics-clients-value/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/engagement-metrics-clients-value/</guid>
+<description>¿Qué métricas de engagement valoran los clientes? Separa las de vanidad de las de resultados, compara plataformas y crea informes que lleven a decisiones.</description>
+<category>Eficacia creativa</category>
+<pubDate>Fri, 16 Oct 2026 11:33:00 +0800</pubDate>
+</item>
+<item>
+<title>Black Friday para agencias: automatiza los informes y gana tiempo para optimizar</title>
+<link>https://defygroup.ai/blog/es/black-friday-agencies-automate-reporting/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/black-friday-agencies-automate-reporting/</guid>
+<description>Faltan seis semanas para el Black Friday 2026. Un plan para agencias: automatiza informes y alertas y libera a tu equipo para optimizar durante el pico.</description>
+<category>Transformación con IA</category>
+<pubDate>Fri, 16 Oct 2026 11:26:00 +0800</pubDate>
+</item>
+<item>
+<title>Marketing de contenidos B2B que no duerme a los decisores</title>
+<link>https://defygroup.ai/blog/es/b2b-content-marketing-that-engages/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/b2b-content-marketing-that-engages/</guid>
+<description>El contenido B2B no tiene por qué aburrir. Parte de las tensiones reales del comprador, testea conceptos antes de invertir y genera leads cualificados.</description>
+<category>Eficacia creativa</category>
+<pubDate>Fri, 16 Oct 2026 11:19:00 +0800</pubDate>
+</item>
+<item>
+<title>La IA y el fin del modelo de holding: lecciones para las agencias independientes</title>
+<link>https://defygroup.ai/blog/es/ai-holding-company-model-independent-agencies/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/ai-holding-company-model-independent-agencies/</guid>
+<description>Los despidos en WPP y la caída de honorarios muestran cómo la IA remodela las holdings. Qué cambia y cómo ayuda la IA a las agencias independientes.</description>
+<category>Economía de agencias</category>
+<pubDate>Fri, 16 Oct 2026 11:12:00 +0800</pubDate>
+</item>
+<item>
+<title>Consumo de medios fragmentado: entiende a tu audiencia más allá de los dashboards</title>
+<link>https://defygroup.ai/blog/es/fragmented-media-consumption-audience-data/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/fragmented-media-consumption-audience-data/</guid>
+<description>El consumo de medios fragmentado dispersa los datos por canal. Cómo unificar datos de audiencia en personas y tensiones reales y planificar mejor.</description>
+<category>Insight y estrategia</category>
+<pubDate>Fri, 16 Oct 2026 11:05:00 +0800</pubDate>
+</item>
+<item>
+<title>Pitch de agencias en Brasil: las nuevas reglas premian a quien aporta evidencias</title>
+<link>https://defygroup.ai/blog/es/brazil-agency-pitches-category-intelligence/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/brazil-agency-pitches-category-intelligence/</guid>
+<description>La guía Abracom/ABA para pitches de agencias en Brasil ya tiene 10 pasos. Cómo ganar el pitch con datos de comportamiento del consumidor y de categoría.</description>
+<category>Nuevo negocio</category>
+<pubDate>Fri, 16 Oct 2026 10:58:00 +0800</pubDate>
+</item>
+<item>
+<title>Diferenciación de marca con IA: cómo no sonar igual que tu competencia</title>
+<link>https://defygroup.ai/blog/es/diferenciacion-marca-ia/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/diferenciacion-marca-ia/</guid>
+<description>Diferenciación de marca con IA: cómo mapear lo que dice tu categoría, encontrar el territorio libre y validar ideas antes de invertir en medios.</description>
+<category>Eficacia creativa</category>
+<pubDate>Fri, 16 Oct 2026 10:51:00 +0800</pubDate>
+</item>
+<item>
+<title>Burnout en agencias de publicidad: menos tareas repetitivas, más creatividad</title>
+<link>https://defygroup.ai/blog/es/burnout-agencias-automatizacion/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/burnout-agencias-automatizacion/</guid>
+<description>Burnout en agencias de publicidad: cómo separar la presión creativa de la carga repetitiva, qué tareas automatizar y un plan en cinco pasos para tu equipo.</description>
+<category>Talento y cultura</category>
+<pubDate>Fri, 16 Oct 2026 10:44:00 +0800</pubDate>
+</item>
+<item>
+<title>Aranceles y estrategia de marketing: cómo reajustar mensajes y presupuestos</title>
+<link>https://defygroup.ai/blog/es/aranceles-estrategia-marketing/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/aranceles-estrategia-marketing/</guid>
+<description>Aranceles y estrategia de marketing: cómo leer su impacto en tu categoría, reajustar mensajes por mercado y mover presupuesto sin quedarte paralizado.</description>
+<category>Insight y estrategia</category>
+<pubDate>Fri, 16 Oct 2026 10:37:00 +0800</pubDate>
+</item>
+<item>
+<title>Escucha social para agencias: por qué el informe trimestral ya llega tarde</title>
+<link>https://defygroup.ai/blog/es/escucha-social-continua-agencias/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/escucha-social-continua-agencias/</guid>
+<description>Escucha social para agencias: cómo pasar del informe trimestral a una vigilancia continua de tendencias de consumo, con un método práctico en seis pasos.</description>
+<category>Insight y estrategia</category>
+<pubDate>Fri, 16 Oct 2026 10:30:00 +0800</pubDate>
+</item>
+<item>
+<title>Análisis de datos con IA en marketing: conclusiones que se pueden verificar</title>
+<link>https://defygroup.ai/blog/es/analisis-datos-ia-agencias/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/analisis-datos-ia-agencias/</guid>
+<description>Buenas prácticas de análisis de datos con IA en marketing: cómo romper silos y entregar a tus clientes conclusiones verificables, paso a paso y con checklist.</description>
+<category>Transformación con IA</category>
+<pubDate>Fri, 16 Oct 2026 10:23:00 +0800</pubDate>
+</item>
+<item>
+<title>IA para agencias independientes: por qué se consolidan y qué cambia</title>
+<link>https://defygroup.ai/blog/es/consolidacion-agencias-independientes-ia/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/consolidacion-agencias-independientes-ia/</guid>
+<description>Jungle une cuatro firmas. Qué papel juega la IA en la consolidación de agencias independientes y cómo elegir tu ruta.</description>
+<category>Economía de agencias</category>
+<pubDate>Fri, 16 Oct 2026 10:16:00 +0800</pubDate>
+</item>
+<item>
+<title>Publicidad personalizada sin perder la confianza: guía para agencias</title>
+<link>https://defygroup.ai/blog/es/personalizacion-publicitaria-agencias/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/personalizacion-publicitaria-agencias/</guid>
+<description>Guía de publicidad personalizada para audiencias de nicho, como el fútbol femenino, sin depender de datos de terceros ni romper la confianza de la comunidad.</description>
+<category>Eficacia creativa</category>
+<pubDate>Fri, 16 Oct 2026 10:09:00 +0800</pubDate>
+</item>
+<item>
+<title>Planificación de medios con IA: de la demografía a la tensión del consumidor</title>
+<link>https://defygroup.ai/blog/es/planificacion-medios-personas-ia/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/planificacion-medios-personas-ia/</guid>
+<description>Usa la IA en la planificación de medios para pasar de la demografía a las tensiones reales del consumidor: método en siete pasos y tabla comparativa.</description>
+<category>Insight y estrategia</category>
+<pubDate>Fri, 16 Oct 2026 10:02:00 +0800</pubDate>
+</item>
+<item>
+<title>Datos de consumo de medios en Singapur: en qué confiar mientras las redes se contraen</title>
+<link>https://defygroup.ai/blog/es/apac-agencies-market-intelligence/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/apac-agencies-market-intelligence/</guid>
+<description>Dónde encontrar datos de consumo de medios en Singapur, en qué fuentes confiar y cómo crear inteligencia de mercado sin depender de una red.</description>
+<category>Insight y estrategia</category>
+<pubDate>Fri, 16 Oct 2026 09:55:00 +0800</pubDate>
+</item>
+<item>
+<title>Cómo afecta la IA a cada tipo de agencia de marketing, de la creativa a la de influencers</title>
+<link>https://defygroup.ai/blog/es/how-ai-disrupts-each-agency-type/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/how-ai-disrupts-each-agency-type/</guid>
+<description>Cómo cambia la IA a las agencias creativas, de medios, CRM, PR e influencers: qué tareas caen primero, qué gana valor y qué herramientas probar.</description>
+<category>Tipos de agencia</category>
+<pubDate>Fri, 16 Oct 2026 09:48:00 +0800</pubDate>
+</item>
+<item>
+<title>Buenas prácticas de creación de contenido con IA: un marco de calidad para agencias</title>
+<link>https://defygroup.ai/blog/es/ai-content-quality-framework-agencies/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/ai-content-quality-framework-agencies/</guid>
+<description>Contenido con IA en agencias: siete puntos de control que protegen la voz de marca, mantienen el criterio humano y prueban antes de invertir en medios.</description>
+<category>Eficacia creativa</category>
+<pubDate>Fri, 16 Oct 2026 09:41:00 +0800</pubDate>
+</item>
+<item>
+<title>Casos prácticos de IA en marketing con cifras reales, y lo que dejan fuera</title>
+<link>https://defygroup.ai/blog/es/ai-driven-agency-case-studies/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/ai-driven-agency-case-studies/</guid>
+<description>Pocos casos de IA en marketing resisten el análisis. Repasamos los que tienen cifras reales, como una mejora proyectada del 8,5 %, y cómo evaluar el resto.</description>
+<category>Transformación con IA</category>
+<pubDate>Fri, 16 Oct 2026 09:34:00 +0800</pubDate>
+</item>
+<item>
+<title>Organizaciones de marketing nativas de IA: qué siguen comprando los clientes a las agencias</title>
+<link>https://defygroup.ai/blog/es/ai-native-marketing-organization-agencies/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/ai-native-marketing-organization-agencies/</guid>
+<description>Liquid Death gestionará un gran presupuesto con dos personas y un sistema de IA creado por su agencia. Qué pide a las agencias un marketing nativo de IA.</description>
+<category>Transformación con IA</category>
+<pubDate>Fri, 16 Oct 2026 09:27:00 +0800</pubDate>
+</item>
+<item>
+<title>Estrategia de pitch de agencia: gana con un sprint de insight de categoría de 48 horas</title>
+<link>https://defygroup.ai/blog/es/win-agency-pitches-ai-category-insight/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/win-agency-pitches-ai-category-insight/</guid>
+<description>Estrategia de pitch: sprint de 48 horas para mapear anuncios rivales, tensiones de audiencia y el ángulo libre, y qué implica la venta directa de Publicis.</description>
+<category>Nuevo negocio</category>
+<pubDate>Fri, 16 Oct 2026 09:20:00 +0800</pubDate>
+</item>
+<item>
+<title>Cómo optimizar el ROI del presupuesto de marketing cuando las campañas globales rinden por debajo</title>
+<link>https://defygroup.ai/blog/es/global-vs-local-campaign-budget/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/global-vs-local-campaign-budget/</guid>
+<description>Optimiza el ROI corrigiendo primero el encaje creativo: qué dice la nueva investigación global vs. local, tabla por mercado y siete pasos.</description>
+<category>Eficacia creativa</category>
+<pubDate>Fri, 16 Oct 2026 09:13:00 +0800</pubDate>
+</item>
+<item>
+<title>Coste de producción de vídeo con IA: por qué fotogramas más baratos no reducen el presupuesto</title>
+<link>https://defygroup.ai/blog/es/ai-video-production-agency-economics/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/ai-video-production-agency-economics/</guid>
+<description>La IA abarata cada fotograma, no el presupuesto. Dónde están los ahorros, por qué los clientes piden más y cómo cobrar el vídeo asistido por IA.</description>
+<category>Economía de agencias</category>
+<pubDate>Fri, 16 Oct 2026 09:06:00 +0800</pubDate>
+</item>
+<item>
+<title>Cómo llegar a la Gen Z: planifica desde las comunidades, no desde el año de nacimiento</title>
+<link>https://defygroup.ai/blog/es/gen-z-persona-clustering/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/gen-z-persona-clustering/</guid>
+<description>Los tramos de edad no sirven para un brief. Cómo llegar a la Gen Z agrupando conversaciones reales en perfiles: método en siete pasos y un ejemplo.</description>
+<category>Insight y estrategia</category>
+<pubDate>Fri, 16 Oct 2026 08:59:00 +0800</pubDate>
+</item>
+<item>
+<title>Redes de retail media y agencias: ¿quién controla de verdad el presupuesto?</title>
+<link>https://defygroup.ai/blog/es/retail-media-agency-ownership/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/retail-media-agency-ownership/</guid>
+<description>Las redes de retail media enfrentan a agencias de medios, comercio, performance y creadores. Quién debe liderar el canal y cómo ganan las independientes.</description>
+<category>Tipos de agencia</category>
+<pubDate>Fri, 16 Oct 2026 08:52:00 +0800</pubDate>
+</item>
+<item>
+<title>¿Sustituirá la IA a las agencias de marketing? Por qué las cuentas rara vez salen</title>
+<link>https://defygroup.ai/blog/es/will-ai-replace-agencies/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/will-ai-replace-agencies/</guid>
+<description>¿Sustituirá la IA a las agencias de marketing? El coste real de la IA más un fichaje interno, qué tareas debe asumir y qué sigue requiriendo personas.</description>
+<category>Transformación con IA</category>
+<pubDate>Fri, 16 Oct 2026 08:45:00 +0800</pubDate>
+</item>
+<item>
+<title>¿Consolidación de agencias o pool? Lo que revelan StarKist y ServiceNow</title>
+<link>https://defygroup.ai/blog/es/agency-consolidation-vs-roster/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/agency-consolidation-vs-roster/</guid>
+<description>Consolidación de agencias o pool de especialistas: qué revelan StarKist con Tombras y Stagwell con ServiceNow sobre cómo ganar grandes cuentas.</description>
+<category>Nuevo negocio</category>
+<pubDate>Fri, 16 Oct 2026 08:38:00 +0800</pubDate>
+</item>
+<item>
+<title>Agencia independiente vs. holding: cómo compiten las independientes en datos</title>
+<link>https://defygroup.ai/blog/es/independent-agencies-vs-holding-company-data/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/independent-agencies-vs-holding-company-data/</guid>
+<description>Agencia independiente vs. holding: dónde aún mandan las redes en datos, dónde ya las igualan las independientes y un plan de 90 días para cerrar la brecha.</description>
+<category>Tipos de agencia</category>
+<pubDate>Fri, 16 Oct 2026 08:31:00 +0800</pubDate>
+</item>
+<item>
+<title>Informes de marketing de influencers: por qué son el nuevo campo de batalla de las agencias</title>
+<link>https://defygroup.ai/blog/es/influencer-agency-reporting-automation/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/influencer-agency-reporting-automation/</guid>
+<description>Cómo hacer informes de influencers que demuestren el ROI, incluso con decenas de nanoinfluencers: métricas, señales de confianza y qué automatizar.</description>
+<category>Eficacia creativa</category>
+<pubDate>Fri, 16 Oct 2026 08:24:00 +0800</pubDate>
+</item>
+<item>
+<title>Herramientas de investigación de audiencias: qué deben automatizar primero los planners</title>
+<link>https://defygroup.ai/blog/es/future-of-strategy-planners-automate/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/future-of-strategy-planners-automate/</guid>
+<description>¿Qué herramientas de investigación de audiencias automatizar primero? Un orden práctico, una checklist para elegirlas y lo que debe seguir siendo humano.</description>
+<category>Insight y estrategia</category>
+<pubDate>Fri, 16 Oct 2026 08:17:00 +0800</pubDate>
+</item>
+<item>
+<title>Publicidad con IA agéntica sin miedo a agentes descontrolados: mantén a las personas al mando</title>
+<link>https://defygroup.ai/blog/es/agentic-media-human-in-the-loop/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/agentic-media-human-in-the-loop/</guid>
+<description>La IA agéntica llega a la publicidad. Cómo mantener a las personas al mando: umbrales de aprobación, responsables claros y control humano del mensaje.</description>
+<category>Transformación con IA</category>
+<pubDate>Fri, 16 Oct 2026 08:10:00 +0800</pubDate>
+</item>
+<item>
+<title>Las audiencias sintéticas despegan. Así las mantienen honestas las agencias</title>
+<link>https://defygroup.ai/blog/es/synthetic-audiences-agencies-validation/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/synthetic-audiences-agencies-validation/</guid>
+<description>Las agencias ya planifican con audiencias sintéticas. Descubre cuándo son fiables, cuándo engañan y seis pasos para validar cada hallazgo.</description>
+<category>Insight y estrategia</category>
+<pubDate>Fri, 16 Oct 2026 08:03:00 +0800</pubDate>
+</item>
+<item>
+<title>El modelo de sprints en agencias: cómo ir rápido sin romper la estrategia</title>
+<link>https://defygroup.ai/blog/es/agency-sprint-model-speed-strategy/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/agency-sprint-model-speed-strategy/</guid>
+<description>El modelo de sprints vende velocidad. Cómo trabajar en sprints rápidos sin romper la estrategia: un eje trimestral, datos frescos y tareas automatizadas.</description>
+<category>Tipos de agencia</category>
+<pubDate>Fri, 16 Oct 2026 07:56:00 +0800</pubDate>
+</item>
+<item>
+<title>Pretest creativo: cómo acabar con la guerra entre creatividad y rendimiento</title>
+<link>https://defygroup.ai/blog/es/creativity-vs-performance-pre-testing/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/creativity-vs-performance-pre-testing/</guid>
+<description>El pretest creativo acaba con la guerra entre creatividad y rendimiento: puntúa conceptos antes de invertir en medios y protege las ideas audaces.</description>
+<category>Eficacia creativa</category>
+<pubDate>Fri, 16 Oct 2026 07:49:00 +0800</pubDate>
+</item>
+<item>
+<title>Herramientas de marketing con IA para agencias: construye un stack, no una lista de la compra</title>
+<link>https://defygroup.ai/blog/es/agency-ai-stack-integration/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/agency-ai-stack-integration/</guid>
+<description>Cómo elegir herramientas de IA para agencias que se integren con tus sistemas: checklist de evaluación, plan en siete pasos y claves para los contratos.</description>
+<category>Transformación con IA</category>
+<pubDate>Fri, 16 Oct 2026 07:42:00 +0800</pubDate>
+</item>
+<item>
+<title>Estrategia de diferenciación de marca: cómo encontrar el ángulo que tu categoría ignora</title>
+<link>https://defygroup.ai/blog/es/escape-creative-sameness-category-intelligence/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/escape-creative-sameness-category-intelligence/</guid>
+<description>Sir John Hegarty dice que el marketing es «repetitivo, tópico, aburrido». Diferénciate: mapea tu categoría y encuentra el ángulo que nadie ocupa.</description>
+<category>Eficacia creativa</category>
+<pubDate>Fri, 16 Oct 2026 07:35:00 +0800</pubDate>
+</item>
+<item>
+<title>Exceso de dashboards de marketing: por qué las agencias están cambiando los logins por preguntas</title>
+<link>https://defygroup.ai/blog/es/agency-dashboard-fatigue-ai-questions/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/agency-dashboard-fatigue-ai-questions/</guid>
+<description>¿Demasiados dashboards de marketing y poco insight? Por qué ocurre y seis pasos para cambiar los logins por preguntas que llevan a decisiones.</description>
+<category>Transformación con IA</category>
+<pubDate>Fri, 16 Oct 2026 07:28:00 +0800</pubDate>
+</item>
+<item>
+<title>Cómo demostrar el ROI de medios a los clientes: por qué vuelve el MMM y qué mostrar</title>
+<link>https://defygroup.ai/blog/es/proving-media-roi-agencies-mmm/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/proving-media-roi-agencies-mmm/</guid>
+<description>El ROAS de las plataformas ya no convence. Cómo demuestran las agencias el ROI de medios con MMM, experimentos y pruebas de por qué cambian los resultados.</description>
+<category>Eficacia creativa</category>
+<pubDate>Fri, 16 Oct 2026 07:21:00 +0800</pubDate>
+</item>
+<item>
+<title>Remuneración de agencias por resultados: las métricas más allá del ROAS y el CPA</title>
+<link>https://defygroup.ai/blog/es/beyond-roas-cpa-outcome-based-agency-pay/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/beyond-roas-cpa-outcome-based-agency-pay/</guid>
+<description>El pago por horas a agencias ha caído al 17 % de los modelos. Qué métricas, más allá del ROAS y el CPA, deben guiar el pago por resultados y cómo aplicarlo.</description>
+<category>Economía de agencias</category>
+<pubDate>Fri, 16 Oct 2026 07:14:00 +0800</pubDate>
+</item>
+<item>
+<title>Impacto de la IA en el empleo de las agencias: cómo reconstruir la escalera profesional de los juniors</title>
+<link>https://defygroup.ai/blog/es/agency-entry-level-talent-ai/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/es/agency-entry-level-talent-ai/</guid>
+<description>La IA absorbe el trabajo junior y las agencias dejan de contratar graduados. Qué dicen los datos y cómo rediseñar los puestos junior en torno al criterio.</description>
+<category>Talento y cultura</category>
+<pubDate>Fri, 16 Oct 2026 07:07:00 +0800</pubDate>
+</item>
+</channel>
+</rss>

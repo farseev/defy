@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中小企業のAI顧客セグメンテーション入門 | Defy</title>
+<meta name="description" content="中小企業のAI顧客セグメンテーション。購買履歴、メールの反応、レビューなど手元のデータで、役立つセグメントを半日で作る方法を解説します。">
+<link rel="canonical" href="https://defygroup.ai/blog/ja/ai-customer-segmentation-small-business/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Dr. C. Daniel Onishchenko">
+<meta name="theme-color" content="#0a0a0a">
+<meta name="keywords" content="AI 顧客セグメンテーション, ファーストパーティデータ, AI パーソナライズ 中小企業, 顧客データ 活用, RFM分析, メール セグメント配信, 中小企業 マーケティング">
+<link rel="alternate" hreflang="en" href="https://defygroup.ai/blog/ai-customer-segmentation-small-business/">
+<link rel="alternate" hreflang="fr" href="https://defygroup.ai/blog/fr/ai-customer-segmentation-small-business/">
+<link rel="alternate" hreflang="de" href="https://defygroup.ai/blog/de/ai-customer-segmentation-small-business/">
+<link rel="alternate" hreflang="es" href="https://defygroup.ai/blog/es/ai-customer-segmentation-small-business/">
+<link rel="alternate" hreflang="pt-BR" href="https://defygroup.ai/blog/pt/ai-customer-segmentation-small-business/">
+<link rel="alternate" hreflang="it" href="https://defygroup.ai/blog/it/ai-customer-segmentation-small-business/">
+<link rel="alternate" hreflang="nl" href="https://defygroup.ai/blog/nl/ai-customer-segmentation-small-business/">
+<link rel="alternate" hreflang="pl" href="https://defygroup.ai/blog/pl/ai-customer-segmentation-small-business/">
+<link rel="alternate" hreflang="zh-Hans" href="https://defygroup.ai/blog/zh/ai-customer-segmentation-small-business/">
+<link rel="alternate" hreflang="zh-Hant" href="https://defygroup.ai/blog/zh-hant/ai-customer-segmentation-small-business/">
+<link rel="alternate" hreflang="ja" href="https://defygroup.ai/blog/ja/ai-customer-segmentation-small-business/">
+<link rel="alternate" hreflang="ko" href="https://defygroup.ai/blog/ko/ai-customer-segmentation-small-business/">
+<link rel="alternate" hreflang="hi" href="https://defygroup.ai/blog/hi/ai-customer-segmentation-small-business/">
+<link rel="alternate" hreflang="id" href="https://defygroup.ai/blog/id/ai-customer-segmentation-small-business/">
+<link rel="alternate" hreflang="vi" href="https://defygroup.ai/blog/vi/ai-customer-segmentation-small-business/">
+<link rel="alternate" hreflang="th" href="https://defygroup.ai/blog/th/ai-customer-segmentation-small-business/">
+<link rel="alternate" hreflang="x-default" href="https://defygroup.ai/blog/ai-customer-segmentation-small-business/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Defy">
+<meta property="og:url" content="https://defygroup.ai/blog/ja/ai-customer-segmentation-small-business/">
+<meta property="og:title" content="中小企業のためのAI顧客セグメンテーション：手元にあるデータで始める">
+<meta property="og:description" content="中小企業のAI顧客セグメンテーション。購買履歴、メールの反応、レビューなど手元のデータで、役立つセグメントを半日で作る方法を解説します。">
+<meta property="og:image" content="https://defygroup.ai/assets/blog/og/d77-ja.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="中小企業のためのAI顧客セグメンテーション：手元にあるデータで始める">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="nl_NL">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:locale:alternate" content="th_TH">
+<meta property="article:published_time" content="2026-11-02T10:59:00+08:00">
+<meta property="article:modified_time" content="2026-11-02T10:59:00+08:00">
+<meta property="article:author" content="https://www.linkedin.com/in/kairos-labs/">
+<meta property="article:section" content="中小企業の成長">
+<meta property="article:tag" content="セグメンテーション">
+<meta property="article:tag" content="ファーストパーティデータ">
+<meta property="article:tag" content="メールマーケティング">
+<meta property="article:tag" content="プライバシー">
+<meta property="article:tag" content="中小企業">
+<meta property="article:publisher" content="https://defygroup.ai/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="中小企業のためのAI顧客セグメンテーション：手元にあるデータで始める">
+<meta name="twitter:description" content="中小企業のAI顧客セグメンテーション。購買履歴、メールの反応、レビューなど手元のデータで、役立つセグメントを半日で作る方法を解説します。">
+<meta name="twitter:image" content="https://defygroup.ai/assets/blog/og/d77-ja.jpg">
+<meta name="twitter:image:alt" content="中小企業のためのAI顧客セグメンテーション：手元にあるデータで始める">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Defy Journal" href="/blog/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Defyジャーナル" href="/blog/ja/feed.xml">
+<link rel="alternate" type="text/plain" title="LLM index" href="/llms.txt">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LPDJLDH8ZT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LPDJLDH8ZT');
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,800;0,900;1,400;1,900&amp;family=DM+Sans:wght@400;500;700&amp;display=swap&amp;family=Noto+Sans+JP:wght@400;500;700&amp;family=Noto+Serif+JP:wght@700;900" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/defy-blog.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://defygroup.ai/blog/ja/ai-customer-segmentation-small-business/#article","url":"https://defygroup.ai/blog/ja/ai-customer-segmentation-small-business/","mainEntityOfPage":"https://defygroup.ai/blog/ja/ai-customer-segmentation-small-business/","headline":"中小企業のためのAI顧客セグメンテーション：手元にあるデータで始める","alternativeHeadline":"中小企業のAI顧客セグメンテーション入門","description":"中小企業のAI顧客セグメンテーション。購買履歴、メールの反応、レビューなど手元のデータで、役立つセグメントを半日で作る方法を解説します。","abstract":"購買履歴とメールの反応データを書き出し、氏名とメールアドレスを削除したうえで、AIアシスタントに「最終購入日」「購入頻度」「購入金額」で顧客をグループ分けするよう依頼します。そのグループを自分の知っている実態と照らし合わせて4～6つに絞り、休眠顧客の掘り起こしメールや先行案内など、それぞれに1つのアクションを割り当てます。効果は、配信しない少数のホールドアウト群と比べて測定します。","image":["https://defygroup.ai/assets/blog/og/d77-ja.jpg","https://defygroup.ai/assets/blog/hero/d77.jpg"],"datePublished":"2026-11-02T10:59:00+08:00","dateModified":"2026-11-02T10:59:00+08:00","inLanguage":"ja","author":{"@type":"Person","name":"Dr. C. Daniel Onishchenko","jobTitle":"Defy リサーチ＆データサイエンス責任者","url":"https://www.linkedin.com/in/kairos-labs/","sameAs":["https://www.linkedin.com/in/kairos-labs/"],"worksFor":{"@type":"Organization","@id":"https://defygroup.ai/#org","name":"Defy"}},"publisher":{"@type":"Organization","@id":"https://defygroup.ai/#org","name":"Defy","legalName":"Defy Group Limited","url":"https://defygroup.ai/","logo":{"@type":"ImageObject","url":"https://defygroup.ai/apple-touch-icon.png","width":180,"height":180}},"articleSection":"中小企業の成長","keywords":"AI 顧客セグメンテーション, ファーストパーティデータ, AI パーソナライズ 中小企業, 顧客データ 活用, RFM分析, メール セグメント配信, 中小企業 マーケティング","wordCount":2351,"timeRequired":"PT6M","isPartOf":{"@type":"Blog","@id":"https://defygroup.ai/blog/ja/#blog","name":"Defy — Defyジャーナル"},"about":[{"@type":"Thing","name":"セグメンテーション"},{"@type":"Thing","name":"ファーストパーティデータ"},{"@type":"Thing","name":"メールマーケティング"},{"@type":"Thing","name":"プライバシー"},{"@type":"Thing","name":"中小企業"}],"citation":[{"@type":"CreativeWork","name":"Artificial intelligence in UK businesses: 2023 to 2026","url":"https://www.ons.gov.uk/businessindustryandtrade/business/businessservices/articles/artificialintelligenceinukbusinesses/2023to2026","datePublished":"2026-07-20","publisher":{"@type":"Organization","name":"Office for National Statistics"}},{"@type":"CreativeWork","name":"AI Goes to Work: How SMBs Grow Without Growing Payroll","url":"https://www.pymnts.com/report/study/ai-goes-to-work-how-smbs-grow-without-growing-payroll/","datePublished":"2026-10-29","publisher":{"@type":"Organization","name":"PYMNTS Intelligence"}},{"@type":"CreativeWork","name":"The Data Use and Access Act 2025 (DUAA) - what does it mean for organisations?","url":"https://ico.org.uk/about-the-ico/what-we-do/legislation-we-cover/data-use-and-access-act-2025/the-data-use-and-access-act-2025-what-does-it-mean-for-organisations","datePublished":"2026-06-19","publisher":{"@type":"Organization","name":"Information Commissioner's Office"}},{"@type":"CreativeWork","name":"Survey: Small Businesses Embrace AI — But Need Training and Support to Fully Harness It","url":"https://www.goldmansachs.com/pressroom/press-releases/2026/small-businesses-embrace-ai-but-need-training-and-support-to-fully-harness-it","datePublished":"2026-03-17","publisher":{"@type":"Organization","name":"Goldman Sachs"}},{"@type":"CreativeWork","name":"Klaviyo Goes Headless, Opening Its Platform to Agents and Marketers Wherever They Work","url":"https://www.cmswire.com/the-wire/klaviyo-goes-headless-opening-its-platform-to-agents-and-marketers-wherever-they-work/","datePublished":"2026-09-09","publisher":{"@type":"Organization","name":"CMSWire"}}],"speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer-box",".takeaways"]},"translationOfWork":{"@id":"https://defygroup.ai/blog/ai-customer-segmentation-small-business/#article"},"audience":{"@type":"BusinessAudience","audienceType":"Small and medium-sized businesses"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"ja","mainEntity":[{"@type":"Question","name":"AI顧客セグメンテーションとは何ですか？","acceptedAnswer":{"@type":"Answer","text":"AI顧客セグメンテーションとは、AIツールを使って、最終購入日、購入頻度、購入金額といった行動や、顧客が語る購入理由をもとに顧客をグループ分けすることです。AIがデータからパターンを見つけ、各グループを分かりやすい言葉で説明してくれるので、少人数のチームでも全員に同じメールを送るのではなく、顧客ごとに異なるメッセージを送れるようになります。"}},{"@type":"Question","name":"顧客をセグメント化するには、どのくらいのデータが必要ですか？","acceptedAnswer":{"@type":"Answer","text":"多くの経営者が思うより少なくて済みます。少なくとも1年分の購買履歴がある顧客が数百人いれば、最終購入日、頻度、金額に基づく最初の分析には十分です。データが多いほどグループは安定しますが、より大きな制約になるのは、たいていデータ量ではなく、セグメントに対して行動する時間です。まずは購買履歴から始め、メールの反応データは後から加えましょう。"}},{"@type":"Question","name":"顧客リストをChatGPTやClaudeにそのまま貼り付けてもよいですか？","acceptedAnswer":{"@type":"Answer","text":"そのままでは避けるべきです。まず氏名、メールアドレス、電話番号、住所を削除し、匿名の顧客IDで作業しましょう。ツールのデータ設定を確認し、ビジネスプランを使うか、選択肢があれば入力データを学習に使わない設定にします。健康情報などの機微な情報は決して含めないでください。AIがルールを提案したら、それを自社のメール配信ツールやショップのプラットフォーム上で作り直します。"}},{"@type":"Question","name":"RFM分析とは何ですか？","acceptedAnswer":{"@type":"Answer","text":"RFMとは、Recency（最終購入日）、Frequency（購入頻度）、Monetary（購入金額）の頭文字です。顧客が最後に購入してからの期間、購入回数、累計購入額を指します。この3つの指標で各顧客をスコア化するのは、顧客基盤を常連客、離脱した高額購入者、1回限りの購入者などのグループに分けるための、シンプルで実績のある方法です。AIアシスタントなら、注文データのエクスポートから数分で計算できます。"}},{"@type":"Question","name":"中小企業は顧客セグメントをいくつ持つべきですか？","acceptedAnswer":{"@type":"Answer","text":"まずは4～6つが妥当です。セグメントごとに独自のメッセージ、オファー、タイミングが必要で、少人数のチームにはそれ以上を書き分ける時間はほとんどありません。新規の1回限りの購入者、常連客、離脱した高額顧客、お得志向の顧客といったグループから始め、明確に異なるアクションがあり、反応が違うという根拠が得られたときにだけセグメントを追加しましょう。"}},{"@type":"Question","name":"英国でマーケティング目的に顧客をセグメント化するには同意が必要ですか？","acceptedAnswer":{"@type":"Answer","text":"マーケティングのために自社の顧客をセグメント化する場合、一般的には正当な利益を根拠にできます。ICOは、2025年データ（利用及びアクセス）法によって、ダイレクトマーケティングが正当な利益になりうることが確認されたとしています。マーケティングメールの送信は別のルールの対象なので、引き続き同意または既存顧客向けのソフトオプトインと、分かりやすい配信停止の手段が必要です。プライバシーポリシーでセグメンテーションについて説明し、不安があれば専門家に相談しましょう。"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Defy","item":"https://defygroup.ai/"},{"@type":"ListItem","position":2,"name":"ジャーナル","item":"https://defygroup.ai/blog/ja/"},{"@type":"ListItem","position":3,"name":"中小企業のためのAI顧客セグメンテーション：手元にあるデータで始める","item":"https://defygroup.ai/blog/ja/ai-customer-segmentation-small-business/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">このページの内容</a>
+<header class="dh">
+<div class="wrap dh-in">
+<a class="dh-logo" href="/#main" aria-label="Defy — メイン"><img src="/assets/img/defy-logo-black.svg" alt="Defy" width="86" height="37"></a>
+<nav class="dh-nav" aria-label="メインナビゲーション">
+<a href="/#main">メイン</a>
+<a href="/#platform">プラットフォーム</a>
+<a href="/#clients">クライアント</a>
+<a href="/#team">チーム</a>
+<a href="/blog/ja/" class="on">ジャーナル</a>
+</nav>
+<div class="dh-r">
+<a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_header'})}catch(e){}">ログイン</a>
+<a data-defy-book data-loc="blog_header" class="btn btn-r" href="https://calendly.com/harry-defygroup/30min" target="_blank" rel="noopener" onclick="try{gtag('event','contact_click',{location:'blog_header'})}catch(e){}">デモを予約</a>
+<button class="menu" aria-label="メニュー" aria-expanded="false" onclick="var n=document.querySelector('.dh-nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">☰</button>
+</div>
+</div>
+</header>
+<main id="main">
+<article class="wrap" itemscope itemtype="https://schema.org/BlogPosting">
+<nav class="crumbs" aria-label="パンくずリスト"><a href="/#main">ホーム</a><span>/</span><a href="/blog/ja/">ジャーナル</a><span>/</span><span>中小企業の成長</span></nav>
+<header class="a-head">
+<div class="eyebrow">中小企業の成長</div>
+<h1 itemprop="headline">中小企業のためのAI顧客セグメンテーション：手元にあるデータで始める<span class="sq"></span></h1>
+<p class="dek" itemprop="description">データチームも新しいプラットフォームも必要ありません。購買履歴、メールの数値、レビューにAIアシスタントを組み合わせれば、別々のアプローチをすべき4～5つの顧客グループを見つけられます。</p>
+<div class="a-meta">
+<span itemprop="author" itemscope itemtype="https://schema.org/Person"><b><a href="https://www.linkedin.com/in/kairos-labs/" rel="author noopener" target="_blank" itemprop="url"><span itemprop="name">Dr. C. Daniel Onishchenko</span></a></b> · <span itemprop="jobTitle">Defy リサーチ＆データサイエンス責任者</span></span>
+<span>公開日 <time datetime="2026-11-02T10:59:00+08:00" itemprop="datePublished">2026年11月2日</time></span>
+<span>約6分で読めます</span>
+<span class="langs"><details class="lsw"><summary aria-label="言語: 日本語"><svg class="lsw-g" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span>日本語</span></summary><div class="lsw-p"><div class="lsw-h">他の言語で読む</div><a href="/blog/ai-customer-segmentation-small-business/" hreflang="en" lang="en">English</a><a href="/blog/fr/ai-customer-segmentation-small-business/" hreflang="fr" lang="fr">Français</a><a href="/blog/de/ai-customer-segmentation-small-business/" hreflang="de" lang="de">Deutsch</a><a href="/blog/es/ai-customer-segmentation-small-business/" hreflang="es" lang="es">Español</a><a href="/blog/pt/ai-customer-segmentation-small-business/" hreflang="pt-BR" lang="pt-BR">Português</a><a href="/blog/it/ai-customer-segmentation-small-business/" hreflang="it" lang="it">Italiano</a><a href="/blog/nl/ai-customer-segmentation-small-business/" hreflang="nl" lang="nl">Nederlands</a><a href="/blog/pl/ai-customer-segmentation-small-business/" hreflang="pl" lang="pl">Polski</a><a href="/blog/zh/ai-customer-segmentation-small-business/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="/blog/zh-hant/ai-customer-segmentation-small-business/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/blog/ja/ai-customer-segmentation-small-business/" hreflang="ja" lang="ja" aria-current="true">日本語</a><a href="/blog/ko/ai-customer-segmentation-small-business/" hreflang="ko" lang="ko">한국어</a><a href="/blog/hi/ai-customer-segmentation-small-business/" hreflang="hi" lang="hi">हिन्दी</a><a href="/blog/id/ai-customer-segmentation-small-business/" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/blog/vi/ai-customer-segmentation-small-business/" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/blog/th/ai-customer-segmentation-small-business/" hreflang="th" lang="th">ไทย</a></div></details></span>
+</div>
+</header>
+<figure class="hero-fig"><picture><source type="image/webp" srcset="/assets/blog/hero/d77-768.webp 768w, /assets/blog/hero/d77-1536.webp 1536w" sizes="(max-width:1300px) 100vw, 1176px"><img src="/assets/blog/hero/d77.jpg" alt="木製のキッチンテーブルの上で、ボタンが手作業で小さな山に仕分けられているモノクロ写真。その中に小さな赤い四角いボタンが1つある。" width="1536" height="1024" fetchpriority="high" itemprop="image"></picture></figure>
+<div class="layout">
+<div class="col">
+<section class="qbox answer-box" aria-label="この記事が答える問い">
+<div class="eyebrow">この記事が答える問い</div>
+<p class="q">「中小企業が、既に持っている顧客データでAI顧客セグメンテーションを行うにはどうすればよいでしょうか？」</p>
+<p class="ans"><b>結論</b>購買履歴とメールの反応データを書き出し、氏名とメールアドレスを削除したうえで、AIアシスタントに「最終購入日」「購入頻度」「購入金額」で顧客をグループ分けするよう依頼します。そのグループを自分の知っている実態と照らし合わせて4～6つに絞り、休眠顧客の掘り起こしメールや先行案内など、それぞれに1つのアクションを割り当てます。効果は、配信しない少数のホールドアウト群と比べて測定します。</p>
+</section>
+<section class="kt takeaways"><h2>この記事のポイント</h2><ul><li>2026年7月に公表されたONS（英国国家統計局）の統計では、従業員10人未満の英国企業のAI利用率は28%で、250人以上の企業の49%を下回っています。</li><li>ほとんどの中小企業は、顧客をセグメント化するのに十分なファーストパーティデータを既に持っています。購買履歴、メールの反応、レビューで基本は押さえられます。</li><li>汎用のAIアシスタントに顧客データを貼り付ける前に、氏名とメールアドレスを削除し、代わりに顧客IDで作業しましょう。</li><li>ICO（英国情報コミッショナー事務局）は、データ（利用及びアクセス）法によってダイレクトマーケティングが正当な利益になりうることが明確になったとしていますが、マーケティングメールの同意とオプトアウトに関するルールは引き続き適用されます。</li><li>セグメントは4～6つに絞り、それぞれにアクションを1つずつ割り当てます。メールを書き分ける時間がないほどセグメントを増やしても、ただのスプレッドシートにすぎません。</li></ul></section>
+<div class="prose" itemprop="articleBody"><p>かつてAI顧客セグメンテーションといえば、データアナリスト、カスタマーデータプラットフォーム、そして数か月の作業を意味していました。中小企業にとって今は、注文データのエクスポート、AIアシスタント、そして落ち着いて作業できる半日があれば十分です。必要なデータは、ほぼ確実に、ネットショップのプラットフォーム、メール配信ツール、レビューの受信箱に既にあります。</p><p>小規模企業もAIを使い始めていますが、大企業ほどのスピードではありません。<a href="https://www.ons.gov.uk/businessindustryandtrade/business/businessservices/articles/artificialintelligenceinukbusinesses/2023to2026" rel="noopener" target="_blank">ONS</a>の調査によると、2026年にAIを利用していると回答した英国企業は、従業員9人以下では28%、250人以上では49%でした。最も規模の小さい企業では、「製品・サービスの提供やパーソナライズ」が2番目に多い用途でした。このガイドでは、プライバシー法を破ることも週末をつぶすこともなく、既に持っているファーストパーティデータでそのパーソナライズを実現する方法を紹介します。</p>
+
+<h2 id="what-is-ai-customer-segmentation-and-is-it-worth-it-for-a-sm">AI顧客セグメンテーションとは何か、中小企業にとって取り組む価値はあるのでしょうか？</h2>
+<p>セグメンテーションとは、行動の異なる顧客をグループに分け、それぞれのグループに合った伝え方をすることです。AIは2つの点で役立ちます。人間よりも速くスプレッドシートのパターンを見つけ出すこと、そしてそのパターンを分かりやすい言葉で説明してくれるため、行動に移しやすくなることです。</p><p>マーケティングチームを持たない経営者にとって、大切なのは高度さではありません。送るメッセージの数を減らし、質を高めることです。リスト全体に同じメールを1通送れば、10回購入してくれた顧客も、2年前に割引コードで1回だけ購入した人も同じに扱うことになります。両者を分ければ、前者には感謝を伝え、後者には再来店を促せます。</p><p>多くの小規模企業は、既にマーケティングのどこかでAIを使っています。<a href="https://www.pymnts.com/report/study/ai-goes-to-work-how-smbs-grow-without-growing-payroll/" rel="noopener" target="_blank">PYMNTS Intelligence</a>が2026年8月に米国の中小企業533社を対象に行った調査では、AIを利用している企業の55%がマーケティングと広告に活用していました。その多くはおそらくコピーの作成でしょう。セグメンテーションは、同じツールのより良い使い方です。そのコピーを誰に向けて書くのかを決めるからです。</p>
+
+<h2 id="what-customer-data-do-i-already-have-for-segmentation">セグメンテーションに使える顧客データは、既に何があるのでしょうか？</h2>
+<p>思っているより多くあります。ほとんどの中小企業は、4～5種類のファーストパーティデータを持っており、それらは互いにほとんど連携しないツールに散らばっています。始めるのにすべてをそろえる必要はありません。最初の分析なら、購買履歴だけで十分です。</p><div class="tw"><table><thead><tr><th>手元にあるデータ</th><th>主な保存場所</th><th>分かること</th><th>作れるセグメント</th></tr></thead><tbody><tr><td>購買履歴</td><td>Shopify、WooCommerce、POSレジや予約システム</td><td>各顧客の最終購入日、購入頻度、購入金額</td><td>常連客、離脱した高額購入者、1回限りの購入者</td></tr><tr><td>メールの反応</td><td>Mailchimp、Klaviyoなど</td><td>誰がメールを開封し、クリックし、無視しているか</td><td>熱心なファン、再び関心を呼び起こすか配信停止すべき休眠購読者</td></tr><tr><td>購入した商品</td><td>注文の明細</td><td>最初に何を買い、次に何を買うか</td><td>カテゴリー別の購入者、ギフト購入者、アップグレード候補</td></tr><tr><td>レビューとサポートへの問い合わせ</td><td>レビューサイト、受信箱、チャット</td><td>購入の理由と不満の内容</td><td>購入理由や共通する不満ごとのグループ</td></tr><tr><td>割引の利用状況</td><td>注文記録とクーポンコード</td><td>セールのときしか買わないのは誰か</td><td>定価で買う顧客とお得志向の顧客</td></tr></tbody></table></div><p>最も活用されていないのはレビューです。AIアシスタントなら数百件のレビューを読み、購入理由を分類できます。これにより、行動に基づくセグメントが、実際にメッセージを書き分けられるセグメントに変わります。</p>
+
+<h2 id="how-do-i-segment-customers-with-an-ai-assistant-step-by-step">AIアシスタントで顧客をセグメント化する手順は？</h2>
+<p>従業員12人のオンラインの生活雑貨店を想像してください。3年分の注文データと、数千人規模のメーリングリストがあります。そのオーナーが半日で最初のセグメントを作る手順は次のとおりです。</p><ol><li><strong>基本データを書き出す。</strong>顧客ID、注文日、注文金額、商品、使用した割引コードを含む注文データをダウンロードします。メール配信ツールで書き出せるなら、開封とクリックのデータも加えます。</li><li><strong>個人情報を取り除く。</strong>AIツールに渡す前に、氏名、メールアドレス、電話番号、住所を削除します。後で結果を照合できるよう、顧客IDは残しておきます。</li><li><strong>最終購入日・頻度・金額のスコアを依頼する。</strong>アシスタントに、顧客ごとに最終注文からの日数、注文回数、累計購入額を計算させ、それぞれを1～5でスコア化するよう依頼します。</li><li><strong>ルール付きでグループを提案させる。</strong>4～6つのセグメントを依頼し、それぞれに分かりやすい名前、明確なルール（例：注文3回以上かつ過去120日間に注文なし）、該当する顧客数を示してもらいます。</li><li><strong>自分の知っている実態と照らし合わせる。</strong>各グループから何人かの顧客を確認します。最も大切な卸売の取引先が「離脱顧客」に入っているようなら、行動に移す前にルールを修正します。</li><li><strong>セグメントごとにアクションを1つ決める。</strong>離脱した常連客には掘り起こしメール、ロイヤル顧客には先行案内、1回限りの購入者には2回目の購入を後押しするメッセージ。それぞれ1つで十分です。</li><li><strong>メール配信ツールでルールを再現し、一部を残しておく。</strong>各セグメントをメール配信プラットフォーム上のルールとして作り直し、各グループのおよそ10人に1人はキャンペーンの対象から外して、結果を比較できるようにします。</li></ol>
+
+<h2 id="which-customer-segments-work-best-for-small-businesses">中小企業に効果的な顧客セグメントはどれでしょうか？</h2>
+<p>何を売っているかにかかわらず、ほとんどの中小企業には同じようなグループがいくつか現れます。まずは次のグループから始め、それぞれが成果を示してから追加しましょう。</p><ul><li><strong>新規の1回限りの購入者。</strong>ほとんどのショップで最大のグループです。忘れられる前に2回目の注文につなげることが課題です。</li><li><strong>常連客。</strong>顧客数に占める割合は小さく、売上に占める割合は大きいのが普通です。割引よりも、特別扱いや先行案内を喜びます。</li><li><strong>離脱した高額顧客。</strong>以前は頻繁に購入していたのに、買わなくなった人たちです。個別のメッセージを送り、理由を尋ねる価値があります。</li><li><strong>お得志向の顧客。</strong>セールのときしか買いません。セール告知のリストには残し、定価での新商品発売の案内からは外しましょう。</li><li><strong>季節やギフトの購入者。</strong>クリスマスや母の日の前に現れ、その後は姿を消します。1年中メールを送るのではなく、彼らが戻ってくる時期に合わせて計画しましょう。</li></ul><p>若い世代に販売しているなら、年齢層ではなくコミュニティや共通の関心でとらえるのも有効です。詳しくは<a href="/blog/ja/gen-z-persona-clustering/">コミュニティ単位のクラスタリングについての記事</a>で解説しています。</p>
+
+<h2 id="is-it-legal-to-use-customer-data-with-ai-tools">顧客データをAIツールで使うのは合法なのでしょうか？</h2>
+<p>慎重に扱えば合法です。マーケティングのために自社の顧客をセグメント化するのは一般的な実務であり、英国のデータ保護当局である<a href="https://ico.org.uk/about-the-ico/what-we-do/legislation-we-cover/data-use-and-access-act-2025/the-data-use-and-access-act-2025-what-does-it-mean-for-organisations" rel="noopener" target="_blank">ICO</a>は、2025年データ（利用及びアクセス）法によって、ダイレクトマーケティングが正当な利益になりうることが明確になったとしています。同法のデータ保護関連の規定は、2026年6月までにすべて施行されました。ただし、マーケティングメールに関する別のルールは変わりません。引き続き同意、または既存顧客向けのソフトオプトインと、簡単に配信停止できる手段が必要です。</p><p>実際のリスクは、データがどこへ渡るかにあります。次の習慣を守れば安心です。</p><ul><li>汎用のAIアシスタントに何かをアップロードする前に、氏名、メールアドレス、連絡先を削除する。</li><li>AIツールのデータ設定を確認し、ビジネスプランを使うか、選択肢があれば入力データを学習に使わない設定にする。</li><li>注文メモに含まれていても、健康や宗教などの機微な情報は決してアップロードしない。</li><li>プライバシーポリシーに、セグメンテーションとパーソナライズについて分かりやすい言葉で記載する。</li></ul><p>経営者が慎重になるのは当然です。<a href="https://www.goldmansachs.com/pressroom/press-releases/2026/small-businesses-embrace-ai-but-need-training-and-support-to-fully-harness-it" rel="noopener" target="_blank">Goldman Sachs</a>が小規模企業1,256社を対象に行った調査では、技術的な専門知識の不足と並んで、データプライバシーへの懸念がAI活用の主な障壁に挙げられています。</p>
+
+<h2 id="how-do-i-know-if-ai-personalisation-is-working-for-my-busine">AIによるパーソナライズが効果を上げているかどうかは、どう判断すればよいでしょうか？</h2>
+<p>各セグメントを、配信対象から外しておいたグループと比べます。メール1通あたりの売上、リピート購入率、配信停止数を見れば、必要なことはほぼ分かります。6～8週間は様子を見ましょう。掘り起こしキャンペーンは、最初の2週間では成果が出ないこともあるからです。</p><p>まったく反応のないセグメントもあるはずです。それも有益な情報です。そうしたセグメントは統合するか廃止し、成果が動いたセグメントに時間を振り向けましょう。顧客はグループ間を移動するので、分析は四半期ごとにやり直します。</p><p>ツールも使いやすくなっています。<a href="https://www.cmswire.com/the-wire/klaviyo-goes-headless-opening-its-platform-to-agents-and-marketers-wherever-they-work/" rel="noopener" target="_blank">CMSWire</a>が掲載したリリースによると、Klaviyoは2026年9月、同社のAIアシスタント内でセグメントの定義を編集できるようにし、ClaudeやChatGPTからもプラットフォームにアクセスできるようにすると発表しました。これでクリックの手間は減りますが、考える作業は引き続きあなたの仕事です。どのグループが重要で、それぞれに次に何をしてほしいのかを決めることです。</p><p>そのための夜の時間を確保することこそが本当の課題なら、まさにそのギャップを埋めるために作られたのがDefyの<a href="/#platform">Growth Agent</a>です。インサイトを投稿、広告、メールに変え、分かりやすい言葉で報告し、効果の出たものを改善し続けます。</p></div>
+<aside class="insight" aria-label="インサイト"><div class="eyebrow">インサイト</div><blockquote>違うメールを書けないセグメントは、セグメントではない。ただのフィルターだ。</blockquote><p>中小企業におけるセグメンテーションの良し悪しは、クラスタリングの巧妙さではなく、グループごとに異なるメッセージとアクションが用意されているかどうかで決まります。</p></aside>
+<section class="prop" aria-label="Defyができること">
+<div class="ph"><div class="eyebrow">Growth Agent・Defy Monitor</div><h2>Defyができること<span class="sq"></span></h2></div>
+<div class="pb prose"><p>セグメンテーションが成果を生むのは、誰かが毎月それをもとに行動するときです。DefyのGrowth Agentは少人数のチームに代わってその作業を担い、人を増やさずに顧客インサイトをキャンペーンへと変えます。</p><ul><li><strong>Growth Agent</strong>は、Defy Monitorからインサイトを受け取り、戦略を立て、空白領域を見つけ、ソーシャル投稿、広告、メール、GEO向けブログを作成し、公開したうえで分かりやすい言葉で報告します。</li><li><strong>リテイナー契約ではなく、常時稼働。</strong>Growth Agentは月額サブスクリプションで、最も成果の出ているものを改善し続けます。チームを増やさずに一貫したマーケティングを続けたいブランドのためのサービスです。</li><li><strong>Defy Monitor</strong>は、自社ブランド、競合、カテゴリーの投稿と広告を追跡し、それぞれが何を伝え、誰に向けたもので、どんな成果を上げたかを示します。</li><li><strong>Growth Studio</strong>は、AIだけでなく人の手でキャンペーンを作りたいときに、実際のストラテジスト、デザイナー、クリエイターを加えます。</li></ul><p>今週、過去2年分の注文データを書き出し、個人情報を取り除いて、AIアシスタントにルール付きのセグメントを5つ提案してもらいましょう。そのうえで、最初にメールを送るセグメントを決めてください。</p></div>
+<div class="pa"><a data-defy-lead data-loc="article_prop" class="btn btn-r" href="mailto:talktous@defygroup.ai?subject=%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AEAI%E9%A1%A7%E5%AE%A2%E3%82%BB%E3%82%B0%E3%83%A1%E3%83%B3%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%EF%BC%9A%E6%89%8B%E5%85%83%E3%81%AB%E3%81%82%E3%82%8B%E3%83%87%E3%83%BC%E3%82%BF%E3%81%A7%E5%A7%8B%E3%82%81%E3%82%8B" onclick="try{gtag('event','contact_click',{location:'article_prop',article:'D77'})}catch(e){}">相談してみる</a><a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'article_prop',article:'D77'})}catch(e){}">Defyにログイン</a></div>
+</section>
+<section class="faq" aria-label="よくある質問"><h2>よくある質問</h2><details open><summary>AI顧客セグメンテーションとは何ですか？</summary><p>AI顧客セグメンテーションとは、AIツールを使って、最終購入日、購入頻度、購入金額といった行動や、顧客が語る購入理由をもとに顧客をグループ分けすることです。AIがデータからパターンを見つけ、各グループを分かりやすい言葉で説明してくれるので、少人数のチームでも全員に同じメールを送るのではなく、顧客ごとに異なるメッセージを送れるようになります。</p></details><details><summary>顧客をセグメント化するには、どのくらいのデータが必要ですか？</summary><p>多くの経営者が思うより少なくて済みます。少なくとも1年分の購買履歴がある顧客が数百人いれば、最終購入日、頻度、金額に基づく最初の分析には十分です。データが多いほどグループは安定しますが、より大きな制約になるのは、たいていデータ量ではなく、セグメントに対して行動する時間です。まずは購買履歴から始め、メールの反応データは後から加えましょう。</p></details><details><summary>顧客リストをChatGPTやClaudeにそのまま貼り付けてもよいですか？</summary><p>そのままでは避けるべきです。まず氏名、メールアドレス、電話番号、住所を削除し、匿名の顧客IDで作業しましょう。ツールのデータ設定を確認し、ビジネスプランを使うか、選択肢があれば入力データを学習に使わない設定にします。健康情報などの機微な情報は決して含めないでください。AIがルールを提案したら、それを自社のメール配信ツールやショップのプラットフォーム上で作り直します。</p></details><details><summary>RFM分析とは何ですか？</summary><p>RFMとは、Recency（最終購入日）、Frequency（購入頻度）、Monetary（購入金額）の頭文字です。顧客が最後に購入してからの期間、購入回数、累計購入額を指します。この3つの指標で各顧客をスコア化するのは、顧客基盤を常連客、離脱した高額購入者、1回限りの購入者などのグループに分けるための、シンプルで実績のある方法です。AIアシスタントなら、注文データのエクスポートから数分で計算できます。</p></details><details><summary>中小企業は顧客セグメントをいくつ持つべきですか？</summary><p>まずは4～6つが妥当です。セグメントごとに独自のメッセージ、オファー、タイミングが必要で、少人数のチームにはそれ以上を書き分ける時間はほとんどありません。新規の1回限りの購入者、常連客、離脱した高額顧客、お得志向の顧客といったグループから始め、明確に異なるアクションがあり、反応が違うという根拠が得られたときにだけセグメントを追加しましょう。</p></details><details><summary>英国でマーケティング目的に顧客をセグメント化するには同意が必要ですか？</summary><p>マーケティングのために自社の顧客をセグメント化する場合、一般的には正当な利益を根拠にできます。ICOは、2025年データ（利用及びアクセス）法によって、ダイレクトマーケティングが正当な利益になりうることが確認されたとしています。マーケティングメールの送信は別のルールの対象なので、引き続き同意または既存顧客向けのソフトオプトインと、分かりやすい配信停止の手段が必要です。プライバシーポリシーでセグメンテーションについて説明し、不安があれば専門家に相談しましょう。</p></details></section>
+<section class="srcs"><h2>出典</h2><ol><li><a href="https://www.ons.gov.uk/businessindustryandtrade/business/businessservices/articles/artificialintelligenceinukbusinesses/2023to2026" rel="noopener" target="_blank">Artificial intelligence in UK businesses: 2023 to 2026</a> — Office for National Statistics, 2026-07-20</li><li><a href="https://www.pymnts.com/report/study/ai-goes-to-work-how-smbs-grow-without-growing-payroll/" rel="noopener" target="_blank">AI Goes to Work: How SMBs Grow Without Growing Payroll</a> — PYMNTS Intelligence, 2026-10-29</li><li><a href="https://ico.org.uk/about-the-ico/what-we-do/legislation-we-cover/data-use-and-access-act-2025/the-data-use-and-access-act-2025-what-does-it-mean-for-organisations" rel="noopener" target="_blank">The Data Use and Access Act 2025 (DUAA) - what does it mean for organisations?</a> — Information Commissioner&#39;s Office, 2026-06-19</li><li><a href="https://www.goldmansachs.com/pressroom/press-releases/2026/small-businesses-embrace-ai-but-need-training-and-support-to-fully-harness-it" rel="noopener" target="_blank">Survey: Small Businesses Embrace AI — But Need Training and Support to Fully Harness It</a> — Goldman Sachs, 2026-03-17</li><li><a href="https://www.cmswire.com/the-wire/klaviyo-goes-headless-opening-its-platform-to-agents-and-marketers-wherever-they-work/" rel="noopener" target="_blank">Klaviyo Goes Headless, Opening Its Platform to Agents and Marketers Wherever They Work</a> — CMSWire, 2026-09-09</li></ol></section>
+<p class="note"><b>この記事を書いた理由</b>2026年9月、Klaviyoなどのメール・コマース系ツールがセグメントデータをAIアシスタントに開放しました。一方でONSの統計は、小規模企業のAI活用が大企業に後れを取っていることを示しています。私たちは、経営者が既に持っているデータで踏み出せる、安全な第一歩を示したいと考えました。</p>
+</div>
+<aside class="side"><div class="side-in">
+<nav class="toc" aria-label="このページの内容"><h4>このページの内容</h4><a href="#what-is-ai-customer-segmentation-and-is-it-worth-it-for-a-sm">AI顧客セグメンテーションとは何か、中小企業にとって取り組む価値はあるのでしょうか？</a><a href="#what-customer-data-do-i-already-have-for-segmentation">セグメンテーションに使える顧客データは、既に何があるのでしょうか？</a><a href="#how-do-i-segment-customers-with-an-ai-assistant-step-by-step">AIアシスタントで顧客をセグメント化する手順は？</a><a href="#which-customer-segments-work-best-for-small-businesses">中小企業に効果的な顧客セグメントはどれでしょうか？</a><a href="#is-it-legal-to-use-customer-data-with-ai-tools">顧客データをAIツールで使うのは合法なのでしょうか？</a><a href="#how-do-i-know-if-ai-personalisation-is-working-for-my-busine">AIによるパーソナライズが効果を上げているかどうかは、どう判断すればよいでしょうか？</a></nav>
+<div class="side-cta"><h4>Defy</h4><p>規模の壁を越えて戦う準備はできていますか？</p><a data-defy-lead data-loc="article_side" class="btn btn-r" href="mailto:talktous@defygroup.ai">相談してみる</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener">Defyにログイン</a></div>
+</div></aside>
+</div>
+</article>
+<section class="related"><div class="wrap"><h2>ジャーナルの他の記事<span class="sq"></span></h2>
+<div class="grid"><a class="card" href="/blog/ja/ai-lead-generation-small-business/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d79-768.webp"><img src="/assets/blog/hero/d79.jpg" alt="散らばったダイレクトメールで覆われた玄関マットのモノクロ写真。その中から手書きの無地の封筒が1通だけ脇に置かれ、小さな赤い正方形の付箋が貼られている。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">中小企業の成長</div><h3>中小企業のAIリード獲得：迷惑メールにならずに顧客を増やす方法</h3><p>AI営業エージェントが中小企業に本当に役立つ場面と逆効果になる場面、そして送信元の評価を損なわずにリードを増やす方法を紹介します。</p><div class="meta"><span>約8分で読めます</span></div></div></a><a class="card" href="/blog/ja/ai-social-media-marketing-small-teams/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d75-768.webp"><img src="/assets/blog/hero/d75.jpg" alt="小さな三脚に載せたスマートフォンがパン屋のカウンターに向けられたモノクロ写真。カウンターにはパンが並び、それを手が整えている。パンかごには小さな赤い正方形のカードが立てかけられている。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">中小企業の成長</div><h3>小さなチームのためのAI SNSマーケティング：ソーシャル検索、シリーズ化、そして人間らしさ</h3><p>ソーシャル検索、ショート動画のシリーズ、InstagramのAIラベル。小さなチームが、リーチも信頼も失わずにSNSでAIを活用する方法。</p><div class="meta"><span>約7分で読めます</span></div></div></a><a class="card" href="/blog/ja/ai-adoption-small-business-integration-gap/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d73-768.webp"><img src="/assets/blog/hero/d73.jpg" alt="散らかった作業台の上に有孔ボードがあり、工具がきれいに掛けられたモノクロ写真。フックの間に小さな赤い正方形のタイルが1枚留められている。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">中小企業の成長</div><h3>中小企業のAI導入：大半のオーナーが使っているのに、業務に組み込めているのはごくわずか</h3><p>大半の中小企業がAIを使っているのに、業務に組み込めている企業はわずかです。本当の障壁が時間である理由と、そのギャップを埋める90日間の計画。</p><div class="meta"><span>約7分で読めます</span></div></div></a></div>
+<a class="btn btn-o" href="/blog/ja/">← ジャーナル一覧に戻る</a><div style="height:60px"></div>
+</div></section>
+</main>
+<section class="cta" aria-label="お問い合わせ">
+<h2>規模の壁を越えて戦う準備はできていますか？</h2>
+<p>大手エージェンシーネットワークが門外不出にしてきたインテリジェンス基盤をご覧ください。売り込みはしません。まずはお話ししましょう。</p>
+<div class="row"><a data-defy-lead data-loc="blog_cta" class="btn btn-w" href="mailto:talktous@defygroup.ai" onclick="try{gtag('event','contact_click',{location:'blog_cta'})}catch(e){}">相談してみる</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_cta'})}catch(e){}">Defyにログイン</a></div>
+</section>
+<footer class="df">
+<div class="wrap">
+<div class="df-grid">
+<div><img src="/assets/img/defy-logo-white.svg" alt="Defy" width="104" height="45"><p>規模の壁を越えて戦うエージェンシーのための、インサイトと自動化のプラットフォーム。</p></div>
+<div><h4>Defy</h4><a href="/#main">メイン</a><a href="/#platform">プラットフォーム</a><a href="/#clients">クライアント</a><a href="/#team">チーム</a></div>
+<div class="df-langs"><h4>ジャーナル</h4><a href="/blog/" hreflang="en">English</a><a href="/blog/fr/" hreflang="fr">Français</a><a href="/blog/de/" hreflang="de">Deutsch</a><a href="/blog/es/" hreflang="es">Español</a><a href="/blog/pt/" hreflang="pt-BR">Português</a><a href="/blog/it/" hreflang="it">Italiano</a><a href="/blog/nl/" hreflang="nl">Nederlands</a><a href="/blog/pl/" hreflang="pl">Polski</a><a href="/blog/zh/" hreflang="zh-Hans">简体中文</a><a href="/blog/zh-hant/" hreflang="zh-Hant">繁體中文</a><a href="/blog/ja/" hreflang="ja">日本語</a><a href="/blog/ko/" hreflang="ko">한국어</a><a href="/blog/hi/" hreflang="hi">हिन्दी</a><a href="/blog/id/" hreflang="id">Bahasa Indonesia</a><a href="/blog/vi/" hreflang="vi">Tiếng Việt</a><a href="/blog/th/" hreflang="th">ไทย</a></div>
+<div><h4>お問い合わせ</h4><a href="mailto:talktous@defygroup.ai">talktous@defygroup.ai</a><a href="https://cloud.defygroup.ai" rel="noopener">ログイン</a><a href="/llms.txt">llms.txt</a><a href="/blog/ja/feed.xml">RSS</a></div>
+</div>
+<div class="df-bot"><span>© 2026 Defy Group Limited　無断転載・複製を禁じます。</span><span>defygroup.ai</span></div>
+</div>
+</footer>
+<script id="lsw-js">document.addEventListener("click",function(e){document.querySelectorAll("details.lsw[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open")})});document.addEventListener("keydown",function(e){if(e.key==="Escape")document.querySelectorAll("details.lsw[open]").forEach(function(d){d.removeAttribute("open");d.querySelector("summary").focus()})});</script>
+<script src="/assets/js/defy-contact.js" defer></script>
+</body>
+</html>

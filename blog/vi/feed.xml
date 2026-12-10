@@ -1,0 +1,761 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+<title>Defy — Tạp chí Defy</title>
+<link>https://defygroup.ai/blog/vi/</link>
+<description>Ghi chép thực tế về kinh tế agency, ứng dụng AI và nghệ thuật khai thác insight — dành cho agency độc lập, đội ngũ in-house và những ai đã chán bị các tập đoàn agency lớn lấn át.</description>
+<language>vi</language>
+<lastBuildDate>Fri, 11 Dec 2026 08:30:00 +0800</lastBuildDate>
+<atom:link href="https://defygroup.ai/blog/vi/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Tìm kiếm không nhấp chuột: doanh nghiệp lớn nên đọc lượt nhấp từ AI Overview và AI Mode thế nào</title>
+<link>https://defygroup.ai/blog/vi/ai-overviews-zero-click-search-console/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-overviews-zero-click-search-console/</guid>
+<description>Search Console giờ hiển thị lượt nhấp và CTR từ AI Overviews và AI Mode. Cách đọc dữ liệu khi tìm kiếm không nhấp chuột tăng, và cách báo cáo lên ban lãnh đạo.</description>
+<category>AI doanh nghiệp lớn</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Fri, 11 Dec 2026 08:30:00 +0800</pubDate>
+</item>
+<item>
+<title>AI shopping agent đang bắt đầu mua hàng từ các cửa hàng online nhỏ. Cửa hàng của bạn đã sẵn sàng chưa?</title>
+<link>https://defygroup.ai/blog/vi/prepare-small-online-store-ai-shopping-agents/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/prepare-small-online-store-ai-shopping-agents/</guid>
+<description>AI shopping agent tác động đến khoảng 1/4 doanh số online Cyber Week 2026. Cửa hàng online nhỏ cần sửa gì: dữ liệu sản phẩm, chính sách, markup, thanh toán.</description>
+<category>Tăng trưởng SME</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Tue, 08 Dec 2026 10:23:00 +0800</pubDate>
+</item>
+<item>
+<title>AI trong marketing doanh nghiệp lớn: vì sao chi tiêu tăng vọt mà ít ai thấy lợi nhuận</title>
+<link>https://defygroup.ai/blog/vi/enterprise-ai-marketing-returns-gap/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/enterprise-ai-marketing-returns-gap/</guid>
+<description>Chi tiêu AI doanh nghiệp đạt khoảng $177 tỷ năm 2026 nhưng ít nơi gắn được với P&amp;L. Vì sao marketing chậm có lãi, và cách sửa quy trình, dữ liệu, trách nhiệm.</description>
+<category>AI doanh nghiệp lớn</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Sat, 05 Dec 2026 09:16:00 +0800</pubDate>
+</item>
+<item>
+<title>Tự động hóa quy trình marketing bằng AI cho doanh nghiệp nhỏ: nên tự động hóa gì trước</title>
+<link>https://defygroup.ai/blog/vi/ai-workflow-automation-small-business-marketing/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-workflow-automation-small-business-marketing/</guid>
+<description>Tự động hóa quy trình bằng AI cho marketing doanh nghiệp nhỏ: tự động hóa gì trước, khâu nào cần người duyệt, và cách thiết lập một quy trình trong một tuần.</description>
+<category>Tăng trưởng SME</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Wed, 02 Dec 2026 08:09:00 +0800</pubDate>
+</item>
+<item>
+<title>Model Context Protocol cho marketing: kết nối trợ lý AI với dữ liệu của bạn một cách an toàn</title>
+<link>https://defygroup.ai/blog/vi/model-context-protocol-marketing-data/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/model-context-protocol-marketing-data/</guid>
+<description>Model Context Protocol với đội marketing: MCP kết nối trợ lý AI với dữ liệu martech ra sao, các rủi ro, và những quyền cần thiết lập trước khi triển khai.</description>
+<category>AI doanh nghiệp lớn</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Sun, 29 Nov 2026 10:02:00 +0800</pubDate>
+</item>
+<item>
+<title>CRM tích hợp AI cho doanh nghiệp nhỏ: thực sự làm được gì và có nên chuyển đổi</title>
+<link>https://defygroup.ai/blog/vi/ai-crm-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-crm-small-business/</guid>
+<description>CRM tích hợp AI làm gì cho doanh nghiệp nhỏ: tính năng nào tiết kiệm thời gian, AI sales agent và chấm điểm khách hàng hụt ở đâu, và checklist trước khi chuyển.</description>
+<category>Tăng trưởng SME</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Thu, 26 Nov 2026 09:55:00 +0800</pubDate>
+</item>
+<item>
+<title>Tối ưu hóa cho công cụ tạo sinh (GEO) cho thương hiệu lớn: quản lý những gì AI nói về bạn</title>
+<link>https://defygroup.ai/blog/vi/generative-engine-optimization-enterprise-brand-accuracy/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/generative-engine-optimization-enterprise-brand-accuracy/</guid>
+<description>GEO cho thương hiệu lớn: vì sao báo chí độc lập thúc đẩy trích dẫn AI, cách kiểm tra độ chính xác về thương hiệu trên các công cụ AI, và ai phụ trách việc này.</description>
+<category>AI doanh nghiệp lớn</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Mon, 23 Nov 2026 08:48:00 +0800</pubDate>
+</item>
+<item>
+<title>Email marketing bằng AI cho doanh nghiệp nhỏ: viết ít hơn, gửi hiệu quả hơn</title>
+<link>https://defygroup.ai/blog/vi/ai-email-marketing-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-email-marketing-small-business/</guid>
+<description>Email marketing bằng AI cho doanh nghiệp nhỏ: dùng AI soạn nháp, tiêu đề và phân khúc, giữ khâu kiểm tra của con người và bảo đảm email vào đúng hộp thư.</description>
+<category>Tăng trưởng SME</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Fri, 20 Nov 2026 10:41:00 +0800</pubDate>
+</item>
+<item>
+<title>Quản trị AI cho đội marketing: một chính sách thực tế mà mọi người thực sự tuân theo</title>
+<link>https://defygroup.ai/blog/vi/ai-governance-marketing-teams/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-governance-marketing-teams/</guid>
+<description>Quản trị AI cho đội marketing sau Đạo luật AI của EU: chính sách một trang về phê duyệt, công khai, dữ liệu và đánh giá nhà cung cấp mà mọi người thực sự dùng.</description>
+<category>AI doanh nghiệp lớn</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Tue, 17 Nov 2026 09:34:00 +0800</pubDate>
+</item>
+<item>
+<title>Tối ưu hóa cho công cụ trả lời (AEO) cho doanh nghiệp nhỏ: làm sao để được trợ lý AI gợi ý</title>
+<link>https://defygroup.ai/blog/vi/answer-engine-optimization-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/answer-engine-optimization-small-business/</guid>
+<description>AEO cho doanh nghiệp nhỏ: ChatGPT và Google AI Overviews chọn doanh nghiệp địa phương ra sao, và năm điều chủ doanh nghiệp có thể kiểm soát ngay tháng này.</description>
+<category>Tăng trưởng SME</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Sat, 14 Nov 2026 08:27:00 +0800</pubDate>
+</item>
+<item>
+<title>Persona tổng hợp trong nghiên cứu khán giả của doanh nghiệp lớn: khi nào hữu ích, khi nào gây sai lệch</title>
+<link>https://defygroup.ai/blog/vi/synthetic-personas-audience-research/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/synthetic-personas-audience-research/</guid>
+<description>Persona tổng hợp giúp nghiên cứu khán giả nhanh hơn, nhưng nghiên cứu mới chỉ ra chỗ chúng lệch khỏi người thật. Cách doanh nghiệp lớn kiểm chứng và quản trị.</description>
+<category>AI doanh nghiệp lớn</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Wed, 11 Nov 2026 10:20:00 +0800</pubDate>
+</item>
+<item>
+<title>Tìm khách hàng tiềm năng bằng AI cho doanh nghiệp nhỏ: thêm khách hàng mà không thành spam</title>
+<link>https://defygroup.ai/blog/vi/ai-lead-generation-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-lead-generation-small-business/</guid>
+<description>Tìm khách hàng tiềm năng bằng AI giúp doanh nghiệp nhỏ phản hồi nhanh hơn. Khi nào AI sales agent có ích, khi nào phản tác dụng, và cách bảo vệ hộp thư.</description>
+<category>Tăng trưởng SME</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Sun, 08 Nov 2026 09:13:00 +0800</pubDate>
+</item>
+<item>
+<title>Chuyển đổi AI trong bộ phận marketing: vai trò, kỹ năng và sơ đồ tổ chức mới</title>
+<link>https://defygroup.ai/blog/vi/ai-transformation-marketing-roles-skills/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-transformation-marketing-roles-skills/</guid>
+<description>Chuyển đổi AI đang định hình lại đội marketing: vị trí mới vào nghề ra sao, cần vai trò và kỹ năng mới nào, và cách nâng cao kỹ năng thực sự bền vững.</description>
+<category>AI doanh nghiệp lớn</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Thu, 05 Nov 2026 08:06:00 +0800</pubDate>
+</item>
+<item>
+<title>Phân khúc khách hàng bằng AI cho doanh nghiệp nhỏ, từ chính dữ liệu bạn đang có</title>
+<link>https://defygroup.ai/blog/vi/ai-customer-segmentation-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-customer-segmentation-small-business/</guid>
+<description>Phân khúc khách hàng bằng AI cho doanh nghiệp nhỏ: dùng lịch sử đơn hàng, tương tác email và đánh giá sẵn có để tạo phân khúc hữu ích trong một buổi chiều.</description>
+<category>Tăng trưởng SME</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Mon, 02 Nov 2026 10:59:00 +0800</pubDate>
+</item>
+<item>
+<title>Mua quảng cáo bằng AI trong doanh nghiệp lớn: làm sao giữ quyền kiểm soát “hộp đen”</title>
+<link>https://defygroup.ai/blog/vi/ai-media-buying-black-box-control/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-media-buying-black-box-control/</guid>
+<description>Mua quảng cáo bằng AI giờ tự đặt giá thầu, vị trí và tệp khán giả. Đây là những đầu vào, rào chắn và phép thử mà doanh nghiệp lớn vẫn nắm trong tay.</description>
+<category>AI doanh nghiệp lớn</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Fri, 30 Oct 2026 09:52:00 +0800</pubDate>
+</item>
+<item>
+<title>Marketing mạng xã hội bằng AI cho đội ngũ nhỏ: tìm kiếm trên mạng xã hội, video theo series và giữ chất người</title>
+<link>https://defygroup.ai/blog/vi/ai-social-media-marketing-small-teams/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-social-media-marketing-small-teams/</guid>
+<description>Marketing mạng xã hội bằng AI cho đội nhỏ: xuất hiện trong tìm kiếm trên mạng xã hội, làm video ngắn theo series, dùng AI mà vẫn giữ lượt tiếp cận và niềm tin.</description>
+<category>Tăng trưởng SME</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Tue, 27 Oct 2026 08:45:00 +0800</pubDate>
+</item>
+<item>
+<title>Marketing mix modelling trong kỷ nguyên AI: đo lường thế nào khi lượt nhấp biến mất</title>
+<link>https://defygroup.ai/blog/vi/marketing-mix-modelling-ai-era/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/marketing-mix-modelling-ai-era/</guid>
+<description>Marketing mix modelling trở lại khi tìm kiếm AI và quy định quyền riêng tư xóa dần lượt nhấp. Cách kết hợp MMM mã nguồn mở, kiểm thử gia tăng và AI.</description>
+<category>AI doanh nghiệp lớn</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Sat, 24 Oct 2026 10:38:00 +0800</pubDate>
+</item>
+<item>
+<title>Ứng dụng AI trong doanh nghiệp nhỏ: phần lớn đã dùng, rất ít đã tích hợp</title>
+<link>https://defygroup.ai/blog/vi/ai-adoption-small-business-integration-gap/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-adoption-small-business-integration-gap/</guid>
+<description>Ứng dụng AI trong doanh nghiệp nhỏ rất phổ biến, nhưng chỉ khoảng một trên bảy đã đưa AI vào việc cốt lõi. Vì sao thời gian là rào cản, kèm kế hoạch 90 ngày.</description>
+<category>Tăng trưởng SME</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Wed, 21 Oct 2026 09:31:00 +0800</pubDate>
+</item>
+<item>
+<title>Cá nhân hóa bằng AI ở quy mô lớn mà không đánh mất niềm tin của khách hàng</title>
+<link>https://defygroup.ai/blog/vi/ai-personalization-at-scale-trust/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-personalization-at-scale-trust/</guid>
+<description>Cá nhân hóa bằng AI có thể chạm tới từng khách hàng, nhưng niềm tin là giới hạn. Cách dùng dữ liệu bên thứ nhất, sự đồng ý, rào chắn và thử nghiệm để mở rộng.</description>
+<category>AI doanh nghiệp lớn</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Sun, 18 Oct 2026 08:24:00 +0800</pubDate>
+</item>
+<item>
+<title>Doanh nghiệp nhỏ của bạn có cần chatbot AI cho website không?</title>
+<link>https://defygroup.ai/blog/vi/ai-chatbot-for-small-business-website/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-chatbot-for-small-business-website/</guid>
+<description>Chatbot AI cho website có thể trả lời câu hỏi thường gặp, nhận đặt lịch và sàng lọc khách hàng. Khi nào nó giúp ích, khi nào gây hại và cách thiết lập.</description>
+<category>Tăng trưởng SME</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Thu, 15 Oct 2026 10:17:00 +0800</pubDate>
+</item>
+<item>
+<title>AI sales agent trong B2B: xây dựng lại khâu chuyển giao giữa marketing và sales</title>
+<link>https://defygroup.ai/blog/vi/ai-sales-agents-b2b-marketing-handoff/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-sales-agents-b2b-marketing-handoff/</guid>
+<description>AI sales agent nghiên cứu, theo dõi và sàng lọc tốt, nhưng người mua vẫn nhờ con người kiểm chứng AI. Cách xây dựng lại khâu chuyển giao marketing và sales B2B.</description>
+<category>AI doanh nghiệp lớn</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Mon, 12 Oct 2026 09:10:00 +0800</pubDate>
+</item>
+<item>
+<title>Cách đo lường ROI của AI trong marketing cho doanh nghiệp nhỏ</title>
+<link>https://defygroup.ai/blog/vi/ai-marketing-roi-small-business/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-marketing-roi-small-business/</guid>
+<description>Cách đo ROI của AI trong marketing doanh nghiệp nhỏ: lập số liệu nền, theo dõi giờ tiết kiệm, chi phí mỗi đầu ra, tín hiệu doanh thu, tránh chỉ số phù phiếm.</description>
+<category>Tăng trưởng SME</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Fri, 09 Oct 2026 08:03:00 +0800</pubDate>
+</item>
+<item>
+<title>An toàn thương hiệu với AI và gắn nhãn nội dung: điều marketer doanh nghiệp lớn cần biết</title>
+<link>https://defygroup.ai/blog/vi/ai-content-labelling-brand-safety/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-content-labelling-brand-safety/</guid>
+<description>An toàn thương hiệu với AI giờ gồm gắn nhãn nội dung AI và phòng chống deepfake. EU AI Act, Google, IAB và C2PA có ý nghĩa gì với đội ngũ doanh nghiệp lớn.</description>
+<category>AI doanh nghiệp lớn</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Tue, 06 Oct 2026 10:56:00 +0800</pubDate>
+</item>
+<item>
+<title>Quảng cáo AI cho doanh nghiệp nhỏ: chạy Performance Max và Advantage+ hiệu quả với ngân sách nhỏ</title>
+<link>https://defygroup.ai/blog/vi/ai-ads-small-business-performance-max-advantage-plus/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-ads-small-business-performance-max-advantage-plus/</guid>
+<description>Quảng cáo AI như Performance Max và Meta Advantage+ hiệu quả được với ngân sách nhỏ. Cách đặt mục tiêu, ngân sách, sáng tạo, tracking và khi nào nên can thiệp.</description>
+<category>Tăng trưởng SME</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Sat, 03 Oct 2026 09:49:00 +0800</pubDate>
+</item>
+<item>
+<title>Kiểm thử sáng tạo bằng AI ở quy mô doanh nghiệp lớn: pre-test trước khi chi tiền</title>
+<link>https://defygroup.ai/blog/vi/ai-creative-testing-pre-testing-scale/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-creative-testing-pre-testing-scale/</guid>
+<description>Kiểm thử sáng tạo bằng AI chấm điểm hàng trăm quảng cáo trước khi chi media. Độ chính xác, hạn chế của mô hình attention và cách thiết kế chương trình.</description>
+<category>AI doanh nghiệp lớn</category>
+<dc:creator>Dr. C. Daniel Onishchenko</dc:creator>
+<pubDate>Wed, 30 Sep 2026 08:42:00 +0800</pubDate>
+</item>
+<item>
+<title>Công cụ AI marketing cho doanh nghiệp nhỏ: một stack tinh gọn tự bù đắp chi phí</title>
+<link>https://defygroup.ai/blog/vi/ai-marketing-tools-small-business-lean-stack/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-marketing-tools-small-business-lean-stack/</guid>
+<description>Doanh nghiệp nhỏ cần công cụ AI marketing nào? Chọn bốn, năm công cụ theo việc, bắt đầu từ gói miễn phí, đặt trần chi phí và kết nối những gì giữ lại.</description>
+<category>Tăng trưởng SME</category>
+<dc:creator>Kaitlin Khu</dc:creator>
+<pubDate>Sun, 27 Sep 2026 10:35:00 +0800</pubDate>
+</item>
+<item>
+<title>Agentic AI trong marketing doanh nghiệp lớn: mô hình vận hành cho agent và con người</title>
+<link>https://defygroup.ai/blog/vi/agentic-ai-enterprise-marketing-operating-model/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/agentic-ai-enterprise-marketing-operating-model/</guid>
+<description>Agentic AI đang đi từ thí điểm vào vận hành thực tế trong marketing. Mô hình vận hành cho vai trò, phê duyệt, chi phí giám sát và chỉ số chứng minh hiệu quả.</description>
+<category>AI doanh nghiệp lớn</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Thu, 24 Sep 2026 09:28:00 +0800</pubDate>
+</item>
+<item>
+<title>Tạo nội dung bằng AI cho doanh nghiệp nhỏ mà không nghe giống mọi người khác</title>
+<link>https://defygroup.ai/blog/vi/ai-content-creation-small-business-without-generic/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-content-creation-small-business-without-generic/</guid>
+<description>Tạo nội dung bằng AI dễ khiến doanh nghiệp nhỏ na ná nhau. Dùng hướng dẫn giọng điệu, lời khách hàng thật, biên tập kỹ và biết việc gì không giao cho AI.</description>
+<category>Tăng trưởng SME</category>
+<dc:creator>Harry Sharpe</dc:creator>
+<pubDate>Mon, 21 Sep 2026 08:21:00 +0800</pubDate>
+</item>
+<item>
+<title>Claude cho marketing, ChatGPT hay Gemini? Chọn trợ lý AI cho đội ngũ doanh nghiệp lớn</title>
+<link>https://defygroup.ai/blog/vi/chatgpt-claude-gemini-enterprise-marketing-teams/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/chatgpt-claude-gemini-enterprise-marketing-teams/</guid>
+<description>Claude cho marketing, ChatGPT hay Gemini? Cách đội marketing doanh nghiệp lớn đánh giá trợ lý AI theo quy trình, quyền truy cập dữ liệu, quản trị và connector.</description>
+<category>AI doanh nghiệp lớn</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Fri, 18 Sep 2026 10:14:00 +0800</pubDate>
+</item>
+<item>
+<title>Chiến lược marketing AI cho doanh nghiệp nhỏ: kế hoạch 90 ngày</title>
+<link>https://defygroup.ai/blog/vi/ai-marketing-strategy-small-business-90-days/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-marketing-strategy-small-business-90-days/</guid>
+<description>Xây dựng chiến lược marketing AI trong 90 ngày: ghi lại thời gian của chủ doanh nghiệp, tự động hóa hai quy trình, giữ ngân sách nhỏ và đo theo số liệu nền.</description>
+<category>Tăng trưởng SME</category>
+<dc:creator>Prof. Aleks Farseev</dc:creator>
+<pubDate>Tue, 15 Sep 2026 09:07:00 +0800</pubDate>
+</item>
+<item>
+<title>Nên tự động hóa gì trong agency: ba câu hỏi cần trả lời trước</title>
+<link>https://defygroup.ai/blog/vi/before-you-automate-three-questions-agencies/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/before-you-automate-three-questions-agencies/</guid>
+<description>Trước khi tự động hóa bất cứ thứ gì, hãy hỏi quyết định phức tạp đến đâu, sản phẩm sai có thể gây thiệt hại thế nào và kết quả đo lường nào sẽ cải thiện. Hướng dẫn cho agency.</description>
+<category>Chuyển đổi AI</category>
+<pubDate>Fri, 16 Oct 2026 14:00:00 +0800</pubDate>
+</item>
+<item>
+<title>Đánh giá mức sẵn sàng AI cho agency: vì sao khía cạnh yếu nhất quyết định tất cả</title>
+<link>https://defygroup.ai/blog/vi/agency-ai-readiness-four-dimensions/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/agency-ai-readiness-four-dimensions/</guid>
+<description>Bối cảnh, con người, quy trình, nền tảng: cách đánh giá mức sẵn sàng AI thực tế cho agency, và vì sao chỉ học khóa AI sẽ không vá được mắt xích yếu nhất.</description>
+<category>Chuyển đổi AI</category>
+<pubDate>Fri, 16 Oct 2026 13:53:00 +0800</pubDate>
+</item>
+<item>
+<title>Kháng cự AI trong agency là vấn đề về tiêu chuẩn, không phải vấn đề về con người</title>
+<link>https://defygroup.ai/blog/vi/ai-resistance-standards-not-people/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-resistance-standards-not-people/</guid>
+<description>Người giỏi nhất của bạn không kháng cự AI, họ kháng cự sản phẩm kém. Vì sao sự kháng cự AI trong agency báo hiệu khoảng cách chất lượng và cách xử lý mà không gây kiệt sức.</description>
+<category>Nhân sự &amp; văn hóa</category>
+<pubDate>Fri, 16 Oct 2026 13:46:00 +0800</pubDate>
+</item>
+<item>
+<title>Chiến lược AI cho agency: đừng xây thứ Meta và Google sẽ tự động hóa</title>
+<link>https://defygroup.ai/blog/vi/dont-build-what-platforms-automate-agencies/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/dont-build-what-platforms-automate-agencies/</guid>
+<description>Meta và Google đang tự động hóa nhắm mục tiêu, tạo quảng cáo và thiết lập chiến dịch. Chiến lược AI sắc bén hơn cho agency: mua công cụ, cạnh tranh ở nơi óc phán đoán là sản phẩm.</description>
+<category>Chuyển đổi AI</category>
+<pubDate>Fri, 16 Oct 2026 13:39:00 +0800</pubDate>
+</item>
+<item>
+<title>Chỉ số AI cho agency: vì sao khách hàng trả tiền cho kết quả, không phải mức sử dụng</title>
+<link>https://defygroup.ai/blog/vi/measure-ai-results-not-usage-agencies/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/measure-ai-results-not-usage-agencies/</guid>
+<description>Số tài khoản, số agent hay số asset tạo ra chỉ là chỉ số phù phiếm. Chỉ số AI cho agency mà khách hàng coi trọng: chi phí mỗi sản phẩm, tốc độ, tỷ lệ lỗi và lợi nhuận.</description>
+<category>Kinh tế agency</category>
+<pubDate>Fri, 16 Oct 2026 13:32:00 +0800</pubDate>
+</item>
+<item>
+<title>Cách đo ROI của AI trong agency: xác định thành công trước khi triển khai</title>
+<link>https://defygroup.ai/blog/vi/define-success-before-deploying-ai-agency/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/define-success-before-deploying-ai-agency/</guid>
+<description>Đường cơ sở, mục tiêu, thử nghiệm, rà soát: cách đơn giản để agency đo ROI của AI, tính thời gian kiểm tra và “lực cản AI”, và biết tự động hóa có đáng tiền không.</description>
+<category>Kinh tế agency</category>
+<pubDate>Fri, 16 Oct 2026 13:25:00 +0800</pubDate>
+</item>
+<item>
+<title>AI vòng kín cho agency: từ mười một công cụ đến một lớp dùng chung</title>
+<link>https://defygroup.ai/blog/vi/one-shared-layer-agency-ai-closed-loop/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/one-shared-layer-agency-ai-closed-loop/</guid>
+<description>Mười một công cụ, hai mươi người phụ trách, không gì dùng chung? Cách agency xây hệ thống AI vòng kín với một lớp dùng chung: bộ nhớ, kỹ năng, quy trình và phê duyệt.</description>
+<category>Chuyển đổi AI</category>
+<pubDate>Fri, 16 Oct 2026 13:18:00 +0800</pubDate>
+</item>
+<item>
+<title>Vai trò AI ở agency: đừng biến AI thành việc của mọi người</title>
+<link>https://defygroup.ai/blog/vi/stop-making-ai-everyones-job-builders-users-approvers/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/stop-making-ai-everyones-job-builders-users-approvers/</guid>
+<description>Không phải ai trong agency cũng cần xây AI. Cách người xây, người dùng và người duyệt bảo vệ chất lượng, sự nghiệp và việc làm khi AI định hình lại agency.</description>
+<category>Nhân sự &amp; văn hóa</category>
+<pubDate>Fri, 16 Oct 2026 13:11:00 +0800</pubDate>
+</item>
+<item>
+<title>Agency AI-native: tốc độ không phải tiến bộ, và 5 cấp độ mới là tiến bộ</title>
+<link>https://defygroup.ai/blog/vi/speed-is-not-progress-ai-native-agencies/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/speed-is-not-progress-ai-native-agencies/</guid>
+<description>Agency AI-native thực sự là gì, năm cấp độ ứng dụng AI, và vì sao đa số agency nên dừng ở cấp độ gỡ được điểm nghẽn của mình.</description>
+<category>Chuyển đổi AI</category>
+<pubDate>Fri, 16 Oct 2026 13:04:00 +0800</pubDate>
+</item>
+<item>
+<title>Ứng dụng AI ở agency: ghi lại quy trình thực tế trước khi tự động hóa</title>
+<link>https://defygroup.ai/blog/vi/ai-bad-process-document-workflows-first/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-bad-process-document-workflows-first/</guid>
+<description>AI chạy trên quy trình tồi chỉ cho bạn một quy trình tồi nhanh hơn. Cách agency vẽ lại quy trình thực tế, tìm điểm nghẽn rồi mới quyết định tự động hóa gì.</description>
+<category>Chuyển đổi AI</category>
+<pubDate>Fri, 16 Oct 2026 12:57:00 +0800</pubDate>
+</item>
+<item>
+<title>AI và hành vi người tiêu dùng: vì sao agency cần xây lại công việc insight</title>
+<link>https://defygroup.ai/blog/vi/ai-consumer-behaviour-rebuild-agency-insights/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-consumer-behaviour-rebuild-agency-insights/</guid>
+<description>AI đang thay đổi hành vi người tiêu dùng ra sao và vì sao agency nên xây lại công việc insight: ba chuyển dịch, một cái bẫy dữ liệu, kế hoạch sáu bước.</description>
+<category>Insight &amp; chiến lược</category>
+<pubDate>Fri, 16 Oct 2026 12:50:00 +0800</pubDate>
+</item>
+<item>
+<title>Vấn đề cold-start: cá nhân hóa quảng cáo thế nào khi bạn không có dữ liệu người dùng</title>
+<link>https://defygroup.ai/blog/vi/cold-start-ad-personalisation-public-personas/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/cold-start-ad-personalisation-public-personas/</guid>
+<description>Giải quyết vấn đề cold-start trong quảng cáo: cách cá nhân hóa cho người dùng mới mà không cần dữ liệu bên thứ ba, bằng persona xây từ nội dung công khai.</description>
+<category>Insight &amp; chiến lược</category>
+<pubDate>Fri, 16 Oct 2026 12:43:00 +0800</pubDate>
+</item>
+<item>
+<title>Giáng sinh 2026: social listening như một hệ thống cảnh báo sớm cho agency</title>
+<link>https://defygroup.ai/blog/vi/christmas-2026-social-listening-early-warning/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/christmas-2026-social-listening-early-warning/</guid>
+<description>Social listening cho mùa mua sắm Giáng sinh: những tín hiệu agency cần theo dõi ngay để bảo vệ ngân sách Q4 – kèm bảng tín hiệu và kế hoạch sáu bước.</description>
+<category>Insight &amp; chiến lược</category>
+<pubDate>Fri, 16 Oct 2026 12:36:00 +0800</pubDate>
+</item>
+<item>
+<title>Công cụ AI cho agency: dùng MCP để thoát khỏi tình trạng công cụ tràn lan</title>
+<link>https://defygroup.ai/blog/vi/ai-tools-agencies-mcp-integration/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-tools-agencies-mcp-integration/</guid>
+<description>Công cụ AI cho agency, tích hợp đúng cách: vì sao công cụ tràn lan phí thời gian, MCP thay đổi gì và cách xây bộ AI gọn nhẹ qua sáu bước.</description>
+<category>Chuyển đổi AI</category>
+<pubDate>Fri, 16 Oct 2026 12:29:00 +0800</pubDate>
+</item>
+<item>
+<title>Mô hình tính phí agency cho AI: định giá công bằng, đừng đánh mất biên lợi nhuận</title>
+<link>https://defygroup.ai/blog/vi/agency-pricing-models-fair-ai-pricing/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/agency-pricing-models-fair-ai-pricing/</guid>
+<description>Mô hình tính phí agency thời AI: vì sao không nên nhường toàn bộ hiệu suất tăng thêm, và cơ cấu phí nào thực sự bảo vệ biên lợi nhuận của bạn.</description>
+<category>Kinh tế agency</category>
+<pubDate>Fri, 16 Oct 2026 12:22:00 +0800</pubDate>
+</item>
+<item>
+<title>Thu hẹp dịch vụ của agency: nên dừng gì, và khi nào</title>
+<link>https://defygroup.ai/blog/vi/when-to-stop-an-agency-service/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/when-to-stop-an-agency-service/</guid>
+<description>Thu hẹp dịch vụ của agency: dấu hiệu một dịch vụ đã hết thời, phương pháp sáu bước và dữ liệu cần kiểm tra trước khi quyết định dừng.</description>
+<category>Kinh tế agency</category>
+<pubDate>Fri, 16 Oct 2026 12:15:00 +0800</pubDate>
+</item>
+<item>
+<title>Đo lường tương tác đa nền tảng: đã đến lúc cho bảng tính của agency nghỉ hưu</title>
+<link>https://defygroup.ai/blog/vi/measure-cross-platform-engagement-agencies/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/measure-cross-platform-engagement-agencies/</guid>
+<description>Cách đo lường tương tác đa nền tảng đáng tin cậy: định nghĩa chung, chỉ số chuẩn hóa, ví dụ ngành thể thao và tiêu chí chọn công cụ.</description>
+<category>Insight &amp; chiến lược</category>
+<pubDate>Fri, 16 Oct 2026 12:08:00 +0800</pubDate>
+</item>
+<item>
+<title>Hội chứng kẻ giả mạo ở agency: lấy lại sự tự tin trong kỷ nguyên AI</title>
+<link>https://defygroup.ai/blog/vi/imposter-syndrome-agencies-ai-era/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/imposter-syndrome-agencies-ai-era/</guid>
+<description>Hội chứng kẻ giả mạo ở agency: vì sao AI nuôi dưỡng sự tự nghi ngờ, nhất là ở nhân sự trẻ, và cách xây dựng sự tự tin dựa trên bằng chứng.</description>
+<category>Nhân sự &amp; văn hóa</category>
+<pubDate>Fri, 16 Oct 2026 12:01:00 +0800</pubDate>
+</item>
+<item>
+<title>Nghiên cứu không cần người tham gia: persona tổng hợp là lời hứa hay ảo ảnh?</title>
+<link>https://defygroup.ai/blog/vi/respondent-free-research-synthetic-personas/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/respondent-free-research-synthetic-personas/</guid>
+<description>Persona tổng hợp và nghiên cứu không cần người tham gia: giá trị với insight thế hệ, điểm yếu và cách neo vào thực tế.</description>
+<category>Insight &amp; chiến lược</category>
+<pubDate>Fri, 16 Oct 2026 11:54:00 +0800</pubDate>
+</item>
+<item>
+<title>Media agency và AI: kỷ nguyên mới nghĩa là gì với agency độc lập</title>
+<link>https://defygroup.ai/blog/vi/media-agencies-new-ai-era-independents/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/media-agencies-new-ai-era-independents/</guid>
+<description>Media agency và AI: khâu thực thi bị nén lại, giá trị dịch chuyển lên tư vấn. Agency độc lập cần thay đổi gì và nên bắt đầu từ đâu.</description>
+<category>Loại hình agency</category>
+<pubDate>Fri, 16 Oct 2026 11:47:00 +0800</pubDate>
+</item>
+<item>
+<title>Thù lao agency: cách chứng minh giá trị bằng dữ liệu mạng xã hội</title>
+<link>https://defygroup.ai/blog/vi/agency-remuneration-social-data-proof-of-value/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/agency-remuneration-social-data-proof-of-value/</guid>
+<description>AACC của Pháp muốn đưa thù lao agency vượt khỏi thời gian làm việc. Cách biến dữ liệu mạng xã hội thành bằng chứng giá trị có thể truy vết, từng bước.</description>
+<category>Kinh tế agency</category>
+<pubDate>Fri, 16 Oct 2026 11:40:00 +0800</pubDate>
+</item>
+<item>
+<title>Chỉ số tương tác khách hàng coi trọng (và những chỉ số chỉ để làm cảnh)</title>
+<link>https://defygroup.ai/blog/vi/engagement-metrics-clients-value/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/engagement-metrics-clients-value/</guid>
+<description>Khách hàng thực sự coi trọng chỉ số tương tác nào? Cách tách chỉ số ảo khỏi kết quả, so sánh các nền tảng và lập báo cáo dẫn đến quyết định.</description>
+<category>Hiệu quả sáng tạo</category>
+<pubDate>Fri, 16 Oct 2026 11:33:00 +0800</pubDate>
+</item>
+<item>
+<title>Black Friday cho agency: tự động hóa báo cáo, dành thời gian để tối ưu</title>
+<link>https://defygroup.ai/blog/vi/black-friday-agencies-automate-reporting/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/black-friday-agencies-automate-reporting/</guid>
+<description>Còn sáu tuần đến Black Friday 2026. Kế hoạch Black Friday cho agency: tự động hóa báo cáo và cảnh báo, giải phóng đội ngũ để tối ưu trong cao điểm.</description>
+<category>Chuyển đổi AI</category>
+<pubDate>Fri, 16 Oct 2026 11:26:00 +0800</pubDate>
+</item>
+<item>
+<title>Content marketing B2B không khiến người ra quyết định buồn ngủ</title>
+<link>https://defygroup.ai/blog/vi/b2b-content-marketing-that-engages/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/b2b-content-marketing-that-engages/</guid>
+<description>Content B2B không cần nhàm chán. Cách xuất phát từ điểm căng thật của người mua, thử concept trước khi chi media và tạo lead chất lượng.</description>
+<category>Hiệu quả sáng tạo</category>
+<pubDate>Fri, 16 Oct 2026 11:19:00 +0800</pubDate>
+</item>
+<item>
+<title>AI và sự kết thúc của mô hình holding company: bài học cho agency độc lập</title>
+<link>https://defygroup.ai/blog/vi/ai-holding-company-model-independent-agencies/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-holding-company-model-independent-agencies/</guid>
+<description>WPP cắt giảm nhân sự, phí agency thu hẹp: AI đang định hình lại các holding company. Điều gì thay đổi và agency độc lập tận dụng AI ra sao.</description>
+<category>Kinh tế agency</category>
+<pubDate>Fri, 16 Oct 2026 11:12:00 +0800</pubDate>
+</item>
+<item>
+<title>Tiêu thụ truyền thông phân mảnh: hiểu đối tượng vượt ra ngoài dashboard</title>
+<link>https://defygroup.ai/blog/vi/fragmented-media-consumption-audience-data/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/fragmented-media-consumption-audience-data/</guid>
+<description>Tiêu thụ truyền thông phân mảnh khiến dữ liệu tản mát khắp các kênh. Cách hợp nhất dữ liệu đối tượng thành persona và mâu thuẫn thực để lên kế hoạch tốt hơn.</description>
+<category>Insight &amp; chiến lược</category>
+<pubDate>Fri, 16 Oct 2026 11:05:00 +0800</pubDate>
+</item>
+<item>
+<title>Pitch agency tại Brazil: quy tắc mới thưởng cho người mang đến bằng chứng</title>
+<link>https://defygroup.ai/blog/vi/brazil-agency-pitches-category-intelligence/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/brazil-agency-pitches-category-intelligence/</guid>
+<description>Hướng dẫn pitch agency của Abracom/ABA tại Brazil nay có 10 bước. Cách dùng dữ liệu hành vi người tiêu dùng và ngành hàng để thắng pitch nhờ dẫn chứng.</description>
+<category>Tìm kiếm khách hàng mới</category>
+<pubDate>Fri, 16 Oct 2026 10:58:00 +0800</pubDate>
+</item>
+<item>
+<title>Khác biệt hóa thương hiệu bằng AI: làm sao để không giống đối thủ</title>
+<link>https://defygroup.ai/blog/vi/brand-differentiation-ai-without-sounding-generic/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/brand-differentiation-ai-without-sounding-generic/</guid>
+<description>Khác biệt hóa thương hiệu bằng AI: cách lập bản đồ những gì cả ngành hàng đã nói, tìm vùng chưa ai chiếm và thử ý tưởng trước khi chi ngân sách media.</description>
+<category>Hiệu quả sáng tạo</category>
+<pubDate>Fri, 16 Oct 2026 10:51:00 +0800</pubDate>
+</item>
+<item>
+<title>Kiệt sức ở agency: bớt việc lặp lại, thêm thời gian cho sáng tạo</title>
+<link>https://defygroup.ai/blog/vi/agency-burnout-automate-repetitive-work/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/agency-burnout-automate-repetitive-work/</guid>
+<description>Kiệt sức ở agency: cách tách áp lực sáng tạo khỏi gánh nặng việc lặp lại, tác vụ nào nên tự động hóa và kế hoạch năm bước cho đội ngũ của bạn.</description>
+<category>Nhân sự &amp; văn hóa</category>
+<pubDate>Fri, 16 Oct 2026 10:44:00 +0800</pubDate>
+</item>
+<item>
+<title>Thuế quan và chiến lược marketing: cách cân bằng lại thông điệp và ngân sách</title>
+<link>https://defygroup.ai/blog/vi/tariffs-marketing-strategy-messages-budgets/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/tariffs-marketing-strategy-messages-budgets/</guid>
+<description>Thuế quan và chiến lược marketing: đọc tác động lên ngành hàng, viết lại thông điệp theo từng thị trường và chuyển ngân sách mà không tê liệt.</description>
+<category>Insight &amp; chiến lược</category>
+<pubDate>Fri, 16 Oct 2026 10:37:00 +0800</pubDate>
+</item>
+<item>
+<title>Social listening cho agency: vì sao báo cáo hằng quý đã quá muộn</title>
+<link>https://defygroup.ai/blog/vi/continuous-social-listening-agencies/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/continuous-social-listening-agencies/</guid>
+<description>Social listening cho agency: cách chuyển từ báo cáo hằng quý sang theo dõi liên tục xu hướng người tiêu dùng, với phương pháp sáu bước thực tế.</description>
+<category>Insight &amp; chiến lược</category>
+<pubDate>Fri, 16 Oct 2026 10:30:00 +0800</pubDate>
+</item>
+<item>
+<title>Phân tích dữ liệu marketing bằng AI: những kết luận khách hàng có thể kiểm chứng</title>
+<link>https://defygroup.ai/blog/vi/ai-data-analysis-verifiable-conclusions/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-data-analysis-verifiable-conclusions/</guid>
+<description>Thực hành tốt khi phân tích dữ liệu marketing bằng AI: cách phá vỡ các silo và đưa cho khách hàng những kết luận kiểm chứng được, từng bước, kèm checklist.</description>
+<category>Chuyển đổi AI</category>
+<pubDate>Fri, 16 Oct 2026 10:23:00 +0800</pubDate>
+</item>
+<item>
+<title>AI cho agency độc lập: vì sao họ hợp nhất và điều gì thay đổi</title>
+<link>https://defygroup.ai/blog/vi/independent-agency-consolidation-spain-ai/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/independent-agency-consolidation-spain-ai/</guid>
+<description>Jungle hợp nhất bốn công ty. Vai trò của AI trong làn sóng hợp nhất agency độc lập và cách chọn con đường riêng để mở rộng quy mô.</description>
+<category>Kinh tế agency</category>
+<pubDate>Fri, 16 Oct 2026 10:16:00 +0800</pubDate>
+</item>
+<item>
+<title>Quảng cáo cá nhân hóa mà không mất niềm tin: hướng dẫn dành cho agency</title>
+<link>https://defygroup.ai/blog/vi/ad-personalisation-without-third-party-data/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ad-personalisation-without-third-party-data/</guid>
+<description>Hướng dẫn cá nhân hóa quảng cáo cho khán giả ngách như người hâm mộ bóng đá nữ, không cần dữ liệu bên thứ ba và không phá vỡ niềm tin của cộng đồng.</description>
+<category>Hiệu quả sáng tạo</category>
+<pubDate>Fri, 16 Oct 2026 10:09:00 +0800</pubDate>
+</item>
+<item>
+<title>Lập kế hoạch media bằng AI: từ nhân khẩu học đến những mâu thuẫn thật của người tiêu dùng</title>
+<link>https://defygroup.ai/blog/vi/media-planning-real-personas-ai/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/media-planning-real-personas-ai/</guid>
+<description>Dùng AI để lập kế hoạch media: chuyển từ nhân khẩu học sang những mâu thuẫn thật của khán giả, với quy trình bảy bước và bảng so sánh song song.</description>
+<category>Insight &amp; chiến lược</category>
+<pubDate>Fri, 16 Oct 2026 10:02:00 +0800</pubDate>
+</item>
+<item>
+<title>Dữ liệu tiêu dùng truyền thông tại Singapore: nên tin gì khi các mạng lưới thu hẹp</title>
+<link>https://defygroup.ai/blog/vi/apac-agencies-market-intelligence/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/apac-agencies-market-intelligence/</guid>
+<description>Tìm dữ liệu tiêu dùng truyền thông tại Singapore ở đâu, nguồn nào đáng tin cho việc gì, và cách agency độc lập tự xây thông tin thị trường.</description>
+<category>Insight &amp; chiến lược</category>
+<pubDate>Fri, 16 Oct 2026 09:55:00 +0800</pubDate>
+</item>
+<item>
+<title>AI tác động ra sao đến từng loại agency marketing: từ sáng tạo đến influencer</title>
+<link>https://defygroup.ai/blog/vi/how-ai-disrupts-each-agency-type/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/how-ai-disrupts-each-agency-type/</guid>
+<description>AI thay đổi agency sáng tạo, media, CRM, PR và influencer ra sao: tác vụ nào mất trước, điều gì tăng giá trị, và mỗi loại agency nên thử công cụ AI nào.</description>
+<category>Loại hình agency</category>
+<pubDate>Fri, 16 Oct 2026 09:48:00 +0800</pubDate>
+</item>
+<item>
+<title>Thực hành tốt nhất tạo nội dung AI: khung chất lượng cho agency</title>
+<link>https://defygroup.ai/blog/vi/ai-content-quality-framework-agencies/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-content-quality-framework-agencies/</guid>
+<description>Thực hành tạo nội dung AI cho agency: khung bảy cổng kiểm soát giúp giữ giọng thương hiệu, giữ con người ở quyết định then chốt và thử nghiệm trước khi chi media.</description>
+<category>Hiệu quả sáng tạo</category>
+<pubDate>Fri, 16 Oct 2026 09:41:00 +0800</pubDate>
+</item>
+<item>
+<title>Case study AI marketing với số liệu thật, và những gì chúng bỏ sót</title>
+<link>https://defygroup.ai/blog/vi/ai-driven-agency-case-studies/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-driven-agency-case-studies/</guid>
+<description>Rất ít case study AI marketing đứng vững khi bị soi kỹ. Xem những case có số liệu thật, gồm mức tăng dự kiến 8,5%, và cách đánh giá phần còn lại.</description>
+<category>Chuyển đổi AI</category>
+<pubDate>Fri, 16 Oct 2026 09:34:00 +0800</pubDate>
+</item>
+<item>
+<title>Tổ chức marketing AI-native: khách hàng vẫn mua gì từ agency</title>
+<link>https://defygroup.ai/blog/vi/ai-native-marketing-organization-agencies/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-native-marketing-organization-agencies/</guid>
+<description>Liquid Death định vận hành ngân sách lớn chỉ với hai người và hệ thống AI do agency xây dựng. Tổ chức marketing AI-native cần gì từ agency?</description>
+<category>Chuyển đổi AI</category>
+<pubDate>Fri, 16 Oct 2026 09:27:00 +0800</pubDate>
+</item>
+<item>
+<title>Chiến lược pitch của agency: thắng bằng sprint insight ngành 48 giờ</title>
+<link>https://defygroup.ai/blog/vi/win-agency-pitches-ai-category-insight/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/win-agency-pitches-ai-category-insight/</guid>
+<description>Chiến lược pitch agency thực tế: sprint 48 giờ lập bản đồ quảng cáo đối thủ, mâu thuẫn khán giả và góc chưa ai chiếm, cùng ý nghĩa việc CEO Publicis bán hàng.</description>
+<category>Tìm kiếm khách hàng mới</category>
+<pubDate>Fri, 16 Oct 2026 09:20:00 +0800</pubDate>
+</item>
+<item>
+<title>Cách tối ưu ROI ngân sách marketing khi chiến dịch toàn cầu kém hiệu quả</title>
+<link>https://defygroup.ai/blog/vi/global-vs-local-campaign-budget/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/global-vs-local-campaign-budget/</guid>
+<description>Tối ưu ROI ngân sách marketing bằng cách xử lý độ phù hợp của sáng tạo trước: nghiên cứu mới về toàn cầu so với địa phương, bảng quyết định và bảy bước.</description>
+<category>Hiệu quả sáng tạo</category>
+<pubDate>Fri, 16 Oct 2026 09:13:00 +0800</pubDate>
+</item>
+<item>
+<title>Chi phí sản xuất video AI: vì sao khung hình rẻ hơn không làm ngân sách nhỏ đi</title>
+<link>https://defygroup.ai/blog/vi/ai-video-production-agency-economics/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/ai-video-production-agency-economics/</guid>
+<description>AI giảm chi phí từng khung hình, không giảm ngân sách. Tiết kiệm thực sự nằm ở đâu, vì sao khách hàng đòi thêm, và agency nên định giá video AI thế nào.</description>
+<category>Kinh tế agency</category>
+<pubDate>Fri, 16 Oct 2026 09:06:00 +0800</pubDate>
+</item>
+<item>
+<title>Cách tiếp cận người tiêu dùng Gen Z: lên kế hoạch từ cộng đồng, không phải năm sinh</title>
+<link>https://defygroup.ai/blog/vi/gen-z-persona-clustering/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/gen-z-persona-clustering/</guid>
+<description>Nhóm tuổi không giúp ai viết brief. Cách agency tiếp cận Gen Z bằng việc gom các cuộc trò chuyện thật thành persona, với quy trình bảy bước và ví dụ.</description>
+<category>Insight &amp; chiến lược</category>
+<pubDate>Fri, 16 Oct 2026 08:59:00 +0800</pubDate>
+</item>
+<item>
+<title>Retail media network và agency: ai thực sự nắm ngân sách?</title>
+<link>https://defygroup.ai/blog/vi/retail-media-agency-ownership/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/retail-media-agency-ownership/</guid>
+<description>Retail media network kéo agency media, thương mại, hiệu suất và creator vào một cuộc đua. Ai nên nắm kênh này, và agency độc lập giành chỗ ngồi ra sao.</description>
+<category>Loại hình agency</category>
+<pubDate>Fri, 16 Oct 2026 08:52:00 +0800</pubDate>
+</item>
+<item>
+<title>AI có thay thế agency marketing? Vì sao phép tính hiếm khi hợp lý</title>
+<link>https://defygroup.ai/blog/vi/will-ai-replace-agencies/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/will-ai-replace-agencies/</guid>
+<description>AI có thay thế agency marketing? Chi phí thực của AI cộng một nhân sự nội bộ, việc nào của agency nên giao cho AI và việc gì vẫn cần con người.</description>
+<category>Chuyển đổi AI</category>
+<pubDate>Fri, 16 Oct 2026 08:45:00 +0800</pubDate>
+</item>
+<item>
+<title>Hợp nhất hay giữ nhiều agency? Bài học từ StarKist và ServiceNow</title>
+<link>https://defygroup.ai/blog/vi/agency-consolidation-vs-roster/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/agency-consolidation-vs-roster/</guid>
+<description>Hợp nhất về một agency hay giữ đội agency chuyên biệt? StarKist chọn Tombras và Stagwell thắng ServiceNow cho thấy cách agency giành khách hàng lớn.</description>
+<category>Tìm kiếm khách hàng mới</category>
+<pubDate>Fri, 16 Oct 2026 08:38:00 +0800</pubDate>
+</item>
+<item>
+<title>Agency độc lập và tập đoàn holding: cách agency độc lập cạnh tranh về dữ liệu</title>
+<link>https://defygroup.ai/blog/vi/independent-agencies-vs-holding-company-data/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/independent-agencies-vs-holding-company-data/</guid>
+<description>Agency độc lập và tập đoàn holding: network vẫn dẫn đầu về dữ liệu ở đâu, agency độc lập đã bắt kịp ở đâu và kế hoạch 90 ngày để thu hẹp khoảng cách.</description>
+<category>Loại hình agency</category>
+<pubDate>Fri, 16 Oct 2026 08:31:00 +0800</pubDate>
+</item>
+<item>
+<title>Báo cáo influencer marketing: vì sao đây là chiến trường mới của agency</title>
+<link>https://defygroup.ai/blog/vi/influencer-agency-reporting-automation/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/influencer-agency-reporting-automation/</guid>
+<description>Cách lập báo cáo influencer marketing chứng minh được ROI, kể cả với hàng chục nano-influencer: chỉ số, tín hiệu niềm tin và việc nên tự động hóa.</description>
+<category>Hiệu quả sáng tạo</category>
+<pubDate>Fri, 16 Oct 2026 08:24:00 +0800</pubDate>
+</item>
+<item>
+<title>Công cụ nghiên cứu đối tượng mục tiêu: planner nên tự động hóa gì trước</title>
+<link>https://defygroup.ai/blog/vi/future-of-strategy-planners-automate/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/future-of-strategy-planners-automate/</guid>
+<description>Planner nên tự động hóa việc gì trước? Thứ tự ưu tiên thực tế, checklist chọn công cụ nghiên cứu đối tượng và những việc vẫn cần con người.</description>
+<category>Insight &amp; chiến lược</category>
+<pubDate>Fri, 16 Oct 2026 08:17:00 +0800</pubDate>
+</item>
+<item>
+<title>Quảng cáo với agentic AI mà không lo agent “nổi loạn”: giữ con người trong vòng lặp</title>
+<link>https://defygroup.ai/blog/vi/agentic-media-human-in-the-loop/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/agentic-media-human-in-the-loop/</guid>
+<description>Agentic AI đang tràn vào quảng cáo. Cách agency giữ con người trong vòng lặp: ngưỡng phê duyệt, người phụ trách rõ ràng, con người làm chủ thông điệp.</description>
+<category>Chuyển đổi AI</category>
+<pubDate>Fri, 16 Oct 2026 08:10:00 +0800</pubDate>
+</item>
+<item>
+<title>Khán giả tổng hợp đang bùng nổ. Đây là cách agency giữ chúng trung thực</title>
+<link>https://defygroup.ai/blog/vi/synthetic-audiences-agencies-validation/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/synthetic-audiences-agencies-validation/</guid>
+<description>Khán giả tổng hợp đang đi vào quy trình lập kế hoạch của agency. Khi nào đáng tin, khi nào gây hiểu lầm, và 6 bước kiểm chứng mọi phát hiện.</description>
+<category>Insight &amp; chiến lược</category>
+<pubDate>Fri, 16 Oct 2026 08:03:00 +0800</pubDate>
+</item>
+<item>
+<title>Mô hình sprint cho agency: cách tiến nhanh mà không phá vỡ chiến lược</title>
+<link>https://defygroup.ai/blog/vi/agency-sprint-model-speed-strategy/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/agency-sprint-model-speed-strategy/</guid>
+<description>Mô hình sprint giúp agency bán tốc độ. Cách chạy sprint nhanh mà không phá vỡ chiến lược: trục chiến lược theo quý, bằng chứng mới, tự động hóa việc vặt.</description>
+<category>Loại hình agency</category>
+<pubDate>Fri, 16 Oct 2026 07:56:00 +0800</pubDate>
+</item>
+<item>
+<title>Pre-test sáng tạo: cách chấm dứt cuộc chiến giữa sáng tạo và hiệu quả</title>
+<link>https://defygroup.ai/blog/vi/creativity-vs-performance-pre-testing/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/creativity-vs-performance-pre-testing/</guid>
+<description>Pre-test sáng tạo chấm dứt cuộc chiến sáng tạo và hiệu quả: chấm điểm concept trước khi chi tiền media, bảo vệ ý tưởng táo bạo, để con người quyết định.</description>
+<category>Hiệu quả sáng tạo</category>
+<pubDate>Fri, 16 Oct 2026 07:49:00 +0800</pubDate>
+</item>
+<item>
+<title>Công cụ AI marketing cho agency: hãy xây dựng một hệ thống, đừng chỉ lập danh sách mua sắm</title>
+<link>https://defygroup.ai/blog/vi/agency-ai-stack-integration/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/agency-ai-stack-integration/</guid>
+<description>Cách chọn công cụ AI marketing cho agency tích hợp được với hệ thống sẵn có: checklist đánh giá, kế hoạch 7 bước và lưu ý khi ký hợp đồng.</description>
+<category>Chuyển đổi AI</category>
+<pubDate>Fri, 16 Oct 2026 07:42:00 +0800</pubDate>
+</item>
+<item>
+<title>Chiến lược khác biệt hóa thương hiệu: tìm ra góc tiếp cận mà ngành hàng của bạn bỏ qua</title>
+<link>https://defygroup.ai/blog/vi/escape-creative-sameness-category-intelligence/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/escape-creative-sameness-category-intelligence/</guid>
+<description>Sir John Hegarty gọi marketing là “lặp lại, sáo rỗng, nhàm chán”. Chiến lược khác biệt hóa: lập bản đồ ngành hàng để tìm góc chưa ai sở hữu.</description>
+<category>Hiệu quả sáng tạo</category>
+<pubDate>Fri, 16 Oct 2026 07:35:00 +0800</pubDate>
+</item>
+<item>
+<title>Quá tải dashboard marketing: vì sao các agency đang thay việc đăng nhập bằng việc đặt câu hỏi</title>
+<link>https://defygroup.ai/blog/vi/agency-dashboard-fatigue-ai-questions/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/agency-dashboard-fatigue-ai-questions/</guid>
+<description>Quá nhiều dashboard, quá ít insight? Vì sao quá tải dashboard marketing xảy ra, và 6 bước thay các lần đăng nhập bằng câu hỏi gắn với quyết định.</description>
+<category>Chuyển đổi AI</category>
+<pubDate>Fri, 16 Oct 2026 07:28:00 +0800</pubDate>
+</item>
+<item>
+<title>Cách chứng minh ROI media cho khách hàng: vì sao MMM trở lại và cần trình bày những gì</title>
+<link>https://defygroup.ai/blog/vi/proving-media-roi-agencies-mmm/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/proving-media-roi-agencies-mmm/</guid>
+<description>ROAS của nền tảng không còn thuyết phục khách hàng. Cách agency chứng minh ROI media bằng MMM, thử nghiệm và bằng chứng giải thích vì sao kết quả thay đổi.</description>
+<category>Hiệu quả sáng tạo</category>
+<pubDate>Fri, 16 Oct 2026 07:21:00 +0800</pubDate>
+</item>
+<item>
+<title>Thù lao agency theo kết quả: những chỉ số vượt ra ngoài ROAS và CPA</title>
+<link>https://defygroup.ai/blog/vi/beyond-roas-cpa-outcome-based-agency-pay/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/beyond-roas-cpa-outcome-based-agency-pay/</guid>
+<description>Trả phí agency theo thời gian chỉ còn chiếm 17% số mô hình. Ngoài ROAS và CPA, chỉ số nào nên quyết định thù lao theo kết quả và triển khai ra sao?</description>
+<category>Kinh tế agency</category>
+<pubDate>Fri, 16 Oct 2026 07:14:00 +0800</pubDate>
+</item>
+<item>
+<title>Tác động của AI đến việc làm ở agency: cách xây lại nấc thang sự nghiệp cho nhân sự junior</title>
+<link>https://defygroup.ai/blog/vi/agency-entry-level-talent-ai/</link>
+<guid isPermaLink="true">https://defygroup.ai/blog/vi/agency-entry-level-talent-ai/</guid>
+<description>Agency đang lặng lẽ ngừng tuyển sinh viên mới ra trường khi AI gánh việc junior. Dữ liệu nói gì và cách thiết kế lại vị trí đầu vào quanh óc phán đoán.</description>
+<category>Nhân sự &amp; văn hóa</category>
+<pubDate>Fri, 16 Oct 2026 07:07:00 +0800</pubDate>
+</item>
+</channel>
+</rss>

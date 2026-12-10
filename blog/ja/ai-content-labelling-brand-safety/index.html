@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIとブランドセーフティ：表示義務、C2PA、ディープフェイク | Defy</title>
+<meta name="description" content="AI時代のブランドセーフティとは、自社のAIコンテンツの表示とディープフェイク対策のこと。EU AI法、Google、IAB、C2PAが企業チームに意味するものを解説します。">
+<link rel="canonical" href="https://defygroup.ai/blog/ja/ai-content-labelling-brand-safety/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Kaitlin Khu">
+<meta name="theme-color" content="#0a0a0a">
+<meta name="keywords" content="AI ブランドセーフティ, AI 開示 広告, C2PA Content Credentials, EU AI法 透明性義務, AI生成広告 表示, ディープフェイク なりすまし 企業, AIコンテンツ ガバナンス">
+<link rel="alternate" hreflang="en" href="https://defygroup.ai/blog/ai-content-labelling-brand-safety/">
+<link rel="alternate" hreflang="fr" href="https://defygroup.ai/blog/fr/ai-content-labelling-brand-safety/">
+<link rel="alternate" hreflang="de" href="https://defygroup.ai/blog/de/ai-content-labelling-brand-safety/">
+<link rel="alternate" hreflang="es" href="https://defygroup.ai/blog/es/ai-content-labelling-brand-safety/">
+<link rel="alternate" hreflang="pt-BR" href="https://defygroup.ai/blog/pt/ai-content-labelling-brand-safety/">
+<link rel="alternate" hreflang="it" href="https://defygroup.ai/blog/it/ai-content-labelling-brand-safety/">
+<link rel="alternate" hreflang="nl" href="https://defygroup.ai/blog/nl/ai-content-labelling-brand-safety/">
+<link rel="alternate" hreflang="pl" href="https://defygroup.ai/blog/pl/ai-content-labelling-brand-safety/">
+<link rel="alternate" hreflang="zh-Hans" href="https://defygroup.ai/blog/zh/ai-content-labelling-brand-safety/">
+<link rel="alternate" hreflang="zh-Hant" href="https://defygroup.ai/blog/zh-hant/ai-content-labelling-brand-safety/">
+<link rel="alternate" hreflang="ja" href="https://defygroup.ai/blog/ja/ai-content-labelling-brand-safety/">
+<link rel="alternate" hreflang="ko" href="https://defygroup.ai/blog/ko/ai-content-labelling-brand-safety/">
+<link rel="alternate" hreflang="hi" href="https://defygroup.ai/blog/hi/ai-content-labelling-brand-safety/">
+<link rel="alternate" hreflang="id" href="https://defygroup.ai/blog/id/ai-content-labelling-brand-safety/">
+<link rel="alternate" hreflang="vi" href="https://defygroup.ai/blog/vi/ai-content-labelling-brand-safety/">
+<link rel="alternate" hreflang="th" href="https://defygroup.ai/blog/th/ai-content-labelling-brand-safety/">
+<link rel="alternate" hreflang="x-default" href="https://defygroup.ai/blog/ai-content-labelling-brand-safety/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Defy">
+<meta property="og:url" content="https://defygroup.ai/blog/ja/ai-content-labelling-brand-safety/">
+<meta property="og:title" content="AIとブランドセーフティ、コンテンツ表示：エンタープライズのマーケターが知っておくべきこと">
+<meta property="og:description" content="AI時代のブランドセーフティとは、自社のAIコンテンツの表示とディープフェイク対策のこと。EU AI法、Google、IAB、C2PAが企業チームに意味するものを解説します。">
+<meta property="og:image" content="https://defygroup.ai/assets/blog/og/d68-ja.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AIとブランドセーフティ、コンテンツ表示：エンタープライズのマーケターが知っておくべきこと">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="nl_NL">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:locale:alternate" content="th_TH">
+<meta property="article:published_time" content="2026-10-06T10:56:00+08:00">
+<meta property="article:modified_time" content="2026-10-06T10:56:00+08:00">
+<meta property="article:author" content="https://www.linkedin.com/in/kaitlinkhu/">
+<meta property="article:section" content="エンタープライズAI">
+<meta property="article:tag" content="ブランドセーフティ">
+<meta property="article:tag" content="AIガバナンス">
+<meta property="article:tag" content="EU AI法">
+<meta property="article:tag" content="コンテンツの来歴">
+<meta property="article:tag" content="エンタープライズマーケティング">
+<meta property="article:publisher" content="https://defygroup.ai/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AIとブランドセーフティ、コンテンツ表示：エンタープライズのマーケターが知っておくべきこと">
+<meta name="twitter:description" content="AI時代のブランドセーフティとは、自社のAIコンテンツの表示とディープフェイク対策のこと。EU AI法、Google、IAB、C2PAが企業チームに意味するものを解説します。">
+<meta name="twitter:image" content="https://defygroup.ai/assets/blog/og/d68-ja.jpg">
+<meta name="twitter:image:alt" content="AIとブランドセーフティ、コンテンツ表示：エンタープライズのマーケターが知っておくべきこと">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Defy Journal" href="/blog/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Defyジャーナル" href="/blog/ja/feed.xml">
+<link rel="alternate" type="text/plain" title="LLM index" href="/llms.txt">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LPDJLDH8ZT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LPDJLDH8ZT');
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,800;0,900;1,400;1,900&amp;family=DM+Sans:wght@400;500;700&amp;display=swap&amp;family=Noto+Sans+JP:wght@400;500;700&amp;family=Noto+Serif+JP:wght@700;900" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/defy-blog.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://defygroup.ai/blog/ja/ai-content-labelling-brand-safety/#article","url":"https://defygroup.ai/blog/ja/ai-content-labelling-brand-safety/","mainEntityOfPage":"https://defygroup.ai/blog/ja/ai-content-labelling-brand-safety/","headline":"AIとブランドセーフティ、コンテンツ表示：エンタープライズのマーケターが知っておくべきこと","alternativeHeadline":"AIとブランドセーフティ：表示義務、C2PA、ディープフェイク","description":"AI時代のブランドセーフティとは、自社のAIコンテンツの表示とディープフェイク対策のこと。EU AI法、Google、IAB、C2PAが企業チームに意味するものを解説します。","abstract":"AI時代のブランドセーフティには、2つの仕事があります。自社が公開するAI生成コンテンツに表示を付けること、そして他者が作った合成コンテンツから自社ブランドを守ることです。2026年8月2日以降、EU AI法はディープフェイクへの明確な表示を義務付け、Googleは広告にAIの開示を追加し、IABは一律ではなく対象を絞った表示を推奨しています。すべてのAI素材に開示ポリシー、来歴データ、承認担当者を用意し、自社カテゴリーでのなりすましを監視しましょう。","image":["https://defygroup.ai/assets/blog/og/d68-ja.jpg","https://defygroup.ai/assets/blog/hero/d68.jpg"],"datePublished":"2026-10-06T10:56:00+08:00","dateModified":"2026-10-06T10:56:00+08:00","inLanguage":"ja","author":{"@type":"Person","name":"Kaitlin Khu","jobTitle":"Defy オペレーション担当","url":"https://www.linkedin.com/in/kaitlinkhu/","sameAs":["https://www.linkedin.com/in/kaitlinkhu/"],"worksFor":{"@type":"Organization","@id":"https://defygroup.ai/#org","name":"Defy"}},"publisher":{"@type":"Organization","@id":"https://defygroup.ai/#org","name":"Defy","legalName":"Defy Group Limited","url":"https://defygroup.ai/","logo":{"@type":"ImageObject","url":"https://defygroup.ai/apple-touch-icon.png","width":180,"height":180}},"articleSection":"エンタープライズAI","keywords":"AI ブランドセーフティ, AI 開示 広告, C2PA Content Credentials, EU AI法 透明性義務, AI生成広告 表示, ディープフェイク なりすまし 企業, AIコンテンツ ガバナンス","wordCount":3087,"timeRequired":"PT8M","isPartOf":{"@type":"Blog","@id":"https://defygroup.ai/blog/ja/#blog","name":"Defy — Defyジャーナル"},"about":[{"@type":"Thing","name":"ブランドセーフティ"},{"@type":"Thing","name":"AIガバナンス"},{"@type":"Thing","name":"EU AI法"},{"@type":"Thing","name":"コンテンツの来歴"},{"@type":"Thing","name":"エンタープライズマーケティング"}],"citation":[{"@type":"CreativeWork","name":"Commission publishes Code of Practice on marking and labelling AI-generated content","url":"https://digital-strategy.ec.europa.eu/en/news/commission-publishes-code-practice-marking-and-labelling-ai-generated-content","datePublished":"2026-06-10","publisher":{"@type":"Organization","name":"European Commission"}},{"@type":"CreativeWork","name":"Expanding AI transparency in ads","url":"https://blog.google/products/ads-commerce/google-ads-ai-transparency-labels/","datePublished":"2026-07-09","publisher":{"@type":"Organization","name":"Google"}},{"@type":"CreativeWork","name":"Google Ads Now Requires Disclosure Labels On AI-Generated Content","url":"https://www.searchenginejournal.com/google-ads-requires-disclosure-for-ai-generated-content/581925/","datePublished":"2026-07-13","publisher":{"@type":"Organization","name":"Search Engine Journal"}},{"@type":"CreativeWork","name":"C2PA Welcomes TikTok to Steering Committee, Advancing the Adoption of Content Credentials at a Global Scale","url":"https://c2pa.org/c2pa-welcomes-tiktok-to-steering-committee/","datePublished":"2026-07-28","publisher":{"@type":"Organization","name":"C2PA"}},{"@type":"CreativeWork","name":"IAB Updates Industry Framework for Consistent AI Transparency & Disclosure in Advertising","url":"https://www.iab.com/?p=211394","datePublished":"2026-08-18","publisher":{"@type":"Organization","name":"IAB"}},{"@type":"CreativeWork","name":"FTC Seeks Public Comment on Whether to Update Rule on Impersonation of Government and Businesses to Address Platforms' Role in Promoting Impersonation Scams","url":"https://ftc.gov/news-events/news/press-releases/2026/09/ftc-seeks-public-comment-whether-update-rule-impersonation-government-businesses-address-platforms","datePublished":"2026-09-24","publisher":{"@type":"Organization","name":"Federal Trade Commission"}}],"speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer-box",".takeaways"]},"translationOfWork":{"@id":"https://defygroup.ai/blog/ai-content-labelling-brand-safety/#article"},"audience":{"@type":"BusinessAudience","audienceType":"Enterprise marketing teams"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"ja","mainEntity":[{"@type":"Question","name":"EU AI法は、ブランドにすべてのAI生成広告への表示を義務付けていますか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。2026年8月2日から適用されるAI法の透明性義務は、ディープフェイクへの明確な表示、AIシステムと対話していることを人々に伝えること、そして公共の利益に関わる事柄についてのAI生成テキストの開示を求めています。日常的なAIの補助は、自動的に対象になるわけではありません。広告に登場する合成された人物、声、リアルな映像は通常対象となるため、市場ごとの法的助言に照らして個別に確認しましょう。"}},{"@type":"Question","name":"C2PAのContent Credentialsとは何ですか？","acceptedAnswer":{"@type":"Answer","text":"Content Credentialsは、コンテンツの来歴と真正性のための連合（C2PA）によるオープンな標準規格です。ファイルに、誰が作成し、どのツールが使われ、どう編集されたかを示す改ざん検知可能な記録を付与します。コンテンツが真実であることを証明するものではありませんが、プラットフォームやチームが出どころを確認できるようになります。ファイルを再書き出しするとメタデータが失われることがあるため、素材記録やモニタリングと組み合わせましょう。"}},{"@type":"Question","name":"GoogleはAI生成広告に自動で表示を付けますか？","acceptedAnswer":{"@type":"Answer","text":"一部は付けます。2026年7月以降、Google独自の生成AIツールで作られた広告には、検索、YouTube、Discoverの広告情報パネルにある「How this ad was made（この広告の作成方法）」セクションで自動的に開示が付きます。他のツールで作られた素材については、広告主が設定を使ってAIの使用を申告する必要があります。広告上の表示は現地の法律で義務付けられている場所で表示され、Googleは開示が必要なタイミングの判断について広告主に責任があるとしています。"}},{"@type":"Question","name":"AIを活用したコピーライティングを開示する必要はありますか？","acceptedAnswer":{"@type":"Answer","text":"広告では通常、必要ありません。IABの2026年8月のフレームワークは、テキストやコピーを一般に表示を必要としない日常的なAIの使用として扱い、開示は真正性、身元、描写について人々を誤解させるおそれがある場合に限っています。EUでは、公共の利益に関わる事柄について公開されるAI生成テキストは別の扱いになるため、編集上の確認と責任が自社のコンテンツにどう適用されるかを法務部門に確認してもらいましょう。"}},{"@type":"Question","name":"自社ブランドや経営幹部のディープフェイクが出回ったら、どうすべきですか？","acceptedAnswer":{"@type":"Answer","text":"インシデントとして扱いましょう。報告する前に、広告や投稿、アカウントの詳細、タイムスタンプなどの証拠を保全します。各プラットフォームと事前に取り決めた削除依頼の経路を使い、社内でそのコンテンツが偽物であることを確認し、顧客に影響がある場合は短い公式声明を準備します。その後、削除までにかかった時間を記録し、どのように発見したかを振り返りましょう。早期発見こそが、最もコストのかからない防御策だからです。"}},{"@type":"Question","name":"AI生成コンテンツに関するEUの行動規範への署名は義務ですか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。AI生成コンテンツのマーキングと表示に関する行動規範は任意のもので、AI法の透明性義務を果たすための実践的な手順を、生成AIの提供者向けと導入者向けに分けて示しています。根拠となる法的義務は、組織が署名するかどうかにかかわらず適用されるため、行動規範は自社の開示プロセスを構築するための参考資料として扱うのが最善です。"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Defy","item":"https://defygroup.ai/"},{"@type":"ListItem","position":2,"name":"ジャーナル","item":"https://defygroup.ai/blog/ja/"},{"@type":"ListItem","position":3,"name":"AIとブランドセーフティ、コンテンツ表示：エンタープライズのマーケターが知っておくべきこと","item":"https://defygroup.ai/blog/ja/ai-content-labelling-brand-safety/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">このページの内容</a>
+<header class="dh">
+<div class="wrap dh-in">
+<a class="dh-logo" href="/#main" aria-label="Defy — メイン"><img src="/assets/img/defy-logo-black.svg" alt="Defy" width="86" height="37"></a>
+<nav class="dh-nav" aria-label="メインナビゲーション">
+<a href="/#main">メイン</a>
+<a href="/#platform">プラットフォーム</a>
+<a href="/#clients">クライアント</a>
+<a href="/#team">チーム</a>
+<a href="/blog/ja/" class="on">ジャーナル</a>
+</nav>
+<div class="dh-r">
+<a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_header'})}catch(e){}">ログイン</a>
+<a data-defy-book data-loc="blog_header" class="btn btn-r" href="https://calendly.com/harry-defygroup/30min" target="_blank" rel="noopener" onclick="try{gtag('event','contact_click',{location:'blog_header'})}catch(e){}">デモを予約</a>
+<button class="menu" aria-label="メニュー" aria-expanded="false" onclick="var n=document.querySelector('.dh-nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">☰</button>
+</div>
+</div>
+</header>
+<main id="main">
+<article class="wrap" itemscope itemtype="https://schema.org/BlogPosting">
+<nav class="crumbs" aria-label="パンくずリスト"><a href="/#main">ホーム</a><span>/</span><a href="/blog/ja/">ジャーナル</a><span>/</span><span>エンタープライズAI</span></nav>
+<header class="a-head">
+<div class="eyebrow">エンタープライズAI</div>
+<h1 itemprop="headline">AIとブランドセーフティ、コンテンツ表示：エンタープライズのマーケターが知っておくべきこと<span class="sq"></span></h1>
+<p class="dek" itemprop="description">EU AI法の透明性ルール、広告プラットフォームの新たな表示、そしてなりすまし詐欺の増加により、AIの開示は、大規模なマーケティングチームにとって運用モデルの問題になりました。</p>
+<div class="a-meta">
+<span itemprop="author" itemscope itemtype="https://schema.org/Person"><b><a href="https://www.linkedin.com/in/kaitlinkhu/" rel="author noopener" target="_blank" itemprop="url"><span itemprop="name">Kaitlin Khu</span></a></b> · <span itemprop="jobTitle">Defy オペレーション担当</span></span>
+<span>公開日 <time datetime="2026-10-06T10:56:00+08:00" itemprop="datePublished">2026年10月6日</time></span>
+<span>約8分で読めます</span>
+<span class="langs"><details class="lsw"><summary aria-label="言語: 日本語"><svg class="lsw-g" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span>日本語</span></summary><div class="lsw-p"><div class="lsw-h">他の言語で読む</div><a href="/blog/ai-content-labelling-brand-safety/" hreflang="en" lang="en">English</a><a href="/blog/fr/ai-content-labelling-brand-safety/" hreflang="fr" lang="fr">Français</a><a href="/blog/de/ai-content-labelling-brand-safety/" hreflang="de" lang="de">Deutsch</a><a href="/blog/es/ai-content-labelling-brand-safety/" hreflang="es" lang="es">Español</a><a href="/blog/pt/ai-content-labelling-brand-safety/" hreflang="pt-BR" lang="pt-BR">Português</a><a href="/blog/it/ai-content-labelling-brand-safety/" hreflang="it" lang="it">Italiano</a><a href="/blog/nl/ai-content-labelling-brand-safety/" hreflang="nl" lang="nl">Nederlands</a><a href="/blog/pl/ai-content-labelling-brand-safety/" hreflang="pl" lang="pl">Polski</a><a href="/blog/zh/ai-content-labelling-brand-safety/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="/blog/zh-hant/ai-content-labelling-brand-safety/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/blog/ja/ai-content-labelling-brand-safety/" hreflang="ja" lang="ja" aria-current="true">日本語</a><a href="/blog/ko/ai-content-labelling-brand-safety/" hreflang="ko" lang="ko">한국어</a><a href="/blog/hi/ai-content-labelling-brand-safety/" hreflang="hi" lang="hi">हिन्दी</a><a href="/blog/id/ai-content-labelling-brand-safety/" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/blog/vi/ai-content-labelling-brand-safety/" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/blog/th/ai-content-labelling-brand-safety/" hreflang="th" lang="th">ไทย</a></div></details></span>
+</div>
+</header>
+<figure class="hero-fig"><picture><source type="image/webp" srcset="/assets/blog/hero/d68-768.webp 768w, /assets/blog/hero/d68-1536.webp 1536w" sizes="(max-width:1300px) 100vw, 1176px"><img src="/assets/blog/hero/d68.jpg" alt="机の上に積まれたプリント写真のモノクロ写真。一番上のプリントには宝石用のルーペが置かれ、1枚の写真の隅にだけ小さな赤い正方形のシールが貼られている。" width="1536" height="1024" fetchpriority="high" itemprop="image"></picture></figure>
+<div class="layout">
+<div class="col">
+<section class="qbox answer-box" aria-label="この記事が答える問い">
+<div class="eyebrow">この記事が答える問い</div>
+<p class="q">「プラットフォームやEU AI法が開示を求めるようになった今、AIコンテンツの表示とAI時代のブランドセーフティについて、自社は何をすべきでしょうか？」</p>
+<p class="ans"><b>結論</b>AI時代のブランドセーフティには、2つの仕事があります。自社が公開するAI生成コンテンツに表示を付けること、そして他者が作った合成コンテンツから自社ブランドを守ることです。2026年8月2日以降、EU AI法はディープフェイクへの明確な表示を義務付け、Googleは広告にAIの開示を追加し、IABは一律ではなく対象を絞った表示を推奨しています。すべてのAI素材に開示ポリシー、来歴データ、承認担当者を用意し、自社カテゴリーでのなりすましを監視しましょう。</p>
+</section>
+<section class="kt takeaways"><h2>この記事のポイント</h2><ul><li>欧州委員会によると、AI法の透明性義務は2026年8月2日から適用されます。ディープフェイクへの明確な表示や、AIシステムと対話していることを人々に伝えることが含まれます。</li><li>Googleは2026年7月、検索、YouTube、Discoverの広告に「How this ad was made（この広告の作成方法）」という開示を追加しました。AIの使用を開示すべきかどうかの判断は、広告主の責任とされています。</li><li>IABが2026年8月に発表したフレームワークは、すべてのレタッチに表示を付けるのではなく、真正性、身元、描写について人々を誤解させるおそれがある場合にAIの使用を開示するよう推奨しています。</li><li>C2PAのContent Credentialsは、素材に改ざんを検知できる来歴記録を付与します。最後に付け足すのではなく、エージェンシーや制作スタジオのワークフローの中で指定すべきものです。</li><li>ディープフェイクによるなりすましは、後で片付ける法務案件ではなく、担当者を決め、対応手順をリハーサルしておくべきブランドセーフティ上のインシデントとして扱いましょう。</li></ul></section>
+<div class="prose" itemprop="articleBody"><p>ブランドセーフティとは、かつては広告を不快なコンテンツから遠ざけることを意味していました。AI時代の2026年には、2つの新しい仕事も含まれるようになっています。自社が公開するAI生成コンテンツに、市場をまたいで正しく一貫した表示を付けること、そして無断で自社ブランドを使う合成コンテンツに対処することです。</p><p>どちらも夏の間に急速に動きました。EU AI法の透明性ルールが8月に施行され、Googleが広告でのAI使用の開示を始め、広告業界は独自の開示ガイダンスを書き直しました。エージェンシー、制作スタジオ、AIツールを通じて何千もの素材を送り出す大規模なマーケティングチームにとって、これはもはや法律上の脚注ではなく、運用モデルの問題です。</p>
+
+<h2 id="what-does-the-eu-ai-act-require-for-ai-generated-marketing-c">EU AI法は、AIで生成したマーケティングコンテンツに何を求めているのでしょうか？</h2>
+<p><a href="https://digital-strategy.ec.europa.eu/en/news/commission-publishes-code-practice-marking-and-labelling-ai-generated-content" rel="noopener" target="_blank">欧州委員会</a>によると、AI法の透明性義務は2026年8月2日から適用されます。この日以降、ディープフェイクには明確な表示が必要になり、公共の利益に関わる事柄について公開されたAI生成または改変されたテキストは開示しなければならず、チャットボットなどのAIシステムと対話している場合はそのことを人々に伝えなければなりません。マーケターにとって最も影響が大きいのは、ディープフェイクとチャットボットに関するルールです。合成されたスポークスパーソン、複製された声、カスタマーサービスのアシスタントは、いずれも対象になりえます。</p><p>欧州委員会は、AI生成コンテンツのマーキングと表示に関する任意の行動規範も公表しました。これは生成AIシステムの提供者と導入者の両方を対象としています。こうしたツールを使ってコンテンツを制作するブランドは、導入者の側に当たります。</p><p>ここから実務上のポイントが2つ導かれます。第一に、AI法は単一のアイコンを定めておらず、<a href="https://www.iab.com/?p=211394" rel="noopener" target="_blank">IAB</a>によると、行動規範に基づくEU共通のアイコンは8月時点でまだ確定していませんでした。そのため、特定のグラフィックではなく、開示するかどうかの判断を軸にプロセスを組みましょう。第二に、行動規範への署名は任意ですが、法的義務を果たすことは任意ではありません。自社カテゴリーで何がディープフェイクに当たるかについて、市場ごとに短いメモを法務部門に依頼しましょう。様式化した製品レンダリング、そっくりなモデル、自社スタッフの声のクローンといった境界事例で、チームの意見が分かれるからです。</p>
+
+<h2 id="how-are-ad-platforms-labelling-ai-generated-ads">広告プラットフォームは、AI生成広告にどのような表示を付けているのでしょうか？</h2>
+<p>各プラットフォームが独自の開示の仕組みを作りつつあります。だからこそ、社内のポリシーを1つにすることが重要です。<a href="https://blog.google/products/ads-commerce/google-ads-ai-transparency-labels/" rel="noopener" target="_blank">Google</a>は2026年7月、検索、YouTube、Discoverの広告情報パネルに「How this ad was made（この広告の作成方法）」というセクションを設けると発表しました。Google独自の生成ツールで作られた広告は自動的に開示され、GoogleはそうしたアウトプットにSynthIDなどの知覚できないシグナルを埋め込んでいます。他のツールで作られた広告については、広告主がAIの使用を申告するための設定が用意されています。</p><p><a href="https://www.searchenginejournal.com/google-ads-requires-disclosure-for-ai-generated-content/581925/" rel="noopener" target="_blank">Search Engine Journal</a>は、エンタープライズのチームにとって重要な2つの詳細を補足しています。広告上の表示は、EU、インド、ニューヨーク州など、現地の法律で義務付けられている場所で表示されること、そしてGoogleは、AIの使用を開示すべきタイミングの判断と現地の法律の遵守について、広告主に責任があるとしていることです。</p><p>オーガニックのプラットフォームも動いています。<a href="https://c2pa.org/c2pa-welcomes-tiktok-to-steering-committee/" rel="noopener" target="_blank">C2PA</a>は2026年7月、TikTokがContent Credentialsと不可視の電子透かしを組み合わせて30億件以上のコンテンツにAI生成の表示を付けており、C2PAの運営委員会に加わったと発表しました。</p><p>詳細は異なっても、パターンは一貫しています。プラットフォームは、自社のツールで作られたものや検出できたものには表示を付けますが、それ以外のすべての責任は広告主に負わせます。エージェンシーがあるツールで画像を生成し、別のツールで仕上げた場合、プラットフォームはそれを知らないかもしれません。しかし、自社の素材記録は知っている必要があります。</p>
+
+<h2 id="which-ai-content-should-we-disclose">どのAIコンテンツを開示すべきでしょうか？</h2>
+<p>すべてではありません。2026年8月に公表された<a href="https://www.iab.com/?p=211394" rel="noopener" target="_blank">IAB</a>の改訂版「AI透明性・開示フレームワーク」は、対象を絞った開示を提唱しています。真正性、身元、描写について人々を誤解させるおそれがある場合にAIの使用を表示し、日常的な制作作業には表示しないというものです。何にでも表示を付けると、人々は表示を無視するようになるからです。Sonata Insightsと共同で行った調査では、消費者の半数以上が、広告が完全にAIで生成されている場合や、AIによる画像・動画を使っている場合に開示を求めていることがわかりました。</p><p>これにより、エンタープライズのチームは、実用的な出発点となるマトリクスを得られます。</p><div class="tw"><table><thead><tr><th>AIの使用</th><th>開示するか</th><th>理由</th><th>保管すべき証拠</th></tr></thead><tbody><tr><td>広告に使うプロンプトで生成した画像や動画</td><td>する</td><td>視聴者が実写映像だと受け取る可能性がある</td><td>ツール、プロンプトの記録、Content Credentials</td></tr><tr><td>人間と見分けがつかない合成音声やアバター</td><td>する</td><td>身元を誤認される可能性がある</td><td>ライセンス、同意、台本の承認</td></tr><tr><td>架空の状況に置かれた実在の人物のデジタルツイン</td><td>する（同意を得たうえで）</td><td>描写に関するリスク</td><td>署名済みの同意書と利用条件</td></tr><tr><td>顧客と対話するチャットボットやアシスタント</td><td>する</td><td>人々はAIとやり取りしていることを知る必要がある</td><td>開示の文言、人へのエスカレーション経路</td></tr><tr><td>レタッチ、リサイズ、背景の整理</td><td>通常はしない</td><td>日常的なポストプロダクション</td><td>標準の素材ログ</td></tr><tr><td>AIを活用したコピーライティング</td><td>通常はしない。EUの公共の利益に関するルールを確認</td><td>IABは日常的な使用として扱っている</td><td>編集者の承認</td></tr></tbody></table></div><p>業界のフレームワークは法律の下位に位置づけられるため、市場ごとの短い例外リストは法務部門が管理すべきです。</p>
+
+<h2 id="what-are-c2pa-content-credentials-and-do-we-need-them">C2PAのContent Credentialsとは何で、自社に必要なのでしょうか？</h2>
+<p>Content Credentialsは、ファイルに改ざんを検知できる記録を付与するための、C2PAによるオープンな標準規格です。誰が作ったのか、どのツールを使ったのか、途中で何が変更されたのかを記録します。コンテンツが良いものか、真実かどうかを判断するものではありません。プラットフォーム、パブリッシャー、そして自社のチームが、素材の出どころを確認する手段を提供するものです。</p><p>エンタープライズのマーケターにとって、その価値は評判の面だけでなく運用の面にもあります。AIを活用したすべての素材が来歴データを付けて制作スタジオから出てくるなら、開示の判断は、コーディネーターが覚えておかなければならないことではなく、システムが読み取れるものになります。偽物が出回ったときにも役立ちます。自社の本物の素材がどのようなもので、どこから来たのかを示せれば、プラットフォームや報道機関とのやり取りを短縮できます。</p><p>来歴情報は完全な解決策ではありません。ファイルを再書き出ししたり、スクリーンショットを撮ったりするとメタデータが失われることがあり、一般的なエージェンシーの制作工程にあるすべてのツールがそれを書き込んだり保持したりするわけではありません。電子透かし、素材記録、モニタリングと並ぶ1つの層として扱いましょう。しかし、方向性は定まっています。TikTokがC2PAの運営委員会に加わったことも、Googleが自社の広告ツールにシグナルを埋め込んでいることも、来歴情報が広告のサプライチェーンで当然期待されるものになりつつあることを示しています。</p><p>今四半期中に、エージェンシーとクリエイティブツールのベンダーに1つ質問してください。「当社が受け取る素材は、御社のワークフローを通じてContent Credentialsを損なわずに保持しますか？」そして、その答えを契約書に盛り込みましょう。</p>
+
+<h2 id="how-serious-is-deepfake-and-impersonation-risk-for-brands">ブランドにとって、ディープフェイクやなりすましのリスクはどれほど深刻なのでしょうか？</h2>
+<p>規制当局が広告システムそのものに目を向け始めるほど深刻です。<a href="https://ftc.gov/news-events/news/press-releases/2026/09/ftc-seeks-public-comment-whether-update-rule-impersonation-government-businesses-address-platforms" rel="noopener" target="_blank">米連邦取引委員会（FTC）</a>は2026年9月、プラットフォームが果たす役割に対応するためになりすまし規則を改正すべきかについて、意見公募を開始しました。焦点となっているのは、詐欺師が企業になりすますのを助けかねない広告最適化ツールです。FTCによると、2025年に寄せられたなりすまし詐欺の報告は100万件を超え、報告された被害額は約35億ドルに上り、金銭的被害を報告した人の30%近くが、最初にSNSで接触を受けていました。</p><p>ブランドにとって、評判へのダメージは事実よりも先にやってくる傾向があります。自社のCEOが投資スキームを推奨する偽動画や、有料広告を出稿している複製された商品ページは、疑う理由のない顧客の目に触れます。最初の兆候は、自社の投稿へのコメント欄に寄せられる苦情であることも少なくありません。</p><p>なりすましは、担当者のいるブランドセーフティ上のインシデントとして扱いましょう。つまり、チャネルをまたいで自社の本物のアウトプットがどのようなものかを把握し、自社の名前や顔を借用した広告や投稿がないか自社カテゴリーを監視し、必要になる前に主要な各プラットフォームと削除依頼の経路を取り決めておくことです。自動化されたメディアの監督については、<a href="/blog/ja/agentic-media-human-in-the-loop/">ヒューマン・イン・ザ・ループを維持する</a>方法を解説した記事で取り上げています。</p>
+
+<h2 id="how-do-we-build-an-ai-content-approval-process-at-enterprise">エンタープライズ規模のAIコンテンツ承認プロセスは、どう構築すればよいでしょうか？</h2>
+<p>ツールではなく、素材から始めましょう。実用的な手順は次のとおりです。</p><ol><li><strong>AIの使用状況を棚卸しする。</strong>音声、アバター、チャットを含め、インハウスのチーム、エージェンシー、制作スタジオのどこで現在生成AIがコンテンツに関わっているかを洗い出します。</li><li><strong>開示マトリクスを採用する。</strong>上の表をもとにしたものを、法務部門とブランド部門の承認を得て使い、市場ごとの例外リストを添えます。</li><li><strong>制作時にタグを付ける。</strong>すべての素材について、AIを使ったかどうか、どう使ったかを、できればContent Credentialsで記録することを義務付け、同じ義務をエージェンシーとの契約にも盛り込みます。</li><li><strong>承認者を決める。</strong>合成された人物や声、実写映像のように見えるものなど、リスクの高い素材の開示については、責任を負う1人が承認します。</li><li><strong>プラットフォームの設定を整理する。</strong>出稿している各広告プラットフォームでAIの使用を申告する方法と、すべてのキャンペーンで誰がそれを設定するかを文書化します。</li><li><strong>外部を監視する。</strong>自社カテゴリーでのなりすましや競合の開示の実態を監視し、見つけたことを記録します。</li><li><strong>インシデント対応をリハーサルする。</strong>年に一度、ディープフェイクの訓練を行います。誰が偽物だと確認し、誰がプラットフォームに連絡し、誰が公に発言するのかを確かめます。</li></ol><p>新しい部署は必要ありません。必要なのは、ポリシー、素材記録の1項目、そして名前の明確な担当者です。これと並ぶ確認基準については、<a href="/blog/ja/ai-content-quality-framework-agencies/">AIコンテンツの品質フレームワーク</a>で解説しています。</p>
+
+<h2 id="who-should-own-ai-brand-safety-and-how-do-we-measure-it">AI時代のブランドセーフティは誰が担い、どう測定すればよいでしょうか？</h2>
+<p>責任はブランド、法務、デジタル、購買の各部門の間に落ちがちで、そこに隙間が生まれます。私たちの考えでは、最もすっきりしたモデルは、ポリシーをブランド部門、ワークフローと素材記録をマーケティングオペレーション、市場ごとの例外を法務部門に任せ、インシデント発生時の判断は1人の経営幹部が下すというものです。</p><p>ほかの統制と同じように測定しましょう。有用な指標には、完全な開示情報と来歴データを備えたAI活用素材の割合、プラットフォームから求められた開示の修正件数、なりすまし広告の削除にかかった時間などがあります。</p><p>多くのチームに欠けているのは、可視性です。自社カテゴリーで何が、誰によって、誰の名前で公開・広告されているかを、市場をまたいで手作業で把握するのは困難です。それは<a href="/#platform">Defy Monitor</a>が担う仕事の1つです。自社ブランド、競合、カテゴリーの投稿と広告のマップを常に最新の状態に保ち、Defy MCPを使えば、チームはClaudeの中でそれに問いかけることができます。すべての回答は、その根拠となる実際のコンテンツにリンクしています。</p></div>
+<aside class="insight" aria-label="インサイト"><div class="eyebrow">インサイト</div><blockquote>プラットフォームが表示を付けるのは、見えるものだけ。それ以外はすべて、あなたの開示であり、あなたのリスクだ。</blockquote><p>広告プラットフォームは自社ツールによるAIの使用を開示し、それ以外は広告主に委ねます。エンタープライズのチームには、すべての素材がどう作られたかを示す自社の記録が必要です。ほかの誰も、それを残してはくれないからです。</p></aside>
+<section class="prop" aria-label="Defyができること">
+<div class="ph"><div class="eyebrow">Defy Monitor・Defy MCP・Growth Studio</div><h2>Defyができること<span class="sq"></span></h2></div>
+<div class="pb prose"><p>Defyは、エンタープライズのマーケティングチームに、何が本物かを見失うことなく大規模にAIコンテンツを運用するための可視性と運用支援を提供します。</p><ul><li><strong>Defy Monitor</strong>は、自社ブランド、競合、カテゴリーの投稿と広告を取り込み、投稿タイプ、オーディエンス、ナラティブで分類するので、自社の名前の周辺で何が公開されているかを把握できます。</li><li><strong>Defy MCP</strong>を使えば、チームはClaudeの中でそのデータに何でも問いかけられます。すべてのインサイトが根拠となる実際のコンテンツにリンクしているため、エスカレーションの際の有用な証拠になります。</li><li><strong>Growth Studioのインソーシング支援</strong>では、スキルの作成、エージェントの設定、チームの研修を行い、チームが自らのAIワークフローに開示と承認のステップを組み込めるようにします。</li><li><strong>Growth Studioのマネージドサービス</strong>は、業務を一緒に運用してほしい組織向けに、Defy Monitorを貴社チームのClaudeに接続します。</li></ul><p>まずはAIがコンテンツに関わっている箇所の棚卸しから始め、カテゴリーのモニタリングを承認ワークフローに組み込むことについて、ぜひご相談ください。</p></div>
+<div class="pa"><a data-defy-lead data-loc="article_prop" class="btn btn-r" href="mailto:talktous@defygroup.ai?subject=AI%E3%81%A8%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89%E3%82%BB%E3%83%BC%E3%83%95%E3%83%86%E3%82%A3%E3%80%81%E3%82%B3%E3%83%B3%E3%83%86%E3%83%B3%E3%83%84%E8%A1%A8%E7%A4%BA%EF%BC%9A%E3%82%A8%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%97%E3%83%A9%E3%82%A4%E3%82%BA%E3%81%AE%E3%83%9E%E3%83%BC%E3%82%B1%E3%82%BF%E3%83%BC%E3%81%8C%E7%9F%A5%E3%81%A3%E3%81%A6%E3%81%8A%E3%81%8F%E3%81%B9%E3%81%8D%E3%81%93%E3%81%A8" onclick="try{gtag('event','contact_click',{location:'article_prop',article:'D68'})}catch(e){}">相談してみる</a><a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'article_prop',article:'D68'})}catch(e){}">Defyにログイン</a></div>
+</section>
+<section class="faq" aria-label="よくある質問"><h2>よくある質問</h2><details open><summary>EU AI法は、ブランドにすべてのAI生成広告への表示を義務付けていますか？</summary><p>いいえ。2026年8月2日から適用されるAI法の透明性義務は、ディープフェイクへの明確な表示、AIシステムと対話していることを人々に伝えること、そして公共の利益に関わる事柄についてのAI生成テキストの開示を求めています。日常的なAIの補助は、自動的に対象になるわけではありません。広告に登場する合成された人物、声、リアルな映像は通常対象となるため、市場ごとの法的助言に照らして個別に確認しましょう。</p></details><details><summary>C2PAのContent Credentialsとは何ですか？</summary><p>Content Credentialsは、コンテンツの来歴と真正性のための連合（C2PA）によるオープンな標準規格です。ファイルに、誰が作成し、どのツールが使われ、どう編集されたかを示す改ざん検知可能な記録を付与します。コンテンツが真実であることを証明するものではありませんが、プラットフォームやチームが出どころを確認できるようになります。ファイルを再書き出しするとメタデータが失われることがあるため、素材記録やモニタリングと組み合わせましょう。</p></details><details><summary>GoogleはAI生成広告に自動で表示を付けますか？</summary><p>一部は付けます。2026年7月以降、Google独自の生成AIツールで作られた広告には、検索、YouTube、Discoverの広告情報パネルにある「How this ad was made（この広告の作成方法）」セクションで自動的に開示が付きます。他のツールで作られた素材については、広告主が設定を使ってAIの使用を申告する必要があります。広告上の表示は現地の法律で義務付けられている場所で表示され、Googleは開示が必要なタイミングの判断について広告主に責任があるとしています。</p></details><details><summary>AIを活用したコピーライティングを開示する必要はありますか？</summary><p>広告では通常、必要ありません。IABの2026年8月のフレームワークは、テキストやコピーを一般に表示を必要としない日常的なAIの使用として扱い、開示は真正性、身元、描写について人々を誤解させるおそれがある場合に限っています。EUでは、公共の利益に関わる事柄について公開されるAI生成テキストは別の扱いになるため、編集上の確認と責任が自社のコンテンツにどう適用されるかを法務部門に確認してもらいましょう。</p></details><details><summary>自社ブランドや経営幹部のディープフェイクが出回ったら、どうすべきですか？</summary><p>インシデントとして扱いましょう。報告する前に、広告や投稿、アカウントの詳細、タイムスタンプなどの証拠を保全します。各プラットフォームと事前に取り決めた削除依頼の経路を使い、社内でそのコンテンツが偽物であることを確認し、顧客に影響がある場合は短い公式声明を準備します。その後、削除までにかかった時間を記録し、どのように発見したかを振り返りましょう。早期発見こそが、最もコストのかからない防御策だからです。</p></details><details><summary>AI生成コンテンツに関するEUの行動規範への署名は義務ですか？</summary><p>いいえ。AI生成コンテンツのマーキングと表示に関する行動規範は任意のもので、AI法の透明性義務を果たすための実践的な手順を、生成AIの提供者向けと導入者向けに分けて示しています。根拠となる法的義務は、組織が署名するかどうかにかかわらず適用されるため、行動規範は自社の開示プロセスを構築するための参考資料として扱うのが最善です。</p></details></section>
+<section class="srcs"><h2>出典</h2><ol><li><a href="https://digital-strategy.ec.europa.eu/en/news/commission-publishes-code-practice-marking-and-labelling-ai-generated-content" rel="noopener" target="_blank">Commission publishes Code of Practice on marking and labelling AI-generated content</a> — European Commission, 2026-06-10</li><li><a href="https://blog.google/products/ads-commerce/google-ads-ai-transparency-labels/" rel="noopener" target="_blank">Expanding AI transparency in ads</a> — Google, 2026-07-09</li><li><a href="https://www.searchenginejournal.com/google-ads-requires-disclosure-for-ai-generated-content/581925/" rel="noopener" target="_blank">Google Ads Now Requires Disclosure Labels On AI-Generated Content</a> — Search Engine Journal, 2026-07-13</li><li><a href="https://c2pa.org/c2pa-welcomes-tiktok-to-steering-committee/" rel="noopener" target="_blank">C2PA Welcomes TikTok to Steering Committee, Advancing the Adoption of Content Credentials at a Global Scale</a> — C2PA, 2026-07-28</li><li><a href="https://www.iab.com/?p=211394" rel="noopener" target="_blank">IAB Updates Industry Framework for Consistent AI Transparency &amp; Disclosure in Advertising</a> — IAB, 2026-08-18</li><li><a href="https://ftc.gov/news-events/news/press-releases/2026/09/ftc-seeks-public-comment-whether-update-rule-impersonation-government-businesses-address-platforms" rel="noopener" target="_blank">FTC Seeks Public Comment on Whether to Update Rule on Impersonation of Government and Businesses to Address Platforms&#39; Role in Promoting Impersonation Scams</a> — Federal Trade Commission, 2026-09-24</li></ol></section>
+<p class="note"><b>この記事を書いた理由</b>EU AI法の透明性義務は2026年8月2日に施行されました。同じ夏、Googleは広告にAIの開示を追加し、IABはフレームワークを改訂しました。そして9月下旬、FTCはなりすまし詐欺におけるプラットフォームの役割についての見直しを開始しました。</p>
+</div>
+<aside class="side"><div class="side-in">
+<nav class="toc" aria-label="このページの内容"><h4>このページの内容</h4><a href="#what-does-the-eu-ai-act-require-for-ai-generated-marketing-c">EU AI法は、AIで生成したマーケティングコンテンツに何を求めているのでしょうか？</a><a href="#how-are-ad-platforms-labelling-ai-generated-ads">広告プラットフォームは、AI生成広告にどのような表示を付けているのでしょうか？</a><a href="#which-ai-content-should-we-disclose">どのAIコンテンツを開示すべきでしょうか？</a><a href="#what-are-c2pa-content-credentials-and-do-we-need-them">C2PAのContent Credentialsとは何で、自社に必要なのでしょうか？</a><a href="#how-serious-is-deepfake-and-impersonation-risk-for-brands">ブランドにとって、ディープフェイクやなりすましのリスクはどれほど深刻なのでしょうか？</a><a href="#how-do-we-build-an-ai-content-approval-process-at-enterprise">エンタープライズ規模のAIコンテンツ承認プロセスは、どう構築すればよいでしょうか？</a><a href="#who-should-own-ai-brand-safety-and-how-do-we-measure-it">AI時代のブランドセーフティは誰が担い、どう測定すればよいでしょうか？</a></nav>
+<div class="side-cta"><h4>Defy</h4><p>規模の壁を越えて戦う準備はできていますか？</p><a data-defy-lead data-loc="article_side" class="btn btn-r" href="mailto:talktous@defygroup.ai">相談してみる</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener">Defyにログイン</a></div>
+</div></aside>
+</div>
+</article>
+<section class="related"><div class="wrap"><h2>ジャーナルの他の記事<span class="sq"></span></h2>
+<div class="grid"><a class="card" href="/blog/ja/ai-sales-agents-b2b-marketing-handoff/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d70-768.webp"><img src="/assets/blog/hero/d70.jpg" alt="陸上トラックでリレーのバトンを受け渡す2つの手のモノクロ写真。白いレーンのラインの上に小さな赤い正方形のタイルが置かれている。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">エンタープライズAI</div><h3>BtoBのAIセールスエージェント：マーケティングと営業の引き継ぎを再構築する</h3><p>BtoBでAIセールスエージェントやAI SDRが役立つところ、人が担い続けるべきところ、そしてマーケティングと営業の引き継ぎを再構築する方法。</p><div class="meta"><span>約7分で読めます</span></div></div></a><a class="card" href="/blog/ja/ai-creative-testing-pre-testing-scale/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d66-768.webp"><img src="/assets/blog/hero/d66.jpg" alt="暗室の作業台の上で、ルーペの下にコンタクトシートのプリントが何列も並ぶモノクロ写真。1つのコマに小さな赤い正方形のシールが貼られている。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">エンタープライズAI</div><h3>エンタープライズ規模のAIクリエイティブテスト：広告費を投じる前に事前検証を</h3><p>エンタープライズのチームがAIクリエイティブテストとアテンションモデルを使って大規模に事前検証する方法、エビデンスが示すこと、そして人の判断が欠かせない領域。</p><div class="meta"><span>約7分で読めます</span></div></div></a><a class="card" href="/blog/ja/agentic-ai-enterprise-marketing-operating-model/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d64-768.webp"><img src="/assets/blog/hero/d64.jpg" alt="長いオフィステーブルの上に同じゴム印が何列も並び、紙の書類が積み重ねられたモノクロ写真。1枚の書類に小さな赤い正方形のタイルが置かれ、ゴム印のそばに手が添えられている。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">エンタープライズAI</div><h3>エンタープライズマーケティングのエージェント型AI：エージェントと人のための運用モデル</h3><p>エンタープライズマーケティングにおけるエージェント型AIの運用モデル。自律レベル、担当者の明確化、監督コスト、価値を証明する指標を解説します。</p><div class="meta"><span>約7分で読めます</span></div></div></a></div>
+<a class="btn btn-o" href="/blog/ja/">← ジャーナル一覧に戻る</a><div style="height:60px"></div>
+</div></section>
+</main>
+<section class="cta" aria-label="お問い合わせ">
+<h2>規模の壁を越えて戦う準備はできていますか？</h2>
+<p>大手エージェンシーネットワークが門外不出にしてきたインテリジェンス基盤をご覧ください。売り込みはしません。まずはお話ししましょう。</p>
+<div class="row"><a data-defy-lead data-loc="blog_cta" class="btn btn-w" href="mailto:talktous@defygroup.ai" onclick="try{gtag('event','contact_click',{location:'blog_cta'})}catch(e){}">相談してみる</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_cta'})}catch(e){}">Defyにログイン</a></div>
+</section>
+<footer class="df">
+<div class="wrap">
+<div class="df-grid">
+<div><img src="/assets/img/defy-logo-white.svg" alt="Defy" width="104" height="45"><p>規模の壁を越えて戦うエージェンシーのための、インサイトと自動化のプラットフォーム。</p></div>
+<div><h4>Defy</h4><a href="/#main">メイン</a><a href="/#platform">プラットフォーム</a><a href="/#clients">クライアント</a><a href="/#team">チーム</a></div>
+<div class="df-langs"><h4>ジャーナル</h4><a href="/blog/" hreflang="en">English</a><a href="/blog/fr/" hreflang="fr">Français</a><a href="/blog/de/" hreflang="de">Deutsch</a><a href="/blog/es/" hreflang="es">Español</a><a href="/blog/pt/" hreflang="pt-BR">Português</a><a href="/blog/it/" hreflang="it">Italiano</a><a href="/blog/nl/" hreflang="nl">Nederlands</a><a href="/blog/pl/" hreflang="pl">Polski</a><a href="/blog/zh/" hreflang="zh-Hans">简体中文</a><a href="/blog/zh-hant/" hreflang="zh-Hant">繁體中文</a><a href="/blog/ja/" hreflang="ja">日本語</a><a href="/blog/ko/" hreflang="ko">한국어</a><a href="/blog/hi/" hreflang="hi">हिन्दी</a><a href="/blog/id/" hreflang="id">Bahasa Indonesia</a><a href="/blog/vi/" hreflang="vi">Tiếng Việt</a><a href="/blog/th/" hreflang="th">ไทย</a></div>
+<div><h4>お問い合わせ</h4><a href="mailto:talktous@defygroup.ai">talktous@defygroup.ai</a><a href="https://cloud.defygroup.ai" rel="noopener">ログイン</a><a href="/llms.txt">llms.txt</a><a href="/blog/ja/feed.xml">RSS</a></div>
+</div>
+<div class="df-bot"><span>© 2026 Defy Group Limited　無断転載・複製を禁じます。</span><span>defygroup.ai</span></div>
+</div>
+</footer>
+<script id="lsw-js">document.addEventListener("click",function(e){document.querySelectorAll("details.lsw[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open")})});document.addEventListener("keydown",function(e){if(e.key==="Escape")document.querySelectorAll("details.lsw[open]").forEach(function(d){d.removeAttribute("open");d.querySelector("summary").focus()})});</script>
+<script src="/assets/js/defy-contact.js" defer></script>
+</body>
+</html>

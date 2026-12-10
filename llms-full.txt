@@ -41,6 +41,396 @@ Defy was founded by Ian Cassidy (CEO), who spent 20 years in creative agencies, 
 Email talktous@defygroup.ai to start a conversation — no pitch. Existing users log in to the Defy platform at cloud.defygroup.ai.
 
 ## Journal articles — questions answered (English)
+### Zero-click search: how enterprise teams should read AI Overview and AI Mode clicks
+URL: https://defygroup.ai/blog/ai-overviews-zero-click-search-console/
+Author: Dr. C. Daniel Onishchenko
+Published: 2026-12-11
+Question: With zero-click search growing, how should we read the new AI Overview and AI Mode clicks in Search Console and report them to the board?
+Answer: Treat the new AI clicks and CTR as a slice of your existing Search traffic, not extra traffic, and read them alongside impressions and impression share by topic. Google combines AI Overviews and AI Mode and shows query groups rather than individual queries, so use the data for trends and topic coverage, not keyword-level targets. For the board, report AI visibility, AI click-through and business outcomes side by side, against a baseline set now.
+Key takeaways:
+- Since 1 December 2026, Google's Search Console generative AI reports show clicks and average CTR from AI features in Search and Discover, not just impressions.
+- Google says AI feature data is already included in the main Performance report, so AI clicks are a subset of your Search traffic, not an addition to it.
+- SparkToro, using Similarweb data, found 68% of US Google searches ended without a click in early 2026, up from about 60% in 2024.
+- AI Overviews and AI Mode are reported together, and individual AI queries are replaced by query groups, so the data suits trend and topic analysis rather than keyword targets.
+- Enterprise SEO reports should now separate AI visibility, AI click-through and business outcomes, with a baseline set from the first weeks of data.
+
+### AI shopping agents are starting to buy from small online stores. Is yours ready?
+URL: https://defygroup.ai/blog/prepare-small-online-store-ai-shopping-agents/
+Author: Harry Sharpe
+Published: 2026-12-08
+Question: Are AI shopping agents sending sales to small online stores, and what do I need to fix so they can find and recommend my products?
+Answer: Yes. AI assistants and shopping agents influenced about a quarter of global online sales during Cyber Week 2026, and visitors arriving from AI tools converted better than other traffic. Small stores on Shopify or Google Merchant Center are already visible to these agents, so the job is to make sure what they read is complete and accurate: clean product data, clear shipping and returns policies, structured data on product pages and a checkout with few steps.
+Key takeaways:
+- Salesforce estimates AI and agents influenced $77.5bn of Cyber Week 2026 online sales worldwide, roughly one in every four dollars spent online.
+- Adobe data reported by Search Engine Journal shows AI-referred visitors to US retail sites on Cyber Monday 2026 converted 72% better than other traffic.
+- Adobe found product pages are the least machine-readable part of most retail sites, so they are the first place to fix.
+- AI agents rely on structured product data, live prices and stock, and plain-English policies; gaps in any of these make your products easier to skip.
+- You can check whether AI is already sending you buyers today, through referral sources in your analytics and your platform's order attribution.
+
+### Enterprise AI in marketing: why spend is soaring while so few see returns
+URL: https://defygroup.ai/blog/enterprise-ai-marketing-returns-gap/
+Author: Prof. Aleks Farseev
+Published: 2026-12-05
+Question: Why is our enterprise AI spend in marketing going up so fast when we still can't show clear returns?
+Answer: Because most enterprise AI money buys tools and seats, while returns depend on redesigning workflows, fixing data, naming owners and measuring against P&L lines. Recent surveys show AI agents are widely deployed but rarely scaled or tied to profit. Marketing teams that close the gap pick a few workflows, set a baseline before switching anything on, and report savings and revenue in the terms finance already uses.
+Key takeaways:
+- Menlo Ventures estimates enterprise AI spend reached about $177bn in 2026, 5.4 times 2025, with companies spending roughly 2.5 times what they had planned.
+- Genpact found 79% of large enterprises have AI agents in production, but only 15% of AI initiatives fully connect their value to P&L lines.
+- Gartner reports CMOs put 15.3% of marketing budgets into AI, yet only 30% say their organisation is ready to scale it.
+- The returns gap in marketing usually comes from unchanged workflows, scattered data, unclear ownership and weak measurement, not from the models themselves.
+- Set a baseline and a named P&L line for every AI workflow before it goes live; without one, any later ROI claim is guesswork.
+
+### AI workflow automation for small business marketing: what to automate first
+URL: https://defygroup.ai/blog/ai-workflow-automation-small-business-marketing/
+Author: Kaitlin Khu
+Published: 2026-12-02
+Question: What should my small business automate first in marketing with AI, and how do I find the time to set it up?
+Answer: Start with the recurring jobs that take the most hours and carry the least risk if something goes slightly wrong: routing and replying to enquiries, repurposing content you have already made, and writing the monthly marketing summary. Keep a person approving anything that faces customers, spends money or uses personal data. Set up one workflow at a time, run it alongside the manual version for a week, and only then move on to the next.
+Key takeaways:
+- The UK government's 2026 AI adoption survey found 32% of UK businesses used at least one AI technology in 2026, up from 16% in 2025.
+- The same survey found that cost was more often tied to the time, effort and resources needed to embed AI than to the price of the tools.
+- In a Zapier-commissioned survey of US owners at firms with under 500 staff, 76% had automated some work but 55% still had repetitive tasks left untouched.
+- Automate low-risk, high-frequency marketing jobs first, such as enquiry routing, content repurposing and monthly reporting, before anything that spends money or publishes on its own.
+- Put a human approval step on anything that faces customers, spends money or touches personal data, and relax it only when the edit rate is close to zero.
+
+### Model Context Protocol for marketing: connecting AI assistants to your data safely
+URL: https://defygroup.ai/blog/model-context-protocol-marketing-data/
+Author: Prof. Aleks Farseev
+Published: 2026-11-29
+Question: What is the Model Context Protocol, and how do we connect AI assistants to our marketing data safely?
+Answer: The Model Context Protocol (MCP) is an open standard that lets AI assistants such as Claude, ChatGPT and Copilot read from and act on business systems through connectors. For marketing it means analysts and managers can question ad, CRM and analytics data from one assistant. Do it safely by treating MCP as an access layer: start read-only, inherit permissions from your identity provider, log every action and require human approval for anything that spends money, publishes or changes customer records.
+Key takeaways:
+- MCP is an open standard for connecting AI assistants to tools and data; Anthropic open-sourced it in 2024 and donated it to the Linux Foundation's Agentic AI Foundation in December 2025.
+- In November 2026 Anthropic let connectors open full apps such as Adobe, Atlassian and HubSpot inside Claude, with users approving changes before they run, according to The New Stack.
+- Marketing data is unusually exposed to content injection, because so much of it is text written by strangers: comments, reviews and competitors' ads.
+- Meta's ads MCP server supports rules that give an agent read-only access to performance data while blocking changes to budgets, campaigns and creative.
+- Treat MCP as an access layer, not a data strategy: it will not fix inconsistent metric definitions or consent gaps in the systems behind it.
+
+### AI CRM for small businesses: what it really does and whether to switch
+URL: https://defygroup.ai/blog/ai-crm-small-business/
+Author: Harry Sharpe
+Published: 2026-11-26
+Question: Is an AI CRM worth it for my small business, and should I switch to get one?
+Answer: For most small businesses the worthwhile AI CRM features are the quiet ones: call and meeting notes, automatic activity logging and drafted follow-ups, because they remove admin rather than adding a process. AI sales agents and predictive lead scoring need more data and more oversight than a small team usually has. Test the AI already in your current CRM for a month before switching, and only move if it lacks those basics or your data needs a clean start anyway.
+Key takeaways:
+- The AI CRM features that save small teams the most time are call notes, automatic CRM updates and follow-up drafts, because a person still checks the output before it goes anywhere.
+- Pipedrive's research found that 47% of sales professionals say follow-ups or CRM updates often take more than 24 hours to complete.
+- Gartner predicts AI agents will outnumber sellers ten to one by 2028, yet fewer than 40% of sellers will say the agents improved their productivity.
+- Predictive lead scoring learns from your history of won and lost deals; with a small pipeline, a simple points system the team agrees on often does the same job.
+- Switch on the AI in your current CRM for a month before migrating, and read what the vendor may do with your call recordings and emails.
+
+### Generative engine optimization for enterprise brands: managing what AI says about you
+URL: https://defygroup.ai/blog/generative-engine-optimization-enterprise-brand-accuracy/
+Author: Dr. C. Daniel Onishchenko
+Published: 2026-11-23
+Question: How should an enterprise brand use generative engine optimization to manage what ChatGPT, Gemini, Claude and Perplexity say about it?
+Answer: Treat generative engine optimization as a brand accuracy programme, not just a visibility push. Audit what each AI engine says about you in each priority market, trace errors back to the pages they came from, and fix your own facts while building steady, recent earned coverage, which AI engines rely on heavily. Give the work cross-functional ownership and measure accuracy and citations separately for each engine.
+Key takeaways:
+- Seer Interactive found AI platforms were accurate 95.9% of the time when they answered branded prompts, but comparative questions were answered accurately only 18.8% of the time, mostly because the AI declined to answer.
+- Muck Rack's analysis of more than 25 million links found earned media drove 84% of citations across ChatGPT, Claude and Gemini, with recent journalism cited most.
+- Semrush data reported in The Drum shows brand mentions and cited domains overlap by under half in the UK, and results differ sharply between engines and between the UK and US.
+- Your own site tends to supply the facts and third parties the verdicts, so GEO needs both a fact register and an earned media plan.
+- Measure accuracy, no-answer rate, mentions and citations separately for each engine and market rather than relying on one blended visibility score.
+
+### AI email marketing for small businesses: write less, send better
+URL: https://defygroup.ai/blog/ai-email-marketing-small-business/
+Author: Kaitlin Khu
+Published: 2026-11-20
+Question: How can my small business use AI email marketing to save time without sending worse emails?
+Answer: Use AI for the slow, low-judgement parts: first drafts from your notes, subject line options, simple segments and plain-English reports. Keep a person checking every fact, price and claim before anything is sent. Put your key message in the first two lines, because Gmail's AI summaries may be all some readers see, and get authentication and unsubscribe basics right before you worry about copy.
+Key takeaways:
+- Constant Contact found AI use in US small business marketing rose from 26% in 2023 to 87% by April 2026, with time saving the most common benefit.
+- Google has been rolling out Gmail AI summaries and an AI Inbox, starting with US English users, so the first two lines of an email matter more than ever.
+- MailerLite reported no significant change in email engagement from inbox AI so far, but AI reading means open rates are an increasingly weak measure.
+- Three or four simple segments, such as new subscribers, one-time buyers and regulars, beat one weekly blast and are easier for AI to draft for.
+- Authenticate your domain, make unsubscribing one click and only email people who asked; AI makes it easy to send more, which is the fastest way to hurt deliverability.
+
+### AI governance for marketing teams: a practical policy that people actually follow
+URL: https://defygroup.ai/blog/ai-governance-marketing-teams/
+Author: Kaitlin Khu
+Published: 2026-11-17
+Question: How do we set up AI governance for our marketing team that people actually follow, now that the EU AI Act transparency rules apply?
+Answer: Write a one-page AI policy that covers four things: risk-tiered approvals, disclosure defaults, data rules and vendor review. Since 2 August 2026 the EU AI Act requires people to be told when they talk to a chatbot and requires labels on deepfakes and some AI-generated public-interest text. Build the policy into briefs and approval workflows, keep a simple usage log, and review it every quarter.
+Key takeaways:
+- Since 2 August 2026, the EU AI Act's Article 50 has required disclosure of chatbots, deepfakes and some AI-generated public-interest text, with fines of up to €15 million or 3% of turnover, according to Cooley.
+- The AI Omnibus delayed high-risk rules to December 2027 but kept most transparency duties on the August 2026 date, White & Case reports.
+- WFA research found 67% of large brands already have internal AI rules, yet eight in ten still want global guidance.
+- Label AI where it could mislead people about who or what is real, such as synthetic people and human-sounding voices, not every retouched image.
+- A policy works when it is a field in the brief and the approval workflow, not a document people have to go and find.
+
+### Answer engine optimization for small businesses: how to get recommended by AI assistants
+URL: https://defygroup.ai/blog/answer-engine-optimization-small-business/
+Author: Prof. Aleks Farseev
+Published: 2026-11-14
+Question: How can answer engine optimization get my small business recommended by ChatGPT and Google AI Overviews?
+Answer: Make your business easy for AI systems to describe with confidence. That means a clear, consistent identity across your website, Google Business Profile and directories, a steady flow of recent reviews you reply to, plain answers to customers' real questions on your own site, and mentions in trusted local sources. There is no secret trick: Google says optimising for its AI answers is still SEO, done well.
+Key takeaways:
+- Answer engine optimization for a small business is mostly good local SEO made consistent: clear facts, recent reviews and useful answers on your own site.
+- SparkToro found 68% of US Google searches ended without a click in early 2026, up from about 60% in 2024, so being named in the answer matters more.
+- In BrightLocal's study of local AI searches, business websites were 42% of citations and Google Business Profiles about 29%, so your own site and profile do most of the work.
+- BrightLocal's survey found 74% of consumers only care about reviews from the last three months, so a steady trickle of reviews beats a one-off push.
+- You do not need llms.txt files, special markup or content rewritten for AI to appear in Google's AI answers.
+
+### Synthetic personas in enterprise audience research: where they help and where they mislead
+URL: https://defygroup.ai/blog/synthetic-personas-audience-research/
+Author: Dr. C. Daniel Onishchenko
+Published: 2026-11-11
+Question: Can we trust synthetic personas for enterprise audience research, and how should we use them without being misled?
+Answer: Trust synthetic personas to generate and narrow hypotheses quickly, not to replace measurement of real people. Independent studies this year found AI respondents miss human survey results by double-digit margins, flatten minority views and err most on the subgroups marketers care about. Ground them in your own first-party data, backtest them against past research, and reserve decisions with real money attached for human evidence.
+Key takeaways:
+- Synthetic personas are best used to generate and prioritise hypotheses, with real customers confirming anything that carries budget.
+- Pew Research Center found AI-generated survey answers differed from human results by an average of 12 percentage points across nearly 300 questions.
+- A Prolific study reported by Research Live found demographic personas roughly tripled distributional error compared with simply asking a model for an aggregate distribution.
+- Bain reports that digital twins built on respondent-level historical data replicated about 90% of key outcomes from a prior conjoint study, which shows grounding matters more than the model.
+- Validation should test distributions and subgroups, not only whether the synthetic panel picked the same winner as the humans.
+
+### AI lead generation for small businesses: more customers, without becoming spam
+URL: https://defygroup.ai/blog/ai-lead-generation-small-business/
+Author: Harry Sharpe
+Published: 2026-11-08
+Question: How can my small business use AI lead generation to win more customers without our emails being treated as spam?
+Answer: Use AI first where it helps buyers rather than annoys them: answering enquiries within minutes, qualifying them consistently and drafting replies that a person checks. For outbound, let AI research real buying signals and draft short, relevant messages, but keep volumes low, authenticate your domain and watch complaint rates. Automated volume without relevance now costs more than it earns, because inbox providers and buyers both punish it.
+Key takeaways:
+- AI lead generation pays off fastest on inbound: replying quickly, asking the right qualifying questions and routing good leads to a person.
+- Gmail asks bulk senders to keep user-reported spam below 0.1% and never reach 0.3%, and it began stepping up enforcement against non-compliant mail in November 2025.
+- Gartner found that 69% of B2B buyers prefer to validate AI-generated insights with a sales rep, so the human conversation still closes the deal.
+- Personalisation only counts when it comes from a real signal, such as a hiring post, a new location or a question the prospect asked in public.
+- Measure positive replies, meetings and complaints, not emails sent; volume is the one number that always looks good.
+
+### AI transformation of the marketing function: roles, skills and the new org chart
+URL: https://defygroup.ai/blog/ai-transformation-marketing-roles-skills/
+Author: Kaitlin Khu
+Published: 2026-11-05
+Question: How is AI transformation changing marketing roles and skills, and how should we redesign our marketing team for it?
+Answer: AI transformation is moving routine production work, especially content and junior tasks, to automation, while raising demand for people who can build AI workflows, judge outputs and connect work to business results. Redesign the team around builders, approvers and users, set a baseline AI skill standard for every role, keep a deliberate path for junior talent, and train inside real workflows rather than in one-off courses.
+Key takeaways:
+- Gartner predicts that by 2030 most high-performing marketing teams will be able to drop the traditional bottom rungs of the career ladder, and 18% of marketing leaders it surveyed have already cut roles through automation.
+- Marketing leaders told Gartner they expect AI to automate 36% of marketing work by 2028, up from 16% in 2026.
+- BCG found that clear strategy lifts measurable business impact from AI far more than better tools do, so operating model design matters more than software choice.
+- Split AI responsibilities into builders, approvers and users rather than making AI everyone's job.
+- Upskilling sticks when it happens inside live workflows with named owners and a baseline standard for every role, not in a single training day.
+
+### AI customer segmentation for small businesses, using the data you already have
+URL: https://defygroup.ai/blog/ai-customer-segmentation-small-business/
+Author: Dr. C. Daniel Onishchenko
+Published: 2026-11-02
+Question: How can my small business use AI customer segmentation with the customer data we already have?
+Answer: Export your order history and email engagement, remove names and email addresses, and ask an AI assistant to group customers by how recently, how often and how much they buy. Check the groups against what you know, keep four to six, and give each one a single action, such as a win-back email or an early-access offer. Measure each against a small holdout.
+Key takeaways:
+- ONS figures published in July 2026 show 28% of UK businesses with fewer than 10 staff use AI, against 49% of firms with 250 or more.
+- Most small businesses already hold enough first-party data to segment customers: order history, email engagement and reviews cover the essentials.
+- Remove names and email addresses before pasting customer data into a general AI assistant, and work with customer IDs instead.
+- The ICO says the Data (Use and Access) Act confirms direct marketing can be a legitimate interest, but the rules on consent and opt-outs for marketing emails still apply.
+- Keep to four to six segments with one action each; more segments than you have time to write for is just a spreadsheet.
+
+### AI media buying in the enterprise: how to keep control of the black box
+URL: https://defygroup.ai/blog/ai-media-buying-black-box-control/
+Author: Harry Sharpe
+Published: 2026-10-30
+Question: How do we keep control of AI media buying when Performance Max and Advantage+ make most of the decisions?
+Answer: Keep control of AI media buying by owning what the algorithm cannot: the conversion signals it optimises towards, the creative it assembles, the exclusions and brand safety rules it must respect, and the tests that prove its results. Set those at account level, check every new platform default, and judge performance on incrementality tests rather than platform-reported return.
+Key takeaways:
+- Meta told investors in July 2026 that its end-to-end Advantage+ offerings had passed a $75 billion annual revenue run rate, so automated buying is now the default rather than an experiment.
+- Google's new channel prioritisation controls start with every channel at high priority and treat spend caps as best effort, so someone has to set them and check them.
+- Google has cut the minimum spend for its incrementality experiments to $5,000, which puts regular lift testing within reach of most enterprise budgets.
+- In AI media buying the levers that matter are conversion signals, the asset pool, exclusions and measurement design, not bids.
+- Report incremental results and campaign inputs to leadership before platform-reported return on ad spend, and label the latter as the platform's own claim.
+
+### AI social media marketing for small teams: social search, series and staying human
+URL: https://defygroup.ai/blog/ai-social-media-marketing-small-teams/
+Author: Kaitlin Khu
+Published: 2026-10-27
+Question: How can my small business use AI for social media marketing without sounding generic or getting penalised by the platforms?
+Answer: Use AI for the slow, repeatable parts of social: research, scripting, captions, keywords, resizing and scheduling. Keep people, real products and real opinions on camera. Write captions and on-screen text that answer the questions customers type into TikTok and Instagram search, plan short video as recurring series rather than one-offs, and use the platform's AI labels whenever content shows people or scenes that do not exist.
+Key takeaways:
+- In Sprout Social's Q2 2026 survey, 21% of social media users said social platforms are their first stop when searching, and Gen Z named TikTok (47%) and Instagram (41%) as regular search tools.
+- Instagram now limits reach for profiles featuring AI-generated people that do not carry its AI-generated profile label, TechCrunch reported in August 2026.
+- Editing photos, polishing captions and making graphics with AI does not require Instagram's profile label; inventing people does.
+- A recurring video series cuts a small team's idea load because the format is decided once and AI can help draft each episode.
+- 57% of social media users in Sprout's survey trust everyday users most, so real customers and staff on camera are worth more than polished AI visuals.
+
+### Marketing mix modelling in the AI era: how to measure when the clicks disappear
+URL: https://defygroup.ai/blog/marketing-mix-modelling-ai-era/
+Author: Dr. C. Daniel Onishchenko
+Published: 2026-10-24
+Question: How should we measure marketing with marketing mix modelling now that AI search and privacy rules mean fewer clicks to track?
+Answer: Use marketing mix modelling (MMM) as the backbone, because it works from aggregate spend and sales data rather than user-level clicks. Calibrate it with regular incrementality experiments, keep attribution for short-term, in-channel optimisation, and use AI to cut model build and refresh time from months to weeks. Treat the three as one governed system with a named owner, a refresh cadence and documented assumptions.
+Key takeaways:
+- The IAB's State of Data 2026 research, reported by MarTech, found 75% of marketers say attribution, incrementality and MMM are not giving them the speed, accuracy or trust they need.
+- Ahrefs found AI Overviews are associated with a 58% lower click-through rate for the top-ranking page, which shrinks the signal click-based attribution depends on.
+- Open-source models such as Google's Meridian and Meta's Robyn have removed the licence cost of MMM, but not the cost of good data and good governance.
+- MMM estimates are only as good as their calibration, so run geo or holdout experiments on your largest channels at least twice a year and feed the results back as priors.
+- AI is now speeding up data checks and model building, which makes quarterly or monthly MMM refreshes realistic for large in-house teams.
+
+### AI adoption in small business: most owners use it, few have built it in
+URL: https://defygroup.ai/blog/ai-adoption-small-business-integration-gap/
+Author: Prof. Aleks Farseev
+Published: 2026-10-21
+Question: Most small businesses seem to use AI now, so why isn't it saving me more time, and how do I build it into how my business actually works?
+Answer: Most small businesses now use AI in some form, but only about 14% say it is fully integrated into their core operations. The gap is rarely budget: it is the owner's time to pick tools, learn them and rewrite a few workflows. Choose two or three recurring jobs, give them a 90-day plan with a baseline, a written process and one owner, and judge the result by hours returned each week, not by how many tools you pay for.
+Key takeaways:
+- Goldman Sachs' survey of 1,256 small business owners found 76% use AI, but only 14% have fully integrated it into core operations.
+- In Bluevine's 2026 survey, only 24% of owners named cost as a barrier to deeper AI use, behind data security (33%) and distrust of accuracy (31%).
+- A task counts as integrated when it is done the AI-assisted way every time, by whoever does it, without the owner rebuilding the prompt.
+- Start with two or three repeatable jobs such as social content, customer enquiries and invoicing, and log the hours they take before you change anything.
+- A 90-day plan of one baseline month, one build month and one run month is enough for most small firms to turn occasional AI use into a habit.
+
+### AI personalization at scale without losing customer trust
+URL: https://defygroup.ai/blog/ai-personalization-at-scale-trust/
+Author: Dr. C. Daniel Onishchenko
+Published: 2026-10-18
+Question: How can we scale AI personalization across channels without losing our customers' trust?
+Answer: Scale AI personalization only as far as customers can see the value and trust the data behind it. Build on first-party data collected with clear consent, explain why customers see what they see, keep sensitive inferences out of automated targeting and label AI where it matters. Then test every journey against a holdout and track opt-outs and complaints alongside conversion.
+Key takeaways:
+- Gartner found 57% of US consumers say AI-generated brand content has made them less trusting of brand messaging overall.
+- In Amperity's 2026 survey, 58% of US consumers said creepy personalisation made them less likely to choose a brand, while 78% engage more when they trust how their data is used.
+- Personalise most visibly on what customers have told you, and show the reason behind each recommendation.
+- Give every personalisation guardrail a named owner and a test, from consent checks to a kill switch.
+- Pair each conversion metric with a trust metric such as opt-outs, unsubscribes or complaints.
+
+### Does your small business need an AI chatbot for its website?
+URL: https://defygroup.ai/blog/ai-chatbot-for-small-business-website/
+Author: Kaitlin Khu
+Published: 2026-10-15
+Question: Does my small business need an AI chatbot for its website, and how do I set one up without annoying customers?
+Answer: Not always. An AI chatbot for your website helps a small business when it handles a narrow set of repetitive jobs, such as FAQs, bookings and simple lead qualification, using content you have written and checked. It hurts when it guesses, hides the route to a person or handles complaints and pricing on its own. Start narrow, say it is automated, offer a human option from the first message and read its transcripts every week.
+Key takeaways:
+- Use a website chatbot for narrow, repetitive jobs with a clear finish line: FAQs, bookings and simple lead qualification.
+- Gartner found 87% of customers say companies using generative AI for customer service must offer access to a human agent.
+- Only 27% of customers would try a chatbot again after a bad experience, according to Gartner research reported by Communications Today.
+- The UK's Competition and Markets Authority says businesses are responsible for what their AI tools do, even when a supplier built them.
+- A chatbot is only as accurate as its knowledge base, so give that content one owner and check transcripts weekly.
+
+### AI sales agents in B2B: rebuilding the handoff between marketing and sales
+URL: https://defygroup.ai/blog/ai-sales-agents-b2b-marketing-handoff/
+Author: Harry Sharpe
+Published: 2026-10-12
+Question: How should we use AI sales agents in B2B without breaking the handoff between marketing and sales?
+Answer: Use AI sales agents for research, follow-up and routine qualification, and keep people in charge of the conversations where buyers check what AI told them, along with pricing and commitments. Gartner found 69% of B2B buyers prefer to validate AI-generated insights with a sales rep. Before adding agents, give marketing, sales and every agent one shared account record, agreed definitions and written escalation rules.
+Key takeaways:
+- Gartner found 45% of B2B buyers used generative AI in a recent purchase, and 69% prefer to check AI-generated insights with a sales rep.
+- Gartner says AI saves sellers about 4.8 hours a week, but 72% of sales organisations report low reinvestment of that time in high-value selling.
+- McKinsey's 2026 B2B Pulse research found inconsistent information across a supplier's teams is buyers' top reason for switching suppliers.
+- Give every agent a narrow job, a named owner and written escalation rules before it touches a prospect.
+- Judge agents on conversion and pipeline quality, not on emails sent or meetings booked.
+
+### How to measure AI ROI in small business marketing
+URL: https://defygroup.ai/blog/ai-marketing-roi-small-business/
+Author: Dr. C. Daniel Onishchenko
+Published: 2026-10-09
+Question: How do I measure AI ROI in my small business marketing, and know whether it's actually paying off?
+Answer: Measure AI ROI in three layers: hours saved against a baseline you record before you start, the cost of each finished piece of marketing, and a revenue signal such as enquiries or sales from AI-assisted work. Subtract everything you pay, including your own time spent checking and fixing. Ignore vanity counts like posts generated, and keep a five-line scorecard for at least a month before deciding.
+Key takeaways:
+- In Bluevine's 2026 survey, 52% of small businesses using AI reported a return on their investment, while 24% had not yet seen one.
+- Nearly half (48%) of small businesses using AI told Bluevine it saves them at least four hours a week, which makes time the easiest first measure.
+- Saved time is not the same as value: Workday research reported by The Next Web found nearly 40% of the time AI saves is lost to rework.
+- Record a baseline of hours, costs and output for your main marketing tasks before changing anything, or you will have nothing to compare against.
+- Judge AI on cost per finished piece and on enquiries or sales, not on how much content it produces.
+
+### AI brand safety and content labelling: what enterprise marketers need to know
+URL: https://defygroup.ai/blog/ai-content-labelling-brand-safety/
+Author: Kaitlin Khu
+Published: 2026-10-06
+Question: What do we need to do about AI content labelling and AI brand safety now that platforms and the EU AI Act expect disclosure?
+Answer: AI brand safety now covers two jobs: labelling the AI-generated content you publish, and protecting your brand from synthetic content made by others. Since 2 August 2026 the EU AI Act has required deepfakes to be clearly labelled, Google has added AI disclosures to its ads, and the IAB recommends targeted rather than blanket labels. Put a disclosure policy, provenance data and a named approver behind every AI asset, and monitor your category for impersonation.
+Key takeaways:
+- The European Commission says the AI Act's transparency obligations apply from 2 August 2026, including clear labels on deepfakes and telling people when they are talking to an AI system.
+- Google added a "How this ad was made" disclosure to ads on Search, YouTube and Discover in July 2026, and leaves advertisers responsible for deciding when AI use needs disclosing.
+- The IAB's August 2026 framework recommends disclosing AI use when it could mislead people about authenticity, identity or representation, not labelling every retouch.
+- C2PA Content Credentials give assets a tamper-evident provenance record, and should be specified in agency and studio workflows rather than added at the end.
+- Treat deepfake impersonation as a brand safety incident with a named owner and a rehearsed playbook, not a legal matter to sort out later.
+
+### AI ads for small businesses: making Performance Max and Advantage+ work on a small budget
+URL: https://defygroup.ai/blog/ai-ads-small-business-performance-max-advantage-plus/
+Author: Harry Sharpe
+Published: 2026-10-03
+Question: How do I make AI ads like Performance Max and Meta Advantage+ work when my small business only has a small budget?
+Answer: AI ads work on small budgets when you give them fewer, clearer decisions: one campaign per platform, a budget at or above the platform's recommended minimum, accurate conversion tracking and a steady supply of genuinely different creative. Then leave them long enough to learn, review weekly against your own sales records, and step in only when spend drifts to the wrong customers, placements or goal.
+Key takeaways:
+- Meta said in July 2026 that its Advantage+ end-to-end ad products had passed a $75 billion annual revenue run rate, and that 9 million small businesses use at least one of its AI creative tools.
+- Google added a budget panel to Performance Max in July 2026 that suggests low, medium and high daily budgets, with the low option as the minimum it recommends.
+- Splitting a small budget across several campaigns starves each one of the conversions it learns from, so consolidate into one campaign per platform.
+- Conversion tracking is the steering wheel: if the system is told to chase the wrong action, it will find the wrong customers very efficiently.
+- With manual controls shrinking, a small business's real levers are the goal, the budget, the creative and the data, so spend your time there.
+
+### AI creative testing at enterprise scale: pre-test before you spend
+URL: https://defygroup.ai/blog/ai-creative-testing-pre-testing-scale/
+Author: Dr. C. Daniel Onishchenko
+Published: 2026-09-30
+Question: How should my enterprise marketing team use AI creative testing to pre-test ads before we spend media money on them?
+Answer: Use AI creative testing to triage and rank large volumes of ads quickly, then keep human pre-testing and live tests for high-spend or unusual work. Calibrate any tool against your own past ads before trusting it, set testing gates by spend, and treat attention metrics as diagnostics rather than outcomes. Track overrides and compare scores with in-market results every quarter.
+Key takeaways:
+- WARC research for TikTok, reported by EMARKETER, found 88% of marketers produce more creative with generative AI but only 45% say quality is significantly better.
+- Kantar reports its AI pre-test gives ratings comparable to human surveys for more than seven in ten digital video and TV ads, which leaves up to three in ten that differ.
+- The ARF found no simple one-to-one link between attention and brand lift, and attention measures diverged at platform and placement level.
+- Calibrate any predictive creative tool on at least a hundred of your own past ads with known results before using it to cut work.
+- Set pre-testing gates by spend, and log every human override so you learn where judgement beats the model.
+
+### AI marketing tools for small businesses: a lean stack that pays for itself
+URL: https://defygroup.ai/blog/ai-marketing-tools-small-business-lean-stack/
+Author: Kaitlin Khu
+Published: 2026-09-27
+Question: Which AI marketing tools does my small business actually need, and how do I stop the costs creeping up?
+Answer: Most small businesses need four or five AI marketing tools, one per job: writing, visuals, ads, email and keeping an eye on the market. Start with the AI already inside the ad and email tools you pay for, test anything new on a free tier against a real task, and set one monthly cap for all subscriptions. Keep a tool only if it saves more time than it costs.
+Key takeaways:
+- A survey for Thryv found 66% of US small businesses now use AI, and 53% spend at least $100 a month on AI tools.
+- The ONS found 28% of UK firms with fewer than ten staff use at least one AI technology, against 49% of firms with 250 or more.
+- Choose AI marketing tools by job, with at most one tool each for writing, visuals, ads, email and market monitoring.
+- Use the AI built into your existing ad accounts and email platform before paying for a standalone tool.
+- Set one monthly cap for all AI subscriptions and retire an overlapping tool whenever you add a new one.
+
+### Agentic AI in enterprise marketing: an operating model for agents and people
+URL: https://defygroup.ai/blog/agentic-ai-enterprise-marketing-operating-model/
+Author: Prof. Aleks Farseev
+Published: 2026-09-24
+Question: How do I run agentic AI in my enterprise marketing team so agents do real work without creating a governance mess?
+Answer: Treat agentic AI as a new kind of team member with a job description, a named owner and an approval level set by risk. Start agents on low-risk, high-volume work, log every human edit, and promote them to more autonomy only on evidence. Measure supervision cost and outcomes against a control, not usage, or the savings never arrive.
+Key takeaways:
+- BCG's 2026 CMO survey found just under a third of CMOs have moved to agent-led workflows, and only 8% run campaigns where multiple agents act autonomously.
+- Gartner reports marketing leaders expect AI-driven automation of marketing work to rise from 16% in 2026 to 36% by 2028.
+- In research commissioned by Acquia, only 41% of CMOs were confident their team could build real governance into AI initiatives.
+- Human in the loop should be set per task by risk and evidence, not as one rule for the whole department.
+- The metric that decides whether an agent is worth keeping is supervision cost: review minutes per output against the time the task used to take.
+
+### AI content creation for small businesses without sounding like everyone else
+URL: https://defygroup.ai/blog/ai-content-creation-small-business-without-generic/
+Author: Harry Sharpe
+Published: 2026-09-21
+Question: How can my small business use AI content creation without sounding like every other brand?
+Answer: Give the AI what your competitors cannot copy: a one-page voice guide, your customers' own words and real examples of your best work. Let it draft, then edit hard for specifics, opinions and proof. Keep the things that carry trust, such as complaint replies, personal stories, testimonials and claims about results, in human hands.
+Key takeaways:
+- Pew Research Center found around one in ten .com web pages in a July 2026 sample showed significant signs of AI authorship, so generic AI copy is now the background noise.
+- LinkedIn says content it classes as AI slop is getting 40% fewer views, after more than a million members used its new flag in two weeks, according to Fortune.
+- Gallup found 75% of Americans accept AI for early drafts and brainstorming when disclosed, but 62% reject AI-generated people or voices even when disclosed.
+- A short voice guide, a bank of real customer phrases and a hard edit do more for distinctiveness than a cleverer prompt.
+- Never automate complaint replies, founder stories, testimonials or claims about prices and results.
+
+### Claude for marketing, ChatGPT or Gemini? Choosing AI assistants for enterprise teams
+URL: https://defygroup.ai/blog/chatgpt-claude-gemini-enterprise-marketing-teams/
+Author: Prof. Aleks Farseev
+Published: 2026-09-18
+Question: Should our enterprise marketing team use Claude for marketing, or standardise on ChatGPT or Gemini instead?
+Answer: Choose by workflow, data access and admin control rather than by benchmark or brand. For most large marketing teams the realistic answer is more than one assistant: a default tied to your productivity suite, plus another where it clearly does a specific job better, all under one policy. Settle it with a four-to-six-week test on three real workflows, scored on quality, time saved and how well each tool respects your permissions.
+Key takeaways:
+- a16z's 2026 survey of Global 2000 technology leaders found 81% use three or more model families in testing or production, so a single-vendor policy is already the exception.
+- Fortune's reading of OpenAI's 69-page enterprise report found revenue per employee was not meaningfully linked to how many tokens employees used: usage on its own is not a business case.
+- Anthropic says its own marketing operations team cut a weekly metrics report from one to two days of work to about two hours, with a proofreading step that checks each number against a verified source.
+- Connectors and admin controls now matter as much as model quality; judge each assistant on what data it can reach and who controls that access.
+- Run the evaluation on your own workflows and data, with marketing operations, IT, legal and brand scoring together.
+
+### An AI marketing strategy for small businesses: a 90-day plan
+URL: https://defygroup.ai/blog/ai-marketing-strategy-small-business-90-days/
+Author: Prof. Aleks Farseev
+Published: 2026-09-15
+Question: How do I build an AI marketing strategy for my small business without wasting time or money?
+Answer: Treat it as a 90-day project, not a shopping trip. Spend two weeks logging where marketing time actually goes, pick two repeatable workflows, build and test them over the next six weeks, then compare hours and results with your starting baseline before spending more. Keep a named person approving everything that goes out under your name.
+Key takeaways:
+- Most small firms already use AI: a Thryv survey of 561 US small and mid-sized businesses, reported by CPA Practice Advisor, put adoption at 66%, up from 55% a year earlier.
+- The gap is skills, not access: seven in ten owners in the same survey said they need more training to use AI productively.
+- In the UK, ONS figures show 28% of businesses with fewer than 10 staff use AI, against 49% of those with 250 or more.
+- Start with two marketing workflows that repeat every week and eat owner time, rather than trying to apply AI across the whole business at once.
+- Record your hours and results before you build anything, or day 90 becomes a matter of opinion.
+
 ### AI impact on agency jobs: how to rebuild the junior career ladder
 URL: https://defygroup.ai/blog/agency-entry-level-talent-ai/
 Question: How will AI affect jobs in my agency, including mine, and how do I prepare my team?

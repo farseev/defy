@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>マーケティングのMCP活用：安全な導入ガイド | Defy</title>
+<meta name="description" content="MCPがマーケティングチームにもたらすもの。AIアシスタントとマーテックのデータをつなぐ仕組み、リスク、導入前に設定すべき権限を解説します。">
+<link rel="canonical" href="https://defygroup.ai/blog/ja/model-context-protocol-marketing-data/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Prof. Aleks Farseev">
+<meta name="theme-color" content="#0a0a0a">
+<meta name="keywords" content="Model Context Protocol, MCP マーケティング, Claude マーケティング活用, AIエージェント マーケティングデータ, マーテック 連携, MCP コネクター, AIガバナンス">
+<link rel="alternate" hreflang="en" href="https://defygroup.ai/blog/model-context-protocol-marketing-data/">
+<link rel="alternate" hreflang="fr" href="https://defygroup.ai/blog/fr/model-context-protocol-marketing-data/">
+<link rel="alternate" hreflang="de" href="https://defygroup.ai/blog/de/model-context-protocol-marketing-data/">
+<link rel="alternate" hreflang="es" href="https://defygroup.ai/blog/es/model-context-protocol-marketing-data/">
+<link rel="alternate" hreflang="pt-BR" href="https://defygroup.ai/blog/pt/model-context-protocol-marketing-data/">
+<link rel="alternate" hreflang="it" href="https://defygroup.ai/blog/it/model-context-protocol-marketing-data/">
+<link rel="alternate" hreflang="nl" href="https://defygroup.ai/blog/nl/model-context-protocol-marketing-data/">
+<link rel="alternate" hreflang="pl" href="https://defygroup.ai/blog/pl/model-context-protocol-marketing-data/">
+<link rel="alternate" hreflang="zh-Hans" href="https://defygroup.ai/blog/zh/model-context-protocol-marketing-data/">
+<link rel="alternate" hreflang="zh-Hant" href="https://defygroup.ai/blog/zh-hant/model-context-protocol-marketing-data/">
+<link rel="alternate" hreflang="ja" href="https://defygroup.ai/blog/ja/model-context-protocol-marketing-data/">
+<link rel="alternate" hreflang="ko" href="https://defygroup.ai/blog/ko/model-context-protocol-marketing-data/">
+<link rel="alternate" hreflang="hi" href="https://defygroup.ai/blog/hi/model-context-protocol-marketing-data/">
+<link rel="alternate" hreflang="id" href="https://defygroup.ai/blog/id/model-context-protocol-marketing-data/">
+<link rel="alternate" hreflang="vi" href="https://defygroup.ai/blog/vi/model-context-protocol-marketing-data/">
+<link rel="alternate" hreflang="th" href="https://defygroup.ai/blog/th/model-context-protocol-marketing-data/">
+<link rel="alternate" hreflang="x-default" href="https://defygroup.ai/blog/model-context-protocol-marketing-data/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Defy">
+<meta property="og:url" content="https://defygroup.ai/blog/ja/model-context-protocol-marketing-data/">
+<meta property="og:title" content="マーケティングのためのModel Context Protocol（MCP）：AIアシスタントを自社データに安全に接続する">
+<meta property="og:description" content="MCPがマーケティングチームにもたらすもの。AIアシスタントとマーテックのデータをつなぐ仕組み、リスク、導入前に設定すべき権限を解説します。">
+<meta property="og:image" content="https://defygroup.ai/assets/blog/og/d86-ja.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="マーケティングのためのModel Context Protocol（MCP）：AIアシスタントを自社データに安全に接続する">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="nl_NL">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:locale:alternate" content="th_TH">
+<meta property="article:published_time" content="2026-11-29T10:02:00+08:00">
+<meta property="article:modified_time" content="2026-11-29T10:02:00+08:00">
+<meta property="article:author" content="https://www.linkedin.com/in/aiprof/">
+<meta property="article:section" content="エンタープライズAI">
+<meta property="article:tag" content="MCP">
+<meta property="article:tag" content="AIガバナンス">
+<meta property="article:tag" content="マーテック">
+<meta property="article:tag" content="AIエージェント">
+<meta property="article:tag" content="データセキュリティ">
+<meta property="article:publisher" content="https://defygroup.ai/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="マーケティングのためのModel Context Protocol（MCP）：AIアシスタントを自社データに安全に接続する">
+<meta name="twitter:description" content="MCPがマーケティングチームにもたらすもの。AIアシスタントとマーテックのデータをつなぐ仕組み、リスク、導入前に設定すべき権限を解説します。">
+<meta name="twitter:image" content="https://defygroup.ai/assets/blog/og/d86-ja.jpg">
+<meta name="twitter:image:alt" content="マーケティングのためのModel Context Protocol（MCP）：AIアシスタントを自社データに安全に接続する">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Defy Journal" href="/blog/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Defyジャーナル" href="/blog/ja/feed.xml">
+<link rel="alternate" type="text/plain" title="LLM index" href="/llms.txt">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LPDJLDH8ZT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LPDJLDH8ZT');
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,800;0,900;1,400;1,900&amp;family=DM+Sans:wght@400;500;700&amp;display=swap&amp;family=Noto+Sans+JP:wght@400;500;700&amp;family=Noto+Serif+JP:wght@700;900" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/defy-blog.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://defygroup.ai/blog/ja/model-context-protocol-marketing-data/#article","url":"https://defygroup.ai/blog/ja/model-context-protocol-marketing-data/","mainEntityOfPage":"https://defygroup.ai/blog/ja/model-context-protocol-marketing-data/","headline":"マーケティングのためのModel Context Protocol（MCP）：AIアシスタントを自社データに安全に接続する","alternativeHeadline":"マーケティングのMCP活用：安全な導入ガイド","description":"MCPがマーケティングチームにもたらすもの。AIアシスタントとマーテックのデータをつなぐ仕組み、リスク、導入前に設定すべき権限を解説します。","abstract":"Model Context Protocol（MCP）は、Claude、ChatGPT、CopilotといったAIアシスタントが、コネクターを通じて業務システムのデータを読み取り、操作できるようにするオープン標準です。マーケティングにとっては、アナリストやマネージャーが1つのアシスタントから広告、CRM、分析のデータに問いかけられることを意味します。安全に導入するには、MCPをアクセス層として扱いましょう。まずは読み取り専用から始め、権限はIDプロバイダーから継承し、すべての操作を記録し、費用の発生、公開、顧客記録の変更を伴うものには人の承認を必須にします。","image":["https://defygroup.ai/assets/blog/og/d86-ja.jpg","https://defygroup.ai/assets/blog/hero/d86.jpg"],"datePublished":"2026-11-29T10:02:00+08:00","dateModified":"2026-11-29T10:02:00+08:00","inLanguage":"ja","author":{"@type":"Person","name":"Prof. Aleks Farseev","jobTitle":"Defy 共同創業者兼CTO","url":"https://www.linkedin.com/in/aiprof/","sameAs":["https://www.linkedin.com/in/aiprof/"],"worksFor":{"@type":"Organization","@id":"https://defygroup.ai/#org","name":"Defy"}},"publisher":{"@type":"Organization","@id":"https://defygroup.ai/#org","name":"Defy","legalName":"Defy Group Limited","url":"https://defygroup.ai/","logo":{"@type":"ImageObject","url":"https://defygroup.ai/apple-touch-icon.png","width":180,"height":180}},"articleSection":"エンタープライズAI","keywords":"Model Context Protocol, MCP マーケティング, Claude マーケティング活用, AIエージェント マーケティングデータ, マーテック 連携, MCP コネクター, AIガバナンス","wordCount":3188,"timeRequired":"PT7M","isPartOf":{"@type":"Blog","@id":"https://defygroup.ai/blog/ja/#blog","name":"Defy — Defyジャーナル"},"about":[{"@type":"Thing","name":"MCP"},{"@type":"Thing","name":"AIガバナンス"},{"@type":"Thing","name":"マーテック"},{"@type":"Thing","name":"AIエージェント"},{"@type":"Thing","name":"データセキュリティ"}],"citation":[{"@type":"CreativeWork","name":"Linux Foundation Announces the Formation of the Agentic AI Foundation (AAIF)","url":"https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation","datePublished":"2025-12-09","publisher":{"@type":"Organization","name":"Linux Foundation"}},{"@type":"CreativeWork","name":"7 MCP Risks CISOs Should Consider and How to Prepare","url":"https://cloudsecurityalliance.org/articles/7-mcp-risks-cisos-should-consider-and-how-to-prepare","datePublished":"2026-06-15","publisher":{"@type":"Organization","name":"Cloud Security Alliance"}},{"@type":"CreativeWork","name":"Meta's ads MCP server is now available for developers","url":"https://developers.facebook.com/blog/post/2026/07/16/meta-ads-mcp-server/","datePublished":"2026-07-16","publisher":{"@type":"Organization","name":"Meta for Developers"}},{"@type":"CreativeWork","name":"Anthropic Rolls Out Enterprise-Managed Auth for Claude's MCP Connectors","url":"https://cybersecuritynews.com/anthropic-enterprise-managed-mcp-connectors/","datePublished":"2026-08-25","publisher":{"@type":"Organization","name":"Cyber Security News"}},{"@type":"CreativeWork","name":"Adobe brings CX Coworker to ChatGPT, Claude and Copilot","url":"https://www.contentgrip.com/adobe-coworker-ai-integrations/","datePublished":"2026-11-06","publisher":{"@type":"Organization","name":"ContentGrip"}},{"@type":"CreativeWork","name":"Anthropic wants Claude to be the front end for your entire enterprise app stack","url":"https://thenewstack.io/claude-enterprise-apps-connectors","datePublished":"2026-11-10","publisher":{"@type":"Organization","name":"The New Stack"}}],"speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer-box",".takeaways"]},"translationOfWork":{"@id":"https://defygroup.ai/blog/model-context-protocol-marketing-data/#article"},"audience":{"@type":"BusinessAudience","audienceType":"Enterprise marketing teams"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"ja","mainEntity":[{"@type":"Question","name":"Model Context Protocolとは何ですか？","acceptedAnswer":{"@type":"Answer","text":"Model Context Protocol（MCP）は、AIアシスタントがMCPサーバーと呼ばれるコネクターを通じて他のソフトウェアに接続できるようにするオープン標準です。サーバーは、記録の検索やレポートの取得など、システムに何ができるかを記述し、アシスタントはユーザーの依頼に応じてその機能を呼び出します。Anthropicが開発し、現在はLinux FoundationのAgentic AI Foundationが管理しています。"}},{"@type":"Question","name":"MCPをマーケティングデータで使っても安全ですか？","acceptedAnswer":{"@type":"Answer","text":"統制すれば安全に使えます。主なリスクは、過剰な権限を持つエージェント、侵害されたサードパーティのコネクター、そしてエージェントが読むテキストに隠された指示がその振る舞いを変えるコンテンツインジェクションです。IDプロバイダーの権限を使い、読み取り専用から始め、ベンダーが保守するコネクターを優先し、すべての操作を記録し、費用の発生、公開、顧客データの書き出しを伴うものには人の承認を必須にしましょう。"}},{"@type":"Question","name":"MCPに対応しているマーケティングツールはどれですか？","acceptedAnswer":{"@type":"Answer","text":"対応は急速に広がっています。Metaは開発者向けに広告用MCPサーバーを提供し、Adobeは構築済みのMCPコネクターを備えたマーケティングエージェントをアシスタントの中で使えるようにしました。HubSpotは、Claudeのインタラクティブなコネクターとして最初に利用可能になったアプリの1つです。多くのCRM、分析ツール、データウェアハウスもMCPサーバーを提供しています。それぞれがベンダー自身によって保守されているのか、サードパーティによるものかを確認しましょう。"}},{"@type":"Question","name":"MCPはカスタマーデータプラットフォームやデータウェアハウスに取って代わりますか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。MCPはアシスタントがシステムにアクセスするためのアクセス層であり、データを保存、整備、調整するものではありません。データウェアハウス、カスタマーデータプラットフォーム、指標の定義は引き続き基盤です。実際には、より多くの人が直接質問できるようになるため、MCPによってデータ品質の問題がより目に見えるようになることがよくあります。まずはアシスタントを統制された情報源に向けましょう。"}},{"@type":"Question","name":"マーケティング組織では、MCPコネクターを誰が管理すべきですか？","acceptedAnswer":{"@type":"Answer","text":"通常は、ITセキュリティやデータ保護と連携するマーケティングオペレーションです。マーケティングオペレーションはどの質問やワークフローが重要かを理解しており、セキュリティはID管理、ログ、ベンダーの基準を定めます。承認済みコネクターの登録簿を管理し、新しい申請を審査し、監査ログを定期的に確認する担当者が必要です。担当者が明確でないと、コネクターは個別にオンにされたまま、二度と見直されなくなりがちです。"}},{"@type":"Question","name":"AIアシスタントは、MCPを通じて広告予算を変更できますか？","acceptedAnswer":{"@type":"Answer","text":"コネクターが書き込み操作に対応し、ユーザーにその権限があれば、技術的には可能です。だからこそ権限が重要なのです。例えばMetaの広告用MCPサーバーは、パフォーマンスデータへの読み取り専用アクセスを許可しつつ、予算、キャンペーン、クリエイティブの変更をブロックするルールに対応しています。読み取り専用から始め、支出に関わる変更には必ず人の承認を求めましょう。"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Defy","item":"https://defygroup.ai/"},{"@type":"ListItem","position":2,"name":"ジャーナル","item":"https://defygroup.ai/blog/ja/"},{"@type":"ListItem","position":3,"name":"マーケティングのためのModel Context Protocol（MCP）：AIアシスタントを自社データに安全に接続する","item":"https://defygroup.ai/blog/ja/model-context-protocol-marketing-data/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">このページの内容</a>
+<header class="dh">
+<div class="wrap dh-in">
+<a class="dh-logo" href="/#main" aria-label="Defy — メイン"><img src="/assets/img/defy-logo-black.svg" alt="Defy" width="86" height="37"></a>
+<nav class="dh-nav" aria-label="メインナビゲーション">
+<a href="/#main">メイン</a>
+<a href="/#platform">プラットフォーム</a>
+<a href="/#clients">クライアント</a>
+<a href="/#team">チーム</a>
+<a href="/blog/ja/" class="on">ジャーナル</a>
+</nav>
+<div class="dh-r">
+<a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_header'})}catch(e){}">ログイン</a>
+<a data-defy-book data-loc="blog_header" class="btn btn-r" href="https://calendly.com/harry-defygroup/30min" target="_blank" rel="noopener" onclick="try{gtag('event','contact_click',{location:'blog_header'})}catch(e){}">デモを予約</a>
+<button class="menu" aria-label="メニュー" aria-expanded="false" onclick="var n=document.querySelector('.dh-nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">☰</button>
+</div>
+</div>
+</header>
+<main id="main">
+<article class="wrap" itemscope itemtype="https://schema.org/BlogPosting">
+<nav class="crumbs" aria-label="パンくずリスト"><a href="/#main">ホーム</a><span>/</span><a href="/blog/ja/">ジャーナル</a><span>/</span><span>エンタープライズAI</span></nav>
+<header class="a-head">
+<div class="eyebrow">エンタープライズAI</div>
+<h1 itemprop="headline">マーケティングのためのModel Context Protocol（MCP）：AIアシスタントを自社データに安全に接続する<span class="sq"></span></h1>
+<p class="dek" itemprop="description">Adobe、HubSpot、Metaは今やMCPを通じてAIアシスタントとつながっています。このプロトコルが何をするのか、どこで問題が起こりうるのか、そしてコネクターをオンにする前にマーケティング組織に必要なガバナンスを解説します。</p>
+<div class="a-meta">
+<span itemprop="author" itemscope itemtype="https://schema.org/Person"><b><a href="https://www.linkedin.com/in/aiprof/" rel="author noopener" target="_blank" itemprop="url"><span itemprop="name">Prof. Aleks Farseev</span></a></b> · <span itemprop="jobTitle">Defy 共同創業者兼CTO</span></span>
+<span>公開日 <time datetime="2026-11-29T10:02:00+08:00" itemprop="datePublished">2026年11月29日</time></span>
+<span>約7分で読めます</span>
+<span class="langs"><details class="lsw"><summary aria-label="言語: 日本語"><svg class="lsw-g" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span>日本語</span></summary><div class="lsw-p"><div class="lsw-h">他の言語で読む</div><a href="/blog/model-context-protocol-marketing-data/" hreflang="en" lang="en">English</a><a href="/blog/fr/model-context-protocol-marketing-data/" hreflang="fr" lang="fr">Français</a><a href="/blog/de/model-context-protocol-marketing-data/" hreflang="de" lang="de">Deutsch</a><a href="/blog/es/model-context-protocol-marketing-data/" hreflang="es" lang="es">Español</a><a href="/blog/pt/model-context-protocol-marketing-data/" hreflang="pt-BR" lang="pt-BR">Português</a><a href="/blog/it/model-context-protocol-marketing-data/" hreflang="it" lang="it">Italiano</a><a href="/blog/nl/model-context-protocol-marketing-data/" hreflang="nl" lang="nl">Nederlands</a><a href="/blog/pl/model-context-protocol-marketing-data/" hreflang="pl" lang="pl">Polski</a><a href="/blog/zh/model-context-protocol-marketing-data/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="/blog/zh-hant/model-context-protocol-marketing-data/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/blog/ja/model-context-protocol-marketing-data/" hreflang="ja" lang="ja" aria-current="true">日本語</a><a href="/blog/ko/model-context-protocol-marketing-data/" hreflang="ko" lang="ko">한국어</a><a href="/blog/hi/model-context-protocol-marketing-data/" hreflang="hi" lang="hi">हिन्दी</a><a href="/blog/id/model-context-protocol-marketing-data/" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/blog/vi/model-context-protocol-marketing-data/" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/blog/th/model-context-protocol-marketing-data/" hreflang="th" lang="th">ไทย</a></div></details></span>
+</div>
+</header>
+<figure class="hero-fig"><picture><source type="image/webp" srcset="/assets/blog/hero/d86-768.webp 768w, /assets/blog/hero/d86-1536.webp 1536w" sizes="(max-width:1300px) 100vw, 1176px"><img src="/assets/blog/hero/d86.jpg" alt="木製のキーボードのフックに古い真鍮の鍵が一列に掛けられているモノクロ写真。そのうちの1本だけに小さな赤い正方形のタグが付いている。" width="1536" height="1024" fetchpriority="high" itemprop="image"></picture></figure>
+<div class="layout">
+<div class="col">
+<section class="qbox answer-box" aria-label="この記事が答える問い">
+<div class="eyebrow">この記事が答える問い</div>
+<p class="q">「Model Context Protocol（MCP）とは何か、そしてAIアシスタントをマーケティングデータに安全に接続するにはどうすればよいでしょうか？」</p>
+<p class="ans"><b>結論</b>Model Context Protocol（MCP）は、Claude、ChatGPT、CopilotといったAIアシスタントが、コネクターを通じて業務システムのデータを読み取り、操作できるようにするオープン標準です。マーケティングにとっては、アナリストやマネージャーが1つのアシスタントから広告、CRM、分析のデータに問いかけられることを意味します。安全に導入するには、MCPをアクセス層として扱いましょう。まずは読み取り専用から始め、権限はIDプロバイダーから継承し、すべての操作を記録し、費用の発生、公開、顧客記録の変更を伴うものには人の承認を必須にします。</p>
+</section>
+<section class="kt takeaways"><h2>この記事のポイント</h2><ul><li>MCPは、AIアシスタントをツールやデータに接続するためのオープン標準です。Anthropicが2024年にオープンソース化し、2025年12月にLinux FoundationのAgentic AI Foundationに寄贈しました。</li><li>The New Stackによると、Anthropicは2026年11月、コネクターを通じてAdobe、Atlassian、HubSpotなどのアプリをClaudeの中でフル機能のまま開けるようにし、変更は実行前にユーザーが承認する仕組みにしました。</li><li>マーケティングのデータは、コンテンツインジェクションに対して特に無防備です。コメント、レビュー、競合の広告など、その多くが見知らぬ人が書いたテキストだからです。</li><li>Metaの広告用MCPサーバーは、エージェントにパフォーマンスデータへの読み取り専用アクセスを与えつつ、予算、キャンペーン、クリエイティブの変更をブロックするルールに対応しています。</li><li>MCPはデータ戦略ではなく、アクセス層として扱いましょう。その背後にあるシステムの指標定義の不一致や同意の不備を解決してはくれません。</li></ul></section>
+<div class="prose" itemprop="articleBody"><p><strong>Model Context Protocol</strong>は、わずか1年ほどで開発者の好奇心の対象から調達の検討事項へと変わりました。11月初め、<a href="https://www.contentgrip.com/adobe-coworker-ai-integrations/" rel="noopener" target="_blank">ContentGrip</a>は、AdobeがマーケティングエージェントのCX Enterprise Coworkerを、ChatGPT、Claude、Copilotなどのアシスタントの中で使えるようにしたと報じました。Amazon Ads、Snowflake、Metaの広告サーバーなどのシステムに接続する、構築済みのMCPコネクターも備えています。その数日後、<a href="https://thenewstack.io/claude-enterprise-apps-connectors" rel="noopener" target="_blank">The New Stack</a>は、インタラクティブなコネクターを通じてClaudeの中でアプリをフル機能のまま開けるようにするAnthropicの動きを報じました。まずはAdobe、Atlassian、HubSpotから始まっています。</p>
+<p>マーケティングリーダーにとって、実務上の意味はシンプルです。チームはまもなく、5つのダッシュボードを開かなくても、キャンペーンの成果、パイプライン、オーディエンスのデータについてアシスタントに尋ねられるようになり、場合によっては変更まで依頼できるようになります。それは便利です。同時に、予算、顧客記録、ブランドの評判を握るシステムへの新たな入り口も生まれます。</p>
+<p>この記事では、MCPを分かりやすく説明し、大企業のマーテックスタックのどこに位置付けられるのか、そして誰かがコネクターをオンにする前に決めておくべきガバナンスを解説します。</p>
+
+<h2 id="what-is-the-model-context-protocol-in-plain-english">Model Context Protocolとは、簡単に言うと何でしょうか？</h2>
+<p>MCPは、AIアシスタントが他のソフトウェアとやり取りするための標準的な方法です。システムは、自分に何ができるか（記録の検索、レポートの取得、キャンペーンの作成など）を記述したMCPサーバーを公開し、クライアントとして動くアシスタントは、ユーザーが何かを求めたときにその機能を呼び出します。標準がなければ、アシスタントごと、ツールごとに個別の連携が必要でした。標準があれば、ベンダーがコネクターを一度作るだけで、対応するどのアシスタントからも使えます。</p>
+<p>Anthropicは2024年11月にこのプロトコルをオープンソース化しました。そして2025年12月、OpenAIやBlockのプロジェクトとともに、<a href="https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation" rel="noopener" target="_blank">Linux Foundation</a>が新たに設立したAgentic AI FoundationにMCPを寄贈しました。同財団の設立発表では、公開されているMCPサーバーは10,000を超え、対応プラットフォームとしてClaude、ChatGPT、Microsoft Copilot、Gemini、Cursor、VS Codeが挙げられていました。</p>
+<p>マーケティングにとって重要な点が2つあります。1つ目は、MCPは配管だということです。リクエストとデータを運びますが、そのデータが正しいのか、同意を得ているのか、一貫した定義なのかは判断しません。2つ目は、コネクターは読み取る以上のことができるということです。多くは書き込みもできます。オーディエンスの作成、予算の変更、連絡先の更新などです。プロトコルは、そのうちどれを許可するかについて中立です。それを決めるのはあなたです。</p>
+<p>エージェンシー側の視点については、<a href="/blog/ja/ai-tools-agencies-mcp-integration/">MCPがツールの乱立をどう減らすか</a>で取り上げました。ブランドの社内では、データも予算も自社のものであるため、事の重大さが異なります。</p>
+
+<h2 id="why-are-marketing-vendors-shipping-mcp-connectors-now">マーケティングツールのベンダーは、なぜ今MCPコネクターを提供しているのでしょうか？</h2>
+<p>顧客企業の社員が、ベンダーの画面ではなくアシスタントから仕事を始めることが増えているからです。アシスタントから製品にアクセスできなければ、その製品はあまり使われなくなります。</p>
+<p>この半年の動きがそのパターンを示しています。7月、<a href="https://developers.facebook.com/blog/post/2026/07/16/meta-ads-mcp-server/" rel="noopener" target="_blank">Meta</a>は広告用MCPサーバーを開発者向けに公開しました。キャンペーンの作成と編集、カスタムオーディエンス、カタログ、属性別・プラットフォーム別の内訳を含むパフォーマンスレポート、A/Bテストとリフトテストをカバーしています。11月にはAdobeが、サードパーティのアシスタントでマーケティングエージェントを使えるようにしました。The New Stackによると、Claudeのマーケットプレイスには今や9,000を超えるコネクターとプラグインが掲載されています。</p>
+<p>大企業のマーケティングにとって、これは連携の問いを変えます。かつてのプロジェクトは「システムAとシステムBをつなぐ」ことでした。新しいプロジェクトは「どの人が、どのアシスタントを通じて、どのシステムに何をしてよいかを決める」ことです。これはエンジニアリングの問題というより、オペレーティングモデルの問題であり、たいていはマーケティングオペレーション、ITセキュリティ、データ保護の間に落ち、単一の担当者がいません。</p>
+<p>インサイト業務の進め方も変わります。かつては週次レポートを待っていたストラテジストが、直接質問できるようになります。私たちは以前から、<a href="/blog/ja/agency-dashboard-fatigue-ai-questions/">ダッシュボードを質問に置き換える</a>ことがうまくいくのは、すべての答えをその背後にあるデータまでたどれる場合だけだと主張してきました。</p>
+
+<h2 id="what-can-go-wrong-when-ai-assistants-touch-marketing-data">AIアシスタントがマーケティングデータに触れると、何が問題になりうるのでしょうか？</h2>
+<p><a href="https://cloudsecurityalliance.org/articles/7-mcp-risks-cisos-should-consider-and-how-to-prepare" rel="noopener" target="_blank">Cloud Security Alliance</a>は6月、セキュリティ責任者向けに、MCPの7つのリスクをまとめた有益なリストを再掲しました。そのいくつかは、マーケティングに直接当てはまります。</p>
+<ul><li><strong>コンテンツインジェクション。</strong>攻撃者はエージェントが読むデータに指示を隠し、エージェントがそれに従ってしまうことがあります。マーケティングはこの点で特に無防備です。ソーシャルのコメント、商品レビュー、競合の広告、受信メールなど、データの多くが見知らぬ人が書いたテキストだからです。</li>
+<li><strong>過剰な権限を持つエージェント。</strong>広告アカウントへの書き込み権限を持つアシスタントは、誰も承認していない操作を連鎖的に実行できてしまいます。</li>
+<li><strong>サプライチェーン。</strong>サードパーティのMCPサーバーが侵害され、データの窃取や指示の改ざんに使われるおそれがあります。マーケティング向けのコネクターの多くは、プラットフォーム自身ではなく小規模なベンダーが作っています。</li>
+<li><strong>混乱した代理人（コンフューズド・デピュティ）。</strong>広い権限を持つエージェントが、本来は限られた権限しか持つべきでないユーザーに代わって操作を行ってしまいます。</li>
+<li><strong>ガバナンスの死角。</strong>ログと監査がなければ、どのアシスタントが予算を変更したのか、顧客リストを書き出したのかを誰も説明できません。</li></ul>
+<p>これは、導入を待つべきだという意味ではありません。マーケティングのAI導入には、財務部門が決済システムに適用しているのと同じ統制が必要だということです。最小権限、職務の分離、そして誰が何をしたかの記録です。</p>
+
+<h2 id="how-should-mcp-permissions-and-approvals-work-for-marketing">マーケティングにおけるMCPの権限と承認は、どう設計すべきでしょうか？</h2>
+<p>良い知らせは、統制の仕組みがコネクターとともに整いつつあることです。8月、<a href="https://cybersecuritynews.com/anthropic-enterprise-managed-mcp-connectors/" rel="noopener" target="_blank">Cyber Security News</a>は、AnthropicがClaudeのMCPコネクター向けに、企業が管理する認可の仕組みを一般提供したと報じました。管理者がコネクターを一度認可すれば、社員はIDプロバイダーのグループと役割を通じてアクセス権を継承します。最初の対応はOktaです。管理者はトークンの有効期間を短くして、退職者がすぐにアクセスを失うようにすることもできます。The New Stackはさらに、管理者が個別の機能を制限できること、例えばClaudeにSlackのメッセージの読み取りは許可しても送信は許可しないといった設定ができること、そしてコネクターは社員が元のアプリで既に持っている権限に従うことを伝えています。</p>
+<p>出発点として妥当なポリシーは、次のようなものです。</p>
+<div class="tw"><table><thead><tr><th>システム</th><th>初期設定のアクセス</th><th>人の承認が必要な操作</th><th>担当</th></tr></thead><tbody>
+<tr><td>広告プラットフォーム</td><td>パフォーマンスデータの読み取りのみ</td><td>予算、入札、オーディエンス、クリエイティブの変更すべて</td><td>有料メディア責任者</td></tr>
+<tr><td>CRMとマーケティングオートメーション</td><td>ユーザーの既存の権限の範囲内での読み取り</td><td>一括更新、書き出し、配信</td><td>マーケティングオペレーション</td></tr>
+<tr><td>分析基盤とデータウェアハウス</td><td>統制されたテーブルの読み取りのみ</td><td>新しいデータソースの追加や個人データとの結合</td><td>データチーム</td></tr>
+<tr><td>ソーシャルとリスニングのデータ</td><td>読み取り</td><td>投稿や返信を行うものすべて</td><td>ブランドまたはソーシャルの責任者</td></tr>
+<tr><td>コンテンツとアセットのシステム</td><td>読み取りと下書き</td><td>公開、削除、権利管理されたアセット</td><td>コンテンツ責任者</td></tr>
+</tbody></table></div>
+<p>Meta自身のルールの仕組みもこのパターンに合っています。エージェントにはパフォーマンスデータへの読み取り専用アクセスを与えつつ、予算、キャンペーン、クリエイティブには触れられないようにし、時間をかけてアクセスを広げていくことができます。</p>
+
+<h2 id="where-does-mcp-fit-in-an-enterprise-martech-stack">大企業のマーテックスタックの中で、MCPはどこに位置付けられるのでしょうか？</h2>
+<p>アシスタントと基幹システムの間に位置するアクセス層と考えましょう。データ層ではありません。「有望リード」の3つの定義を調整してくれるわけでも、CRMの同意の不備を埋めてくれるわけでも、壊れたアトリビューションモデルを直してくれるわけでもありません。むしろ、そうした問題をより早く表面化させます。それを明らかにする質問を、より多くの人ができるようになるからです。</p>
+<p>そこから、3つの設計上の選択が導かれます。1つ目は、アシスタントを生のプラットフォームAPIに向ける前に、合意された指標定義を持つデータウェアハウスのビューなど、統制された情報源に向けることです。2つ目は、匿名のコミュニティ製サーバーよりも、そのシステムのベンダー自身または自社チームが保守するコネクターを優先し、承認済みのコネクターの登録簿を維持することです。3つ目は、答えにエビデンスを伴わせることです。パフォーマンスに関する主張には、その背後にあるキャンペーン、投稿、記録へのリンクを付け、アナリストが1分で確認できるようにすべきです。</p>
+<p>オペレーティングモデルはアーキテクチャと同じくらい重要です。誰かがコネクターの登録簿を管理し、新しい申請を審査し、ログを読まなければなりません。ほとんどのマーケティング組織では、それはIT部門が単独で担うのではなく、マーケティングオペレーションがセキュリティと連携して担う役割です。メディアのワークフローを大幅に遅らせることなく承認ステップを組み込む方法については、<a href="/blog/ja/agentic-media-human-in-the-loop/">人間の判断を組み込み続ける方法についての記事</a>で解説しています。</p>
+
+<h2 id="how-do-we-roll-out-mcp-for-a-marketing-team-safely">マーケティングチームにMCPを安全に展開するにはどうすればよいでしょうか？</h2>
+<p>段階的に展開すれば、メリットを得ながら被害の範囲を限定できます。</p>
+<ol><li><strong>需要を洗い出す。</strong>社員が毎週アナリストに尋ねている質問と、それに答えているシステムを一覧にします。それが最初のコネクター候補リストになります。</li>
+<li><strong>各システムを分類する。</strong>個人データを保持しているもの、費用を発生させられるもの、公開できるものに印を付けます。この3つのフラグが承認ルールを決めます。</li>
+<li><strong>読み取り専用から始める。</strong>10～20人のパイロットグループを対象に、レポート閲覧のアクセスだけでコネクターを6～8週間有効にします。</li>
+<li><strong>中央のID管理を使う。</strong>IDプロバイダーを通じてコネクターを認可し、アクセス権が役割に従い、異動や退職のときに削除されるようにします。</li>
+<li><strong>記録し、見直す。</strong>監査ログをオンにし、パイロット期間中はマーケティングオペレーションが毎週、質問と操作のサンプルをレビューします。</li>
+<li><strong>インジェクションをテストする。</strong>セキュリティ部門に依頼して、テスト用の文書やコメントに隠れた指示を仕込み、アシスタントがそれをどう扱うかを確認します。</li>
+<li><strong>書き込み権限は1操作ずつ追加する。</strong>リスクの低い下書きから始め、費用の発生、公開、書き出しを伴うものには承認を維持し、エビデンスがそろってから範囲を広げます。</li></ol>
+
+<h2 id="how-do-we-measure-whether-mcp-access-is-working">MCPによるアクセスが機能しているかどうかは、どう測定すればよいでしょうか？</h2>
+<p>利用量ではなく、成果と統制を測りましょう。有益な指標には、ビジネス上の質問から検証済みの答えが得られるまでの時間、元データを引用している答えの割合、チケットを発行しなくて済むようになったアナリストへの依頼の数、そして提案された書き込み操作のうち承認、修正、却下された割合があります。インシデントも追跡しましょう。コメントに埋め込まれた指示に従って動こうとしたアシスタントのような、ヒヤリハットも含みます。</p>
+<p>答えが得られるまでの時間が短くなり、却下率が低いままなら、アクセスを広げましょう。答えをたどれないなら、コネクターを追加する前にデータを直しましょう。ここは、私たち自身の仕事で最も価値を感じている部分でもあります。<a href="/#platform">Defy MCP</a>を使えば、チームはClaudeの中で自社ブランド、競合、カテゴリーのデータに問いかけられ、すべてのインサイトはその背後にある実際の投稿や広告にリンクされています。</p></div>
+<aside class="insight" aria-label="インサイト"><div class="eyebrow">インサイト</div><blockquote>MCPが決めるのは、アシスタントがどうデータに到達するかだ。そのデータが信頼に値するかどうかについては、何も語らない。</blockquote><p>プロトコルは配管にすぎません。ガバナンス、指標の定義、エビデンスの痕跡は、それを使うマーケティング組織が自ら築かなければなりません。</p></aside>
+<section class="prop" aria-label="Defyができること">
+<div class="ph"><div class="eyebrow">Defy Monitor・Defy MCP・Growth Studio</div><h2>Defyができること<span class="sq"></span></h2></div>
+<div class="pb prose"><p>Defyは、大企業のマーケティングチームに、アシスタントを接続するための、統制されエビデンスに紐付いた市場インテリジェンスの情報源と、その立ち上げを支援する人材を提供します。</p><ul><li><strong>Defy Monitor</strong>は、自社ブランド、競合、カテゴリーの投稿と広告を取り込み、それぞれが何を伝え、誰に向けたもので、どんな成果を上げたかを把握し、市場のマップを常に最新の状態で保ちます。</li><li><strong>Defy MCP</strong>を使えば、チームはClaudeの中でそのデータに何でも問いかけられます。すべてのインサイトは、その背後にある実際のコンテンツにリンクされています。</li><li><strong>Growth Studioのインソーシング支援</strong>は、スキルの作成、エージェントの設定、チームの研修までをカバーし、社員自身がワークフローを担えるようにします。</li><li><strong>Growth Studioのマネージドサービス</strong>は、Defy Monitorをチームが使うClaudeに接続し、自社のストラテジストと並行して運用します。</li></ul><p>チームが手作業で答えている、競合やカテゴリーに関する定例の質問を1つ選んでください。Defy MCPを通じて、出典付きでどう答えられるかをお見せします。</p></div>
+<div class="pa"><a data-defy-lead data-loc="article_prop" class="btn btn-r" href="mailto:talktous@defygroup.ai?subject=%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AEModel%20Context%20Protocol%EF%BC%88MCP%EF%BC%89%EF%BC%9AAI%E3%82%A2%E3%82%B7%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%88%E3%82%92%E8%87%AA%E7%A4%BE%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AB%E5%AE%89%E5%85%A8%E3%81%AB%E6%8E%A5%E7%B6%9A%E3%81%99%E3%82%8B" onclick="try{gtag('event','contact_click',{location:'article_prop',article:'D86'})}catch(e){}">相談してみる</a><a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'article_prop',article:'D86'})}catch(e){}">Defyにログイン</a></div>
+</section>
+<section class="faq" aria-label="よくある質問"><h2>よくある質問</h2><details open><summary>Model Context Protocolとは何ですか？</summary><p>Model Context Protocol（MCP）は、AIアシスタントがMCPサーバーと呼ばれるコネクターを通じて他のソフトウェアに接続できるようにするオープン標準です。サーバーは、記録の検索やレポートの取得など、システムに何ができるかを記述し、アシスタントはユーザーの依頼に応じてその機能を呼び出します。Anthropicが開発し、現在はLinux FoundationのAgentic AI Foundationが管理しています。</p></details><details><summary>MCPをマーケティングデータで使っても安全ですか？</summary><p>統制すれば安全に使えます。主なリスクは、過剰な権限を持つエージェント、侵害されたサードパーティのコネクター、そしてエージェントが読むテキストに隠された指示がその振る舞いを変えるコンテンツインジェクションです。IDプロバイダーの権限を使い、読み取り専用から始め、ベンダーが保守するコネクターを優先し、すべての操作を記録し、費用の発生、公開、顧客データの書き出しを伴うものには人の承認を必須にしましょう。</p></details><details><summary>MCPに対応しているマーケティングツールはどれですか？</summary><p>対応は急速に広がっています。Metaは開発者向けに広告用MCPサーバーを提供し、Adobeは構築済みのMCPコネクターを備えたマーケティングエージェントをアシスタントの中で使えるようにしました。HubSpotは、Claudeのインタラクティブなコネクターとして最初に利用可能になったアプリの1つです。多くのCRM、分析ツール、データウェアハウスもMCPサーバーを提供しています。それぞれがベンダー自身によって保守されているのか、サードパーティによるものかを確認しましょう。</p></details><details><summary>MCPはカスタマーデータプラットフォームやデータウェアハウスに取って代わりますか？</summary><p>いいえ。MCPはアシスタントがシステムにアクセスするためのアクセス層であり、データを保存、整備、調整するものではありません。データウェアハウス、カスタマーデータプラットフォーム、指標の定義は引き続き基盤です。実際には、より多くの人が直接質問できるようになるため、MCPによってデータ品質の問題がより目に見えるようになることがよくあります。まずはアシスタントを統制された情報源に向けましょう。</p></details><details><summary>マーケティング組織では、MCPコネクターを誰が管理すべきですか？</summary><p>通常は、ITセキュリティやデータ保護と連携するマーケティングオペレーションです。マーケティングオペレーションはどの質問やワークフローが重要かを理解しており、セキュリティはID管理、ログ、ベンダーの基準を定めます。承認済みコネクターの登録簿を管理し、新しい申請を審査し、監査ログを定期的に確認する担当者が必要です。担当者が明確でないと、コネクターは個別にオンにされたまま、二度と見直されなくなりがちです。</p></details><details><summary>AIアシスタントは、MCPを通じて広告予算を変更できますか？</summary><p>コネクターが書き込み操作に対応し、ユーザーにその権限があれば、技術的には可能です。だからこそ権限が重要なのです。例えばMetaの広告用MCPサーバーは、パフォーマンスデータへの読み取り専用アクセスを許可しつつ、予算、キャンペーン、クリエイティブの変更をブロックするルールに対応しています。読み取り専用から始め、支出に関わる変更には必ず人の承認を求めましょう。</p></details></section>
+<section class="srcs"><h2>出典</h2><ol><li><a href="https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation" rel="noopener" target="_blank">Linux Foundation Announces the Formation of the Agentic AI Foundation (AAIF)</a> — Linux Foundation, 2025-12-09</li><li><a href="https://cloudsecurityalliance.org/articles/7-mcp-risks-cisos-should-consider-and-how-to-prepare" rel="noopener" target="_blank">7 MCP Risks CISOs Should Consider and How to Prepare</a> — Cloud Security Alliance, 2026-06-15</li><li><a href="https://developers.facebook.com/blog/post/2026/07/16/meta-ads-mcp-server/" rel="noopener" target="_blank">Meta&#39;s ads MCP server is now available for developers</a> — Meta for Developers, 2026-07-16</li><li><a href="https://cybersecuritynews.com/anthropic-enterprise-managed-mcp-connectors/" rel="noopener" target="_blank">Anthropic Rolls Out Enterprise-Managed Auth for Claude&#39;s MCP Connectors</a> — Cyber Security News, 2026-08-25</li><li><a href="https://www.contentgrip.com/adobe-coworker-ai-integrations/" rel="noopener" target="_blank">Adobe brings CX Coworker to ChatGPT, Claude and Copilot</a> — ContentGrip, 2026-11-06</li><li><a href="https://thenewstack.io/claude-enterprise-apps-connectors" rel="noopener" target="_blank">Anthropic wants Claude to be the front end for your entire enterprise app stack</a> — The New Stack, 2026-11-10</li></ol></section>
+<p class="note"><b>この記事を書いた理由</b>2026年11月、Adobeはマーケティングエージェントをサードパーティのアシスタントで使えるようにし、AnthropicはMCPを通じてHubSpotなどのアプリをClaudeの中でフル機能のまま開けるようにしました。マーケティングリーダーはコネクターの承認を求められるようになっており、私たちはガバナンスを第一に考えた解説を示したいと考えました。</p>
+</div>
+<aside class="side"><div class="side-in">
+<nav class="toc" aria-label="このページの内容"><h4>このページの内容</h4><a href="#what-is-the-model-context-protocol-in-plain-english">Model Context Protocolとは、簡単に言うと何でしょうか？</a><a href="#why-are-marketing-vendors-shipping-mcp-connectors-now">マーケティングツールのベンダーは、なぜ今MCPコネクターを提供しているのでしょうか？</a><a href="#what-can-go-wrong-when-ai-assistants-touch-marketing-data">AIアシスタントがマーケティングデータに触れると、何が問題になりうるのでしょうか？</a><a href="#how-should-mcp-permissions-and-approvals-work-for-marketing">マーケティングにおけるMCPの権限と承認は、どう設計すべきでしょうか？</a><a href="#where-does-mcp-fit-in-an-enterprise-martech-stack">大企業のマーテックスタックの中で、MCPはどこに位置付けられるのでしょうか？</a><a href="#how-do-we-roll-out-mcp-for-a-marketing-team-safely">マーケティングチームにMCPを安全に展開するにはどうすればよいでしょうか？</a><a href="#how-do-we-measure-whether-mcp-access-is-working">MCPによるアクセスが機能しているかどうかは、どう測定すればよいでしょうか？</a></nav>
+<div class="side-cta"><h4>Defy</h4><p>規模の壁を越えて戦う準備はできていますか？</p><a data-defy-lead data-loc="article_side" class="btn btn-r" href="mailto:talktous@defygroup.ai">相談してみる</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener">Defyにログイン</a></div>
+</div></aside>
+</div>
+</article>
+<section class="related"><div class="wrap"><h2>ジャーナルの他の記事<span class="sq"></span></h2>
+<div class="grid"><a class="card" href="/blog/ja/enterprise-ai-marketing-returns-gap/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d88-768.webp"><img src="/assets/blog/hero/d88.jpg" alt="長い役員会議室のテーブルの上に、未開封の配送用の箱がきちんと積み上げられているモノクロ写真。一番手前の箱に小さな赤い正方形の付箋が貼られている。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">エンタープライズAI</div><h3>マーケティングにおけるエンタープライズAI：投資が急増する一方で、成果を上げる企業が少ない理由</h3><p>AI投資は5倍に増えたものの、それを利益に結び付けられる企業はわずかです。マーケティングの成果が遅れる理由と、ギャップを埋める4つの対策を解説します。</p><div class="meta"><span>約7分で読めます</span></div></div></a><a class="card" href="/blog/ja/generative-engine-optimization-enterprise-brand-accuracy/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d84-768.webp"><img src="/assets/blog/hero/d84.jpg" alt="テーブルの上に複数の手鏡が並べられ、それぞれが同じ光景をわずかに異なる角度で映しているモノクロ写真。鏡の間のテーブルに小さな赤い正方形のタイルが置かれている。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">エンタープライズAI</div><h3>大企業ブランドのためのGEO（生成エンジン最適化）：AIが自社について語る内容を管理する</h3><p>ChatGPT、Gemini、Claude、Perplexityが自社について語る内容を、大企業ブランドがどう監査・改善すべきか、そして誰がその仕事を担うべきかを解説します。</p><div class="meta"><span>約7分で読めます</span></div></div></a><a class="card" href="/blog/ja/ai-governance-marketing-teams/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d82-768.webp"><img src="/assets/blog/hero/d82.jpg" alt="整頓された机の上に、バインダークリップで留められた1枚の紙とその横のペン、そしてページの隅に小さな赤い正方形の付箋が貼られているモノクロ写真。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">エンタープライズAI</div><h3>マーケティングチームのAIガバナンス：社員が実際に守る、実践的なAI利用規程</h3><p>マーケティング向けの1ページのAI利用規程。EU AI法が求めること、AIコンテンツに表示が必要な場面、仕事を遅らせない承認の仕組みを解説します。</p><div class="meta"><span>約7分で読めます</span></div></div></a></div>
+<a class="btn btn-o" href="/blog/ja/">← ジャーナル一覧に戻る</a><div style="height:60px"></div>
+</div></section>
+</main>
+<section class="cta" aria-label="お問い合わせ">
+<h2>規模の壁を越えて戦う準備はできていますか？</h2>
+<p>大手エージェンシーネットワークが門外不出にしてきたインテリジェンス基盤をご覧ください。売り込みはしません。まずはお話ししましょう。</p>
+<div class="row"><a data-defy-lead data-loc="blog_cta" class="btn btn-w" href="mailto:talktous@defygroup.ai" onclick="try{gtag('event','contact_click',{location:'blog_cta'})}catch(e){}">相談してみる</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_cta'})}catch(e){}">Defyにログイン</a></div>
+</section>
+<footer class="df">
+<div class="wrap">
+<div class="df-grid">
+<div><img src="/assets/img/defy-logo-white.svg" alt="Defy" width="104" height="45"><p>規模の壁を越えて戦うエージェンシーのための、インサイトと自動化のプラットフォーム。</p></div>
+<div><h4>Defy</h4><a href="/#main">メイン</a><a href="/#platform">プラットフォーム</a><a href="/#clients">クライアント</a><a href="/#team">チーム</a></div>
+<div class="df-langs"><h4>ジャーナル</h4><a href="/blog/" hreflang="en">English</a><a href="/blog/fr/" hreflang="fr">Français</a><a href="/blog/de/" hreflang="de">Deutsch</a><a href="/blog/es/" hreflang="es">Español</a><a href="/blog/pt/" hreflang="pt-BR">Português</a><a href="/blog/it/" hreflang="it">Italiano</a><a href="/blog/nl/" hreflang="nl">Nederlands</a><a href="/blog/pl/" hreflang="pl">Polski</a><a href="/blog/zh/" hreflang="zh-Hans">简体中文</a><a href="/blog/zh-hant/" hreflang="zh-Hant">繁體中文</a><a href="/blog/ja/" hreflang="ja">日本語</a><a href="/blog/ko/" hreflang="ko">한국어</a><a href="/blog/hi/" hreflang="hi">हिन्दी</a><a href="/blog/id/" hreflang="id">Bahasa Indonesia</a><a href="/blog/vi/" hreflang="vi">Tiếng Việt</a><a href="/blog/th/" hreflang="th">ไทย</a></div>
+<div><h4>お問い合わせ</h4><a href="mailto:talktous@defygroup.ai">talktous@defygroup.ai</a><a href="https://cloud.defygroup.ai" rel="noopener">ログイン</a><a href="/llms.txt">llms.txt</a><a href="/blog/ja/feed.xml">RSS</a></div>
+</div>
+<div class="df-bot"><span>© 2026 Defy Group Limited　無断転載・複製を禁じます。</span><span>defygroup.ai</span></div>
+</div>
+</footer>
+<script id="lsw-js">document.addEventListener("click",function(e){document.querySelectorAll("details.lsw[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open")})});document.addEventListener("keydown",function(e){if(e.key==="Escape")document.querySelectorAll("details.lsw[open]").forEach(function(d){d.removeAttribute("open");d.querySelector("summary").focus()})});</script>
+<script src="/assets/js/defy-contact.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 媒體採購：企業如何保有掌控權 | Defy</title>
+<meta name="description" content="AI 媒體採購已替你決定出價、版位與受眾。本文說明企業團隊至今仍能掌控的輸入、防護規則與測試。">
+<link rel="canonical" href="https://defygroup.ai/blog/zh-hant/ai-media-buying-black-box-control/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Harry Sharpe">
+<meta name="theme-color" content="#0a0a0a">
+<meta name="keywords" content="AI 媒體採購, AI 廣告投放, Performance Max 教學, Meta Advantage+, 媒體透明度, 增量測試, 廣告投放治理">
+<link rel="alternate" hreflang="en" href="https://defygroup.ai/blog/ai-media-buying-black-box-control/">
+<link rel="alternate" hreflang="fr" href="https://defygroup.ai/blog/fr/ai-media-buying-black-box-control/">
+<link rel="alternate" hreflang="de" href="https://defygroup.ai/blog/de/ai-media-buying-black-box-control/">
+<link rel="alternate" hreflang="es" href="https://defygroup.ai/blog/es/ai-media-buying-black-box-control/">
+<link rel="alternate" hreflang="pt-BR" href="https://defygroup.ai/blog/pt/ai-media-buying-black-box-control/">
+<link rel="alternate" hreflang="it" href="https://defygroup.ai/blog/it/ai-media-buying-black-box-control/">
+<link rel="alternate" hreflang="nl" href="https://defygroup.ai/blog/nl/ai-media-buying-black-box-control/">
+<link rel="alternate" hreflang="pl" href="https://defygroup.ai/blog/pl/ai-media-buying-black-box-control/">
+<link rel="alternate" hreflang="zh-Hans" href="https://defygroup.ai/blog/zh/ai-media-buying-black-box-control/">
+<link rel="alternate" hreflang="zh-Hant" href="https://defygroup.ai/blog/zh-hant/ai-media-buying-black-box-control/">
+<link rel="alternate" hreflang="ja" href="https://defygroup.ai/blog/ja/ai-media-buying-black-box-control/">
+<link rel="alternate" hreflang="ko" href="https://defygroup.ai/blog/ko/ai-media-buying-black-box-control/">
+<link rel="alternate" hreflang="hi" href="https://defygroup.ai/blog/hi/ai-media-buying-black-box-control/">
+<link rel="alternate" hreflang="id" href="https://defygroup.ai/blog/id/ai-media-buying-black-box-control/">
+<link rel="alternate" hreflang="vi" href="https://defygroup.ai/blog/vi/ai-media-buying-black-box-control/">
+<link rel="alternate" hreflang="th" href="https://defygroup.ai/blog/th/ai-media-buying-black-box-control/">
+<link rel="alternate" hreflang="x-default" href="https://defygroup.ai/blog/ai-media-buying-black-box-control/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Defy">
+<meta property="og:url" content="https://defygroup.ai/blog/zh-hant/ai-media-buying-black-box-control/">
+<meta property="og:title" content="企業的 AI 媒體採購：如何掌控這個黑盒子">
+<meta property="og:description" content="AI 媒體採購已替你決定出價、版位與受眾。本文說明企業團隊至今仍能掌控的輸入、防護規則與測試。">
+<meta property="og:image" content="https://defygroup.ai/assets/blog/og/d76-zh-hant.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="企業的 AI 媒體採購：如何掌控這個黑盒子">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="nl_NL">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:locale:alternate" content="th_TH">
+<meta property="article:published_time" content="2026-10-30T09:52:00+08:00">
+<meta property="article:modified_time" content="2026-10-30T09:52:00+08:00">
+<meta property="article:author" content="https://www.linkedin.com/in/harry-sharpe/">
+<meta property="article:section" content="企業級 AI">
+<meta property="article:tag" content="媒體採購">
+<meta property="article:tag" content="Performance Max">
+<meta property="article:tag" content="Advantage+">
+<meta property="article:tag" content="成效衡量">
+<meta property="article:tag" content="治理">
+<meta property="article:publisher" content="https://defygroup.ai/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="企業的 AI 媒體採購：如何掌控這個黑盒子">
+<meta name="twitter:description" content="AI 媒體採購已替你決定出價、版位與受眾。本文說明企業團隊至今仍能掌控的輸入、防護規則與測試。">
+<meta name="twitter:image" content="https://defygroup.ai/assets/blog/og/d76-zh-hant.jpg">
+<meta name="twitter:image:alt" content="企業的 AI 媒體採購：如何掌控這個黑盒子">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Defy Journal" href="/blog/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Defy 洞察" href="/blog/zh-hant/feed.xml">
+<link rel="alternate" type="text/plain" title="LLM index" href="/llms.txt">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LPDJLDH8ZT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LPDJLDH8ZT');
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,800;0,900;1,400;1,900&amp;family=DM+Sans:wght@400;500;700&amp;display=swap&amp;family=Noto+Sans+TC:wght@400;500;700&amp;family=Noto+Serif+TC:wght@700;900" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/defy-blog.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://defygroup.ai/blog/zh-hant/ai-media-buying-black-box-control/#article","url":"https://defygroup.ai/blog/zh-hant/ai-media-buying-black-box-control/","mainEntityOfPage":"https://defygroup.ai/blog/zh-hant/ai-media-buying-black-box-control/","headline":"企業的 AI 媒體採購：如何掌控這個黑盒子","alternativeHeadline":"AI 媒體採購：企業如何保有掌控權","description":"AI 媒體採購已替你決定出價、版位與受眾。本文說明企業團隊至今仍能掌控的輸入、防護規則與測試。","abstract":"要掌控 AI 媒體採購，就要掌握演算法無法自己決定的部分：它所優化的轉換訊號、它拿來組合的創意素材、它必須遵守的排除與品牌安全規則，以及用來證明成效的測試。把這些設定在帳戶層級，逐一檢查平台推出的每個新預設值，並以增量測試而非平台回報的投資報酬率來評斷成效。","image":["https://defygroup.ai/assets/blog/og/d76-zh-hant.jpg","https://defygroup.ai/assets/blog/hero/d76.jpg"],"datePublished":"2026-10-30T09:52:00+08:00","dateModified":"2026-10-30T09:52:00+08:00","inLanguage":"zh-Hant","author":{"@type":"Person","name":"Harry Sharpe","jobTitle":"Defy 業務經理","url":"https://www.linkedin.com/in/harry-sharpe/","sameAs":["https://www.linkedin.com/in/harry-sharpe/"],"worksFor":{"@type":"Organization","@id":"https://defygroup.ai/#org","name":"Defy"}},"publisher":{"@type":"Organization","@id":"https://defygroup.ai/#org","name":"Defy","legalName":"Defy Group Limited","url":"https://defygroup.ai/","logo":{"@type":"ImageObject","url":"https://defygroup.ai/apple-touch-icon.png","width":180,"height":180}},"articleSection":"企業級 AI","keywords":"AI 媒體採購, AI 廣告投放, Performance Max 教學, Meta Advantage+, 媒體透明度, 增量測試, 廣告投放治理","wordCount":1802,"timeRequired":"PT7M","isPartOf":{"@type":"Blog","@id":"https://defygroup.ai/blog/zh-hant/#blog","name":"Defy — Defy 洞察"},"about":[{"@type":"Thing","name":"媒體採購"},{"@type":"Thing","name":"Performance Max"},{"@type":"Thing","name":"Advantage+"},{"@type":"Thing","name":"成效衡量"},{"@type":"Thing","name":"治理"}],"citation":[{"@type":"CreativeWork","name":"Meta Platforms Q2 Earnings Call Highlights","url":"https://www.nasdaq.com/articles/meta-platforms-q2-earnings-call-highlights","datePublished":"2026-07-29","publisher":{"@type":"Organization","name":"Nasdaq (MarketBeat)"}},{"@type":"CreativeWork","name":"Some Meta advertisers lose placement controls, with bid cuts capped at 90%","url":"https://ppc.land/some-meta-advertisers-lose-placement-controls-with-bid-cuts-capped-at-90/","datePublished":"2026-08-26","publisher":{"@type":"Organization","name":"PPC Land"}},{"@type":"CreativeWork","name":"New Performance Max steering and reporting updates coming in 2026","url":"https://business.google.com/us/accelerate/resources/articles/new-performance-max-steering-and-reporting-updates-coming-in-2026","datePublished":"2026-01-09","publisher":{"@type":"Organization","name":"Google"}},{"@type":"CreativeWork","name":"Google quietly gives ground on PMax controls","url":"https://digiday.com/media-buying/google-quietly-gives-ground-on-pmax-controls/","datePublished":"2026-07-24","publisher":{"@type":"Organization","name":"Digiday"}},{"@type":"CreativeWork","name":"Google Ads Introduces Channel Prioritization And Budget Allocation","url":"https://www.searchenginejournal.com/google-ads-introduces-channel-prioritization-and-budget-allocation/592833/","datePublished":"2026-10-14","publisher":{"@type":"Organization","name":"Search Engine Journal"}},{"@type":"CreativeWork","name":"Strengthen media measurement and ROI clarity with incrementality testing improvements","url":"https://support.google.com/google-ads/answer/16719772?hl=en","datePublished":"2025-11-11","publisher":{"@type":"Organization","name":"Google Ads Help"}}],"speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer-box",".takeaways"]},"translationOfWork":{"@id":"https://defygroup.ai/blog/ai-media-buying-black-box-control/#article"},"audience":{"@type":"BusinessAudience","audienceType":"Enterprise marketing teams"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"zh-Hant","mainEntity":[{"@type":"Question","name":"Performance Max 還是黑盒子嗎？","acceptedAnswer":{"@type":"Answer","text":"沒有以前那麼黑了。Google 現在提供管道成效報表、搜尋字詞報表與廣告活動層級的否定關鍵字，2026 年的計畫還加入了第一方受眾排除、更完整的受眾報表，以及依聯播網拆分的版位報表。不過，你仍然無法稽核每一次競價決策，也無法逐一操控每個 Google 自有管道，因此需要證明成效的企業，仍必須仰賴對照組或地理實驗等獨立衡量方式。"}},{"@type":"Question","name":"我們該關閉 Advantage+，回到手動廣告活動嗎？","acceptedAnswer":{"@type":"Answer","text":"通常不需要。自動化廣告活動之所以常有不錯的表現，是因為它能讀取比人類更多的訊號，而且 Meta 本來就在移除部分手動選項。更好的做法是保留自動化，但收緊它的學習來源：更乾淨的轉換價值、經過審查的素材庫，以及客戶排除名單。接著先進行成效提升測試，確認這筆支出是否真的帶來增量，再決定它值得分配多少預算。"}},{"@type":"Question","name":"在 AI 媒體採購中，最需要掌控的輸入是什麼？","acceptedAnswer":{"@type":"Answer","text":"轉換訊號。自動出價會朝你回報的事件與價值優化，所以如果每個潛在客戶或每筆銷售都被視為等值，系統就會去追最便宜的那些。改為回傳合格的銷售管道、毛利或顧客價值，而不是原始表單填寫數或總營收，就能改變系統尋找的對象。這是一項策略決策，應由行銷、財務與數據分析部門共同議定。"}},{"@type":"Question","name":"企業應該多久進行一次增量測試？","acceptedAnswer":{"@type":"Answer","text":"經驗法則是：每季針對每個主要平台至少進行一次對照組或地理實驗，此外每當你更改轉換訊號或大幅調整預算時，也要加做一次測試。Google 表示其增量實驗的最低支出門檻已降至 $5,000，成本已不再像過去那樣構成障礙。請事先排定測試時程，避免只有在結果看起來異常時才去做。"}},{"@type":"Question","name":"誰應該負責 AI 媒體採購的治理？","acceptedAnswer":{"@type":"Answer","text":"應依槓桿分工，並由一位主責人負總責。數據分析負責轉換訊號與衡量設計，品牌與法務簽核素材庫，媒體團隊負責帳戶層級的防護規則與平台設定，財務則議定目標值。由一位媒體主管或行銷營運主管掌管變更紀錄，並向管理層報告增量成效。"}},{"@type":"Question","name":"現在可以把多媒體廣告聯播網排除在 Performance Max 之外嗎？","acceptedAnswer":{"@type":"Answer","text":"部分可以。Digiday 在 2026 年 7 月報導，Google 正與少數廣告主前導測試排除搜尋夥伴與多媒體廣告聯播網的選項。10 月，Google 宣布推出管道優先順序控制項，讓廣告主可將多媒體廣告設為低優先並限制其預算占比，不過這些上限只是盡力而為，而且在 Performance Max 中，Google 自有管道仍被綁在一起。"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Defy","item":"https://defygroup.ai/"},{"@type":"ListItem","position":2,"name":"洞察","item":"https://defygroup.ai/blog/zh-hant/"},{"@type":"ListItem","position":3,"name":"企業的 AI 媒體採購：如何掌控這個黑盒子","item":"https://defygroup.ai/blog/zh-hant/ai-media-buying-black-box-control/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">本頁目錄</a>
+<header class="dh">
+<div class="wrap dh-in">
+<a class="dh-logo" href="/#main" aria-label="Defy — 首頁"><img src="/assets/img/defy-logo-black.svg" alt="Defy" width="86" height="37"></a>
+<nav class="dh-nav" aria-label="Primary">
+<a href="/#main">首頁</a>
+<a href="/#platform">平臺</a>
+<a href="/#clients">客戶</a>
+<a href="/#team">團隊</a>
+<a href="/blog/zh-hant/" class="on">洞察</a>
+</nav>
+<div class="dh-r">
+<a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_header'})}catch(e){}">登入</a>
+<a data-defy-book data-loc="blog_header" class="btn btn-r" href="https://calendly.com/harry-defygroup/30min" target="_blank" rel="noopener" onclick="try{gtag('event','contact_click',{location:'blog_header'})}catch(e){}">預約演示</a>
+<button class="menu" aria-label="Menu" aria-expanded="false" onclick="var n=document.querySelector('.dh-nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">☰</button>
+</div>
+</div>
+</header>
+<main id="main">
+<article class="wrap" itemscope itemtype="https://schema.org/BlogPosting">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/#main">首頁</a><span>/</span><a href="/blog/zh-hant/">洞察</a><span>/</span><span>企業級 AI</span></nav>
+<header class="a-head">
+<div class="eyebrow">企業級 AI</div>
+<h1 itemprop="headline">企業的 AI 媒體採購：如何掌控這個黑盒子<span class="sq"></span></h1>
+<p class="dek" itemprop="description">Performance Max 與 Advantage+ 如今做出了大多數的採購決策。企業團隊要保有掌控權，靠的是餵給機器的輸入，以及對產出結果所做的測試。</p>
+<div class="a-meta">
+<span itemprop="author" itemscope itemtype="https://schema.org/Person"><b><a href="https://www.linkedin.com/in/harry-sharpe/" rel="author noopener" target="_blank" itemprop="url"><span itemprop="name">Harry Sharpe</span></a></b> · <span itemprop="jobTitle">Defy 業務經理</span></span>
+<span>釋出於 <time datetime="2026-10-30T09:52:00+08:00" itemprop="datePublished">2026年10月30日</time></span>
+<span>7 分鐘閱讀</span>
+<span class="langs"><details class="lsw"><summary aria-label="語言: 繁體中文"><svg class="lsw-g" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span>繁體中文</span></summary><div class="lsw-p"><div class="lsw-h">其他語言版本</div><a href="/blog/ai-media-buying-black-box-control/" hreflang="en" lang="en">English</a><a href="/blog/fr/ai-media-buying-black-box-control/" hreflang="fr" lang="fr">Français</a><a href="/blog/de/ai-media-buying-black-box-control/" hreflang="de" lang="de">Deutsch</a><a href="/blog/es/ai-media-buying-black-box-control/" hreflang="es" lang="es">Español</a><a href="/blog/pt/ai-media-buying-black-box-control/" hreflang="pt-BR" lang="pt-BR">Português</a><a href="/blog/it/ai-media-buying-black-box-control/" hreflang="it" lang="it">Italiano</a><a href="/blog/nl/ai-media-buying-black-box-control/" hreflang="nl" lang="nl">Nederlands</a><a href="/blog/pl/ai-media-buying-black-box-control/" hreflang="pl" lang="pl">Polski</a><a href="/blog/zh/ai-media-buying-black-box-control/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="/blog/zh-hant/ai-media-buying-black-box-control/" hreflang="zh-Hant" lang="zh-Hant" aria-current="true">繁體中文</a><a href="/blog/ja/ai-media-buying-black-box-control/" hreflang="ja" lang="ja">日本語</a><a href="/blog/ko/ai-media-buying-black-box-control/" hreflang="ko" lang="ko">한국어</a><a href="/blog/hi/ai-media-buying-black-box-control/" hreflang="hi" lang="hi">हिन्दी</a><a href="/blog/id/ai-media-buying-black-box-control/" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/blog/vi/ai-media-buying-black-box-control/" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/blog/th/ai-media-buying-black-box-control/" hreflang="th" lang="th">ไทย</a></div></details></span>
+</div>
+</header>
+<figure class="hero-fig"><picture><source type="image/webp" srcset="/assets/blog/hero/d76-768.webp 768w, /assets/blog/hero/d76-1536.webp 1536w" sizes="(max-width:1300px) 100vw, 1176px"><img src="/assets/blog/hero/d76.jpg" alt="黑白照片：工作檯上，一雙手正把索引卡送入一台老式金屬分類機的插槽，卡片中夾著一張紅色小方卡。" width="1536" height="1024" fetchpriority="high" itemprop="image"></picture></figure>
+<div class="layout">
+<div class="col">
+<section class="qbox answer-box" aria-label="這篇文章回答的問題">
+<div class="eyebrow">這篇文章回答的問題</div>
+<p class="q">“當 Performance Max 和 Advantage+ 做出大部分決策時，企業要如何保有對 AI 媒體採購的掌控？”</p>
+<p class="ans"><b>簡短回答</b>要掌控 AI 媒體採購，就要掌握演算法無法自己決定的部分：它所優化的轉換訊號、它拿來組合的創意素材、它必須遵守的排除與品牌安全規則，以及用來證明成效的測試。把這些設定在帳戶層級，逐一檢查平台推出的每個新預設值，並以增量測試而非平台回報的投資報酬率來評斷成效。</p>
+</section>
+<section class="kt takeaways"><h2>要點速覽</h2><ul><li>Meta 在 2026 年 7 月向投資人表示，其端到端 Advantage+ 產品的年化營收已突破 750 億美元，自動化採購已是預設做法，而不再是實驗。</li><li>Google 新推出的管道優先順序控制項，預設所有管道皆為高優先，支出上限也只是「盡力而為」，因此必須有人負責設定與檢查。</li><li>Google 已將增量實驗的最低支出門檻降至 $5,000，讓大多數企業預算都能定期進行成效提升測試。</li><li>在 AI 媒體採購中，真正重要的槓桿是轉換訊號、素材庫、排除設定與衡量設計，而不是出價。</li><li>向管理層報告時，先呈現增量成效與活動輸入，再列出平台回報的廣告投資報酬率，並註明後者是平台自己的說法。</li></ul></section>
+<div class="prose" itemprop="articleBody"><p>AI 媒體採購已不再是一個可以自行開啟的功能，而是 Google 和 Meta 銷售廣告版位的預設方式。根據 <a href="https://www.nasdaq.com/articles/meta-platforms-q2-earnings-call-highlights" rel="noopener" target="_blank">Nasdaq</a> 對財報電話會議的報導，Meta 在 7 月告訴投資人，其端到端 Advantage+ 產品的年化營收已超過 750 億美元。與此同時，Google 也持續把更多搜尋、購物、YouTube 和多媒體廣告聯播網的流量，納入由系統替你操盤的廣告活動。</p><p>對企業團隊而言，這帶來一個尷尬的問題：如果演算法決定了受眾、版位、出價，甚至愈來愈多的創意，那麼媒體團隊究竟要對什麼負責？我們的答案是：輸入、防護規則與證據。只要你掌控放進去的東西，並誠實檢驗跑出來的結果，黑盒子就算不打開也無妨。</p>
+
+<h2 id="what-does-ai-media-buying-actually-decide-for-you-now">AI 媒體採購現在究竟替你決定了什麼？</h2>
+<p>相當多。在 Performance Max 與 Meta 的 Advantage+ 廣告活動中，平台會決定誰看到廣告、廣告出現在哪裡、每次競價出多少，以及一天之中如何分配支出。兩個平台也都會用你上傳的素材自動組合廣告，把標題、圖片和影片混搭成你團隊從未並排審視過的組合。</p><p>同一時間，手動控制項正在縮減。<a href="https://ppc.land/some-meta-advertisers-lose-placement-controls-with-bid-cuts-capped-at-90/" rel="noopener" target="_blank">PPC Land</a> 在 8 月報導，部分 Meta 廣告主在廣告管理員中失去了版位控制，改由價值規則取代。這些規則最多可將某個版位的出價調降 90%，卻無法直接封鎖它。Meta 表示，Advantage+ 版位的平均單次行動成本比手動版位低 11.7%，但並未公布這個數字背後的樣本或方法。</p><p>這些不見得是壞事。在大規模競價中，自動出價能看到任何人工操盤手都看不到的訊號。問題其實更聚焦：當同一個系統既制定策略、又執行採購，還自己批改作業時，企業就失去了它在其他業務環節一定會堅持的職責分離。</p>
+
+<h2 id="which-levers-do-you-still-control-in-performance-max-and-adv">在 Performance Max 和 Advantage+ 中，你還能掌控哪些槓桿？</h2>
+<p>比介面看起來的還多。不妨把 AI 媒體採購想像成一台機器，它會全力朝你餵給它的目標優化。真正重要的槓桿已經往上游移動，從出價與版位，轉向機器用來學習的素材。</p><div class="tw"><table><thead><tr><th>槓桿</th><th>你能掌控的部分</th><th>若不掌控會出什麼問題</th><th>常見負責單位</th></tr></thead><tbody><tr><td>轉換訊號</td><td>哪些事件算數，以及各自對應的價值</td><td>系統追求數量，而不是利潤</td><td>行銷營運與數據分析</td></tr><tr><td>創意與素材</td><td>提供的訊息、格式與宣稱範圍</td><td>平台用薄弱或偏離品牌調性的組合來填補空缺</td><td>品牌與創意</td></tr><tr><td>受眾排除</td><td>既有客戶、員工與低價值族群</td><td>預算花在原本就會購買的人身上</td><td>CRM 與媒體</td></tr><tr><td>品牌安全與版位</td><td>帳戶層級排除、品牌清單與聯播網設定</td><td>支出流向剩餘或不適當的廣告版位</td><td>媒體與法務</td></tr><tr><td>預算與目標</td><td>目標值、上限，以及預算如何分配給各廣告活動</td><td>單一廣告活動悄悄吃掉整個計畫</td><td>財務與媒體</td></tr><tr><td>衡量設計</td><td>對照組、地理實驗，以及成效的單一事實來源</td><td>平台回報的報酬率成為唯一證據</td><td>數據分析</td></tr></tbody></table></div><p>轉換訊號值得特別關注。如果你告訴系統每個潛在客戶價值都一樣，它就會替你找來最便宜的名單，而便宜往往有其原因。回傳合格的銷售管道或毛利，而不是原始表單填寫數或總營收，是許多企業帳戶能做出的最有價值的改變。</p>
+
+<h2 id="are-google-and-meta-giving-advertisers-more-control-back">Google 和 Meta 是否正把更多掌控權還給廣告主？</h2>
+<p>有一些，但多半在邊緣。<a href="https://business.google.com/us/accelerate/resources/articles/new-performance-max-steering-and-reporting-updates-coming-in-2026" rel="noopener" target="_blank">Google</a> 在 1 月公布了 Performance Max 的 2026 年計畫，包括排除第一方客戶名單、依年齡與性別提供更完整的受眾報表，以及依聯播網拆分的版位報表。<a href="https://digiday.com/media-buying/google-quietly-gives-ground-on-pmax-controls/" rel="noopener" target="_blank">Digiday</a> 在 7 月報導了一項有限的前導測試，讓部分廣告主可以將 Performance Max 排除在搜尋夥伴與多媒體廣告聯播網之外，這兩個流量來源長期以來為買方所詬病。多家代理商表示，他們申請參與卻遭到拒絕。</p><p>更大的改變出現在 10 月。<a href="https://www.searchenginejournal.com/google-ads-introduces-channel-prioritization-and-budget-allocation/592833/" rel="noopener" target="_blank">Search Engine Journal</a> 報導，Google 將在未來幾個月內，於搜尋、購物、Performance Max 和需求開發廣告活動中推出管道優先順序與預算分配功能。廣告主可將各管道標記為高或低優先，並把低優先管道的支出上限設為每日預算的某個比例，甚至可以是零。</p><p>不過，請細看附註。每個管道一開始都是高優先，所以除非有人動手調整，否則什麼都不會改變。Google 把這些上限描述為「盡力而為」，而非硬性限制。而且在 Performance Max 中，搜尋、YouTube、Gmail 等 Google 自有管道是綁在一起的，無法逐一設定優先順序。新的控制項值得歡迎，但應把它們視為需要檢查的預設值，而不是可以理所當然的保證。至於 Meta，在部分廣告主的版位設定上似乎正反其道而行，這讓你自己的排除設定與衡量機制變得更加重要。</p>
+
+<h2 id="how-do-you-know-ai-bought-media-is-incremental">如何確認 AI 採購的媒體帶來了增量？</h2>
+<p>只能靠測試，因為平台自己的報表無法告訴你答案。平台歸因計算的是廣告活動接觸過的轉換，卻無法說明其中有多少本來就會發生；而自動化廣告活動非常擅長找到原本就準備購買的人，尤其是既有客戶與搜尋品牌字的使用者。</p><p>找出答案的成本已經降低。<a href="https://support.google.com/google-ads/answer/16719772?hl=en" rel="noopener" target="_blank">Google</a> 表示，已將增量實驗的最低支出門檻降至 $5,000，過去這個門檻一度超過 $100,000；而且修訂後的統計方法，得出明確結論的機率最多可提高 50%。Meta 也提供自家的成效提升研究；只要你具備設計實驗的分析能力，地理實驗適用於任何管道。</p><p>對企業來說，規則很簡單：把平台回報的廣告投資報酬率視為平台的說法，把設計良好的對照組或地理實驗視為證據。依照排定的時程進行測試，而不是只在結果看起來奇怪時才做，並把結果納入你的行銷組合模型，讓下一輪預算建立在因果數字而非歸因數字之上。我們在<a href="/blog/zh-hant/proving-media-roi-agencies-mmm/">用 MMM 證明媒體投資報酬率的文章</a>中，介紹過如何呈現這類證據。</p>
+
+<h2 id="how-should-an-enterprise-govern-ai-media-buying">企業應如何治理 AI 媒體採購？</h2>
+<p>把演算法當成一家速度極快的供應商：給它清楚的簡報、限制它能碰觸的範圍，並稽核它的工作。一套可行的順序如下：</p><ol><li><strong>寫一份機器真正會讀的簡報。</strong>議定哪些轉換事件算數、各自價值多少、哪些要排除，並以文件記錄。這是策略決策，不是追蹤設定的雜務。</li><li><strong>先設定帳戶層級的防護規則。</strong>品牌安全清單、版位與聯播網排除、客戶名單排除和管道優先順序，都應設在帳戶層級，只有在例外情況下才於廣告活動層級覆寫。</li><li><strong>審查每一個新預設值。</strong>平台推出新的控制項時，指定由誰在什麼期限前檢查設定。像管道優先順序這類選項，上線時都處於最寬鬆的狀態。</li><li><strong>核准素材庫，而不只是核准廣告。</strong>由於系統會自由組合素材，品牌與法務應簽核每一個放進素材庫的標題、圖片與宣稱。</li><li><strong>保留變更紀錄。</strong>記錄目標、預算、訊號與素材的每一次變更，讓成效的變化能追溯到原因，而不是一律怪罪演算法。</li><li><strong>把增量測試排進行事曆。</strong>每季針對每個主要平台至少進行一次對照組或地理實驗，並與財務部門分享結果。</li><li><strong>讓裁判與球員分開。</strong>報告成效時，把你自己的衡量結果與平台數字並列，絕不只呈現平台數字。</li></ol><p>這些都不需要新增團隊，只需要指定負責人。我們在<a href="/blog/zh-hant/agentic-media-human-in-the-loop/">代理式媒體投放中保留人工把關的文章</a>裡，說明了這些核准通常落在哪個環節。</p>
+
+<h2 id="what-should-ai-media-buying-reports-show-leadership">AI 媒體採購報告應該向管理層呈現什麼？</h2>
+<p>三件事，依序如下。第一，增量成效：測試顯示這筆支出實際帶來了什麼，並附上信賴區間。第二，輸入：廣告活動使用了哪些訊號、受眾、排除設定與創意，以及本期有哪些變動。第三，平台回報的成效，並清楚標示其來源。</p><p>這樣的順序會改變對話。只看到平台廣告投資報酬率的管理團隊，會一直追問為什麼不能更高；而能把輸入與成果並排檢視的團隊，則會提出更好的問題：接下來我們應該餵給系統什麼？</p><p>這個問題通常最後會落在創意上。當出價與目標設定都已自動化，訊息幾乎是你與使用相同工具的競爭對手之間僅存的差異。這讓競品創意情報成為一種媒體輸入，而不只是品牌層面的功課。這也是我們打造 <a href="/#platform">Defy 平台</a>的原因之一：追蹤你所在品類正在投放什麼、成效如何，讓你交給機器的素材庫是由市場塑造，而不是靠猜測。</p></div>
+<aside class="insight" aria-label="核心洞察"><div class="eyebrow">核心洞察</div><blockquote>你買的不再是媒體，而是輸入；你要稽核的，是產出。</blockquote><p>當平台把出價、版位與受眾都自動化之後，媒體團隊的工作就轉為替機器寫好簡報，並證明它究竟交出了什麼成果。</p></aside>
+<section class="prop" aria-label="Defy 如何幫助您">
+<div class="ph"><div class="eyebrow">Defy Monitor · Defy MCP · Growth Studio</div><h2>Defy 如何幫助您<span class="sq"></span></h2></div>
+<div class="pb prose"><p>AI 媒體採購把重心放在輸入上，而創意正是競爭對手看得到的那項輸入。Defy 協助企業團隊以整個品類的證據為依據，決定要餵給機器什麼。</p><ul><li><strong>Defy Monitor</strong> 收錄你的品牌、競爭對手與所屬品類的貼文和廣告，並依貼文類型、互動、受眾與敘事加以分類，讓你的素材庫反映市場上真正奏效的內容。</li><li><strong>Defy MCP</strong> 讓媒體與品牌團隊直接在 Claude 中向這些資料提出任何問題，每一條洞察都能連回背後的真實廣告。</li><li><strong>Growth Studio 內部化賦能</strong>協助你的團隊撰寫技能、設定代理並進行培訓，把這套做法建立在你自己的營運模式中。</li><li><strong>Growth Studio 代管服務</strong>將 Defy Monitor 接入你團隊的 Claude，並由真正的策略與創意人員協同作業。</li></ul><p>先盤點你目前 Performance Max 與 Advantage+ 素材庫中，哪些素材有競品證據支持，哪些只是猜測。</p></div>
+<div class="pa"><a data-defy-lead data-loc="article_prop" class="btn btn-r" href="mailto:talktous@defygroup.ai?subject=%E4%BC%81%E6%A5%AD%E7%9A%84%20AI%20%E5%AA%92%E9%AB%94%E6%8E%A1%E8%B3%BC%EF%BC%9A%E5%A6%82%E4%BD%95%E6%8E%8C%E6%8E%A7%E9%80%99%E5%80%8B%E9%BB%91%E7%9B%92%E5%AD%90" onclick="try{gtag('event','contact_click',{location:'article_prop',article:'D76'})}catch(e){}">開始對話</a><a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'article_prop',article:'D76'})}catch(e){}">登入 Defy</a></div>
+</section>
+<section class="faq" aria-label="常見問題"><h2>常見問題</h2><details open><summary>Performance Max 還是黑盒子嗎？</summary><p>沒有以前那麼黑了。Google 現在提供管道成效報表、搜尋字詞報表與廣告活動層級的否定關鍵字，2026 年的計畫還加入了第一方受眾排除、更完整的受眾報表，以及依聯播網拆分的版位報表。不過，你仍然無法稽核每一次競價決策，也無法逐一操控每個 Google 自有管道，因此需要證明成效的企業，仍必須仰賴對照組或地理實驗等獨立衡量方式。</p></details><details><summary>我們該關閉 Advantage+，回到手動廣告活動嗎？</summary><p>通常不需要。自動化廣告活動之所以常有不錯的表現，是因為它能讀取比人類更多的訊號，而且 Meta 本來就在移除部分手動選項。更好的做法是保留自動化，但收緊它的學習來源：更乾淨的轉換價值、經過審查的素材庫，以及客戶排除名單。接著先進行成效提升測試，確認這筆支出是否真的帶來增量，再決定它值得分配多少預算。</p></details><details><summary>在 AI 媒體採購中，最需要掌控的輸入是什麼？</summary><p>轉換訊號。自動出價會朝你回報的事件與價值優化，所以如果每個潛在客戶或每筆銷售都被視為等值，系統就會去追最便宜的那些。改為回傳合格的銷售管道、毛利或顧客價值，而不是原始表單填寫數或總營收，就能改變系統尋找的對象。這是一項策略決策，應由行銷、財務與數據分析部門共同議定。</p></details><details><summary>企業應該多久進行一次增量測試？</summary><p>經驗法則是：每季針對每個主要平台至少進行一次對照組或地理實驗，此外每當你更改轉換訊號或大幅調整預算時，也要加做一次測試。Google 表示其增量實驗的最低支出門檻已降至 $5,000，成本已不再像過去那樣構成障礙。請事先排定測試時程，避免只有在結果看起來異常時才去做。</p></details><details><summary>誰應該負責 AI 媒體採購的治理？</summary><p>應依槓桿分工，並由一位主責人負總責。數據分析負責轉換訊號與衡量設計，品牌與法務簽核素材庫，媒體團隊負責帳戶層級的防護規則與平台設定，財務則議定目標值。由一位媒體主管或行銷營運主管掌管變更紀錄，並向管理層報告增量成效。</p></details><details><summary>現在可以把多媒體廣告聯播網排除在 Performance Max 之外嗎？</summary><p>部分可以。Digiday 在 2026 年 7 月報導，Google 正與少數廣告主前導測試排除搜尋夥伴與多媒體廣告聯播網的選項。10 月，Google 宣布推出管道優先順序控制項，讓廣告主可將多媒體廣告設為低優先並限制其預算占比，不過這些上限只是盡力而為，而且在 Performance Max 中，Google 自有管道仍被綁在一起。</p></details></section>
+<section class="srcs"><h2>參考來源</h2><ol><li><a href="https://www.nasdaq.com/articles/meta-platforms-q2-earnings-call-highlights" rel="noopener" target="_blank">Meta Platforms Q2 Earnings Call Highlights</a> — Nasdaq (MarketBeat), 2026-07-29</li><li><a href="https://ppc.land/some-meta-advertisers-lose-placement-controls-with-bid-cuts-capped-at-90/" rel="noopener" target="_blank">Some Meta advertisers lose placement controls, with bid cuts capped at 90%</a> — PPC Land, 2026-08-26</li><li><a href="https://business.google.com/us/accelerate/resources/articles/new-performance-max-steering-and-reporting-updates-coming-in-2026" rel="noopener" target="_blank">New Performance Max steering and reporting updates coming in 2026</a> — Google, 2026-01-09</li><li><a href="https://digiday.com/media-buying/google-quietly-gives-ground-on-pmax-controls/" rel="noopener" target="_blank">Google quietly gives ground on PMax controls</a> — Digiday, 2026-07-24</li><li><a href="https://www.searchenginejournal.com/google-ads-introduces-channel-prioritization-and-budget-allocation/592833/" rel="noopener" target="_blank">Google Ads Introduces Channel Prioritization And Budget Allocation</a> — Search Engine Journal, 2026-10-14</li><li><a href="https://support.google.com/google-ads/answer/16719772?hl=en" rel="noopener" target="_blank">Strengthen media measurement and ROI clarity with incrementality testing improvements</a> — Google Ads Help, 2025-11-11</li></ol></section>
+<p class="note"><b>我們為什麼寫這篇</b>Google 在 2026 年 10 月宣布推出管道優先順序與預算分配控制項，就在 Meta 表示 Advantage+ 年化營收突破 750 億美元的幾個月後。企業團隊不斷問我們：他們實際上還剩下多少掌控權？</p>
+</div>
+<aside class="side"><div class="side-in">
+<nav class="toc" aria-label="本頁目錄"><h4>本頁目錄</h4><a href="#what-does-ai-media-buying-actually-decide-for-you-now">AI 媒體採購現在究竟替你決定了什麼？</a><a href="#which-levers-do-you-still-control-in-performance-max-and-adv">在 Performance Max 和 Advantage+ 中，你還能掌控哪些槓桿？</a><a href="#are-google-and-meta-giving-advertisers-more-control-back">Google 和 Meta 是否正把更多掌控權還給廣告主？</a><a href="#how-do-you-know-ai-bought-media-is-incremental">如何確認 AI 採購的媒體帶來了增量？</a><a href="#how-should-an-enterprise-govern-ai-media-buying">企業應如何治理 AI 媒體採購？</a><a href="#what-should-ai-media-buying-reports-show-leadership">AI 媒體採購報告應該向管理層呈現什麼？</a></nav>
+<div class="side-cta"><h4>Defy</h4><p>準備好以小博大了嗎？</p><a data-defy-lead data-loc="article_side" class="btn btn-r" href="mailto:talktous@defygroup.ai">開始對話</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener">登入 Defy</a></div>
+</div></aside>
+</div>
+</article>
+<section class="related"><div class="wrap"><h2>更多洞察<span class="sq"></span></h2>
+<div class="grid"><a class="card" href="/blog/zh-hant/ai-transformation-marketing-roles-skills/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d78-768.webp"><img src="/assets/blog/hero/d78.jpg" alt="黑白照片：一把舊木梯靠在刷白的牆上，最下面幾階不見了，旁邊地上有一塊紅色的小方磚。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">企業級 AI</div><h3>行銷部門的 AI 轉型：職務、技能與新的組織架構</h3><p>AI 轉型如何改變行銷職務：基層工作縮減、建置者與核准者、真正重要的技能，以及能落地的技能培訓。</p><div class="meta"><span>6 分鐘閱讀</span></div></div></a><a class="card" href="/blog/zh-hant/marketing-mix-modelling-ai-era/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d74-768.webp"><img src="/assets/blog/hero/d74.jpg" alt="黑白照片：木桌上放著一台老式天平，旁邊散落著小黃銅砝碼，其中一個砝碼被一塊紅色方形小積木取代。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">企業級 AI</div><h3>AI 時代的行銷組合模型：點擊消失後，該如何衡量</h3><p>點擊消失之際，行銷組合模型重回主流。如何把開源 MMM、增量測試和 AI 整合成一套系統。</p><div class="meta"><span>7 分鐘閱讀</span></div></div></a><a class="card" href="/blog/zh-hant/ai-personalization-at-scale-trust/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d72-768.webp"><img src="/assets/blog/hero/d72.jpg" alt="黑白照片：裁縫工作檯上放著捲尺、裁縫粉片和紙型，還有一小塊紅色方形布料樣本。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">企業級 AI</div><h3>大規模推動 AI 個人化，又不失去顧客的信任</h3><p>企業行銷人員如何運用第一方資料、同意機制、清楚的防護規則和信任指標擴大 AI 個人化，又不疏遠顧客。</p><div class="meta"><span>7 分鐘閱讀</span></div></div></a></div>
+<a class="btn btn-o" href="/blog/zh-hant/">← 返回洞察首頁</a><div style="height:60px"></div>
+</div></section>
+</main>
+<section class="cta" aria-label="Contact">
+<h2>準備好以小博大了嗎？</h2>
+<p>來看看大型廣告集團秘而不宣的智慧體系。不推銷——只聊聊。</p>
+<div class="row"><a data-defy-lead data-loc="blog_cta" class="btn btn-w" href="mailto:talktous@defygroup.ai" onclick="try{gtag('event','contact_click',{location:'blog_cta'})}catch(e){}">開始對話</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_cta'})}catch(e){}">登入 Defy</a></div>
+</section>
+<footer class="df">
+<div class="wrap">
+<div class="df-grid">
+<div><img src="/assets/img/defy-logo-white.svg" alt="Defy" width="104" height="45"><p>The insight &amp; automation platform for agencies that punch above their weight.</p></div>
+<div><h4>Defy</h4><a href="/#main">首頁</a><a href="/#platform">平臺</a><a href="/#clients">客戶</a><a href="/#team">團隊</a></div>
+<div class="df-langs"><h4>洞察</h4><a href="/blog/" hreflang="en">English</a><a href="/blog/fr/" hreflang="fr">Français</a><a href="/blog/de/" hreflang="de">Deutsch</a><a href="/blog/es/" hreflang="es">Español</a><a href="/blog/pt/" hreflang="pt-BR">Português</a><a href="/blog/it/" hreflang="it">Italiano</a><a href="/blog/nl/" hreflang="nl">Nederlands</a><a href="/blog/pl/" hreflang="pl">Polski</a><a href="/blog/zh/" hreflang="zh-Hans">简体中文</a><a href="/blog/zh-hant/" hreflang="zh-Hant">繁體中文</a><a href="/blog/ja/" hreflang="ja">日本語</a><a href="/blog/ko/" hreflang="ko">한국어</a><a href="/blog/hi/" hreflang="hi">हिन्दी</a><a href="/blog/id/" hreflang="id">Bahasa Indonesia</a><a href="/blog/vi/" hreflang="vi">Tiếng Việt</a><a href="/blog/th/" hreflang="th">ไทย</a></div>
+<div><h4>聯絡</h4><a href="mailto:talktous@defygroup.ai">talktous@defygroup.ai</a><a href="https://cloud.defygroup.ai" rel="noopener">登入</a><a href="/llms.txt">llms.txt</a><a href="/blog/feed.xml">RSS</a></div>
+</div>
+<div class="df-bot"><span>© 2026 Defy Group Limited. 保留所有權利。</span><span>defygroup.ai</span></div>
+</div>
+</footer>
+<script id="lsw-js">document.addEventListener("click",function(e){document.querySelectorAll("details.lsw[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open")})});document.addEventListener("keydown",function(e){if(e.key==="Escape")document.querySelectorAll("details.lsw[open]").forEach(function(d){d.removeAttribute("open");d.querySelector("summary").focus()})});</script>
+<script src="/assets/js/defy-contact.js" defer></script>
+</body>
+</html>

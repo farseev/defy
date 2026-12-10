@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>零點擊搜尋：解讀 Search Console 的 AI 點擊 | Defy</title>
+<meta name="description" content="Search Console 現已顯示 AI Overviews 與 AI Mode 的點擊與點閱率。在零點擊搜尋時代如何解讀數據，並向董事會報告。">
+<link rel="canonical" href="https://defygroup.ai/blog/zh-hant/ai-overviews-zero-click-search-console/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Dr. C. Daniel Onishchenko">
+<meta name="theme-color" content="#0a0a0a">
+<meta name="keywords" content="零點擊搜尋, AI Overviews SEO, AI Mode, Search Console AI 點擊, 自然搜尋點閱率, 生成式 AI 成效報表, SEO 報告">
+<link rel="alternate" hreflang="en" href="https://defygroup.ai/blog/ai-overviews-zero-click-search-console/">
+<link rel="alternate" hreflang="fr" href="https://defygroup.ai/blog/fr/ai-overviews-zero-click-search-console/">
+<link rel="alternate" hreflang="de" href="https://defygroup.ai/blog/de/ai-overviews-zero-click-search-console/">
+<link rel="alternate" hreflang="es" href="https://defygroup.ai/blog/es/ai-overviews-zero-click-search-console/">
+<link rel="alternate" hreflang="pt-BR" href="https://defygroup.ai/blog/pt/ai-overviews-zero-click-search-console/">
+<link rel="alternate" hreflang="it" href="https://defygroup.ai/blog/it/ai-overviews-zero-click-search-console/">
+<link rel="alternate" hreflang="nl" href="https://defygroup.ai/blog/nl/ai-overviews-zero-click-search-console/">
+<link rel="alternate" hreflang="pl" href="https://defygroup.ai/blog/pl/ai-overviews-zero-click-search-console/">
+<link rel="alternate" hreflang="zh-Hans" href="https://defygroup.ai/blog/zh/ai-overviews-zero-click-search-console/">
+<link rel="alternate" hreflang="zh-Hant" href="https://defygroup.ai/blog/zh-hant/ai-overviews-zero-click-search-console/">
+<link rel="alternate" hreflang="ja" href="https://defygroup.ai/blog/ja/ai-overviews-zero-click-search-console/">
+<link rel="alternate" hreflang="ko" href="https://defygroup.ai/blog/ko/ai-overviews-zero-click-search-console/">
+<link rel="alternate" hreflang="hi" href="https://defygroup.ai/blog/hi/ai-overviews-zero-click-search-console/">
+<link rel="alternate" hreflang="id" href="https://defygroup.ai/blog/id/ai-overviews-zero-click-search-console/">
+<link rel="alternate" hreflang="vi" href="https://defygroup.ai/blog/vi/ai-overviews-zero-click-search-console/">
+<link rel="alternate" hreflang="th" href="https://defygroup.ai/blog/th/ai-overviews-zero-click-search-console/">
+<link rel="alternate" hreflang="x-default" href="https://defygroup.ai/blog/ai-overviews-zero-click-search-console/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Defy">
+<meta property="og:url" content="https://defygroup.ai/blog/zh-hant/ai-overviews-zero-click-search-console/">
+<meta property="og:title" content="零點擊搜尋：企業團隊該如何解讀 AI Overviews 與 AI Mode 的點擊數據">
+<meta property="og:description" content="Search Console 現已顯示 AI Overviews 與 AI Mode 的點擊與點閱率。在零點擊搜尋時代如何解讀數據，並向董事會報告。">
+<meta property="og:image" content="https://defygroup.ai/assets/blog/og/d90-zh-hant.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="零點擊搜尋：企業團隊該如何解讀 AI Overviews 與 AI Mode 的點擊數據">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="nl_NL">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:locale:alternate" content="th_TH">
+<meta property="article:published_time" content="2026-12-11T08:30:00+08:00">
+<meta property="article:modified_time" content="2026-12-11T08:30:00+08:00">
+<meta property="article:author" content="https://www.linkedin.com/in/kairos-labs/">
+<meta property="article:section" content="企業級 AI">
+<meta property="article:tag" content="搜尋">
+<meta property="article:tag" content="AI Overviews">
+<meta property="article:tag" content="成效衡量">
+<meta property="article:tag" content="Search Console">
+<meta property="article:tag" content="企業級 AI">
+<meta property="article:publisher" content="https://defygroup.ai/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="零點擊搜尋：企業團隊該如何解讀 AI Overviews 與 AI Mode 的點擊數據">
+<meta name="twitter:description" content="Search Console 現已顯示 AI Overviews 與 AI Mode 的點擊與點閱率。在零點擊搜尋時代如何解讀數據，並向董事會報告。">
+<meta name="twitter:image" content="https://defygroup.ai/assets/blog/og/d90-zh-hant.jpg">
+<meta name="twitter:image:alt" content="零點擊搜尋：企業團隊該如何解讀 AI Overviews 與 AI Mode 的點擊數據">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Defy Journal" href="/blog/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Defy 洞察" href="/blog/zh-hant/feed.xml">
+<link rel="alternate" type="text/plain" title="LLM index" href="/llms.txt">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LPDJLDH8ZT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LPDJLDH8ZT');
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,800;0,900;1,400;1,900&amp;family=DM+Sans:wght@400;500;700&amp;display=swap&amp;family=Noto+Sans+TC:wght@400;500;700&amp;family=Noto+Serif+TC:wght@700;900" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/defy-blog.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://defygroup.ai/blog/zh-hant/ai-overviews-zero-click-search-console/#article","url":"https://defygroup.ai/blog/zh-hant/ai-overviews-zero-click-search-console/","mainEntityOfPage":"https://defygroup.ai/blog/zh-hant/ai-overviews-zero-click-search-console/","headline":"零點擊搜尋：企業團隊該如何解讀 AI Overviews 與 AI Mode 的點擊數據","alternativeHeadline":"零點擊搜尋：解讀 Search Console 的 AI 點擊","description":"Search Console 現已顯示 AI Overviews 與 AI Mode 的點擊與點閱率。在零點擊搜尋時代如何解讀數據，並向董事會報告。","abstract":"把新的 AI 點擊數與點閱率視為既有搜尋流量中的一個切片，而不是額外的流量，並依主題搭配曝光次數與曝光占比一起解讀。Google 把 AI Overviews 與 AI Mode 合併計算，並以查詢群組取代個別查詢，所以這些數據適合用來看趨勢與主題涵蓋度，而不是設定關鍵字層級的目標。向董事會報告時，把 AI 能見度、AI 點閱率與商業成果並列呈現，並以現在設定的基準作為對照。","image":["https://defygroup.ai/assets/blog/og/d90-zh-hant.jpg","https://defygroup.ai/assets/blog/hero/d90.jpg"],"datePublished":"2026-12-11T08:30:00+08:00","dateModified":"2026-12-11T08:30:00+08:00","inLanguage":"zh-Hant","author":{"@type":"Person","name":"Dr. C. Daniel Onishchenko","jobTitle":"Defy 研究與資料科學負責人","url":"https://www.linkedin.com/in/kairos-labs/","sameAs":["https://www.linkedin.com/in/kairos-labs/"],"worksFor":{"@type":"Organization","@id":"https://defygroup.ai/#org","name":"Defy"}},"publisher":{"@type":"Organization","@id":"https://defygroup.ai/#org","name":"Defy","legalName":"Defy Group Limited","url":"https://defygroup.ai/","logo":{"@type":"ImageObject","url":"https://defygroup.ai/apple-touch-icon.png","width":180,"height":180}},"articleSection":"企業級 AI","keywords":"零點擊搜尋, AI Overviews SEO, AI Mode, Search Console AI 點擊, 自然搜尋點閱率, 生成式 AI 成效報表, SEO 報告","wordCount":1668,"timeRequired":"PT6M","isPartOf":{"@type":"Blog","@id":"https://defygroup.ai/blog/zh-hant/#blog","name":"Defy — Defy 洞察"},"about":[{"@type":"Thing","name":"搜尋"},{"@type":"Thing","name":"AI Overviews"},{"@type":"Thing","name":"成效衡量"},{"@type":"Thing","name":"Search Console"},{"@type":"Thing","name":"企業級 AI"}],"citation":[{"@type":"CreativeWork","name":"Deeper insights into your Search generative AI and property group performance in Search Console","url":"https://developers.google.com/search/blog/2026/12/search-generative-ai-insights","datePublished":"2026-12-01","publisher":{"@type":"Organization","name":"Google Search Central"}},{"@type":"CreativeWork","name":"Google now shows websites how many clicks its AI answers send","url":"https://ppc.land/google-now-shows-websites-how-many-clicks-its-ai-answers-send/","datePublished":"2026-12-01","publisher":{"@type":"Organization","name":"PPC Land"}},{"@type":"CreativeWork","name":"Introducing Search Generative AI performance reports in Search Console","url":"https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports","datePublished":"2026-06-03","publisher":{"@type":"Organization","name":"Google Search Central"}},{"@type":"CreativeWork","name":"In 2026, Less than One Third of Google Searches Still Send a Click","url":"https://sparktoro.com/blog/in-2026-less-than-one-third-of-google-searches-still-send-a-click/","datePublished":"2026-06-08","publisher":{"@type":"Organization","name":"SparkToro"}},{"@type":"CreativeWork","name":"AIO Impact on Google CTR: 2026 Update","url":"https://www.seerinteractive.com/insights/aio-impact-on-google-ctr-2026-update","datePublished":"2026-04-24","publisher":{"@type":"Organization","name":"Seer Interactive"}}],"speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer-box",".takeaways"]},"translationOfWork":{"@id":"https://defygroup.ai/blog/ai-overviews-zero-click-search-console/#article"},"audience":{"@type":"BusinessAudience","audienceType":"Enterprise marketing teams"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"zh-Hant","mainEntity":[{"@type":"Question","name":"Search Console 會顯示來自 AI Overviews 的點擊嗎？","acceptedAnswer":{"@type":"Answer","text":"會。自 2026 年 12 月 1 日起，Search Console 的生成式 AI 成效報表在曝光次數之外，也納入點擊數與平均點閱率，涵蓋搜尋中的 AI Overviews 與 AI Mode，以及 Discover 中的生成式 AI 功能。這些數據可以依網頁、國家、裝置與日期篩選，方式與主要成效報表相同。"}},{"@type":"Question","name":"我可以在 Search Console 中分別查看 AI Overviews 與 AI Mode 嗎？","acceptedAnswer":{"@type":"Answer","text":"目前不行。搜尋結果的生成式 AI 報表把 AI Overviews 與 AI Mode 合併計算，而對 Google 公告的報導也指出這兩個介面並未分開。如果你需要分別了解它們，就得依靠自己對優先查詢的測試與第三方工具。"}},{"@type":"Question","name":"AI 點擊包含在我平常的 Search Console 點擊數中嗎？","acceptedAnswer":{"@type":"Answer","text":"是的。Google 表示，生成式 AI 功能的數據已包含在整體成效報表中，而生成式 AI 報表只是把這個切片獨立出來，讓你能單獨查看。把 AI 點擊加進自然點擊總數會造成重複計算，所以請改以搜尋流量占比的方式報告。"}},{"@type":"Question","name":"什麼是零點擊搜尋？","acceptedAnswer":{"@type":"Answer","text":"零點擊搜尋是指使用者在沒有造訪任何網站的情況下就結束的搜尋，因為答案已經出現在搜尋結果頁或 AI 摘要中。SparkToro 根據 Similarweb 數據估計，2026 年初美國有 68% 的 Google 搜尋以這種方式結束，高於 2024 年的約 60%。"}},{"@type":"Question","name":"為什麼我在 Search Console 中看不到個別的 AI 查詢？","acceptedAnswer":{"@type":"Answer","text":"Google 表示，AI 搜尋往往冗長、具對話性且獨一無二，顯示個別查詢會與其隱私標準衝突。因此，「深入分析」報表會把相似的查詢歸為主題，並顯示你在各群組的曝光次數與曝光占比。占比以 20 個百分點為一級顯示，而且只針對曝光超過 100 次的群組。"}},{"@type":"Question","name":"AI Overviews 會降低自然搜尋點閱率嗎？","acceptedAnswer":{"@type":"Answer","text":"研究顯示往往會。Seer Interactive 分析 53 個品牌後發現，2026 年 2 月，出現 AI Overview 的查詢自然點閱率為 2.36%，沒有出現的則為 3.82%。在摘要中被引用的品牌，點閱率高於未被引用的品牌，所以被引用仍然很重要。"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Defy","item":"https://defygroup.ai/"},{"@type":"ListItem","position":2,"name":"洞察","item":"https://defygroup.ai/blog/zh-hant/"},{"@type":"ListItem","position":3,"name":"零點擊搜尋：企業團隊該如何解讀 AI Overviews 與 AI Mode 的點擊數據","item":"https://defygroup.ai/blog/zh-hant/ai-overviews-zero-click-search-console/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">本頁目錄</a>
+<header class="dh">
+<div class="wrap dh-in">
+<a class="dh-logo" href="/#main" aria-label="Defy — 首頁"><img src="/assets/img/defy-logo-black.svg" alt="Defy" width="86" height="37"></a>
+<nav class="dh-nav" aria-label="Primary">
+<a href="/#main">首頁</a>
+<a href="/#platform">平臺</a>
+<a href="/#clients">客戶</a>
+<a href="/#team">團隊</a>
+<a href="/blog/zh-hant/" class="on">洞察</a>
+</nav>
+<div class="dh-r">
+<a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_header'})}catch(e){}">登入</a>
+<a data-defy-book data-loc="blog_header" class="btn btn-r" href="https://calendly.com/harry-defygroup/30min" target="_blank" rel="noopener" onclick="try{gtag('event','contact_click',{location:'blog_header'})}catch(e){}">預約演示</a>
+<button class="menu" aria-label="Menu" aria-expanded="false" onclick="var n=document.querySelector('.dh-nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">☰</button>
+</div>
+</div>
+</header>
+<main id="main">
+<article class="wrap" itemscope itemtype="https://schema.org/BlogPosting">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/#main">首頁</a><span>/</span><a href="/blog/zh-hant/">洞察</a><span>/</span><span>企業級 AI</span></nav>
+<header class="a-head">
+<div class="eyebrow">企業級 AI</div>
+<h1 itemprop="headline">零點擊搜尋：企業團隊該如何解讀 AI Overviews 與 AI Mode 的點擊數據<span class="sq"></span></h1>
+<p class="dek" itemprop="description">Google 終於在 Search Console 的生成式 AI 報表中加入點擊數與點閱率。這些數字很有用，卻也容易被誤讀，而且它們改變了企業 SEO 報告應該呈現的內容。</p>
+<div class="a-meta">
+<span itemprop="author" itemscope itemtype="https://schema.org/Person"><b><a href="https://www.linkedin.com/in/kairos-labs/" rel="author noopener" target="_blank" itemprop="url"><span itemprop="name">Dr. C. Daniel Onishchenko</span></a></b> · <span itemprop="jobTitle">Defy 研究與資料科學負責人</span></span>
+<span>釋出於 <time datetime="2026-12-11T08:30:00+08:00" itemprop="datePublished">2026年12月11日</time></span>
+<span>6 分鐘閱讀</span>
+<span class="langs"><details class="lsw"><summary aria-label="語言: 繁體中文"><svg class="lsw-g" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span>繁體中文</span></summary><div class="lsw-p"><div class="lsw-h">其他語言版本</div><a href="/blog/ai-overviews-zero-click-search-console/" hreflang="en" lang="en">English</a><a href="/blog/fr/ai-overviews-zero-click-search-console/" hreflang="fr" lang="fr">Français</a><a href="/blog/de/ai-overviews-zero-click-search-console/" hreflang="de" lang="de">Deutsch</a><a href="/blog/es/ai-overviews-zero-click-search-console/" hreflang="es" lang="es">Español</a><a href="/blog/pt/ai-overviews-zero-click-search-console/" hreflang="pt-BR" lang="pt-BR">Português</a><a href="/blog/it/ai-overviews-zero-click-search-console/" hreflang="it" lang="it">Italiano</a><a href="/blog/nl/ai-overviews-zero-click-search-console/" hreflang="nl" lang="nl">Nederlands</a><a href="/blog/pl/ai-overviews-zero-click-search-console/" hreflang="pl" lang="pl">Polski</a><a href="/blog/zh/ai-overviews-zero-click-search-console/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="/blog/zh-hant/ai-overviews-zero-click-search-console/" hreflang="zh-Hant" lang="zh-Hant" aria-current="true">繁體中文</a><a href="/blog/ja/ai-overviews-zero-click-search-console/" hreflang="ja" lang="ja">日本語</a><a href="/blog/ko/ai-overviews-zero-click-search-console/" hreflang="ko" lang="ko">한국어</a><a href="/blog/hi/ai-overviews-zero-click-search-console/" hreflang="hi" lang="hi">हिन्दी</a><a href="/blog/id/ai-overviews-zero-click-search-console/" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/blog/vi/ai-overviews-zero-click-search-console/" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/blog/th/ai-overviews-zero-click-search-console/" hreflang="th" lang="th">ไทย</a></div></details></span>
+</div>
+</header>
+<figure class="hero-fig"><picture><source type="image/webp" srcset="/assets/blog/hero/d90-768.webp 768w, /assets/blog/hero/d90-1536.webp 1536w" sizes="(max-width:1300px) 100vw, 1176px"><img src="/assets/blog/hero/d90.jpg" alt="黑白照片：夜裡一扇安靜的商店櫥窗，一名路人的剪影從窗前走過，櫥窗內立著一張紅色小方卡。" width="1536" height="1024" fetchpriority="high" itemprop="image"></picture></figure>
+<div class="layout">
+<div class="col">
+<section class="qbox answer-box" aria-label="這篇文章回答的問題">
+<div class="eyebrow">這篇文章回答的問題</div>
+<p class="q">“在零點擊搜尋日益普遍的情況下，我們該如何解讀 Search Console 中新的 AI Overviews 與 AI Mode 點擊數據，並向董事會報告？”</p>
+<p class="ans"><b>簡短回答</b>把新的 AI 點擊數與點閱率視為既有搜尋流量中的一個切片，而不是額外的流量，並依主題搭配曝光次數與曝光占比一起解讀。Google 把 AI Overviews 與 AI Mode 合併計算，並以查詢群組取代個別查詢，所以這些數據適合用來看趨勢與主題涵蓋度，而不是設定關鍵字層級的目標。向董事會報告時，把 AI 能見度、AI 點閱率與商業成果並列呈現，並以現在設定的基準作為對照。</p>
+</section>
+<section class="kt takeaways"><h2>要點速覽</h2><ul><li>自 2026 年 12 月 1 日起，Google Search Console 的生成式 AI 報表會顯示來自搜尋與 Discover 中 AI 功能的點擊數與平均點閱率，而不只是曝光次數。</li><li>Google 表示 AI 功能的數據已包含在主要的成效報表中，因此 AI 點擊是你搜尋流量的一部分，而不是額外增加的流量。</li><li>SparkToro 根據 Similarweb 數據發現，2026 年初美國有 68% 的 Google 搜尋沒有產生任何點擊，高於 2024 年的約 60%。</li><li>AI Overviews 與 AI Mode 合併回報，個別 AI 查詢則以查詢群組取代，因此這些數據適合做趨勢與主題分析，而不是設定關鍵字目標。</li><li>企業 SEO 報告現在應把 AI 能見度、AI 點閱率與商業成果分開呈現，並以最初幾週的數據建立基準。</li></ul></section>
+<div class="prose" itemprop="articleBody"><p>兩年來，企業 SEO 團隊在爭論零點擊搜尋時，就像一隻手被綁在背後。他們看得到某些查詢的自然點擊在下滑，但 Google 從未直接讓他們看到 AI 答案帶來了多少流量。12 月 1 日，情況改變了。<a href="https://developers.google.com/search/blog/2026/12/search-generative-ai-insights" rel="noopener" target="_blank">Google</a> 在 Search Console 的生成式 AI 成效報表中加入了點擊數與平均點閱率，涵蓋搜尋中的 AI Overviews 與 AI Mode，以及 Discover 中的 AI 功能。</p><p>對多數組織而言，這是第一個關於 AI 點擊的官方數字。這讓它很有價值，也讓它很容易被誤用。以下說明如何解讀它、它遺漏了什麼，以及如何把它轉化為董事會能據以行動的資訊。</p>
+
+<h2 id="what-did-google-add-to-search-console-for-ai-overviews-and-a">Google 為 AI Overviews 與 AI Mode 在 Search Console 中新增了什麼？</h2>
+<p>12 月的更新，是以 Google 在 6 月首度推出的報表為基礎。那些早期的<a href="https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports" rel="noopener" target="_blank">生成式 AI 成效報表</a>只顯示曝光次數，可依網頁、國家、裝置與日期細分，並於 8 月 31 日開放給所有網站。12 月的版本新增了四項內容：</p><ul><li><strong>AI 點擊數與點閱率。</strong>搜尋與 Discover 的生成式 AI 報表中，總點擊數與平均點閱率現在與曝光次數並列，並提供與主要成效報表相同的切換與篩選功能。</li><li><strong>AI 查詢群組與曝光占比。</strong>「深入分析」報表中新增一張資訊卡，把相似的 AI 查詢歸為熱門、上升與下降群組，並顯示你在各群組的曝光占比。此功能正逐步推出。</li><li><strong>平台資源。</strong>經驗證的 YouTube、Instagram、TikTok 與 X 資源，也能取得同樣的 AI 報表。</li><li><strong>資源群組。</strong>相關的網站與社群資源可以合併檢視，在同一份總覽中呈現搜尋總流量與 AI 成效。這項功能同樣先推出給部分使用者。</li></ul><p>Google 表示，由於許多 AI 查詢都是獨一無二的，揭露個別查詢會違反其隱私標準，因此無法提供。查詢群組就是它的替代方案。</p>
+
+<h2 id="how-big-is-zero-click-search-for-enterprise-sites-now">如今零點擊搜尋對企業網站的影響有多大？</h2>
+<p>大到足以改變評斷 SEO 的方式。<a href="https://sparktoro.com/blog/in-2026-less-than-one-third-of-google-searches-still-send-a-click/" rel="noopener" target="_blank">SparkToro</a> 根據 Similarweb 的樣本數據估計，2026 年 1 月至 4 月，美國有 68% 的 Google 搜尋沒有點擊任何網站，高於 2024 年的約 60%。同一期間，帶來任何點擊的搜尋減少了將近四分之一。</p><p>AI Overviews 是其中的一環。<a href="https://www.seerinteractive.com/insights/aio-impact-on-google-ctr-2026-update" rel="noopener" target="_blank">Seer Interactive</a> 分析了 53 個品牌、550 萬筆查詢，發現 2026 年 2 月，出現 AI Overview 的查詢自然點閱率為 2.36%，沒有出現的則為 3.82%。在摘要中被引用有幫助：2025 年 12 月，在 AI Overview 中被引用的品牌自然點閱率為 0.95%，未被引用的則為 0.55%。</p><p>就數量而言，AI Mode 目前的影響較小。SparkToro 估計它在 2026 年初占搜尋量的 0.34%。它的重要性在於另一個原因：AI Mode 的答案往往更長、更具對話性，所以你的品牌是否出現在其中，取決於主題涵蓋度，而不是排名位置。</p><p>綜合來看，「曝光越多，最終點擊就越多」這個舊假設，對愈來愈多的查詢已不再成立。</p>
+
+<h2 id="how-should-we-read-ai-clicks-and-ctr-in-search-console">我們應該如何解讀 Search Console 中的 AI 點擊數與點閱率？</h2>
+<p>以下四點能讓你省下許多令人困惑的董事會簡報。</p><p><strong>AI 點擊不是額外的流量。</strong>Google 在 6 月的文章中表示，AI 功能的數據已包含在整體成效報表中。新的檢視只是把你既有搜尋點擊中的一個切片獨立出來；把它加進自然搜尋總數，就會重複計算。</p><p><strong>AI Overviews 與 AI Mode 是合併計算的。</strong>根據 <a href="https://ppc.land/google-now-shows-websites-how-many-clicks-its-ai-answers-send/" rel="noopener" target="_blank">PPC Land</a> 對 Google 公告與教學影片的整理，報表並未區分這兩個介面。你目前還無法說出某項變化分別有多少來自哪一個。</p><p><strong>曝光代表連結確實出現在螢幕上。</strong>PPC Land 報導，根據 Google 的影片，搜尋曝光只有在連結實際顯示時才會計算，而這可能需要使用者展開某個區塊。因此，AI 點閱率無法與傳統藍色連結的點閱率直接比較。</p><p><strong>看主題，而不是關鍵字。</strong>查詢群組，以及以 20 個百分點為一級的曝光占比（只對曝光超過 100 次的群組顯示），是為了發現主題趨勢而設計的。它們無法支撐關鍵字層級的目標，而且表格上限為 1,000 列，所以大型網站應定期匯出，並依網頁類型與區塊觀察模式。</p>
+
+<h2 id="what-can-the-ai-performance-report-tell-you-and-what-cant-it">AI 成效報表能告訴你什麼、又不能告訴你什麼？</h2>
+<p>向利害關係人說明時，一個簡單的方式是把每項指標與其限制並列。</p><div class="tw"><table><thead><tr><th>指標</th><th>它告訴你什麼</th><th>它無法告訴你什麼</th><th>最佳用途</th></tr></thead><tbody><tr><td>AI 曝光次數</td><td>你的網頁出現在 AI 功能中的頻率</td><td>人們是否讀了答案中屬於你的部分</td><td>依網頁類型與市場追蹤能見度趨勢</td></tr><tr><td>AI 點擊數</td><td>從 AI 功能開始的造訪</td><td>是哪個介面（AI Overview 或 AI Mode）帶來的</td><td>經由 AI 進站的搜尋流量占比</td></tr><tr><td>AI 點閱率</td><td>點擊數占 AI 曝光次數的比例</td><td>與傳統自然點閱率的同基準比較</td><td>找出被引用時能贏得點擊的網頁</td></tr><tr><td>查詢群組</td><td>你出現在 AI 答案中的主題</td><td>個別查詢或確切措辭</td><td>內容規劃與缺口分析</td></tr><tr><td>曝光占比</td><td>你在某主題 AI 答案中的出現程度（分級顯示）</td><td>競爭對手的占比或精確百分比</td><td>追蹤優先主題的涵蓋度</td></tr><tr><td>資源群組</td><td>網站與社群合併的搜尋與 AI 成效</td><td>轉換或營收</td><td>給管理層的品牌層級視角</td></tr></tbody></table></div><p>這些列沒有一列提到營收。營收仍然必須來自你的分析工具與 CRM。</p>
+
+<h2 id="how-does-zero-click-search-change-enterprise-seo-measurement">零點擊搜尋如何改變企業 SEO 的衡量方式？</h2>
+<p>它把成功的單位從點擊轉移到答案。在大多數搜尋都在 Google 上結束的世界裡，企業需要知道三件不同的事：在它關心的主題中，它是否出現在 AI 答案裡；這種出現是否帶來造訪；以及這些造訪是否對業務有所貢獻。</p><p>這對營運模式有實質影響。內容、SEO、社群與品牌團隊如今共享同一個成果，因為資源群組把品牌的網站與它在 YouTube 或 Instagram 上的經營放進同一個 AI 檢視中。報告也必須跟上，而過去各管道各自一個儀表板的習慣會成為阻礙。我們在<a href="/blog/zh-hant/measure-cross-platform-engagement-agencies/">跨平台衡量互動</a>一文中有更詳細的說明。</p><p>它也需要治理。一次決定哪些數字是官方數字、誰負責定義，以及多久重設一次基準。否則每個團隊都會挑選讓自己的工作看起來最好的 AI 指標，而董事會就會收到同一個故事的五個版本。結論應該能追溯到底層資料，這一點我們在<a href="/blog/zh-hant/ai-data-analysis-verifiable-conclusions/">可驗證的 AI 分析</a>一文中有所討論。</p>
+
+<h2 id="how-should-we-report-ai-search-performance-to-the-board">我們應該如何向董事會報告 AI 搜尋成效？</h2>
+<p>保持簡短、一致，並誠實說明數據無法呈現的部分。</p><ol><li><strong>現在就建立基準。</strong>在任何人開始優化之前，依網頁類型與市場匯出最初幾週的 AI 點擊數、曝光次數與點閱率。</li><li><strong>把 AI 當作占比而不是總數來報告。</strong>以 AI 點擊占搜尋點擊的百分比呈現，避免有人把它重複加進自然流量。</li><li><strong>挑選十個優先主題。</strong>針對對應到你最有價值產品或服務的查詢群組，追蹤 AI 曝光占比。</li><li><strong>與成果連結。</strong>在你自己的分析工具中，把 AI 導入的到達網頁連結到轉換與銷售管道，因為 Search Console 的數據止於點擊。</li><li><strong>把能見度與流量分開。</strong>把在 AI 答案中的出現與來自 AI 答案的造訪分成兩條線報告，因為其中一條可能上升，另一條卻下降。</li><li><strong>一次說清楚限制。</strong>AI 介面合併計算、占比分級顯示與查詢群組化，應放在固定的註腳中，而不是每季重新爭論一次。</li><li><strong>每季檢討。</strong>Google 仍在持續新增功能，所以報表改變時，請重新檢視定義。</li></ol><p>Search Console 涵蓋的是你自己的資源。至於競爭面，<a href="/#platform">Defy 平台</a>追蹤競爭對手與你所在品類在社群與廣告上發布的內容，並讓團隊在 Claude 中查詢，每個答案都連回原始內容。</p></div>
+<aside class="insight" aria-label="核心洞察"><div class="eyebrow">核心洞察</div><blockquote>在零點擊搜尋中，出現在答案裡和被點擊是兩種不同的結果，請分成兩條線報告。</blockquote><p>AI 能見度可能上升，流量卻同時下降。董事會需要同時看到兩者，再加上剩餘點擊的價值，才能判斷搜尋是否有效。</p></aside>
+<section class="prop" aria-label="Defy 如何幫助您">
+<div class="ph"><div class="eyebrow">Defy Monitor · Defy MCP · Growth Studio</div><h2>Defy 如何幫助您<span class="sq"></span></h2></div>
+<div class="pb prose"><p>Defy 為企業行銷團隊提供 Search Console 無法提供的競爭與品類視角，並協助他們建立團隊自己就能執行的報告與 AI 工作流程。</p><ul><li><strong>Defy Monitor</strong> 收錄你的品牌、競爭對手與所屬品類的貼文和廣告，依貼文類型、互動、受眾與敘事加以分類，並維持一份即時的市場地圖。</li><li><strong>Defy MCP</strong> 讓 SEO、內容與品牌團隊直接在 Claude 中向這些資料提出任何問題，每一條洞察都連回背後的真實內容。</li><li><strong>Growth Studio 內部化賦能</strong>協助團隊撰寫技能、設定代理並培訓人員，在內部建立 AI 搜尋報告能力。</li><li><strong>Growth Studio 代管服務</strong>在這項能力逐步建立期間，將 Defy Monitor 接入你團隊的 Claude。</li></ul><p>匯出你第一個月的 AI 點擊數據、列出十個優先主題，我們可以協助你在旁邊加上競爭對手的視角。</p></div>
+<div class="pa"><a data-defy-lead data-loc="article_prop" class="btn btn-r" href="mailto:talktous@defygroup.ai?subject=%E9%9B%B6%E9%BB%9E%E6%93%8A%E6%90%9C%E5%B0%8B%EF%BC%9A%E4%BC%81%E6%A5%AD%E5%9C%98%E9%9A%8A%E8%A9%B2%E5%A6%82%E4%BD%95%E8%A7%A3%E8%AE%80%20AI%20Overviews%20%E8%88%87%20AI%20Mode%20%E7%9A%84%E9%BB%9E%E6%93%8A%E6%95%B8%E6%93%9A" onclick="try{gtag('event','contact_click',{location:'article_prop',article:'D90'})}catch(e){}">開始對話</a><a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'article_prop',article:'D90'})}catch(e){}">登入 Defy</a></div>
+</section>
+<section class="faq" aria-label="常見問題"><h2>常見問題</h2><details open><summary>Search Console 會顯示來自 AI Overviews 的點擊嗎？</summary><p>會。自 2026 年 12 月 1 日起，Search Console 的生成式 AI 成效報表在曝光次數之外，也納入點擊數與平均點閱率，涵蓋搜尋中的 AI Overviews 與 AI Mode，以及 Discover 中的生成式 AI 功能。這些數據可以依網頁、國家、裝置與日期篩選，方式與主要成效報表相同。</p></details><details><summary>我可以在 Search Console 中分別查看 AI Overviews 與 AI Mode 嗎？</summary><p>目前不行。搜尋結果的生成式 AI 報表把 AI Overviews 與 AI Mode 合併計算，而對 Google 公告的報導也指出這兩個介面並未分開。如果你需要分別了解它們，就得依靠自己對優先查詢的測試與第三方工具。</p></details><details><summary>AI 點擊包含在我平常的 Search Console 點擊數中嗎？</summary><p>是的。Google 表示，生成式 AI 功能的數據已包含在整體成效報表中，而生成式 AI 報表只是把這個切片獨立出來，讓你能單獨查看。把 AI 點擊加進自然點擊總數會造成重複計算，所以請改以搜尋流量占比的方式報告。</p></details><details><summary>什麼是零點擊搜尋？</summary><p>零點擊搜尋是指使用者在沒有造訪任何網站的情況下就結束的搜尋，因為答案已經出現在搜尋結果頁或 AI 摘要中。SparkToro 根據 Similarweb 數據估計，2026 年初美國有 68% 的 Google 搜尋以這種方式結束，高於 2024 年的約 60%。</p></details><details><summary>為什麼我在 Search Console 中看不到個別的 AI 查詢？</summary><p>Google 表示，AI 搜尋往往冗長、具對話性且獨一無二，顯示個別查詢會與其隱私標準衝突。因此，「深入分析」報表會把相似的查詢歸為主題，並顯示你在各群組的曝光次數與曝光占比。占比以 20 個百分點為一級顯示，而且只針對曝光超過 100 次的群組。</p></details><details><summary>AI Overviews 會降低自然搜尋點閱率嗎？</summary><p>研究顯示往往會。Seer Interactive 分析 53 個品牌後發現，2026 年 2 月，出現 AI Overview 的查詢自然點閱率為 2.36%，沒有出現的則為 3.82%。在摘要中被引用的品牌，點閱率高於未被引用的品牌，所以被引用仍然很重要。</p></details></section>
+<section class="srcs"><h2>參考來源</h2><ol><li><a href="https://developers.google.com/search/blog/2026/12/search-generative-ai-insights" rel="noopener" target="_blank">Deeper insights into your Search generative AI and property group performance in Search Console</a> — Google Search Central, 2026-12-01</li><li><a href="https://ppc.land/google-now-shows-websites-how-many-clicks-its-ai-answers-send/" rel="noopener" target="_blank">Google now shows websites how many clicks its AI answers send</a> — PPC Land, 2026-12-01</li><li><a href="https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports" rel="noopener" target="_blank">Introducing Search Generative AI performance reports in Search Console</a> — Google Search Central, 2026-06-03</li><li><a href="https://sparktoro.com/blog/in-2026-less-than-one-third-of-google-searches-still-send-a-click/" rel="noopener" target="_blank">In 2026, Less than One Third of Google Searches Still Send a Click</a> — SparkToro, 2026-06-08</li><li><a href="https://www.seerinteractive.com/insights/aio-impact-on-google-ctr-2026-update" rel="noopener" target="_blank">AIO Impact on Google CTR: 2026 Update</a> — Seer Interactive, 2026-04-24</li></ol></section>
+<p class="note"><b>我們為什麼寫這篇</b>Google 在 2026 年 12 月 1 日為 Search Console 新增了 AI 點擊數、點閱率、查詢群組與資源群組，讓企業團隊首次能從官方數據看到 AI Overviews 與 AI Mode 為他們帶來了什麼。我們寫這篇文章，是為了幫助團隊在這些數據進入董事會簡報之前，先正確解讀它們。</p>
+</div>
+<aside class="side"><div class="side-in">
+<nav class="toc" aria-label="本頁目錄"><h4>本頁目錄</h4><a href="#what-did-google-add-to-search-console-for-ai-overviews-and-a">Google 為 AI Overviews 與 AI Mode 在 Search Console 中新增了什麼？</a><a href="#how-big-is-zero-click-search-for-enterprise-sites-now">如今零點擊搜尋對企業網站的影響有多大？</a><a href="#how-should-we-read-ai-clicks-and-ctr-in-search-console">我們應該如何解讀 Search Console 中的 AI 點擊數與點閱率？</a><a href="#what-can-the-ai-performance-report-tell-you-and-what-cant-it">AI 成效報表能告訴你什麼、又不能告訴你什麼？</a><a href="#how-does-zero-click-search-change-enterprise-seo-measurement">零點擊搜尋如何改變企業 SEO 的衡量方式？</a><a href="#how-should-we-report-ai-search-performance-to-the-board">我們應該如何向董事會報告 AI 搜尋成效？</a></nav>
+<div class="side-cta"><h4>Defy</h4><p>準備好以小博大了嗎？</p><a data-defy-lead data-loc="article_side" class="btn btn-r" href="mailto:talktous@defygroup.ai">開始對話</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener">登入 Defy</a></div>
+</div></aside>
+</div>
+</article>
+<section class="related"><div class="wrap"><h2>更多洞察<span class="sq"></span></h2>
+<div class="grid"><a class="card" href="/blog/zh-hant/enterprise-ai-marketing-returns-gap/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d88-768.webp"><img src="/assets/blog/hero/d88.jpg" alt="黑白照片：一張長形會議桌上堆滿整齊疊放、尚未拆封的快遞紙箱，最近的那個紙箱上貼著一張紅色小方形便利貼。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">企業級 AI</div><h3>行銷中的企業級 AI：為什麼支出暴增，見到回報的卻寥寥無幾</h3><p>AI 支出成長五倍，卻少有企業能把它與獲利連結。行銷回報落後的原因，以及縮小落差的四項修正。</p><div class="meta"><span>7 分鐘閱讀</span></div></div></a><a class="card" href="/blog/zh-hant/model-context-protocol-marketing-data/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d86-768.webp"><img src="/assets/blog/hero/d86.jpg" alt="黑白照片：木製鑰匙板的掛鉤上掛著一排舊黃銅鑰匙，其中一把鑰匙繫著一個紅色小方形標籤。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">企業級 AI</div><h3>行銷人的 Model Context Protocol：安全地把 AI 助理接上你的資料</h3><p>用淺白的語言為行銷主管解釋 MCP：它連接什麼、帶來哪些新風險，以及上線前應設定的權限模型。</p><div class="meta"><span>7 分鐘閱讀</span></div></div></a><a class="card" href="/blog/zh-hant/generative-engine-optimization-enterprise-brand-accuracy/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d84-768.webp"><img src="/assets/blog/hero/d84.jpg" alt="黑白照片：桌上擺著幾面手鏡，每一面都以略微不同的角度映出同一個場景，鏡子之間的桌面上放著一塊紅色小方磚。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">企業級 AI</div><h3>企業品牌的生成式引擎優化（GEO）：管理 AI 怎麼談論你</h3><p>企業品牌如何稽核並改善 ChatGPT、Gemini、Claude 與 Perplexity 對自己的描述，以及這項工作該由誰負責。</p><div class="meta"><span>7 分鐘閱讀</span></div></div></a></div>
+<a class="btn btn-o" href="/blog/zh-hant/">← 返回洞察首頁</a><div style="height:60px"></div>
+</div></section>
+</main>
+<section class="cta" aria-label="Contact">
+<h2>準備好以小博大了嗎？</h2>
+<p>來看看大型廣告集團秘而不宣的智慧體系。不推銷——只聊聊。</p>
+<div class="row"><a data-defy-lead data-loc="blog_cta" class="btn btn-w" href="mailto:talktous@defygroup.ai" onclick="try{gtag('event','contact_click',{location:'blog_cta'})}catch(e){}">開始對話</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_cta'})}catch(e){}">登入 Defy</a></div>
+</section>
+<footer class="df">
+<div class="wrap">
+<div class="df-grid">
+<div><img src="/assets/img/defy-logo-white.svg" alt="Defy" width="104" height="45"><p>The insight &amp; automation platform for agencies that punch above their weight.</p></div>
+<div><h4>Defy</h4><a href="/#main">首頁</a><a href="/#platform">平臺</a><a href="/#clients">客戶</a><a href="/#team">團隊</a></div>
+<div class="df-langs"><h4>洞察</h4><a href="/blog/" hreflang="en">English</a><a href="/blog/fr/" hreflang="fr">Français</a><a href="/blog/de/" hreflang="de">Deutsch</a><a href="/blog/es/" hreflang="es">Español</a><a href="/blog/pt/" hreflang="pt-BR">Português</a><a href="/blog/it/" hreflang="it">Italiano</a><a href="/blog/nl/" hreflang="nl">Nederlands</a><a href="/blog/pl/" hreflang="pl">Polski</a><a href="/blog/zh/" hreflang="zh-Hans">简体中文</a><a href="/blog/zh-hant/" hreflang="zh-Hant">繁體中文</a><a href="/blog/ja/" hreflang="ja">日本語</a><a href="/blog/ko/" hreflang="ko">한국어</a><a href="/blog/hi/" hreflang="hi">हिन्दी</a><a href="/blog/id/" hreflang="id">Bahasa Indonesia</a><a href="/blog/vi/" hreflang="vi">Tiếng Việt</a><a href="/blog/th/" hreflang="th">ไทย</a></div>
+<div><h4>聯絡</h4><a href="mailto:talktous@defygroup.ai">talktous@defygroup.ai</a><a href="https://cloud.defygroup.ai" rel="noopener">登入</a><a href="/llms.txt">llms.txt</a><a href="/blog/feed.xml">RSS</a></div>
+</div>
+<div class="df-bot"><span>© 2026 Defy Group Limited. 保留所有權利。</span><span>defygroup.ai</span></div>
+</div>
+</footer>
+<script id="lsw-js">document.addEventListener("click",function(e){document.querySelectorAll("details.lsw[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open")})});document.addEventListener("keydown",function(e){if(e.key==="Escape")document.querySelectorAll("details.lsw[open]").forEach(function(d){d.removeAttribute("open");d.querySelector("summary").focus()})});</script>
+<script src="/assets/js/defy-contact.js" defer></script>
+</body>
+</html>

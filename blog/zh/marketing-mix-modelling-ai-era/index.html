@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 时代的营销组合模型：超越点击归因 | Defy</title>
+<meta name="description" content="AI 搜索和隐私规则让点击不断消失，营销组合模型（MMM）重回核心。开源 MMM、增量测试和 AI 如何组成一套衡量体系。">
+<link rel="canonical" href="https://defygroup.ai/blog/zh/marketing-mix-modelling-ai-era/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Dr. C. Daniel Onishchenko">
+<meta name="theme-color" content="#0a0a0a">
+<meta name="keywords" content="营销组合模型, MMM 营销组合建模, 增量测试, AI 投资回报, 营销效果衡量, Google Meridian, Meta Robyn">
+<link rel="alternate" hreflang="en" href="https://defygroup.ai/blog/marketing-mix-modelling-ai-era/">
+<link rel="alternate" hreflang="fr" href="https://defygroup.ai/blog/fr/marketing-mix-modelling-ai-era/">
+<link rel="alternate" hreflang="de" href="https://defygroup.ai/blog/de/marketing-mix-modelling-ai-era/">
+<link rel="alternate" hreflang="es" href="https://defygroup.ai/blog/es/marketing-mix-modelling-ai-era/">
+<link rel="alternate" hreflang="pt-BR" href="https://defygroup.ai/blog/pt/marketing-mix-modelling-ai-era/">
+<link rel="alternate" hreflang="it" href="https://defygroup.ai/blog/it/marketing-mix-modelling-ai-era/">
+<link rel="alternate" hreflang="nl" href="https://defygroup.ai/blog/nl/marketing-mix-modelling-ai-era/">
+<link rel="alternate" hreflang="pl" href="https://defygroup.ai/blog/pl/marketing-mix-modelling-ai-era/">
+<link rel="alternate" hreflang="zh-Hans" href="https://defygroup.ai/blog/zh/marketing-mix-modelling-ai-era/">
+<link rel="alternate" hreflang="zh-Hant" href="https://defygroup.ai/blog/zh-hant/marketing-mix-modelling-ai-era/">
+<link rel="alternate" hreflang="ja" href="https://defygroup.ai/blog/ja/marketing-mix-modelling-ai-era/">
+<link rel="alternate" hreflang="ko" href="https://defygroup.ai/blog/ko/marketing-mix-modelling-ai-era/">
+<link rel="alternate" hreflang="hi" href="https://defygroup.ai/blog/hi/marketing-mix-modelling-ai-era/">
+<link rel="alternate" hreflang="id" href="https://defygroup.ai/blog/id/marketing-mix-modelling-ai-era/">
+<link rel="alternate" hreflang="vi" href="https://defygroup.ai/blog/vi/marketing-mix-modelling-ai-era/">
+<link rel="alternate" hreflang="th" href="https://defygroup.ai/blog/th/marketing-mix-modelling-ai-era/">
+<link rel="alternate" hreflang="x-default" href="https://defygroup.ai/blog/marketing-mix-modelling-ai-era/">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Defy">
+<meta property="og:url" content="https://defygroup.ai/blog/zh/marketing-mix-modelling-ai-era/">
+<meta property="og:title" content="AI 时代的营销组合模型：点击消失后如何衡量营销">
+<meta property="og:description" content="AI 搜索和隐私规则让点击不断消失，营销组合模型（MMM）重回核心。开源 MMM、增量测试和 AI 如何组成一套衡量体系。">
+<meta property="og:image" content="https://defygroup.ai/assets/blog/og/d74-zh-hans.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AI 时代的营销组合模型：点击消失后如何衡量营销">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="nl_NL">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:locale:alternate" content="th_TH">
+<meta property="article:published_time" content="2026-10-24T10:38:00+08:00">
+<meta property="article:modified_time" content="2026-10-24T10:38:00+08:00">
+<meta property="article:author" content="https://www.linkedin.com/in/kairos-labs/">
+<meta property="article:section" content="企业级 AI">
+<meta property="article:tag" content="效果衡量">
+<meta property="article:tag" content="MMM">
+<meta property="article:tag" content="增量测试">
+<meta property="article:tag" content="营销运营">
+<meta property="article:tag" content="AI 搜索">
+<meta property="article:publisher" content="https://defygroup.ai/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI 时代的营销组合模型：点击消失后如何衡量营销">
+<meta name="twitter:description" content="AI 搜索和隐私规则让点击不断消失，营销组合模型（MMM）重回核心。开源 MMM、增量测试和 AI 如何组成一套衡量体系。">
+<meta name="twitter:image" content="https://defygroup.ai/assets/blog/og/d74-zh-hans.jpg">
+<meta name="twitter:image:alt" content="AI 时代的营销组合模型：点击消失后如何衡量营销">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Defy Journal" href="/blog/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Defy 洞察" href="/blog/zh/feed.xml">
+<link rel="alternate" type="text/plain" title="LLM index" href="/llms.txt">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LPDJLDH8ZT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LPDJLDH8ZT');
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,800;0,900;1,400;1,900&family=DM+Sans:wght@400;500;700&display=swap&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@700;900" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/defy-blog.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://defygroup.ai/blog/zh/marketing-mix-modelling-ai-era/#article","url":"https://defygroup.ai/blog/zh/marketing-mix-modelling-ai-era/","mainEntityOfPage":"https://defygroup.ai/blog/zh/marketing-mix-modelling-ai-era/","headline":"AI 时代的营销组合模型：点击消失后如何衡量营销","alternativeHeadline":"AI 时代的营销组合模型：超越点击归因","description":"AI 搜索和隐私规则让点击不断消失，营销组合模型（MMM）重回核心。开源 MMM、增量测试和 AI 如何组成一套衡量体系。","abstract":"以营销组合模型（MMM）为中坚，因为它基于汇总的花费和销售数据，而不是用户层面的点击。用定期的增量实验对它进行校准，把归因留给短期的渠道内优化，并借助 AI 把模型搭建和更新时间从几个月缩短到几周。把三者当作一个受治理的整体系统，配备指定负责人、更新节奏和成文的假设。","image":["https://defygroup.ai/assets/blog/og/d74-zh-hans.jpg","https://defygroup.ai/assets/blog/hero/d74.jpg"],"datePublished":"2026-10-24T10:38:00+08:00","dateModified":"2026-10-24T10:38:00+08:00","inLanguage":"zh-Hans","author":{"@type":"Person","name":"Dr. C. Daniel Onishchenko","jobTitle":"Defy 研究与数据科学负责人","url":"https://www.linkedin.com/in/kairos-labs/","sameAs":["https://www.linkedin.com/in/kairos-labs/"],"worksFor":{"@type":"Organization","@id":"https://defygroup.ai/#org","name":"Defy"}},"publisher":{"@type":"Organization","@id":"https://defygroup.ai/#org","name":"Defy","legalName":"Defy Group Limited","url":"https://defygroup.ai/","logo":{"@type":"ImageObject","url":"https://defygroup.ai/apple-touch-icon.png","width":180,"height":180}},"articleSection":"企业级 AI","keywords":"营销组合模型, MMM 营销组合建模, 增量测试, AI 投资回报, 营销效果衡量, Google Meridian, Meta Robyn","wordCount":1792,"timeRequired":"PT7M","isPartOf":{"@type":"Blog","@id":"https://defygroup.ai/blog/zh/#blog","name":"Defy — Defy 洞察"},"about":[{"@type":"Thing","name":"效果衡量"},{"@type":"Thing","name":"MMM"},{"@type":"Thing","name":"增量测试"},{"@type":"Thing","name":"营销运营"},{"@type":"Thing","name":"AI 搜索"}],"citation":[{"@type":"CreativeWork","name":"75% of marketers say their measurement systems are falling short","url":"https://martech.org/75-of-marketers-say-their-measurement-systems-are-falling-short/","datePublished":"2026-02-04","publisher":{"@type":"Organization","name":"MarTech"}},{"@type":"CreativeWork","name":"Update: AI Overviews Reduce Clicks by 58%","url":"https://ahrefs.com/blog/ai-overviews-reduce-clicks-update/","datePublished":"2026-02-04","publisher":{"@type":"Organization","name":"Ahrefs"}},{"@type":"CreativeWork","name":"New updates to drive smarter budget decisions with Meridian","url":"https://blog.google/products/ads-commerce/updates-smarter-budget-decisions-meridian/","datePublished":"2025-09-30","publisher":{"@type":"Organization","name":"Google"}},{"@type":"CreativeWork","name":"Turn data into decisions with unified measurement","url":"https://blog.google/products/marketingplatform/analytics/meridian-google-analytics-360/","datePublished":"2026-05-20","publisher":{"@type":"Organization","name":"Google"}},{"@type":"CreativeWork","name":"Google upgrades Meridian with agentic AI, upper-funnel capabilities","url":"https://marketingdive.com/news/googles-upgrades-meridian-with-agentic-ai-upper-funnel-capabilities/830253","datePublished":"2026-09-14","publisher":{"@type":"Organization","name":"Marketing Dive"}},{"@type":"CreativeWork","name":"Packaging Up Media Mix Modeling: An Introduction to Robyn's Open-Source Approach","url":"https://arxiv.org/pdf/2403.14674v2","datePublished":"2024-03-08","publisher":{"@type":"Organization","name":"arXiv"}}],"speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer-box",".takeaways"]},"translationOfWork":{"@id":"https://defygroup.ai/blog/marketing-mix-modelling-ai-era/#article"},"audience":{"@type":"BusinessAudience","audienceType":"Enterprise marketing teams"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"zh-Hans","mainEntity":[{"@type":"Question","name":"什么是营销组合模型？","acceptedAnswer":{"@type":"Answer","text":"营销组合模型（MMM）是一种统计方法，用于估算每个营销渠道以及价格、季节性或促销等外部因素对销售的贡献。它使用汇总数据，通常是按渠道和市场划分的每周花费和销售额，而不是追踪单个用户。这使它不受隐私规则影响，也能应对不留下点击的用户旅程。"}},{"@type":"Question","name":"MMM 和增量测试有什么区别？","acceptedAnswer":{"@type":"Answer","text":"MMM 基于历史数据一次性估算所有渠道的贡献，适合用于预算分配，但可能把相关性误当作因果。增量测试则开展受控实验，比如在部分地区关闭媒体投放，来衡量某一个渠道或营销活动实际带来了什么。最好的方案会用测试来校准模型。"}},{"@type":"Question","name":"做营销组合建模，Google Meridian 和 Meta Robyn 哪个更好？","acceptedAnswer":{"@type":"Answer","text":"两者都是免费的开源 MMM 框架，都可以用实验结果进行校准。Meta 的 Robyn 把基于提升度测试的校准作为设计核心。Google 的 Meridian 增加了渠道层面的先验和非媒体变量等功能，并正在被引入 Google Analytics 360。哪个更好，取决于你团队的技能、数据以及对独立性的需求。"}},{"@type":"Question","name":"企业应该多久更新一次营销组合模型？","acceptedAnswer":{"@type":"Answer","text":"对大多数大型组织来说，每季度一次是现实的目标；在数据管道已自动化、分析师有余力的情况下，每月一次也可行。能检查数据质量、加快模型搭建的 AI 工具，正让更快的更新变得更加可行。无论节奏如何，都要把每次更新与一项规划决策挂钩，确保结果真正被使用。"}},{"@type":"Question","name":"AI 搜索如何影响营销效果衡量？","acceptedAnswer":{"@type":"Answer","text":"搜索引擎和 AI 助手中的 AI 答案，常常无需点击就能满足查询需求。Ahrefs 发现，AI 概览的出现与排名第一页面的点击率降低 58% 相关。点击减少意味着基于点击的归因能看到的用户旅程越来越少，因此 MMM 等汇总方法和受控实验，对于判断营销真正带来了什么变得更加重要。"}},{"@type":"Question","name":"如何衡量 AI 在营销效果衡量工作本身中的投资回报？","acceptedAnswer":{"@type":"Answer","text":"追踪三件事：完成一次模型更新所需的时间、模型建议在预算决策中被采用的频率，以及模型预测与实际结果和实验结果的吻合程度。如果 AI 把更新时间从几个月缩短到几周，但没有人使用产出，回报就是零。汇报改变了哪些决策，而不是搭建了哪些看板。"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Defy","item":"https://defygroup.ai/"},{"@type":"ListItem","position":2,"name":"洞察","item":"https://defygroup.ai/blog/zh/"},{"@type":"ListItem","position":3,"name":"AI 时代的营销组合模型：点击消失后如何衡量营销","item":"https://defygroup.ai/blog/zh/marketing-mix-modelling-ai-era/"}]}</script>
+
+</head>
+<body>
+<a class="skip" href="#main">本页目录</a>
+<header class="dh">
+  <div class="wrap dh-in">
+    <a class="dh-logo" href="/#main" aria-label="Defy — 首页"><img src="/assets/img/defy-logo-black.svg" alt="Defy" width="86" height="37"></a>
+    <nav class="dh-nav" aria-label="Primary">
+      <a href="/#main">首页</a>
+      <a href="/#platform">平台</a>
+      <a href="/#clients">客户</a>
+      <a href="/#team">团队</a>
+      <a href="/blog/zh/" class="on">洞察</a>
+    </nav>
+    <div class="dh-r">
+      <a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_header'})}catch(e){}">登录</a>
+      <a data-defy-book data-loc="blog_header" class="btn btn-r" href="https://calendly.com/harry-defygroup/30min" target="_blank" rel="noopener" onclick="try{gtag('event','contact_click',{location:'blog_header'})}catch(e){}">预约演示</a>
+      <button class="menu" aria-label="Menu" aria-expanded="false" onclick="var n=document.querySelector('.dh-nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">☰</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<article class="wrap" itemscope itemtype="https://schema.org/BlogPosting">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/#main">首页</a><span>/</span><a href="/blog/zh/">洞察</a><span>/</span><span>企业级 AI</span></nav>
+  <header class="a-head">
+    <div class="eyebrow">企业级 AI</div>
+    <h1 itemprop="headline">AI 时代的营销组合模型：点击消失后如何衡量营销<span class="sq"></span></h1>
+    <p class="dek" itemprop="description">AI 答案和隐私规则正在抹去归因赖以为生的点击。以实验校准、借 AI 提速的营销组合模型，正成为企业营销衡量的中坚。</p>
+    <div class="a-meta">
+      <span itemprop="author" itemscope itemtype="https://schema.org/Person"><b><a href="https://www.linkedin.com/in/kairos-labs/" rel="author noopener" target="_blank" itemprop="url"><span itemprop="name">Dr. C. Daniel Onishchenko</span></a></b> · <span itemprop="jobTitle">Defy 研究与数据科学负责人</span></span>
+      <span>发布于 <time datetime="2026-10-24T10:38:00+08:00" itemprop="datePublished">2026年10月24日</time></span>
+      <span>7 分钟阅读</span>
+      <span class="langs"><details class="lsw"><summary aria-label="语言: 简体中文"><svg class="lsw-g" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span>简体中文</span></summary><div class="lsw-p"><div class="lsw-h">其他语言版本</div><a href="/blog/marketing-mix-modelling-ai-era/" hreflang="en" lang="en">English</a><a href="/blog/fr/marketing-mix-modelling-ai-era/" hreflang="fr" lang="fr">Français</a><a href="/blog/de/marketing-mix-modelling-ai-era/" hreflang="de" lang="de">Deutsch</a><a href="/blog/es/marketing-mix-modelling-ai-era/" hreflang="es" lang="es">Español</a><a href="/blog/pt/marketing-mix-modelling-ai-era/" hreflang="pt-BR" lang="pt-BR">Português</a><a href="/blog/it/marketing-mix-modelling-ai-era/" hreflang="it" lang="it">Italiano</a><a href="/blog/nl/marketing-mix-modelling-ai-era/" hreflang="nl" lang="nl">Nederlands</a><a href="/blog/pl/marketing-mix-modelling-ai-era/" hreflang="pl" lang="pl">Polski</a><a href="/blog/zh/marketing-mix-modelling-ai-era/" hreflang="zh-Hans" lang="zh-Hans" aria-current="true">简体中文</a><a href="/blog/zh-hant/marketing-mix-modelling-ai-era/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/blog/ja/marketing-mix-modelling-ai-era/" hreflang="ja" lang="ja">日本語</a><a href="/blog/ko/marketing-mix-modelling-ai-era/" hreflang="ko" lang="ko">한국어</a><a href="/blog/hi/marketing-mix-modelling-ai-era/" hreflang="hi" lang="hi">हिन्दी</a><a href="/blog/id/marketing-mix-modelling-ai-era/" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/blog/vi/marketing-mix-modelling-ai-era/" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/blog/th/marketing-mix-modelling-ai-era/" hreflang="th" lang="th">ไทย</a></div></details></span>
+    </div>
+  </header>
+  <figure class="hero-fig"><picture><source type="image/webp" srcset="/assets/blog/hero/d74-768.webp 768w, /assets/blog/hero/d74-1536.webp 1536w" sizes="(max-width:1300px) 100vw, 1176px"><img src="/assets/blog/hero/d74.jpg" alt="黑白照片：木桌上放着一架老式天平，旁边散落着几个小黄铜砝码，其中一个砝码被换成了一块红色小方块。" width="1536" height="1024" fetchpriority="high" itemprop="image"></picture></figure>
+  <div class="layout">
+    <div class="col">
+      <section class="qbox answer-box" aria-label="这篇文章回答的问题">
+        <div class="eyebrow">这篇文章回答的问题</div>
+        <p class="q">“既然 AI 搜索和隐私规则让可追踪的点击越来越少，我们该如何用营销组合模型来衡量营销效果？”</p>
+        <p class="ans"><b>简短回答</b>以营销组合模型（MMM）为中坚，因为它基于汇总的花费和销售数据，而不是用户层面的点击。用定期的增量实验对它进行校准，把归因留给短期的渠道内优化，并借助 AI 把模型搭建和更新时间从几个月缩短到几周。把三者当作一个受治理的整体系统，配备指定负责人、更新节奏和成文的假设。</p>
+      </section>
+      <section class="kt takeaways"><h2>要点速览</h2><ul><li>据 MarTech 报道，IAB《2026 数据现状》研究发现，75% 的营销人表示归因、增量测试和 MMM 无法提供他们所需的速度、准确性或可信度。</li><li>Ahrefs 发现，AI 概览（AI Overviews）的出现与排名第一页面的点击率降低 58% 相关，这压缩了基于点击的归因所依赖的信号。</li><li>Google 的 Meridian 和 Meta 的 Robyn 等开源模型免去了 MMM 的许可费用，但免不掉优质数据和良好治理的成本。</li><li>MMM 的估算质量取决于校准质量，所以每年至少两次在最大的渠道上开展地域实验或留出实验，并把结果作为先验反馈给模型。</li><li>AI 正在加快数据检查和模型搭建，让大型企业内部团队每季度或每月更新一次 MMM 成为现实。</li></ul></section>
+      <div class="prose" itemprop="articleBody"><p>营销组合模型（Marketing Mix Modeling，MMM）悄然回归。过去十年，许多企业团队依赖基于点击的归因，因为它快速、颗粒度细。如今这种信号正在变得稀薄：隐私规则限制了追踪，搜索中的 AI 答案也让更多用户旅程在没有任何点击的情况下就结束了。营销组合模型不需要这些点击，这正是它重新回到衡量计划核心的原因。</p><p>压力是真实存在的。据 <a href="https://martech.org/75-of-marketers-say-their-measurement-systems-are-falling-short/" rel="noopener" target="_blank">MarTech</a> 报道，IAB《2026 数据现状》研究发现，四分之三的营销人表示，他们目前的归因、增量测试和 MMM 组合在速度、准确性或可信度上力不从心。本文将讨论发生了哪些变化、三种方法如何协同，以及 2026 年企业的 MMM 运营模式是什么样子。</p>
+
+<h2 id="why-is-marketing-mix-modelling-back-at-the-centre-of-measure">为什么营销组合模型重新回到了衡量的核心？</h2>
+<p>因为归因所依赖的输入正在消失，而 MMM 使用的输入并没有。归因追踪的是单个用户从广告到转化的路径；MMM 使用的是汇总数据：按渠道划分的每周花费、销售额、价格、促销、季节性和外部因素。它从来不需要知道谁点击了什么。</p><p>有两股力量正在侵蚀点击轨迹。第一是隐私：用户同意规则和平台变化在用户层面数据中留下了大片空白。第二是 AI 搜索。<a href="https://ahrefs.com/blog/ai-overviews-reduce-clicks-update/" rel="noopener" target="_blank">Ahrefs</a> 对 30 万个关键词的研究发现，当 AI 概览出现时，排名第一的页面点击率比预期低约 58%。如果一位顾客在 AI 答案中读到了你的产品，一周后走进了一家门店，任何归因模型都无法把这两件事联系起来。</p><p>MMM 能够捕捉到这种效果，至少在汇总层面可以，因为无论顾客走的是哪条路径，它衡量的都是花费变动时销售如何变动。它也是唯一一种能把线下媒体、零售和品牌效应与数字渠道放在一起观察的常用方法。</p><p>问题在于，MMM 过去一向缓慢、昂贵且不透明：由外部供应商每年做一次研究，最后交付一份幻灯片。而这正是过去两年变化最大的部分。</p>
+
+<h2 id="what-do-open-source-models-like-meridian-and-robyn-change">Meridian 和 Robyn 等开源模型带来了什么改变？</h2>
+<p>它们免除了许可费，也打开了黑箱。Meta 的 Robyn 和 Google 的 Meridian 都是开源的 MMM 框架，任何分析师都可以下载、检查和运行。一篇发布在 <a href="https://arxiv.org/pdf/2403.14674v2" rel="noopener" target="_blank">arXiv</a> 上的 Robyn 论文指出，用实验进行校准是该工具包抵御偏差的主要手段。Meridian 方面，<a href="https://blog.google/products/ads-commerce/updates-smarter-budget-decisions-meridian/" rel="noopener" target="_blank">Google</a> 2025 年 9 月的更新增加了对定价和促销等非媒体变量的支持、渠道层面的先验设置（让团队可以把已知信息编码进模型）、对见效缓慢的上层漏斗效果更好的处理，以及一个由 30 家新认证合作伙伴组成的网络。</p><p>2026 年 5 月，<a href="https://blog.google/products/marketingplatform/analytics/meridian-google-analytics-360/" rel="noopener" target="_blank">Google</a> 表示正在把 Meridian 引入 Google Analytics 360，将第一方数据、跨渠道数据、因果衡量和情景规划整合到一处。</p><p>对企业而言，这把问题从“选哪家供应商”变成了“谁拥有这个模型”。开源模型可以被你自己的分析师检查、重跑和质疑，也可能被他们配置错误。代码是免费的，但覆盖每个市场和渠道的干净的每周数据，以及解读这些数据的人，都不是免费的。</p><p>还有一个中立性问题。当一个销售媒体的平台同时提供用来评估其媒体价值的模型时，其中的假设值得独立审查。开放的代码有所帮助，因为任何人都可以检查输入的先验和数据。</p>
+
+<h2 id="how-do-mmm-incrementality-testing-and-attribution-fit-togeth">MMM、增量测试和归因如何协同配合？</h2>
+<p>它们以不同的速度回答不同的问题，所以最强的方案三者并用，让它们相互校正。这种做法被称为三角验证。</p><div class="tw"><table><thead><tr><th>方法</th><th>回答什么问题</th><th>速度</th><th>主要盲区</th><th>最适合用于</th></tr></thead><tbody><tr><td>营销组合模型</td><td>每个渠道对销售贡献多少，下一笔投入在哪里最有效</td><td>搭建需数周，之后每月或每季度更新</td><td>未经校准时，相关性可能产生误导</td><td>年度和季度预算分配</td></tr><tr><td>增量测试</td><td>这个渠道或营销活动是否带来了额外销售？</td><td>每次测试两到八周</td><td>一次只能回答一个问题</td><td>校准 MMM、平息争议</td></tr><tr><td>归因</td><td>转化之前出现过哪些被追踪到的触点？</td><td>接近实时</td><td>看不到线下、AI 答案和未被追踪的旅程</td><td>渠道内的出价和创意优化</td></tr></tbody></table></div><p>实验是连接它们的桥梁。据 <a href="https://marketingdive.com/news/googles-upgrades-meridian-with-agentic-ai-upper-funnel-capabilities/830253" rel="noopener" target="_blank">Marketing Dive</a> 报道，Google 的 Meridian GeoX 现已在全球推出，它开展的地域增量测试不绑定任何单一媒体平台，Google 表示其结果可以提高 MMM 的准确性。Robyn 用提升度测试进行校准，也是出于同样的目的。经验法则是：当模型与一项执行良好的测试结果不一致时，相信测试，并更新模型。</p>
+
+<h2 id="how-is-ai-speeding-up-marketing-mix-modelling">AI 如何加快营销组合建模？</h2>
+<p>主要在那些不起眼的环节：数据准备、错误检查和模型迭代。这些过去占据了一个 MMM 项目大部分的工期。9 月，Marketing Dive 报道称，Google 为 Meridian 增加了智能体 AI 工具，可以审计数据质量、帮助排查错误，并在建模过程中实时提供指导。Google 将其目标描述为让衡量不再是一份“事后成绩单”。</p><p>更广泛的数据也指向同一方向。IAB 的研究发现，约一半的买方营销人已经在衡量项目中规模化应用 AI，分析团队使用 AI 工作流的可能性是规划团队的两倍多。在尚未规模化应用 AI 的人中，超过 70% 预计将在 2027 年前实现。</p><p>实际的收益在于节奏。如果数据检查和重跑只需几天而不是几个月，MMM 就能从一年一次的研究，变成每季度或每月一次的规划输入。当预算在年中调整时，这让它有用得多。</p><p>风险在于只有速度、没有审视。同一研究中，一半的营销人预计未来两年会面临法律、隐私或准确性方面的挑战。一个没人能向财务总监解释清楚的 AI 辅助模型，并不比外部供应商的黑箱更好。每一个发布的数字都要有一位分析师负责。我们之前关于<a href="/blog/zh/ai-data-analysis-verifiable-conclusions/">得出可验证结论的 AI 分析</a>的文章，阐述的是同一原则。</p>
+
+<h2 id="how-do-we-set-up-an-enterprise-marketing-measurement-program">如何围绕 MMM 搭建企业营销衡量体系？</h2>
+<p>把它当作一种运营模式，而不是一个项目。以下顺序适用于大多数大型企业内部团队：</p><ol><li><strong>指定负责人。</strong>由一个人（通常来自营销分析或营销运营）负责模型、其假设和发布计划。</li><li><strong>先把数据管道理顺。</strong>为每个市场和渠道商定每周的花费、曝光和销售数据源，相关定义由财务部门签字确认。</li><li><strong>选择自建、采购或混合模式。</strong>决定是在内部运行 Meridian 或 Robyn、使用认证合作伙伴，还是让内部模型与外部模型互相核对。</li><li><strong>把先验写下来。</strong>记录你输入模型的每一个假设、它的来源和批准人，让结果可以被审计。</li><li><strong>规划实验。</strong>制定一份年度地域实验或留出实验日历，覆盖你最大、争议最多的渠道，并把结果反馈给模型。</li><li><strong>设定更新节奏。</strong>对大多数企业来说，每季度一次是现实的目标；如果数据和团队能力允许，可以每月一次。</li><li><strong>把它与预算决策挂钩。</strong>事先商定哪些规划会议将使用模型的情景分析，并记录业务何时采纳或推翻了它的建议。</li></ol><p>如果你正在向管理层重新论证 MMM 的价值，我们之前的<a href="/blog/zh/proving-media-roi-agencies-mmm/">用 MMM 证明媒介投资回报</a>指南，列出了董事会希望看到的内容。</p>
+
+<h2 id="what-can-mmm-not-tell-you-and-how-do-you-fill-the-gap">MMM 有哪些回答不了的问题？如何填补空白？</h2>
+<p>MMM 能告诉你一个渠道贡献了多少，却很少能告诉你为什么：渠道内部是哪些信息、形式和受众在起作用。一个模型也许能显示上季度付费社媒带来了相当比例的销售，却无法告诉你这来自产品演示、创作者内容，还是某一个优惠。</p><p>随着 AI 让内容制作越来越便宜，这个空白变得更加重要。团队运行的创意变体比以往任何时候都多，而渠道层面的 ROI 无法把好创意从噪音中区分出来。你还需要知道同一时期竞争对手在说什么，因为对手的大力推广可能在你这边毫无变化的情况下压低你的回报。</p><p>所以，要把模型与结构化的内容和竞品数据结合起来：每条帖子和广告说了什么、面向谁、表现如何。这正是 Defy 的 <a href="/#platform">Defy Monitor 和 Defy MCP</a> 所提供的那一层，让分析师可以追问某个渠道为什么发生变化，并看到答案背后的真实内容。</p><p>AI 时代的衡量，与其说是追求一个完美的模型，不如说是建立一个承认自身盲区、并定期自我检验的系统。</p></div>
+      <aside class="insight" aria-label="核心洞察"><div class="eyebrow">核心洞察</div><blockquote>当点击消失，问题就不再是谁点击了，而是什么推动了变化。</blockquote><p>MMM 在汇总层面衡量是什么推动了销售，实验证明是什么导致了销售，内容数据则解释为什么。三者各自填补了另外两者留下的空白。</p></aside>
+      <section class="prop" aria-label="Defy 如何帮助您">
+        <div class="ph"><div class="eyebrow">Defy Monitor · Defy MCP · Growth Studio</div><h2>Defy 如何帮助您<span class="sq"></span></h2></div>
+        <div class="pb prose"><p>MMM 告诉你哪些渠道奏效了。Defy 帮助企业团队理解这些渠道内部是什么在起作用，并把这种能力建立在你自己的团队中。</p><ul><li><strong>Defy Monitor</strong> 收录你的品牌、竞争对手和所在品类的帖子与广告，理解每条内容说了什么、面向谁、效果如何，并持续更新一幅实时的品类地图。</li><li><strong>Defy MCP</strong> 让分析师和规划人员在 Claude 里就这些数据随意提问，每一条洞察都链接回背后的真实内容。</li><li><strong>Growth Studio 内化赋能服务</strong>帮助你的团队编写技能、配置智能体，并培训员工在内部开展这类分析。</li><li><strong>Growth Studio 托管服务</strong>把 Defy Monitor 接入团队的 Claude，并由真正的策略师、设计师和创意人员提供支持。</li></ul><p>拿出你最近一次的 MMM 结果，挑出置信区间最宽的那个渠道，问问它背后是什么内容。</p></div>
+        <div class="pa"><a data-defy-lead data-loc="article_prop" class="btn btn-r" href="mailto:talktous@defygroup.ai?subject=AI%20%E6%97%B6%E4%BB%A3%E7%9A%84%E8%90%A5%E9%94%80%E7%BB%84%E5%90%88%E6%A8%A1%E5%9E%8B%EF%BC%9A%E7%82%B9%E5%87%BB%E6%B6%88%E5%A4%B1%E5%90%8E%E5%A6%82%E4%BD%95%E8%A1%A1%E9%87%8F%E8%90%A5%E9%94%80" onclick="try{gtag('event','contact_click',{location:'article_prop',article:'D74'})}catch(e){}">开始对话</a><a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'article_prop',article:'D74'})}catch(e){}">登录 Defy</a></div>
+      </section>
+      <section class="faq" aria-label="常见问题"><h2>常见问题</h2><details open><summary>什么是营销组合模型？</summary><p>营销组合模型（MMM）是一种统计方法，用于估算每个营销渠道以及价格、季节性或促销等外部因素对销售的贡献。它使用汇总数据，通常是按渠道和市场划分的每周花费和销售额，而不是追踪单个用户。这使它不受隐私规则影响，也能应对不留下点击的用户旅程。</p></details><details><summary>MMM 和增量测试有什么区别？</summary><p>MMM 基于历史数据一次性估算所有渠道的贡献，适合用于预算分配，但可能把相关性误当作因果。增量测试则开展受控实验，比如在部分地区关闭媒体投放，来衡量某一个渠道或营销活动实际带来了什么。最好的方案会用测试来校准模型。</p></details><details><summary>做营销组合建模，Google Meridian 和 Meta Robyn 哪个更好？</summary><p>两者都是免费的开源 MMM 框架，都可以用实验结果进行校准。Meta 的 Robyn 把基于提升度测试的校准作为设计核心。Google 的 Meridian 增加了渠道层面的先验和非媒体变量等功能，并正在被引入 Google Analytics 360。哪个更好，取决于你团队的技能、数据以及对独立性的需求。</p></details><details><summary>企业应该多久更新一次营销组合模型？</summary><p>对大多数大型组织来说，每季度一次是现实的目标；在数据管道已自动化、分析师有余力的情况下，每月一次也可行。能检查数据质量、加快模型搭建的 AI 工具，正让更快的更新变得更加可行。无论节奏如何，都要把每次更新与一项规划决策挂钩，确保结果真正被使用。</p></details><details><summary>AI 搜索如何影响营销效果衡量？</summary><p>搜索引擎和 AI 助手中的 AI 答案，常常无需点击就能满足查询需求。Ahrefs 发现，AI 概览的出现与排名第一页面的点击率降低 58% 相关。点击减少意味着基于点击的归因能看到的用户旅程越来越少，因此 MMM 等汇总方法和受控实验，对于判断营销真正带来了什么变得更加重要。</p></details><details><summary>如何衡量 AI 在营销效果衡量工作本身中的投资回报？</summary><p>追踪三件事：完成一次模型更新所需的时间、模型建议在预算决策中被采用的频率，以及模型预测与实际结果和实验结果的吻合程度。如果 AI 把更新时间从几个月缩短到几周，但没有人使用产出，回报就是零。汇报改变了哪些决策，而不是搭建了哪些看板。</p></details></section>
+      <section class="srcs"><h2>参考来源</h2><ol><li><a href="https://martech.org/75-of-marketers-say-their-measurement-systems-are-falling-short/" rel="noopener" target="_blank">75% of marketers say their measurement systems are falling short</a> — MarTech, 2026-02-04</li><li><a href="https://ahrefs.com/blog/ai-overviews-reduce-clicks-update/" rel="noopener" target="_blank">Update: AI Overviews Reduce Clicks by 58%</a> — Ahrefs, 2026-02-04</li><li><a href="https://blog.google/products/ads-commerce/updates-smarter-budget-decisions-meridian/" rel="noopener" target="_blank">New updates to drive smarter budget decisions with Meridian</a> — Google, 2025-09-30</li><li><a href="https://blog.google/products/marketingplatform/analytics/meridian-google-analytics-360/" rel="noopener" target="_blank">Turn data into decisions with unified measurement</a> — Google, 2026-05-20</li><li><a href="https://marketingdive.com/news/googles-upgrades-meridian-with-agentic-ai-upper-funnel-capabilities/830253" rel="noopener" target="_blank">Google upgrades Meridian with agentic AI, upper-funnel capabilities</a> — Marketing Dive, 2026-09-14</li><li><a href="https://arxiv.org/pdf/2403.14674v2" rel="noopener" target="_blank">Packaging Up Media Mix Modeling: An Introduction to Robyn&#39;s Open-Source Approach</a> — arXiv, 2024-03-08</li></ol></section>
+      <p class="note"><b>我们为什么写这篇</b>2026 年 9 月，Google 更新了 Meridian，增加了智能体 AI 工具，并在全球推出 GeoX 实验；与此同时，搜索中的 AI 答案仍在不断削减归因所依赖的点击。企业团队正在重新思考他们的衡量体系，我们希望理清各个部分如何组合在一起。</p>
+    </div>
+    <aside class="side"><div class="side-in">
+      <nav class="toc" aria-label="本页目录"><h4>本页目录</h4><a href="#why-is-marketing-mix-modelling-back-at-the-centre-of-measure">为什么营销组合模型重新回到了衡量的核心？</a><a href="#what-do-open-source-models-like-meridian-and-robyn-change">Meridian 和 Robyn 等开源模型带来了什么改变？</a><a href="#how-do-mmm-incrementality-testing-and-attribution-fit-togeth">MMM、增量测试和归因如何协同配合？</a><a href="#how-is-ai-speeding-up-marketing-mix-modelling">AI 如何加快营销组合建模？</a><a href="#how-do-we-set-up-an-enterprise-marketing-measurement-program">如何围绕 MMM 搭建企业营销衡量体系？</a><a href="#what-can-mmm-not-tell-you-and-how-do-you-fill-the-gap">MMM 有哪些回答不了的问题？如何填补空白？</a></nav>
+      <div class="side-cta"><h4>Defy</h4><p>准备好以小博大了吗？</p><a data-defy-lead data-loc="article_side" class="btn btn-r" href="mailto:talktous@defygroup.ai">开始对话</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener">登录 Defy</a></div>
+    </div></aside>
+  </div>
+</article>
+<section class="related"><div class="wrap"><h2>更多洞察<span class="sq"></span></h2>
+  <div class="grid"><a class="card" href="/blog/zh/ai-media-buying-black-box-control/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d76-768.webp"><img src="/assets/blog/hero/d76.jpg" alt="黑白照片：一双手把索引卡塞进工作台上一台老式金属分拣机的槽口，卡片中夹着一张红色小方卡。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">企业级 AI</div><h3>企业 AI 媒介购买：如何掌控“黑箱”</h3><p>AI 媒介购买决定出价和版位。企业团队可以通过转化信号、创意、排除设置和增量测试守住控制权。</p><div class="meta"><span>7 分钟阅读</span></div></div></a><a class="card" href="/blog/zh/ai-personalization-at-scale-trust/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d72-768.webp"><img src="/assets/blog/hero/d72.jpg" alt="黑白照片：裁缝的工作台上放着软尺、划粉和纸样，还有一小块红色方形布样。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">企业级 AI</div><h3>规模化推进 AI 个性化，又不失去客户信任</h3><p>企业营销人如何借助第一方数据、用户同意、清晰的护栏和信任指标，规模化推进 AI 个性化而不疏远客户。</p><div class="meta"><span>7 分钟阅读</span></div></div></a><a class="card" href="/blog/zh/ai-sales-agents-b2b-marketing-handoff/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d70-768.webp"><img src="/assets/blog/hero/d70.jpg" alt="黑白照片：田径跑道上两只手正在传递接力棒，白色跑道线上放着一块红色小方块。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">企业级 AI</div><h3>B2B 中的 AI 销售智能体：重建营销与销售之间的交接</h3><p>AI 销售智能体和 AI SDR 在 B2B 中能帮上什么忙，哪些环节必须由人负责，以及如何重建营销与销售之间的交接。</p><div class="meta"><span>7 分钟阅读</span></div></div></a></div>
+  <a class="btn btn-o" href="/blog/zh/">← 返回洞察首页</a><div style="height:60px"></div>
+</div></section>
+</main>
+<section class="cta" aria-label="Contact">
+  <h2>准备好以小博大了吗？</h2>
+  <p>来看看大型广告集团秘而不宣的智能体系。不推销——只聊聊。</p>
+  <div class="row"><a data-defy-lead data-loc="blog_cta" class="btn btn-w" href="mailto:talktous@defygroup.ai" onclick="try{gtag('event','contact_click',{location:'blog_cta'})}catch(e){}">开始对话</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_cta'})}catch(e){}">登录 Defy</a></div>
+</section>
+<footer class="df">
+  <div class="wrap">
+    <div class="df-grid">
+      <div><img src="/assets/img/defy-logo-white.svg" alt="Defy" width="104" height="45"><p>The insight &amp; automation platform for agencies that punch above their weight.</p></div>
+      <div><h4>Defy</h4><a href="/#main">首页</a><a href="/#platform">平台</a><a href="/#clients">客户</a><a href="/#team">团队</a></div>
+      <div class="df-langs"><h4>洞察</h4><a href="/blog/" hreflang="en">English</a><a href="/blog/fr/" hreflang="fr">Français</a><a href="/blog/de/" hreflang="de">Deutsch</a><a href="/blog/es/" hreflang="es">Español</a><a href="/blog/pt/" hreflang="pt-BR">Português</a><a href="/blog/it/" hreflang="it">Italiano</a><a href="/blog/nl/" hreflang="nl">Nederlands</a><a href="/blog/pl/" hreflang="pl">Polski</a><a href="/blog/zh/" hreflang="zh-Hans">简体中文</a><a href="/blog/zh-hant/" hreflang="zh-Hant">繁體中文</a><a href="/blog/ja/" hreflang="ja">日本語</a><a href="/blog/ko/" hreflang="ko">한국어</a><a href="/blog/hi/" hreflang="hi">हिन्दी</a><a href="/blog/id/" hreflang="id">Bahasa Indonesia</a><a href="/blog/vi/" hreflang="vi">Tiếng Việt</a><a href="/blog/th/" hreflang="th">ไทย</a></div>
+      <div><h4>联系</h4><a href="mailto:talktous@defygroup.ai">talktous@defygroup.ai</a><a href="https://cloud.defygroup.ai" rel="noopener">登录</a><a href="/llms.txt">llms.txt</a><a href="/blog/feed.xml">RSS</a></div>
+    </div>
+    <div class="df-bot"><span>© 2026 Defy Group Limited. 保留所有权利。</span><span>defygroup.ai</span></div>
+  </div>
+</footer>
+<script id="lsw-js">document.addEventListener("click",function(e){document.querySelectorAll("details.lsw[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open")})});document.addEventListener("keydown",function(e){if(e.key==="Escape")document.querySelectorAll("details.lsw[open]").forEach(function(d){d.removeAttribute("open");d.querySelector("summary").focus()})});</script>
+<script src="/assets/js/defy-contact.js" defer></script>
+</body>
+</html>

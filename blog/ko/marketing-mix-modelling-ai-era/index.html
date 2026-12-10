@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 시대의 마케팅 믹스 모델링: 클릭 너머의 측정 | Defy</title>
+<meta name="description" content="AI 검색과 개인정보 규제로 클릭이 사라지며 마케팅 믹스 모델링이 돌아왔습니다. 오픈소스 MMM, 증분 테스트, AI를 하나의 측정 체계로 묶는 법.">
+<link rel="canonical" href="https://defygroup.ai/blog/ko/marketing-mix-modelling-ai-era/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Dr. C. Daniel Onishchenko">
+<meta name="theme-color" content="#0a0a0a">
+<meta name="keywords" content="마케팅 믹스 모델링, MMM 마케팅, 증분 테스트, AI ROI, 마케팅 성과 측정, 구글 메리디안, 메타 로빈">
+<link rel="alternate" hreflang="en" href="https://defygroup.ai/blog/marketing-mix-modelling-ai-era/">
+<link rel="alternate" hreflang="fr" href="https://defygroup.ai/blog/fr/marketing-mix-modelling-ai-era/">
+<link rel="alternate" hreflang="de" href="https://defygroup.ai/blog/de/marketing-mix-modelling-ai-era/">
+<link rel="alternate" hreflang="es" href="https://defygroup.ai/blog/es/marketing-mix-modelling-ai-era/">
+<link rel="alternate" hreflang="pt-BR" href="https://defygroup.ai/blog/pt/marketing-mix-modelling-ai-era/">
+<link rel="alternate" hreflang="it" href="https://defygroup.ai/blog/it/marketing-mix-modelling-ai-era/">
+<link rel="alternate" hreflang="nl" href="https://defygroup.ai/blog/nl/marketing-mix-modelling-ai-era/">
+<link rel="alternate" hreflang="pl" href="https://defygroup.ai/blog/pl/marketing-mix-modelling-ai-era/">
+<link rel="alternate" hreflang="zh-Hans" href="https://defygroup.ai/blog/zh/marketing-mix-modelling-ai-era/">
+<link rel="alternate" hreflang="zh-Hant" href="https://defygroup.ai/blog/zh-hant/marketing-mix-modelling-ai-era/">
+<link rel="alternate" hreflang="ja" href="https://defygroup.ai/blog/ja/marketing-mix-modelling-ai-era/">
+<link rel="alternate" hreflang="ko" href="https://defygroup.ai/blog/ko/marketing-mix-modelling-ai-era/">
+<link rel="alternate" hreflang="hi" href="https://defygroup.ai/blog/hi/marketing-mix-modelling-ai-era/">
+<link rel="alternate" hreflang="id" href="https://defygroup.ai/blog/id/marketing-mix-modelling-ai-era/">
+<link rel="alternate" hreflang="vi" href="https://defygroup.ai/blog/vi/marketing-mix-modelling-ai-era/">
+<link rel="alternate" hreflang="th" href="https://defygroup.ai/blog/th/marketing-mix-modelling-ai-era/">
+<link rel="alternate" hreflang="x-default" href="https://defygroup.ai/blog/marketing-mix-modelling-ai-era/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Defy">
+<meta property="og:url" content="https://defygroup.ai/blog/ko/marketing-mix-modelling-ai-era/">
+<meta property="og:title" content="AI 시대의 마케팅 믹스 모델링: 클릭이 사라질 때 어떻게 측정할 것인가">
+<meta property="og:description" content="AI 검색과 개인정보 규제로 클릭이 사라지며 마케팅 믹스 모델링이 돌아왔습니다. 오픈소스 MMM, 증분 테스트, AI를 하나의 측정 체계로 묶는 법.">
+<meta property="og:image" content="https://defygroup.ai/assets/blog/og/d74-ko.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AI 시대의 마케팅 믹스 모델링: 클릭이 사라질 때 어떻게 측정할 것인가">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="nl_NL">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:locale:alternate" content="th_TH">
+<meta property="article:published_time" content="2026-10-24T10:38:00+08:00">
+<meta property="article:modified_time" content="2026-10-24T10:38:00+08:00">
+<meta property="article:author" content="https://www.linkedin.com/in/kairos-labs/">
+<meta property="article:section" content="엔터프라이즈 AI">
+<meta property="article:tag" content="성과 측정">
+<meta property="article:tag" content="MMM">
+<meta property="article:tag" content="증분 효과">
+<meta property="article:tag" content="마케팅 운영">
+<meta property="article:tag" content="AI 검색">
+<meta property="article:publisher" content="https://defygroup.ai/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI 시대의 마케팅 믹스 모델링: 클릭이 사라질 때 어떻게 측정할 것인가">
+<meta name="twitter:description" content="AI 검색과 개인정보 규제로 클릭이 사라지며 마케팅 믹스 모델링이 돌아왔습니다. 오픈소스 MMM, 증분 테스트, AI를 하나의 측정 체계로 묶는 법.">
+<meta name="twitter:image" content="https://defygroup.ai/assets/blog/og/d74-ko.jpg">
+<meta name="twitter:image:alt" content="AI 시대의 마케팅 믹스 모델링: 클릭이 사라질 때 어떻게 측정할 것인가">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Defy Journal" href="/blog/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Defy 저널" href="/blog/ko/feed.xml">
+<link rel="alternate" type="text/plain" title="LLM index" href="/llms.txt">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LPDJLDH8ZT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LPDJLDH8ZT');
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,800;0,900;1,400;1,900&amp;family=DM+Sans:wght@400;500;700&amp;display=swap&amp;family=Noto+Sans+KR:wght@400;500;700&amp;family=Noto+Serif+KR:wght@700;900" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/defy-blog.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://defygroup.ai/blog/ko/marketing-mix-modelling-ai-era/#article","url":"https://defygroup.ai/blog/ko/marketing-mix-modelling-ai-era/","mainEntityOfPage":"https://defygroup.ai/blog/ko/marketing-mix-modelling-ai-era/","headline":"AI 시대의 마케팅 믹스 모델링: 클릭이 사라질 때 어떻게 측정할 것인가","alternativeHeadline":"AI 시대의 마케팅 믹스 모델링: 클릭 너머의 측정","description":"AI 검색과 개인정보 규제로 클릭이 사라지며 마케팅 믹스 모델링이 돌아왔습니다. 오픈소스 MMM, 증분 테스트, AI를 하나의 측정 체계로 묶는 법.","abstract":"마케팅 믹스 모델링(MMM)을 중심축으로 삼으십시오. 사용자 단위 클릭이 아니라 집계된 지출·매출 데이터로 작동하기 때문입니다. 정기적인 증분 실험으로 MMM을 보정하고, 기여도 분석은 단기적인 채널 내 최적화에 쓰며, AI로 모델 구축과 갱신 기간을 몇 달에서 몇 주로 줄이십시오. 세 가지를 지정된 책임자, 갱신 주기, 문서화된 가정을 갖춘 하나의 관리 체계로 다루십시오.","image":["https://defygroup.ai/assets/blog/og/d74-ko.jpg","https://defygroup.ai/assets/blog/hero/d74.jpg"],"datePublished":"2026-10-24T10:38:00+08:00","dateModified":"2026-10-24T10:38:00+08:00","inLanguage":"ko","author":{"@type":"Person","name":"Dr. C. Daniel Onishchenko","jobTitle":"Defy 리서치·데이터 사이언스 총괄","url":"https://www.linkedin.com/in/kairos-labs/","sameAs":["https://www.linkedin.com/in/kairos-labs/"],"worksFor":{"@type":"Organization","@id":"https://defygroup.ai/#org","name":"Defy"}},"publisher":{"@type":"Organization","@id":"https://defygroup.ai/#org","name":"Defy","legalName":"Defy Group Limited","url":"https://defygroup.ai/","logo":{"@type":"ImageObject","url":"https://defygroup.ai/apple-touch-icon.png","width":180,"height":180}},"articleSection":"엔터프라이즈 AI","keywords":"마케팅 믹스 모델링, MMM 마케팅, 증분 테스트, AI ROI, 마케팅 성과 측정, 구글 메리디안, 메타 로빈","wordCount":1056,"timeRequired":"PT7M","isPartOf":{"@type":"Blog","@id":"https://defygroup.ai/blog/ko/#blog","name":"Defy — Defy 저널"},"about":[{"@type":"Thing","name":"성과 측정"},{"@type":"Thing","name":"MMM"},{"@type":"Thing","name":"증분 효과"},{"@type":"Thing","name":"마케팅 운영"},{"@type":"Thing","name":"AI 검색"}],"citation":[{"@type":"CreativeWork","name":"75% of marketers say their measurement systems are falling short","url":"https://martech.org/75-of-marketers-say-their-measurement-systems-are-falling-short/","datePublished":"2026-02-04","publisher":{"@type":"Organization","name":"MarTech"}},{"@type":"CreativeWork","name":"Update: AI Overviews Reduce Clicks by 58%","url":"https://ahrefs.com/blog/ai-overviews-reduce-clicks-update/","datePublished":"2026-02-04","publisher":{"@type":"Organization","name":"Ahrefs"}},{"@type":"CreativeWork","name":"New updates to drive smarter budget decisions with Meridian","url":"https://blog.google/products/ads-commerce/updates-smarter-budget-decisions-meridian/","datePublished":"2025-09-30","publisher":{"@type":"Organization","name":"Google"}},{"@type":"CreativeWork","name":"Turn data into decisions with unified measurement","url":"https://blog.google/products/marketingplatform/analytics/meridian-google-analytics-360/","datePublished":"2026-05-20","publisher":{"@type":"Organization","name":"Google"}},{"@type":"CreativeWork","name":"Google upgrades Meridian with agentic AI, upper-funnel capabilities","url":"https://marketingdive.com/news/googles-upgrades-meridian-with-agentic-ai-upper-funnel-capabilities/830253","datePublished":"2026-09-14","publisher":{"@type":"Organization","name":"Marketing Dive"}},{"@type":"CreativeWork","name":"Packaging Up Media Mix Modeling: An Introduction to Robyn's Open-Source Approach","url":"https://arxiv.org/pdf/2403.14674v2","datePublished":"2024-03-08","publisher":{"@type":"Organization","name":"arXiv"}}],"speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer-box",".takeaways"]},"translationOfWork":{"@id":"https://defygroup.ai/blog/marketing-mix-modelling-ai-era/#article"},"audience":{"@type":"BusinessAudience","audienceType":"Enterprise marketing teams"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"ko","mainEntity":[{"@type":"Question","name":"마케팅 믹스 모델링이란 무엇일까요?","acceptedAnswer":{"@type":"Answer","text":"마케팅 믹스 모델링(MMM)은 각 마케팅 채널과 가격, 계절성, 프로모션 같은 외부 요인이 매출에 얼마나 기여하는지 추정하는 통계 기법입니다. 개별 사용자를 추적하지 않고, 보통 채널·시장별 주간 지출과 매출 같은 집계 데이터를 씁니다. 그래서 개인정보 규제와 클릭을 남기지 않는 여정에도 흔들리지 않습니다."}},{"@type":"Question","name":"MMM과 증분 테스트는 무엇이 다를까요?","acceptedAnswer":{"@type":"Answer","text":"MMM은 과거 데이터로 모든 채널의 기여도를 한꺼번에 추정하므로 예산 배분에 유용하지만, 상관관계를 인과관계로 착각할 수 있습니다. 증분 테스트는 일부 지역에서 매체 집행을 끄는 것처럼 통제된 실험을 통해 한 채널이나 캠페인이 실제로 무엇을 일으켰는지 측정합니다. 가장 좋은 프로그램은 테스트로 모델을 보정합니다."}},{"@type":"Question","name":"마케팅 믹스 모델링에는 Google Meridian과 Meta Robyn 중 무엇이 더 나을까요?","acceptedAnswer":{"@type":"Answer","text":"둘 다 무료 오픈소스 MMM 프레임워크이며, 둘 다 실험 결과로 보정할 수 있습니다. Meta의 Robyn은 리프트 테스트를 통한 보정을 설계의 중심에 둡니다. Google의 Meridian은 채널 단위 사전 분포와 비매체 변수 같은 기능을 더했고, Google Analytics 360에 통합되고 있습니다. 더 나은 선택은 팀의 역량, 데이터, 독립성에 대한 요구에 달려 있습니다."}},{"@type":"Question","name":"기업은 마케팅 믹스 모델을 얼마나 자주 갱신해야 할까요?","acceptedAnswer":{"@type":"Answer","text":"대부분의 대규모 조직에는 분기별이 현실적인 목표이며, 데이터 파이프라인이 자동화되어 있고 분석가에게 여력이 있다면 월별도 가능합니다. 데이터 품질을 점검하고 모델 구축 속도를 높이는 AI 툴 덕분에 더 잦은 갱신이 점점 현실적이 되고 있습니다. 주기가 어떻든, 결과가 실제로 쓰이도록 각 갱신을 기획 결정과 연결하십시오."}},{"@type":"Question","name":"AI 검색은 마케팅 측정에 어떤 영향을 미칠까요?","acceptedAnswer":{"@type":"Answer","text":"검색 엔진과 어시스턴트의 AI 답변은 클릭 없이 질문을 해결하는 경우가 많습니다. Ahrefs에 따르면 AI 개요가 나타나면 1위 페이지의 클릭률이 58% 낮아지는 것과 연관이 있었습니다. 클릭이 줄면 클릭 기반 기여도 분석이 볼 수 있는 여정도 줄어들므로, 마케팅이 실제로 무엇을 이끄는지 판단하는 데 MMM 같은 집계 방법과 통제된 실험이 더 중요해집니다."}},{"@type":"Question","name":"마케팅 측정 자체에서 AI의 ROI는 어떻게 측정할까요?","acceptedAnswer":{"@type":"Answer","text":"세 가지를 추적하십시오. 모델 갱신에 걸리는 시간, 모델의 권고가 예산 결정에 쓰이는 빈도, 그리고 모델의 예측이 실제 결과 및 실험과 얼마나 일치하는지입니다. AI로 갱신 기간이 몇 달에서 몇 주로 줄었더라도 아무도 그 결과를 쓰지 않는다면 수익은 0입니다. 만든 대시보드가 아니라 바뀐 결정을 보고하십시오."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Defy","item":"https://defygroup.ai/"},{"@type":"ListItem","position":2,"name":"저널","item":"https://defygroup.ai/blog/ko/"},{"@type":"ListItem","position":3,"name":"AI 시대의 마케팅 믹스 모델링: 클릭이 사라질 때 어떻게 측정할 것인가","item":"https://defygroup.ai/blog/ko/marketing-mix-modelling-ai-era/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">이 페이지의 내용</a>
+<header class="dh">
+<div class="wrap dh-in">
+<a class="dh-logo" href="/#main" aria-label="Defy — 메인"><img src="/assets/img/defy-logo-black.svg" alt="Defy" width="86" height="37"></a>
+<nav class="dh-nav" aria-label="주 메뉴">
+<a href="/#main">메인</a>
+<a href="/#platform">플랫폼</a>
+<a href="/#clients">고객사</a>
+<a href="/#team">팀</a>
+<a href="/blog/ko/" class="on">저널</a>
+</nav>
+<div class="dh-r">
+<a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_header'})}catch(e){}">로그인</a>
+<a data-defy-book data-loc="blog_header" class="btn btn-r" href="https://calendly.com/harry-defygroup/30min" target="_blank" rel="noopener" onclick="try{gtag('event','contact_click',{location:'blog_header'})}catch(e){}">데모 예약</a>
+<button class="menu" aria-label="메뉴" aria-expanded="false" onclick="var n=document.querySelector('.dh-nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">☰</button>
+</div>
+</div>
+</header>
+<main id="main">
+<article class="wrap" itemscope itemtype="https://schema.org/BlogPosting">
+<nav class="crumbs" aria-label="이동 경로"><a href="/#main">홈</a><span>/</span><a href="/blog/ko/">저널</a><span>/</span><span>엔터프라이즈 AI</span></nav>
+<header class="a-head">
+<div class="eyebrow">엔터프라이즈 AI</div>
+<h1 itemprop="headline">AI 시대의 마케팅 믹스 모델링: 클릭이 사라질 때 어떻게 측정할 것인가<span class="sq"></span></h1>
+<p class="dek" itemprop="description">AI 답변과 개인정보 규제가 기여도 분석이 기대던 클릭을 지우고 있습니다. 실험으로 검증하고 AI로 속도를 높인 마케팅 믹스 모델링이 기업 측정의 중심축이 되고 있습니다.</p>
+<div class="a-meta">
+<span itemprop="author" itemscope itemtype="https://schema.org/Person"><b><a href="https://www.linkedin.com/in/kairos-labs/" rel="author noopener" target="_blank" itemprop="url"><span itemprop="name">Dr. C. Daniel Onishchenko</span></a></b> · <span itemprop="jobTitle">Defy 리서치·데이터 사이언스 총괄</span></span>
+<span>게시일 <time datetime="2026-10-24T10:38:00+08:00" itemprop="datePublished">2026년 10월 24일</time></span>
+<span>7분 분량</span>
+<span class="langs"><details class="lsw"><summary aria-label="언어: 한국어"><svg class="lsw-g" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span>한국어</span></summary><div class="lsw-p"><div class="lsw-h">다른 언어로도 제공됩니다</div><a href="/blog/marketing-mix-modelling-ai-era/" hreflang="en" lang="en">English</a><a href="/blog/fr/marketing-mix-modelling-ai-era/" hreflang="fr" lang="fr">Français</a><a href="/blog/de/marketing-mix-modelling-ai-era/" hreflang="de" lang="de">Deutsch</a><a href="/blog/es/marketing-mix-modelling-ai-era/" hreflang="es" lang="es">Español</a><a href="/blog/pt/marketing-mix-modelling-ai-era/" hreflang="pt-BR" lang="pt-BR">Português</a><a href="/blog/it/marketing-mix-modelling-ai-era/" hreflang="it" lang="it">Italiano</a><a href="/blog/nl/marketing-mix-modelling-ai-era/" hreflang="nl" lang="nl">Nederlands</a><a href="/blog/pl/marketing-mix-modelling-ai-era/" hreflang="pl" lang="pl">Polski</a><a href="/blog/zh/marketing-mix-modelling-ai-era/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="/blog/zh-hant/marketing-mix-modelling-ai-era/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/blog/ja/marketing-mix-modelling-ai-era/" hreflang="ja" lang="ja">日本語</a><a href="/blog/ko/marketing-mix-modelling-ai-era/" hreflang="ko" lang="ko" aria-current="true">한국어</a><a href="/blog/hi/marketing-mix-modelling-ai-era/" hreflang="hi" lang="hi">हिन्दी</a><a href="/blog/id/marketing-mix-modelling-ai-era/" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/blog/vi/marketing-mix-modelling-ai-era/" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/blog/th/marketing-mix-modelling-ai-era/" hreflang="th" lang="th">ไทย</a></div></details></span>
+</div>
+</header>
+<figure class="hero-fig"><picture><source type="image/webp" srcset="/assets/blog/hero/d74-768.webp 768w, /assets/blog/hero/d74-1536.webp 1536w" sizes="(max-width:1300px) 100vw, 1176px"><img src="/assets/blog/hero/d74.jpg" alt="나무 테이블 위에 놓인 오래된 천칭 저울과 그 옆에 흩어진 작은 황동 추들을 찍은 흑백 사진. 추 하나가 작은 빨간색 정사각형 블록으로 바뀌어 있다." width="1536" height="1024" fetchpriority="high" itemprop="image"></picture></figure>
+<div class="layout">
+<div class="col">
+<section class="qbox answer-box" aria-label="이 글의 출발점이 된 질문">
+<div class="eyebrow">이 글의 출발점이 된 질문</div>
+<p class="q">“AI 검색과 개인정보 규제로 추적할 클릭이 줄어든 지금, 마케팅 믹스 모델링으로 마케팅을 어떻게 측정해야 할까요?”</p>
+<p class="ans"><b>핵심 답변</b>마케팅 믹스 모델링(MMM)을 중심축으로 삼으십시오. 사용자 단위 클릭이 아니라 집계된 지출·매출 데이터로 작동하기 때문입니다. 정기적인 증분 실험으로 MMM을 보정하고, 기여도 분석은 단기적인 채널 내 최적화에 쓰며, AI로 모델 구축과 갱신 기간을 몇 달에서 몇 주로 줄이십시오. 세 가지를 지정된 책임자, 갱신 주기, 문서화된 가정을 갖춘 하나의 관리 체계로 다루십시오.</p>
+</section>
+<section class="kt takeaways"><h2>핵심 요약</h2><ul><li>MarTech가 보도한 IAB의 State of Data 2026 조사에서 마케터의 75%는 기여도 분석, 증분 측정, MMM이 필요한 속도, 정확성, 신뢰를 주지 못한다고 답했습니다.</li><li>Ahrefs에 따르면 AI 개요(AI Overviews)가 나타나면 1위 페이지의 클릭률이 58% 낮아지는 것과 연관이 있었고, 이는 클릭 기반 기여도 분석이 의존하는 신호를 줄입니다.</li><li>Google의 Meridian, Meta의 Robyn 같은 오픈소스 모델은 MMM의 라이선스 비용을 없앴지만, 좋은 데이터와 좋은 거버넌스에 드는 비용까지 없애지는 못했습니다.</li><li>MMM의 추정치는 보정만큼만 좋으므로, 가장 큰 채널에서 최소 1년에 두 번 지역 실험이나 홀드아웃 실험을 하고 그 결과를 사전 분포(prior)로 다시 반영하십시오.</li><li>AI가 이제 데이터 점검과 모델 구축의 속도를 높이고 있어, 대규모 인하우스 팀에게 분기별 또는 월별 MMM 갱신이 현실적인 목표가 되었습니다.</li></ul></section>
+<div class="prose" itemprop="articleBody"><p>마케팅 믹스 모델링이 조용히 돌아왔습니다. 지난 10년간 많은 기업 팀은 빠르고 세밀하다는 이유로 클릭 기반 기여도 분석에 기대 왔습니다. 그 신호가 이제 약해지고 있습니다. 개인정보 규제는 추적을 제한하고, 검색의 AI 답변은 클릭 없이 끝나는 여정을 늘립니다. 마케팅 믹스 모델링(MMM)은 그런 클릭이 필요 없으며, 그래서 측정 계획의 중심으로 돌아오고 있습니다.</p><p>압박은 실재합니다. <a href="https://martech.org/75-of-marketers-say-their-measurement-systems-are-falling-short/" rel="noopener" target="_blank">MarTech</a>가 보도한 IAB의 State of Data 2026 조사에서, 마케터 네 명 중 세 명은 현재의 기여도 분석, 증분 측정, MMM 조합이 속도, 정확성, 신뢰 면에서 부족하다고 답했습니다. 이 글은 무엇이 바뀌었는지, 세 가지 방법이 어떻게 맞물리는지, 그리고 2026년 기업의 MMM 운영 모델은 어떤 모습인지 다룹니다.</p>
+
+<h2 id="why-is-marketing-mix-modelling-back-at-the-centre-of-measure">마케팅 믹스 모델링은 왜 다시 측정의 중심으로 돌아왔을까요?</h2>
+<p>기여도 분석이 의존하는 입력값은 사라지고 있지만, MMM이 쓰는 입력값은 그렇지 않기 때문입니다. 기여도 분석은 광고에서 전환까지 개별 사용자를 추적합니다. MMM은 집계 데이터로 작동합니다. 채널별 주간 지출, 매출, 가격, 프로모션, 계절성, 외부 요인입니다. 누가 무엇을 클릭했는지 알 필요가 전혀 없습니다.</p><p>클릭의 흔적을 지우는 힘은 두 가지입니다. 첫째는 개인정보 보호입니다. 동의 규정과 플랫폼 변화로 사용자 단위 데이터에 큰 공백이 생겼습니다. 둘째는 AI 검색입니다. 키워드 30만 개를 분석한 <a href="https://ahrefs.com/blog/ai-overviews-reduce-clicks-update/" rel="noopener" target="_blank">Ahrefs</a>의 연구에 따르면, AI 개요가 나타나면 1위 페이지의 클릭률이 예상보다 약 58% 낮았습니다. 고객이 AI 답변에서 우리 제품에 대해 읽고 일주일 뒤 매장을 방문한다면, 어떤 기여도 모델도 그 둘을 연결하지 못합니다.</p><p>MMM은 적어도 집계 수준에서는 그 효과를 잡아낼 수 있습니다. 고객이 어떤 경로를 거쳤든, 지출이 움직일 때 매출이 어떻게 움직이는지를 측정하기 때문입니다. 또한 디지털 채널과 함께 오프라인 매체, 유통, 브랜드 효과까지 보는 유일한 일반적 방법이기도 합니다.</p><p>문제는 MMM이 전통적으로 느리고, 비싸고, 불투명했다는 점입니다. 외부 업체가 1년에 한 번 수행해 슬라이드 자료로 전달하는 연구였습니다. 지난 2년 동안 가장 많이 바뀐 것이 바로 이 부분입니다.</p>
+
+<h2 id="what-do-open-source-models-like-meridian-and-robyn-change">Meridian과 Robyn 같은 오픈소스 모델은 무엇을 바꿀까요?</h2>
+<p>라이선스 비용과 블랙박스를 없앱니다. Meta의 Robyn과 Google의 Meridian은 모두 어떤 분석가든 내려받아 들여다보고 실행할 수 있는 오픈소스 MMM 프레임워크입니다. <a href="https://arxiv.org/pdf/2403.14674v2" rel="noopener" target="_blank">arXiv</a>에 게재된 Robyn 관련 논문은 실험을 통한 보정을 이 패키지의 핵심 편향 방어책으로 설명합니다. Meridian 쪽에서는 <a href="https://blog.google/products/ads-commerce/updates-smarter-budget-decisions-meridian/" rel="noopener" target="_blank">Google</a>의 2025년 9월 업데이트로 가격과 프로모션 같은 비매체 변수 지원, 팀이 이미 아는 것을 반영할 수 있는 채널 단위 사전 분포, 천천히 효과가 나타나는 상위 퍼널 효과의 더 나은 처리, 그리고 30곳의 신규 인증 파트너 네트워크가 추가됐습니다.</p><p>2026년 5월 <a href="https://blog.google/products/marketingplatform/analytics/meridian-google-analytics-360/" rel="noopener" target="_blank">Google</a>은 Meridian을 Google Analytics 360에 통합해, 퍼스트파티·크로스채널 데이터와 인과 측정, 시나리오 플래닝을 한곳에서 제공하겠다고 밝혔습니다.</p><p>기업에게 이는 질문을 ‘어떤 벤더인가’에서 ‘누가 모델을 소유하는가’로 바꿉니다. 오픈소스 모델은 자사 분석가가 들여다보고, 다시 돌리고, 반박할 수 있습니다. 동시에 그들이 잘못 설정할 수도 있습니다. 코드는 무료지만, 모든 시장과 채널에 걸친 깨끗한 주간 데이터와 그것을 해석할 사람은 무료가 아닙니다.</p><p>중립성 문제도 있습니다. 매체를 파는 플랫폼이 그 매체의 가치를 매기는 모델까지 제공한다면, 그 가정은 독립적인 검토를 받아야 합니다. 코드가 공개되어 있으면 누구나 투입되는 사전 분포와 데이터를 확인할 수 있으므로 도움이 됩니다.</p>
+
+<h2 id="how-do-mmm-incrementality-testing-and-attribution-fit-togeth">MMM, 증분 테스트, 기여도 분석은 어떻게 맞물릴까요?</h2>
+<p>세 가지는 서로 다른 질문에 서로 다른 속도로 답합니다. 그래서 가장 탄탄한 프로그램은 셋을 모두 쓰고 서로를 바로잡게 합니다. 이를 삼각 측량이라고 부릅니다.</p><div class="tw"><table><thead><tr><th>방법</th><th>답하는 질문</th><th>속도</th><th>주요 사각지대</th><th>가장 적합한 용도</th></tr></thead><tbody><tr><td>마케팅 믹스 모델링</td><td>각 채널이 매출에 얼마나 기여하는지, 다음 1파운드를 어디에 써야 가장 효과적인지</td><td>구축에 몇 주, 이후 월별 또는 분기별 갱신</td><td>보정 없이는 상관관계가 오해를 부를 수 있음</td><td>연간·분기별 예산 배분</td></tr><tr><td>증분 테스트</td><td>이 채널이나 캠페인이 추가 매출을 일으켰는가?</td><td>테스트당 2~8주</td><td>한 번에 질문 하나</td><td>MMM 보정과 논쟁 정리</td></tr><tr><td>기여도 분석</td><td>전환 전에 어떤 추적된 접점이 있었는가?</td><td>거의 실시간</td><td>오프라인, AI 답변, 추적되지 않은 여정을 놓침</td><td>입찰가와 크리에이티브의 채널 내 최적화</td></tr></tbody></table></div><p>실험이 다리 역할을 합니다. <a href="https://marketingdive.com/news/googles-upgrades-meridian-with-agentic-ai-upper-funnel-capabilities/830253" rel="noopener" target="_blank">Marketing Dive</a>에 따르면 현재 전 세계에서 이용 가능한 Google의 Meridian GeoX는 특정 퍼블리셔에 묶이지 않은 지역 단위 증분 테스트를 실행하며, Google은 그 결과로 MMM의 정확도를 높일 수 있다고 말합니다. 리프트 테스트를 통한 Robyn의 보정도 같은 목적입니다. 경험칙은 이렇습니다. 모델과 잘 설계된 테스트가 엇갈리면 테스트를 믿고 모델을 업데이트하십시오.</p>
+
+<h2 id="how-is-ai-speeding-up-marketing-mix-modelling">AI는 마케팅 믹스 모델링의 속도를 어떻게 높이고 있을까요?</h2>
+<p>대부분 화려하지 않은 부분에서입니다. 데이터 준비, 오류 점검, 모델 반복 작업입니다. 예전에는 이런 일이 MMM 프로젝트 일정의 대부분을 차지했습니다. 9월 Marketing Dive는 Google이 Meridian에 데이터 품질을 감사하고, 오류 해결을 돕고, 모델 구축 과정을 실시간으로 안내하는 에이전틱 AI 툴을 추가했다고 보도했습니다. Google은 그 목표를 측정을 ‘사후 성적표’에서 벗어나게 하는 것이라고 설명했습니다.</p><p>더 넓은 데이터도 같은 방향을 가리킵니다. IAB 조사에서 바이 사이드 마케터의 약 절반은 이미 측정 프로그램에서 AI를 확대하고 있었고, 분석팀이 AI 기반 워크플로를 쓸 가능성은 기획팀보다 두 배 이상 높았습니다. 아직 AI를 확대하지 않은 이들의 70% 이상이 2027년까지 그렇게 할 것으로 예상했습니다.</p><p>실질적인 이득은 주기입니다. 데이터 점검과 재실행에 몇 달이 아니라 며칠이 걸린다면, MMM은 연간 연구에서 분기별 또는 월별 기획 입력값으로 바뀔 수 있습니다. 연중에 예산이 바뀔 때 훨씬 더 유용해집니다.</p><p>위험은 검증 없는 속도입니다. 같은 조사에서 마케터의 절반은 향후 2년 동안 법률, 개인정보, 정확성 관련 문제를 예상했습니다. 재무 책임자에게 아무도 설명할 수 없는 AI 지원 모델은 외부 업체의 블랙박스보다 나을 것이 없습니다. 발표되는 모든 숫자에 대해 사람 분석가가 책임지게 하십시오. 같은 원칙은 앞서 쓴 <a href="/blog/ko/ai-data-analysis-verifiable-conclusions/">검증 가능한 결론을 내는 AI 분석</a>에서도 다뤘습니다.</p>
+
+<h2 id="how-do-we-set-up-an-enterprise-marketing-measurement-program">MMM을 중심으로 기업 마케팅 측정 프로그램을 어떻게 구축할까요?</h2>
+<p>프로젝트가 아니라 운영 모델로 다루십시오. 대부분의 대규모 인하우스 팀에 통하는 순서는 다음과 같습니다.</p><ol><li><strong>책임자를 지정하십시오.</strong> 보통 마케팅 분석팀이나 마케팅 운영팀의 한 사람이 모델, 그 가정, 발표 일정을 책임집니다.</li><li><strong>데이터 파이프라인부터 바로잡으십시오.</strong> 모든 시장과 채널의 주간 지출, 노출, 매출 데이터 흐름에 합의하고, 그 정의를 재무팀의 승인을 받으십시오.</li><li><strong>구축, 구매, 혼합 중에서 고르십시오.</strong> Meridian이나 Robyn을 내부에서 운영할지, 인증 파트너를 쓸지, 내부 모델과 외부 모델을 짝지어 서로 검증하게 할지 정하십시오.</li><li><strong>사전 분포를 문서로 남기십시오.</strong> 모델에 투입하는 모든 가정과 그 출처, 승인자를 기록해 결과를 감사할 수 있게 하십시오.</li><li><strong>실험을 계획하십시오.</strong> 가장 크고 논쟁이 많은 채널을 다루는 지역 실험이나 홀드아웃 실험의 연간 일정을 세우고, 결과를 모델에 다시 반영하십시오.</li><li><strong>갱신 주기를 정하십시오.</strong> 대부분의 기업에는 분기별이 현실적인 목표이며, 데이터와 팀 역량이 허락하면 월별도 가능합니다.</li><li><strong>예산 결정과 연결하십시오.</strong> 어떤 기획 회의에서 모델의 시나리오를 쓸지 미리 합의하고, 회사가 그 시나리오를 따랐거나 뒤집은 경우를 기록하십시오.</li></ol><p>경영진에게 MMM의 필요성을 다시 설득해야 한다면, 앞서 쓴 <a href="/blog/ko/proving-media-roi-agencies-mmm/">MMM으로 미디어 ROI를 증명하는 법</a>에서 이사회가 보고 싶어 하는 것을 정리했습니다.</p>
+
+<h2 id="what-can-mmm-not-tell-you-and-how-do-you-fill-the-gap">MMM이 알려 주지 못하는 것은 무엇이고, 그 공백은 어떻게 채울까요?</h2>
+<p>MMM은 채널이 얼마나 기여하는지 알려 줍니다. 하지만 왜 그런지, 즉 그 채널 안에서 어떤 메시지, 포맷, 오디언스가 일을 했는지는 훨씬 덜 알려 줍니다. 모델은 지난 분기 페이드 소셜이 매출의 상당 부분을 이끌었다고 보여 줄 수 있지만, 그것이 제품 시연에서 왔는지, 크리에이터 콘텐츠에서 왔는지, 특정 프로모션 하나에서 왔는지는 말해 주지 못합니다.</p><p>AI로 콘텐츠 제작 비용이 낮아질수록 이 공백은 더 중요해집니다. 팀들은 그 어느 때보다 많은 크리에이티브 변형을 돌리고 있으며, 채널 단위 ROI는 좋은 아이디어와 소음을 구분해 주지 않습니다. 같은 기간 경쟁사가 무슨 말을 했는지도 알아야 합니다. 우리 쪽에서 아무것도 바뀌지 않았어도 경쟁사의 대대적인 공세가 우리 수익을 떨어뜨릴 수 있기 때문입니다.</p><p>그러니 모델에 구조화된 콘텐츠·경쟁사 데이터를 짝지으십시오. 각 게시물과 광고가 무엇을 말했고, 누구를 겨냥했으며, 성과가 어땠는지입니다. Defy의 <a href="/#platform">Defy Monitor와 Defy MCP</a>가 제공하는 것이 바로 이 레이어로, 분석가가 채널이 왜 움직였는지 묻고 그 답 뒤에 있는 실제 콘텐츠를 볼 수 있게 합니다.</p><p>AI 시대의 측정은 하나의 완벽한 모델보다는 자신의 사각지대를 인정하고 정기적으로 스스로를 점검하는 체계에 가깝습니다.</p></div>
+<aside class="insight" aria-label="인사이트"><div class="eyebrow">인사이트</div><blockquote>클릭이 사라지면 질문은 ‘누가 클릭했는가’에서 ‘무엇이 움직였는가’로 바뀝니다.</blockquote><p>MMM은 집계 수준에서 무엇이 매출을 움직였는지 측정하고, 실험은 무엇이 그것을 일으켰는지 증명하며, 콘텐츠 데이터는 왜 그런지 설명합니다. 각각이 다른 둘이 남긴 공백을 메웁니다.</p></aside>
+<section class="prop" aria-label="Defy가 돕는 방법">
+<div class="ph"><div class="eyebrow">Defy Monitor · Defy MCP · Growth Studio</div><h2>Defy가 돕는 방법<span class="sq"></span></h2></div>
+<div class="pb prose"><p>MMM은 어떤 채널이 효과가 있었는지 알려 줍니다. Defy는 기업 팀이 그 채널 안에서 무엇이 일을 했는지 이해하도록 돕고, 그 역량을 팀 내부에 구축합니다.</p><ul><li><strong>Defy Monitor</strong>는 우리 브랜드, 경쟁사, 카테고리의 게시물과 광고를 수집해 각각이 무엇을 말하는지, 누구를 위한 것인지, 성과가 어땠는지 파악하고, 카테고리 지도를 실시간으로 유지합니다.</li><li><strong>Defy MCP</strong>를 사용하면 분석가와 기획자가 Claude 안에서 그 데이터에 무엇이든 물어볼 수 있고, 모든 인사이트는 그 근거가 된 실제 콘텐츠와 연결됩니다.</li><li><strong>Growth Studio 인소싱 지원</strong>은 팀이 스킬을 작성하고, 에이전트를 설정하고, 사람들을 교육해 이런 분석을 내부에서 수행하도록 돕습니다.</li><li><strong>Growth Studio 매니지드 서비스</strong>는 Defy Monitor를 팀의 Claude에 연결하고, 실제 전략가, 디자이너, 크리에이티브 인력이 이를 지원합니다.</li></ul><p>지난 MMM 결과를 꺼내, 신뢰 구간이 가장 넓은 채널을 골라 그 뒤에 어떤 콘텐츠가 있었는지 물어보십시오.</p></div>
+<div class="pa"><a data-defy-lead data-loc="article_prop" class="btn btn-r" href="mailto:talktous@defygroup.ai?subject=AI%20%EC%8B%9C%EB%8C%80%EC%9D%98%20%EB%A7%88%EC%BC%80%ED%8C%85%20%EB%AF%B9%EC%8A%A4%20%EB%AA%A8%EB%8D%B8%EB%A7%81%3A%20%ED%81%B4%EB%A6%AD%EC%9D%B4%20%EC%82%AC%EB%9D%BC%EC%A7%88%20%EB%95%8C%20%EC%96%B4%EB%96%BB%EA%B2%8C%20%EC%B8%A1%EC%A0%95%ED%95%A0%20%EA%B2%83%EC%9D%B8%EA%B0%80" onclick="try{gtag('event','contact_click',{location:'article_prop',article:'D74'})}catch(e){}">대화 시작하기</a><a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'article_prop',article:'D74'})}catch(e){}">Defy 로그인</a></div>
+</section>
+<section class="faq" aria-label="자주 묻는 질문"><h2>자주 묻는 질문</h2><details open><summary>마케팅 믹스 모델링이란 무엇일까요?</summary><p>마케팅 믹스 모델링(MMM)은 각 마케팅 채널과 가격, 계절성, 프로모션 같은 외부 요인이 매출에 얼마나 기여하는지 추정하는 통계 기법입니다. 개별 사용자를 추적하지 않고, 보통 채널·시장별 주간 지출과 매출 같은 집계 데이터를 씁니다. 그래서 개인정보 규제와 클릭을 남기지 않는 여정에도 흔들리지 않습니다.</p></details><details><summary>MMM과 증분 테스트는 무엇이 다를까요?</summary><p>MMM은 과거 데이터로 모든 채널의 기여도를 한꺼번에 추정하므로 예산 배분에 유용하지만, 상관관계를 인과관계로 착각할 수 있습니다. 증분 테스트는 일부 지역에서 매체 집행을 끄는 것처럼 통제된 실험을 통해 한 채널이나 캠페인이 실제로 무엇을 일으켰는지 측정합니다. 가장 좋은 프로그램은 테스트로 모델을 보정합니다.</p></details><details><summary>마케팅 믹스 모델링에는 Google Meridian과 Meta Robyn 중 무엇이 더 나을까요?</summary><p>둘 다 무료 오픈소스 MMM 프레임워크이며, 둘 다 실험 결과로 보정할 수 있습니다. Meta의 Robyn은 리프트 테스트를 통한 보정을 설계의 중심에 둡니다. Google의 Meridian은 채널 단위 사전 분포와 비매체 변수 같은 기능을 더했고, Google Analytics 360에 통합되고 있습니다. 더 나은 선택은 팀의 역량, 데이터, 독립성에 대한 요구에 달려 있습니다.</p></details><details><summary>기업은 마케팅 믹스 모델을 얼마나 자주 갱신해야 할까요?</summary><p>대부분의 대규모 조직에는 분기별이 현실적인 목표이며, 데이터 파이프라인이 자동화되어 있고 분석가에게 여력이 있다면 월별도 가능합니다. 데이터 품질을 점검하고 모델 구축 속도를 높이는 AI 툴 덕분에 더 잦은 갱신이 점점 현실적이 되고 있습니다. 주기가 어떻든, 결과가 실제로 쓰이도록 각 갱신을 기획 결정과 연결하십시오.</p></details><details><summary>AI 검색은 마케팅 측정에 어떤 영향을 미칠까요?</summary><p>검색 엔진과 어시스턴트의 AI 답변은 클릭 없이 질문을 해결하는 경우가 많습니다. Ahrefs에 따르면 AI 개요가 나타나면 1위 페이지의 클릭률이 58% 낮아지는 것과 연관이 있었습니다. 클릭이 줄면 클릭 기반 기여도 분석이 볼 수 있는 여정도 줄어들므로, 마케팅이 실제로 무엇을 이끄는지 판단하는 데 MMM 같은 집계 방법과 통제된 실험이 더 중요해집니다.</p></details><details><summary>마케팅 측정 자체에서 AI의 ROI는 어떻게 측정할까요?</summary><p>세 가지를 추적하십시오. 모델 갱신에 걸리는 시간, 모델의 권고가 예산 결정에 쓰이는 빈도, 그리고 모델의 예측이 실제 결과 및 실험과 얼마나 일치하는지입니다. AI로 갱신 기간이 몇 달에서 몇 주로 줄었더라도 아무도 그 결과를 쓰지 않는다면 수익은 0입니다. 만든 대시보드가 아니라 바뀐 결정을 보고하십시오.</p></details></section>
+<section class="srcs"><h2>출처</h2><ol><li><a href="https://martech.org/75-of-marketers-say-their-measurement-systems-are-falling-short/" rel="noopener" target="_blank">75% of marketers say their measurement systems are falling short</a> — MarTech, 2026-02-04</li><li><a href="https://ahrefs.com/blog/ai-overviews-reduce-clicks-update/" rel="noopener" target="_blank">Update: AI Overviews Reduce Clicks by 58%</a> — Ahrefs, 2026-02-04</li><li><a href="https://blog.google/products/ads-commerce/updates-smarter-budget-decisions-meridian/" rel="noopener" target="_blank">New updates to drive smarter budget decisions with Meridian</a> — Google, 2025-09-30</li><li><a href="https://blog.google/products/marketingplatform/analytics/meridian-google-analytics-360/" rel="noopener" target="_blank">Turn data into decisions with unified measurement</a> — Google, 2026-05-20</li><li><a href="https://marketingdive.com/news/googles-upgrades-meridian-with-agentic-ai-upper-funnel-capabilities/830253" rel="noopener" target="_blank">Google upgrades Meridian with agentic AI, upper-funnel capabilities</a> — Marketing Dive, 2026-09-14</li><li><a href="https://arxiv.org/pdf/2403.14674v2" rel="noopener" target="_blank">Packaging Up Media Mix Modeling: An Introduction to Robyn&#39;s Open-Source Approach</a> — arXiv, 2024-03-08</li></ol></section>
+<p class="note"><b>이 글을 쓴 이유</b>AI 검색 답변이 기여도 분석이 의존하는 클릭을 계속 줄이고 있는 가운데, Google은 2026년 9월 Meridian 업데이트로 에이전틱 AI 툴을 추가하고 GeoX 실험을 전 세계에 공개했습니다. 기업 팀들이 측정 스택을 다시 생각하고 있기에, 각 요소가 어떻게 맞물리는지 정리하고 싶었습니다.</p>
+</div>
+<aside class="side"><div class="side-in">
+<nav class="toc" aria-label="이 페이지의 내용"><h4>이 페이지의 내용</h4><a href="#why-is-marketing-mix-modelling-back-at-the-centre-of-measure">마케팅 믹스 모델링은 왜 다시 측정의 중심으로 돌아왔을까요?</a><a href="#what-do-open-source-models-like-meridian-and-robyn-change">Meridian과 Robyn 같은 오픈소스 모델은 무엇을 바꿀까요?</a><a href="#how-do-mmm-incrementality-testing-and-attribution-fit-togeth">MMM, 증분 테스트, 기여도 분석은 어떻게 맞물릴까요?</a><a href="#how-is-ai-speeding-up-marketing-mix-modelling">AI는 마케팅 믹스 모델링의 속도를 어떻게 높이고 있을까요?</a><a href="#how-do-we-set-up-an-enterprise-marketing-measurement-program">MMM을 중심으로 기업 마케팅 측정 프로그램을 어떻게 구축할까요?</a><a href="#what-can-mmm-not-tell-you-and-how-do-you-fill-the-gap">MMM이 알려 주지 못하는 것은 무엇이고, 그 공백은 어떻게 채울까요?</a></nav>
+<div class="side-cta"><h4>Defy</h4><p>체급을 뛰어넘을 준비가 되셨습니까?</p><a data-defy-lead data-loc="article_side" class="btn btn-r" href="mailto:talktous@defygroup.ai">대화 시작하기</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener">Defy 로그인</a></div>
+</div></aside>
+</div>
+</article>
+<section class="related"><div class="wrap"><h2>저널의 다른 글<span class="sq"></span></h2>
+<div class="grid"><a class="card" href="/blog/ko/ai-media-buying-black-box-control/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d76-768.webp"><img src="/assets/blog/hero/d76.jpg" alt="작업대 위 오래된 금속 분류기의 투입구에 손이 인덱스카드를 넣고 있고, 그 사이에 작은 빨간 정사각형 카드 한 장이 섞여 있는 흑백 사진." width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">엔터프라이즈 AI</div><h3>엔터프라이즈의 AI 미디어 바잉: 블랙박스의 통제권을 지키는 법</h3><p>AI 미디어 바잉이 입찰과 지면을 결정합니다. 엔터프라이즈 팀이 시그널, 크리에이티브, 제외 설정, 증분 테스트로 통제권을 지키는 방법을 소개합니다.</p><div class="meta"><span>7분 분량</span></div></div></a><a class="card" href="/blog/ko/ai-personalization-at-scale-trust/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d72-768.webp"><img src="/assets/blog/hero/d72.jpg" alt="줄자, 재단용 초크, 종이 패턴 조각이 놓인 재단사의 작업대를 찍은 흑백 사진. 작은 빨간색 정사각형 원단 샘플이 하나 놓여 있다." width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">엔터프라이즈 AI</div><h3>고객 신뢰를 잃지 않으면서 AI 개인화를 대규모로 확장하는 법</h3><p>기업 마케터가 퍼스트파티 데이터, 동의, 명확한 가드레일, 신뢰 지표로 고객을 멀어지게 하지 않으면서 AI 개인화를 확장하는 법.</p><div class="meta"><span>7분 분량</span></div></div></a><a class="card" href="/blog/ko/ai-sales-agents-b2b-marketing-handoff/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/d70-768.webp"><img src="/assets/blog/hero/d70.jpg" alt="육상 트랙에서 두 손이 계주 바통을 주고받는 장면을 찍은 흑백 사진. 흰색 레인 선 위에 작은 빨간색 정사각형 타일이 놓여 있다." width="1536" height="1024" loading="lazy"></picture></div><div class="tx"><div class="eyebrow">엔터프라이즈 AI</div><h3>B2B의 AI 세일즈 에이전트: 마케팅과 영업 사이의 인계를 다시 설계하라</h3><p>B2B에서 AI 세일즈 에이전트와 AI SDR이 도움이 되는 곳, 사람이 남아야 하는 곳, 그리고 마케팅과 영업 사이의 인계를 다시 설계하는 법.</p><div class="meta"><span>7분 분량</span></div></div></a></div>
+<a class="btn btn-o" href="/blog/ko/">← 저널로 돌아가기</a><div style="height:60px"></div>
+</div></section>
+</main>
+<section class="cta" aria-label="문의">
+<h2>체급을 뛰어넘을 준비가 되셨습니까?</h2>
+<p>대형 네트워크 에이전시들이 꽁꽁 감춰 온 인텔리전스 스택을 직접 확인해 보십시오. 영업 권유 없이, 편하게 대화만 나눕니다.</p>
+<div class="row"><a data-defy-lead data-loc="blog_cta" class="btn btn-w" href="mailto:talktous@defygroup.ai" onclick="try{gtag('event','contact_click',{location:'blog_cta'})}catch(e){}">대화 시작하기</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_cta'})}catch(e){}">Defy 로그인</a></div>
+</section>
+<footer class="df">
+<div class="wrap">
+<div class="df-grid">
+<div><img src="/assets/img/defy-logo-white.svg" alt="Defy" width="104" height="45"><p>체급 이상의 성과를 내는 에이전시를 위한 인사이트·자동화 플랫폼.</p></div>
+<div><h4>Defy</h4><a href="/#main">메인</a><a href="/#platform">플랫폼</a><a href="/#clients">고객사</a><a href="/#team">팀</a></div>
+<div class="df-langs"><h4>저널</h4><a href="/blog/" hreflang="en">English</a><a href="/blog/fr/" hreflang="fr">Français</a><a href="/blog/de/" hreflang="de">Deutsch</a><a href="/blog/es/" hreflang="es">Español</a><a href="/blog/pt/" hreflang="pt-BR">Português</a><a href="/blog/it/" hreflang="it">Italiano</a><a href="/blog/nl/" hreflang="nl">Nederlands</a><a href="/blog/pl/" hreflang="pl">Polski</a><a href="/blog/zh/" hreflang="zh-Hans">简体中文</a><a href="/blog/zh-hant/" hreflang="zh-Hant">繁體中文</a><a href="/blog/ja/" hreflang="ja">日本語</a><a href="/blog/ko/" hreflang="ko">한국어</a><a href="/blog/hi/" hreflang="hi">हिन्दी</a><a href="/blog/id/" hreflang="id">Bahasa Indonesia</a><a href="/blog/vi/" hreflang="vi">Tiếng Việt</a><a href="/blog/th/" hreflang="th">ไทย</a></div>
+<div><h4>문의</h4><a href="mailto:talktous@defygroup.ai">talktous@defygroup.ai</a><a href="https://cloud.defygroup.ai" rel="noopener">로그인</a><a href="/llms.txt">llms.txt</a><a href="/blog/ko/feed.xml">RSS</a></div>
+</div>
+<div class="df-bot"><span>© 2026 Defy Group Limited. 모든 권리 보유.</span><span>defygroup.ai</span></div>
+</div>
+</footer>
+<script id="lsw-js">document.addEventListener("click",function(e){document.querySelectorAll("details.lsw[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open")})});document.addEventListener("keydown",function(e){if(e.key==="Escape")document.querySelectorAll("details.lsw[open]").forEach(function(d){d.removeAttribute("open");d.querySelector("summary").focus()})});</script>
+<script src="/assets/js/defy-contact.js" defer></script>
+</body>
+</html>
