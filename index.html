@@ -340,7 +340,7 @@ footer .fbot{max-width:1180px;margin:34px auto 0;padding-top:20px;border-top:1px
 var DOCEL=document.documentElement;
 /* Game analytics: events go to the dataLayer (GTM forwards them to GA4). See assets/js/defy-analytics.js. */
 var GT={t0:0,half:false};
-function gtr(n,p){try{p=p||{};if(typeof window.defyTrack==="function"){window.defyTrack(n,p);return;}var o={event:n,page_type:"home"};for(var k in p){o[k]=p[k];}(window.dataLayer=window.dataLayer||[]).push(o);}catch(e){}}
+function gtr(n,p){try{p=p||{};if(typeof window.defyTrack==="function"){window.defyTrack(n,p);return;}var o={event:n,page_type:"home",location:undefined,method:undefined,game_source:undefined,game_score:undefined,game_total:undefined,game_time_sec:undefined,percent:undefined};for(var k in p){o[k]=p[k];}(window.dataLayer=window.dataLayer||[]).push(o);}catch(e){}}
 function gsec(){return GT.t0?Math.round((Date.now()-GT.t0)/1000):0;}
 function gtStart(src){GT.t0=Date.now();GT.half=false;gtr("game_start",{game_source:src});}
 function gtHit(){try{if(!GT.half&&scr*2>=EL.length&&scr<EL.length){GT.half=true;gtr("game_progress",{percent:50,game_score:scr,game_total:EL.length,game_time_sec:gsec()});}if(scr>=EL.length){gtr("game_complete",{game_score:scr,game_total:EL.length,game_time_sec:gsec()});}}catch(e){}}

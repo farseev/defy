@@ -1,4 +1,4 @@
-Move GA4 into Google Tag Manager (GTM-WFZD3C46) and add key event tracking
+Reset event parameters on every dataLayer push
 
-Book a demo (Calendly), lead form, homepage game, journal browsing and reading,
-email, login, FAQ and language events, sent through the dataLayer to GA4.
+GTM keeps data layer values between pushes; clearing them stops one event's
+parameters from showing up on the next.

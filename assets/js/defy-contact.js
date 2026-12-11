@@ -47,7 +47,7 @@
   function ga(name, params) {
     try {
       if (typeof window.defyTrack === 'function') { window.defyTrack(name, params || {}); return; }
-      var o = { event: name };
+      var o = { event: name, location: undefined, method: undefined, popup: undefined, completed: undefined };
       params = params || {};
       for (var k in params) if (Object.prototype.hasOwnProperty.call(params, k)) o[k] = params[k];
       (window.dataLayer = window.dataLayer || []).push(o);

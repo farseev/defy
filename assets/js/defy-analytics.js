@@ -29,10 +29,17 @@
   var dl = window.dataLayer = window.dataLayer || [];
   var ctx = {};            // page parameters added to every event
 
+  // Every event parameter GTM forwards to GA4. Each push resets all of them, because GTM's
+  // data layer remembers values from earlier pushes and would otherwise leak them into later events.
+  var PARAMS = ['location', 'method', 'game_source', 'game_score', 'game_total', 'game_time_sec', 'percent',
+    'section', 'popup', 'completed', 'filter_category', 'link_url', 'link_text', 'language_to', 'faq_question',
+    'engaged_seconds', 'journal_pages'];
+
   function track(name, params) {
     try {
       var o = { event: name };
       var k;
+      for (k = 0; k < PARAMS.length; k++) o[PARAMS[k]] = undefined;
       for (k in ctx) if (Object.prototype.hasOwnProperty.call(ctx, k)) o[k] = ctx[k];
       params = params || {};
       for (k in params) if (Object.prototype.hasOwnProperty.call(params, k) && params[k] !== undefined && params[k] !== null) o[k] = params[k];
