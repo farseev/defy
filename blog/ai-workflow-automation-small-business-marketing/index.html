@@ -77,15 +77,14 @@
 <link rel="alternate" type="application/rss+xml" title="Defy Journal" href="/blog/feed.xml">
 <link rel="alternate" type="application/rss+xml" title="Defy 洞察" href="/blog/zh/feed.xml">
 <link rel="alternate" type="text/plain" title="LLM index" href="/llms.txt">
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-LPDJLDH8ZT"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-LPDJLDH8ZT');
-</script>
+<!-- Google Tag Manager (GA4 G-LPDJLDH8ZT and all site events are configured in GTM) -->
+<script>window.dataLayer=window.dataLayer||[];(function(){var s=function(c,n,p){if(c!=='event')return;var o={event:n};p=p||{};for(var k in p)o[k]=p[k];window.dataLayer.push(o);};s.__defyShim=true;window.gtag=window.gtag||s;})();
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-WFZD3C46');</script>
+<!-- End Google Tag Manager -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,800;0,900;1,400;1,900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
@@ -96,6 +95,7 @@
 
 </head>
 <body>
+<!-- Google Tag Manager (noscript) --><noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WFZD3C46" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript><!-- End Google Tag Manager (noscript) -->
 <a class="skip" href="#main">On this page</a>
 <header class="dh">
   <div class="wrap dh-in">
@@ -108,8 +108,8 @@
       <a href="/blog/" class="on">Journal</a>
     </nav>
     <div class="dh-r">
-      <a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_header'})}catch(e){}">Log in</a>
-      <a data-defy-book data-loc="blog_header" class="btn btn-r" href="https://calendly.com/harry-defygroup/30min" target="_blank" rel="noopener" onclick="try{gtag('event','contact_click',{location:'blog_header'})}catch(e){}">Book a demo</a>
+      <a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" data-loc="blog_header">Log in</a>
+      <a data-defy-book data-loc="blog_header" class="btn btn-r" href="https://calendly.com/harry-defygroup/30min" target="_blank" rel="noopener">Book a demo</a>
       <button class="menu" aria-label="Menu" aria-expanded="false" onclick="var n=document.querySelector('.dh-nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">☰</button>
     </div>
   </div>
@@ -195,7 +195,7 @@
       <section class="prop" aria-label="How Defy helps">
         <div class="ph"><div class="eyebrow">Growth Agent · Defy Monitor</div><h2>How Defy helps<span class="sq"></span></h2></div>
         <div class="pb prose"><p>If the time to build and maintain marketing automations is the real barrier, Defy can run the engine for you while you keep the final say.</p><ul><li><strong>Growth Agent</strong> is always-on, AI-automated growth marketing: it sets strategy, finds whitespace and builds social posts, ads, email and GEO blogs.</li><li><strong>It publishes and reports in plain English</strong>, then iterates on the winner, so effort moves to what works.</li><li><strong>Defy Monitor</strong> feeds it, ingesting posts and ads from your brand, competitors and category so the strategy starts from evidence.</li><li><strong>A monthly subscription, not a retainer</strong>, for small teams that want consistent marketing without hiring, and founders doing their own marketing at night.</li></ul><p>Automate your enquiry handling this week, then see whether Growth Agent should take on the rest of the marketing workload.</p></div>
-        <div class="pa"><a data-defy-lead data-loc="article_prop" class="btn btn-r" href="mailto:talktous@defygroup.ai?subject=AI%20workflow%20automation%20for%20small%20business%20marketing%3A%20what%20to%20automate%20first" onclick="try{gtag('event','contact_click',{location:'article_prop',article:'D87'})}catch(e){}">Start a conversation</a><a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'article_prop',article:'D87'})}catch(e){}">Log in to Defy</a></div>
+        <div class="pa"><a data-defy-lead data-loc="article_prop" class="btn btn-r" href="mailto:talktous@defygroup.ai?subject=AI%20workflow%20automation%20for%20small%20business%20marketing%3A%20what%20to%20automate%20first">Start a conversation</a><a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" data-loc="article_prop">Log in to Defy</a></div>
       </section>
       <section class="faq" aria-label="Frequently asked questions"><h2>Frequently asked questions</h2><details open><summary>What is AI workflow automation?</summary><p>AI workflow automation joins the steps of a routine job so software moves the work from one stage to the next, with AI handling tasks that need reading, writing or simple judgement. In marketing that might mean reading an enquiry, tagging it, logging it in the CRM and drafting a reply for a person to approve. It goes further than rule-based automation, which only follows fixed if-this-then-that instructions.</p></details><details><summary>What marketing tasks should a small business automate first?</summary><p>Start with frequent, low-risk jobs whose output a person already reads: enquiry routing and reply drafts, repurposing existing content into social posts and email snippets, and the monthly marketing summary. These save hours quickly and mistakes are easy to catch. Leave ad budget changes and publishing without review until simpler workflows have run reliably for some time.</p></details><details><summary>How much time does it take to set up AI marketing automation?</summary><p>A single, well-scoped workflow such as enquiry handling can usually be set up in a few short sessions over a week, especially if you use automation and AI features already built into your CRM, email or form tools. Allow another week to run it alongside your manual process. Larger multi-step workflows take longer and are better tackled one at a time.</p></details><details><summary>Do I need a human to approve AI-generated marketing?</summary><p>For anything customer-facing, anything that spends money and anything that uses personal data in a new way, yes. Internal work such as tagging, logging and summaries can run on its own with occasional spot checks. The UK government&#39;s 2026 survey found 81% of AI-using businesses apply some human oversight. Relax approval for a task only when its drafts consistently need no edits.</p></details><details><summary>Is AI marketing automation expensive for a small business?</summary><p>The tools are often cheaper than expected, and many are built into software you already pay for. The bigger cost is usually time: learning the tools, setting up workflows and maintaining them. The UK government&#39;s 2026 survey found businesses more often linked AI costs to the time, effort and resources needed to embed it than to licence fees.</p></details><details><summary>Can AI run all of my small business marketing?</summary><p>It can run much of the routine work, from drafting and scheduling to reporting, but someone still needs to set the direction, approve what faces customers and judge whether it is working. Fully unattended marketing is risky for a small brand whose reputation rests on a few customers. A managed or subscription service can carry the workload while you keep the decisions.</p></details></section>
       <section class="srcs"><h2>Sources</h2><ol><li><a href="https://www.gov.uk/government/publications/ai-adoption-survey-2026/ai-adoption-survey-report-2026-executive-summary" rel="noopener" target="_blank">AI adoption survey report 2026: executive summary</a> — GOV.UK (Department for Science, Innovation and Technology), 2026-10-29</li><li><a href="https://stacker.com/stories/small-business/76-smb-owners-are-automating-work-next-step-making-sure-theyre-doing-it" rel="noopener" target="_blank">76% of SMB owners are automating work. The next step is making sure they&#39;re doing it safely.</a> — Stacker (produced by Zapier), 2026-10-21</li><li><a href="https://www.frbsf.org/research-and-insights/publications/system-research-san-francisco-fed/2026/09/ai-adoption-among-small-businesses-qualitative-insights-small-business-credit-survey/" rel="noopener" target="_blank">AI Adoption Among Small Businesses: Qualitative Insights from the Small Business Credit Survey</a> — Federal Reserve Bank of San Francisco, 2026-09-01</li><li><a href="https://www.ons.gov.uk/businessindustryandtrade/business/businessservices/articles/artificialintelligenceinukbusinesses/2023to2026" rel="noopener" target="_blank">Artificial intelligence in UK businesses: 2023 to 2026</a> — Office for National Statistics, 2026-07-20</li><li><a href="https://www.goldmansachs.com/community-impact/10000-small-businesses-voices/insights/ai-presents-a-major-opportunity-for-small-businesses" rel="noopener" target="_blank">AI Presents a Major Opportunity for Small Businesses—But Support Is Needed to Close the Implementation Gap</a> — Goldman Sachs 10,000 Small Businesses Voices, 2026-03-17</li></ol></section>
@@ -215,7 +215,7 @@
 <section class="cta" aria-label="Contact">
   <h2>Ready to punch above your weight?</h2>
   <p>See the intelligence stack the big networks guard so closely. No pitch — just a conversation.</p>
-  <div class="row"><a data-defy-lead data-loc="blog_cta" class="btn btn-w" href="mailto:talktous@defygroup.ai" onclick="try{gtag('event','contact_click',{location:'blog_cta'})}catch(e){}">Start a conversation</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_cta'})}catch(e){}">Log in to Defy</a></div>
+  <div class="row"><a data-defy-lead data-loc="blog_cta" class="btn btn-w" href="mailto:talktous@defygroup.ai">Start a conversation</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener" data-loc="blog_cta">Log in to Defy</a></div>
 </section>
 <footer class="df">
   <div class="wrap">
@@ -229,6 +229,7 @@
   </div>
 </footer>
 <script id="lsw-js">document.addEventListener("click",function(e){document.querySelectorAll("details.lsw[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open")})});document.addEventListener("keydown",function(e){if(e.key==="Escape")document.querySelectorAll("details.lsw[open]").forEach(function(d){d.removeAttribute("open");d.querySelector("summary").focus()})});</script>
+<script src="/assets/js/defy-analytics.js" defer></script>
 <script src="/assets/js/defy-contact.js" defer></script>
 </body>
 </html>

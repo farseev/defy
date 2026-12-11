@@ -77,15 +77,14 @@
 <link rel="alternate" type="application/rss+xml" title="Defy Journal" href="/blog/feed.xml">
 <link rel="alternate" type="application/rss+xml" title="Defy 洞察" href="/blog/zh/feed.xml">
 <link rel="alternate" type="text/plain" title="LLM index" href="/llms.txt">
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-LPDJLDH8ZT"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-LPDJLDH8ZT');
-</script>
+<!-- Google Tag Manager (GA4 G-LPDJLDH8ZT and all site events are configured in GTM) -->
+<script>window.dataLayer=window.dataLayer||[];(function(){var s=function(c,n,p){if(c!=='event')return;var o={event:n};p=p||{};for(var k in p)o[k]=p[k];window.dataLayer.push(o);};s.__defyShim=true;window.gtag=window.gtag||s;})();
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-WFZD3C46');</script>
+<!-- End Google Tag Manager -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,800;0,900;1,400;1,900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
@@ -96,6 +95,7 @@
 
 </head>
 <body>
+<!-- Google Tag Manager (noscript) --><noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WFZD3C46" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript><!-- End Google Tag Manager (noscript) -->
 <a class="skip" href="#main">On this page</a>
 <header class="dh">
   <div class="wrap dh-in">
@@ -108,8 +108,8 @@
       <a href="/blog/" class="on">Journal</a>
     </nav>
     <div class="dh-r">
-      <a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_header'})}catch(e){}">Log in</a>
-      <a data-defy-book data-loc="blog_header" class="btn btn-r" href="https://calendly.com/harry-defygroup/30min" target="_blank" rel="noopener" onclick="try{gtag('event','contact_click',{location:'blog_header'})}catch(e){}">Book a demo</a>
+      <a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" data-loc="blog_header">Log in</a>
+      <a data-defy-book data-loc="blog_header" class="btn btn-r" href="https://calendly.com/harry-defygroup/30min" target="_blank" rel="noopener">Book a demo</a>
       <button class="menu" aria-label="Menu" aria-expanded="false" onclick="var n=document.querySelector('.dh-nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">☰</button>
     </div>
   </div>
@@ -185,7 +185,7 @@
       <section class="prop" aria-label="How Defy helps">
         <div class="ph"><div class="eyebrow">Defy Monitor · Defy MCP · Growth Studio</div><h2>How Defy helps<span class="sq"></span></h2></div>
         <div class="pb prose"><p>Defy gives enterprise creative and insight teams the category evidence that makes pre-test results easier to interpret, and helps them build testing skills in-house.</p><ul><li><strong>Defy Monitor</strong> ingests your brand's, competitors' and category's posts and ads, and categorises them by post type, engagement, audience and narrative, so you can see what is crowded and what is missing.</li><li><strong>Defy MCP</strong> lets teams ask that data anything inside Claude, with every insight linked back to the real ads and posts behind it.</li><li><strong>Growth Studio insourcing enablement</strong> helps your team write skills, configure agents and train people to run creative analysis themselves.</li><li><strong>Growth Studio campaign creation</strong> pairs real strategists, designers and creatives with AI when you need the work made as well as tested.</li></ul><p>Before your next big flight, score a hundred past ads with known results and see how far your current testing tool agrees with reality.</p></div>
-        <div class="pa"><a data-defy-lead data-loc="article_prop" class="btn btn-r" href="mailto:talktous@defygroup.ai?subject=AI%20creative%20testing%20at%20enterprise%20scale%3A%20pre-test%20before%20you%20spend" onclick="try{gtag('event','contact_click',{location:'article_prop',article:'D66'})}catch(e){}">Start a conversation</a><a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'article_prop',article:'D66'})}catch(e){}">Log in to Defy</a></div>
+        <div class="pa"><a data-defy-lead data-loc="article_prop" class="btn btn-r" href="mailto:talktous@defygroup.ai?subject=AI%20creative%20testing%20at%20enterprise%20scale%3A%20pre-test%20before%20you%20spend">Start a conversation</a><a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" data-loc="article_prop">Log in to Defy</a></div>
       </section>
       <section class="faq" aria-label="Frequently asked questions"><h2>Frequently asked questions</h2><details open><summary>What is AI creative testing?</summary><p>AI creative testing uses models trained on past ad tests and outcomes to predict how a new ad will perform before it runs. Tools typically return scores for brand impact, emotional response, attention or likely sales effect within minutes rather than days. They are most useful for triaging and ranking large numbers of variants, with human pre-testing and live tests kept for high-stakes work.</p></details><details><summary>How accurate are AI ad pre-testing tools?</summary><p>Accurate enough to rank large sets of ads, less reliable for verdicts on single ads. Kantar reports its AI gives ratings comparable to human surveys for more than seven in ten digital video and TV ads, so up to three in ten may differ. Most published evidence comes from vendors, so calibrate any tool on your own past ads with known results before relying on it.</p></details><details><summary>Can AI replace traditional creative pre-testing?</summary><p>Not entirely. AI scoring is faster and cheaper per ad and works well for early cuts and large volumes. Traditional pre-testing with real people remains valuable for hero campaigns, novel ideas, new markets and sensitive topics, where training data from past ads is a weaker guide. Most enterprise teams will use both, with gates set by media spend and risk.</p></details><details><summary>Are attention metrics a good measure of creative effectiveness?</summary><p>They are useful diagnostics but poor stand-alone outcomes. The ARF&#39;s 2026 validation study found no simple one-to-one link between attention and brand lift, and different attention methods diverged at platform and placement level. Use attention to spot problems such as late branding or weak opening seconds, keep one method consistent over time, and read it alongside reach and frequency.</p></details><details><summary>How many ads do you need to validate a creative testing tool?</summary><p>More than most teams use. Kantar warns that checking a tool against a handful of ads is unreliable, because one or two mismatches can dominate the conversation. A sensible approach is to score at least a hundred past ads with known in-market results, then check how well the tool agrees with reality by channel, market and format.</p></details><details><summary>Does AI creative testing work for video ads?</summary><p>Yes, and TV and online video are where much of the published validation sits. Kantar reports comparable results to human surveys for most digital video and TV ads it has validated, and attention models are often used to check the opening seconds and brand timing. Short-form social formats and creator content change quickly, so recalibrate more often there.</p></details></section>
       <section class="srcs"><h2>Sources</h2><ol><li><a href="https://www.emarketer.com/content/marketers-use-gen-ai-make-creative--not-test" rel="noopener" target="_blank">Marketers use gen AI to make creative, not to test it</a> — EMARKETER, 2026-09-30</li><li><a href="https://www.kantar.com/north-america/Inspiration/Agile-market-research/Can-AI-really-decode-creative-effectiveness" rel="noopener" target="_blank">Can AI really decode creative effectiveness?</a> — Kantar, 2026-08-19</li><li><a href="https://thearf.org/wp-content/uploads/2026/06/Attention-Phase-3-Press-Release-June-2026_FINAL_CLEAN.pdf" rel="noopener" target="_blank">ARF Releases Large-Scale Study of Attention Metrics in Live Campaigns</a> — Advertising Research Foundation, 2026-06-09</li><li><a href="https://digiday.com/marketing/the-bridge-between-intuition-and-roi-the-ma-race-to-own-advertisings-last-unmeasured-lever/" rel="noopener" target="_blank">&#39;The bridge between intuition and ROI&#39;: The M&amp;A race to own advertising&#39;s last unmeasured lever</a> — Digiday, 2026-04-29</li><li><a href="https://digiday.com/marketing/marketers-bemoan-the-culture-of-good-enough-go-as-standards-fall-amid-the-ai-bubble/" rel="noopener" target="_blank">Marketers bemoan the culture of &#39;good enough&#39; as standards fall amid the AI bubble</a> — Digiday, 2026-09-25</li></ol></section>
@@ -205,7 +205,7 @@
 <section class="cta" aria-label="Contact">
   <h2>Ready to punch above your weight?</h2>
   <p>See the intelligence stack the big networks guard so closely. No pitch — just a conversation.</p>
-  <div class="row"><a data-defy-lead data-loc="blog_cta" class="btn btn-w" href="mailto:talktous@defygroup.ai" onclick="try{gtag('event','contact_click',{location:'blog_cta'})}catch(e){}">Start a conversation</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_cta'})}catch(e){}">Log in to Defy</a></div>
+  <div class="row"><a data-defy-lead data-loc="blog_cta" class="btn btn-w" href="mailto:talktous@defygroup.ai">Start a conversation</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener" data-loc="blog_cta">Log in to Defy</a></div>
 </section>
 <footer class="df">
   <div class="wrap">
@@ -219,6 +219,7 @@
   </div>
 </footer>
 <script id="lsw-js">document.addEventListener("click",function(e){document.querySelectorAll("details.lsw[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open")})});document.addEventListener("keydown",function(e){if(e.key==="Escape")document.querySelectorAll("details.lsw[open]").forEach(function(d){d.removeAttribute("open");d.querySelector("summary").focus()})});</script>
+<script src="/assets/js/defy-analytics.js" defer></script>
 <script src="/assets/js/defy-contact.js" defer></script>
 </body>
 </html>

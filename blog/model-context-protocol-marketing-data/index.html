@@ -77,15 +77,14 @@
 <link rel="alternate" type="application/rss+xml" title="Defy Journal" href="/blog/feed.xml">
 <link rel="alternate" type="application/rss+xml" title="Defy 洞察" href="/blog/zh/feed.xml">
 <link rel="alternate" type="text/plain" title="LLM index" href="/llms.txt">
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-LPDJLDH8ZT"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-LPDJLDH8ZT');
-</script>
+<!-- Google Tag Manager (GA4 G-LPDJLDH8ZT and all site events are configured in GTM) -->
+<script>window.dataLayer=window.dataLayer||[];(function(){var s=function(c,n,p){if(c!=='event')return;var o={event:n};p=p||{};for(var k in p)o[k]=p[k];window.dataLayer.push(o);};s.__defyShim=true;window.gtag=window.gtag||s;})();
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-WFZD3C46');</script>
+<!-- End Google Tag Manager -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,800;0,900;1,400;1,900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
@@ -96,6 +95,7 @@
 
 </head>
 <body>
+<!-- Google Tag Manager (noscript) --><noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WFZD3C46" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript><!-- End Google Tag Manager (noscript) -->
 <a class="skip" href="#main">On this page</a>
 <header class="dh">
   <div class="wrap dh-in">
@@ -108,8 +108,8 @@
       <a href="/blog/" class="on">Journal</a>
     </nav>
     <div class="dh-r">
-      <a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_header'})}catch(e){}">Log in</a>
-      <a data-defy-book data-loc="blog_header" class="btn btn-r" href="https://calendly.com/harry-defygroup/30min" target="_blank" rel="noopener" onclick="try{gtag('event','contact_click',{location:'blog_header'})}catch(e){}">Book a demo</a>
+      <a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" data-loc="blog_header">Log in</a>
+      <a data-defy-book data-loc="blog_header" class="btn btn-r" href="https://calendly.com/harry-defygroup/30min" target="_blank" rel="noopener">Book a demo</a>
       <button class="menu" aria-label="Menu" aria-expanded="false" onclick="var n=document.querySelector('.dh-nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">☰</button>
     </div>
   </div>
@@ -196,7 +196,7 @@
       <section class="prop" aria-label="How Defy helps">
         <div class="ph"><div class="eyebrow">Defy Monitor · Defy MCP · Growth Studio</div><h2>How Defy helps<span class="sq"></span></h2></div>
         <div class="pb prose"><p>Defy gives enterprise marketing teams a governed, evidence-linked source of market intelligence to connect their assistants to, and people to help set it up.</p><ul><li><strong>Defy Monitor</strong> ingests posts and ads from your brand, competitors and category, understands what each says, who it is for and how it performed, and keeps a live map of your market.</li><li><strong>Defy MCP</strong> lets teams ask that data anything inside Claude, with every insight linked back to the real content behind it.</li><li><strong>Growth Studio insourcing enablement</strong> covers skill writing, agent configuration and team training, so your people own the workflows.</li><li><strong>Growth Studio managed service</strong> plugs Defy Monitor into your team's Claude and runs it alongside your strategists.</li></ul><p>Pick one recurring competitor or category question your team answers by hand, and ask us to show it answered through Defy MCP with the sources attached.</p></div>
-        <div class="pa"><a data-defy-lead data-loc="article_prop" class="btn btn-r" href="mailto:talktous@defygroup.ai?subject=Model%20Context%20Protocol%20for%20marketing%3A%20connecting%20AI%20assistants%20to%20your%20data%20safely" onclick="try{gtag('event','contact_click',{location:'article_prop',article:'D86'})}catch(e){}">Start a conversation</a><a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'article_prop',article:'D86'})}catch(e){}">Log in to Defy</a></div>
+        <div class="pa"><a data-defy-lead data-loc="article_prop" class="btn btn-r" href="mailto:talktous@defygroup.ai?subject=Model%20Context%20Protocol%20for%20marketing%3A%20connecting%20AI%20assistants%20to%20your%20data%20safely">Start a conversation</a><a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" data-loc="article_prop">Log in to Defy</a></div>
       </section>
       <section class="faq" aria-label="Frequently asked questions"><h2>Frequently asked questions</h2><details open><summary>What is the Model Context Protocol?</summary><p>The Model Context Protocol (MCP) is an open standard that lets AI assistants connect to other software through connectors called MCP servers. A server describes what a system can do, such as searching records or pulling a report, and the assistant calls those functions when a user asks. Anthropic created it, and it is now governed by the Linux Foundation&#39;s Agentic AI Foundation.</p></details><details><summary>Is MCP safe to use with marketing data?</summary><p>It can be, if you govern it. The main risks are over-privileged agents, compromised third-party connectors and content injection, where hidden instructions in text the agent reads change its behaviour. Use identity-provider permissions, start read-only, prefer vendor-maintained connectors, log every action and require human approval for anything that spends money, publishes or exports customer data.</p></details><details><summary>Which marketing tools support MCP?</summary><p>Support is spreading quickly. Meta has an ads MCP server for developers, Adobe has made its marketing agent available inside assistants with prebuilt MCP connectors, and HubSpot is among the first apps available as an interactive connector in Claude. Many CRMs, analytics tools and data warehouses also offer MCP servers. Check whether each is maintained by the vendor or a third party.</p></details><details><summary>Does MCP replace our customer data platform or data warehouse?</summary><p>No. MCP is an access layer that lets assistants reach systems; it does not store, clean or reconcile data. Your warehouse, customer data platform and metric definitions remain the foundation. In practice MCP often makes data quality problems more visible, because more people can ask questions directly. Point assistants at governed sources first.</p></details><details><summary>Who should own MCP connectors in a marketing organisation?</summary><p>Usually marketing operations, working with IT security and data protection. Marketing operations understands which questions and workflows matter, while security sets identity, logging and vendor standards. Someone needs to own a register of approved connectors, review new requests and check audit logs regularly. Without a named owner, connectors tend to be switched on individually and never reviewed.</p></details><details><summary>Can an AI assistant change our ad budgets through MCP?</summary><p>Technically yes, if the connector supports write actions and the user has those rights. That is why permissions matter. Meta&#39;s ads MCP server, for example, supports rules that allow read-only access to performance data while blocking budget, campaign and creative changes. Start read-only and require human approval for any spending change.</p></details></section>
       <section class="srcs"><h2>Sources</h2><ol><li><a href="https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation" rel="noopener" target="_blank">Linux Foundation Announces the Formation of the Agentic AI Foundation (AAIF)</a> — Linux Foundation, 2025-12-09</li><li><a href="https://cloudsecurityalliance.org/articles/7-mcp-risks-cisos-should-consider-and-how-to-prepare" rel="noopener" target="_blank">7 MCP Risks CISOs Should Consider and How to Prepare</a> — Cloud Security Alliance, 2026-06-15</li><li><a href="https://developers.facebook.com/blog/post/2026/07/16/meta-ads-mcp-server/" rel="noopener" target="_blank">Meta&#39;s ads MCP server is now available for developers</a> — Meta for Developers, 2026-07-16</li><li><a href="https://cybersecuritynews.com/anthropic-enterprise-managed-mcp-connectors/" rel="noopener" target="_blank">Anthropic Rolls Out Enterprise-Managed Auth for Claude&#39;s MCP Connectors</a> — Cyber Security News, 2026-08-25</li><li><a href="https://www.contentgrip.com/adobe-coworker-ai-integrations/" rel="noopener" target="_blank">Adobe brings CX Coworker to ChatGPT, Claude and Copilot</a> — ContentGrip, 2026-11-06</li><li><a href="https://thenewstack.io/claude-enterprise-apps-connectors" rel="noopener" target="_blank">Anthropic wants Claude to be the front end for your entire enterprise app stack</a> — The New Stack, 2026-11-10</li></ol></section>
@@ -216,7 +216,7 @@
 <section class="cta" aria-label="Contact">
   <h2>Ready to punch above your weight?</h2>
   <p>See the intelligence stack the big networks guard so closely. No pitch — just a conversation.</p>
-  <div class="row"><a data-defy-lead data-loc="blog_cta" class="btn btn-w" href="mailto:talktous@defygroup.ai" onclick="try{gtag('event','contact_click',{location:'blog_cta'})}catch(e){}">Start a conversation</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_cta'})}catch(e){}">Log in to Defy</a></div>
+  <div class="row"><a data-defy-lead data-loc="blog_cta" class="btn btn-w" href="mailto:talktous@defygroup.ai">Start a conversation</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener" data-loc="blog_cta">Log in to Defy</a></div>
 </section>
 <footer class="df">
   <div class="wrap">
@@ -230,6 +230,7 @@
   </div>
 </footer>
 <script id="lsw-js">document.addEventListener("click",function(e){document.querySelectorAll("details.lsw[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open")})});document.addEventListener("keydown",function(e){if(e.key==="Escape")document.querySelectorAll("details.lsw[open]").forEach(function(d){d.removeAttribute("open");d.querySelector("summary").focus()})});</script>
+<script src="/assets/js/defy-analytics.js" defer></script>
 <script src="/assets/js/defy-contact.js" defer></script>
 </body>
 </html>

@@ -40,3 +40,12 @@ All articles are dated 16 Oct 2026, the day they were produced. To stagger publi
 - All 16 languages (480 pages), same template, GA, contact popups, canonical, hreflang, Open Graph/Twitter cards, BlogPosting + FAQPage + BreadcrumbList JSON-LD, speakable, answer-first layout, FAQ, sources.
 - New hero images (`/assets/blog/hero/d61–d90`, made with ElevenLabs in the house style) and 480 share images (`/assets/blog/og/d61–d90-<lang>.jpg`).
 - All 16 journal hubs: 90 articles, newest (D90) featured, new **SME growth** and **Enterprise AI** filters. RSS feeds, `sitemap.xml` (+480 URLs with hreflang and images), `llms.txt` and `llms-full.txt` updated.
+
+## Tracking: Google Tag Manager, GA4 key events (11 Dec 2026)
+- **Google Tag Manager GTM-WFZD3C46** (account "Defy Group", farseev@gmail.com) now loads on every page that had GA, plus /office/. GA4 (G-LPDJLDH8ZT) now runs from GTM, so the old gtag.js snippet and the inline `onclick="gtag(...)"` calls are gone. Pages push events to `dataLayer` and GTM sends them to GA4 with their parameters.
+- New `/assets/js/defy-analytics.js` (all GTM pages) adds page context (`page_type`, `content_language`, and on articles `article_id`, `article_section`, `article_author`) and these events: `journal_view`, `article_view`, `article_read` (75% scrolled + 30 s active), `journal_browse` (2nd journal page in a session), `journal_filter`, `article_click`, `language_switch`, `faq_open`, `email_click`, `login_click`, `section_view` (home).
+- Popups (`defy-contact.js`): `lead_form_open`, `generate_lead`, `demo_open`, `demo_time_selected`, `book_demo` (Calendly booking confirmed), `popup_close` (with `completed` yes/no). The old `book_call_*` and `contact_click` names are retired.
+- Homepage game: `game_landing_view`, `game_start` (`game_source` landing/replay), `game_progress` (50%), `game_complete`, `game_exit`, `game_menu_open`, `enter_site` (`location` landing/game/game_complete).
+- Key events in GA4 (for Google Ads import): `book_demo`, `generate_lead` (primary); `email_click`, `game_start`, `game_complete`, `journal_browse`, `article_read` (secondary).
+- GTM also has a Conversion Linker on all pages, plus one ready-made trigger per key event ("CE - key event - …") for future Google Ads, Meta or LinkedIn conversion tags.
+- /login/ waits up to 1.5 s so its `login_redirect` event is sent before redirecting.

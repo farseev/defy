@@ -77,15 +77,14 @@
 <link rel="alternate" type="application/rss+xml" title="Defy Journal" href="/blog/feed.xml">
 <link rel="alternate" type="application/rss+xml" title="Defy 洞察" href="/blog/zh/feed.xml">
 <link rel="alternate" type="text/plain" title="LLM index" href="/llms.txt">
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-LPDJLDH8ZT"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-LPDJLDH8ZT');
-</script>
+<!-- Google Tag Manager (GA4 G-LPDJLDH8ZT and all site events are configured in GTM) -->
+<script>window.dataLayer=window.dataLayer||[];(function(){var s=function(c,n,p){if(c!=='event')return;var o={event:n};p=p||{};for(var k in p)o[k]=p[k];window.dataLayer.push(o);};s.__defyShim=true;window.gtag=window.gtag||s;})();
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-WFZD3C46');</script>
+<!-- End Google Tag Manager -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,800;0,900;1,400;1,900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
@@ -96,6 +95,7 @@
 
 </head>
 <body>
+<!-- Google Tag Manager (noscript) --><noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WFZD3C46" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript><!-- End Google Tag Manager (noscript) -->
 <a class="skip" href="#main">On this page</a>
 <header class="dh">
   <div class="wrap dh-in">
@@ -108,8 +108,8 @@
       <a href="/blog/" class="on">Journal</a>
     </nav>
     <div class="dh-r">
-      <a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_header'})}catch(e){}">Log in</a>
-      <a data-defy-book data-loc="blog_header" class="btn btn-r" href="https://calendly.com/harry-defygroup/30min" target="_blank" rel="noopener" onclick="try{gtag('event','contact_click',{location:'blog_header'})}catch(e){}">Book a demo</a>
+      <a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" data-loc="blog_header">Log in</a>
+      <a data-defy-book data-loc="blog_header" class="btn btn-r" href="https://calendly.com/harry-defygroup/30min" target="_blank" rel="noopener">Book a demo</a>
       <button class="menu" aria-label="Menu" aria-expanded="false" onclick="var n=document.querySelector('.dh-nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">☰</button>
     </div>
   </div>
@@ -160,7 +160,7 @@
       <section class="prop" aria-label="How Defy helps">
         <div class="ph"><div class="eyebrow">Defy Monitor · Defy MCP · Growth Studio</div><h2>How Defy helps<span class="sq"></span></h2></div>
         <div class="pb prose"><p>Defy gives enterprise marketing teams the category intelligence their AI assistants lack, and helps them build the operating model to use it well.</p><ul><li><strong>Defy Monitor</strong> ingests posts and ads from your brand, competitors and category, understands what each says, who it is for and how it performed, and keeps a live map of your market.</li><li><strong>Defy MCP</strong> lets your teams ask that data anything inside Claude, with every insight linked back to the real content behind it.</li><li><strong>Growth Studio insourcing enablement</strong> covers skill writing, agent configuration and team training, so your assistants follow your brand rules and processes.</li><li><strong>Growth Studio managed service</strong> plugs Defy Monitor into your team's Claude and runs it alongside your people.</li></ul><p>Choose one of your three evaluation workflows and ask us to run it on Defy Monitor through Claude, against your current process.</p></div>
-        <div class="pa"><a data-defy-lead data-loc="article_prop" class="btn btn-r" href="mailto:talktous@defygroup.ai?subject=Claude%20for%20marketing%2C%20ChatGPT%20or%20Gemini%3F%20Choosing%20AI%20assistants%20for%20enterprise%20teams" onclick="try{gtag('event','contact_click',{location:'article_prop',article:'D62'})}catch(e){}">Start a conversation</a><a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'article_prop',article:'D62'})}catch(e){}">Log in to Defy</a></div>
+        <div class="pa"><a data-defy-lead data-loc="article_prop" class="btn btn-r" href="mailto:talktous@defygroup.ai?subject=Claude%20for%20marketing%2C%20ChatGPT%20or%20Gemini%3F%20Choosing%20AI%20assistants%20for%20enterprise%20teams">Start a conversation</a><a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" data-loc="article_prop">Log in to Defy</a></div>
       </section>
       <section class="faq" aria-label="Frequently asked questions"><h2>Frequently asked questions</h2><details open><summary>Is Claude good for marketing teams?</summary><p>Claude is a strong option for analytical and operational marketing work such as reporting, research synthesis, briefs and long-form documents, particularly where connectors give it access to your data. Anthropic has added private plugin marketplaces and central connector controls for enterprises. Whether it should be your default depends on your productivity suite, your data connections and how it performs on your own workflows in a structured test.</p></details><details><summary>Should a marketing department standardise on one AI assistant?</summary><p>Standardise the policy, not necessarily the vendor. Most large companies already run several model families, and different assistants suit different jobs. A common pattern is one default assistant tied to the productivity suite, plus approved specialists for named workflows. What must be consistent is data access rules, review steps, shared brand assets and how results are measured.</p></details><details><summary>What is the difference between ChatGPT, Claude and Gemini for enterprise marketing?</summary><p>The models differ less than their surroundings. ChatGPT has the widest enterprise footprint and is common for general writing and ideation. Claude has focused on structured work, plugins and connectors. Gemini&#39;s strength is integration with Google Workspace and Google&#39;s wider stack. The right choice depends on your workflows, data sources, suite and governance needs rather than on any single benchmark.</p></details><details><summary>How long should an AI assistant evaluation take?</summary><p>Four to six weeks is usually enough for a marketing team, provided you test three real workflows with named testers and agreed scoring. Shorter trials tend to measure first impressions and demo quality. Longer ones risk drifting into informal use without decisions. Involve IT, legal and procurement from the start so security and contract checks run in parallel.</p></details><details><summary>What admin controls should enterprise marketing teams require?</summary><p>At minimum: single sign-on and central user provisioning, admin control over which connectors and plugins are allowed, permissions that mirror existing access rights, audit logs, usage and cost reporting, and clear terms on data retention and whether your data is used for training. For agents, look for a registry of approved agents and separate identities so each one has only the access it needs.</p></details><details><summary>How do we measure the ROI of AI assistants in marketing?</summary><p>Measure workflows, not usage. OpenAI&#39;s own enterprise report, as reported by Fortune, found no meaningful link between token use and revenue per employee. Track time to an approved draft, error rates, rework and the business results each workflow supports, against a baseline recorded before rollout. Report those per workflow so you can see which assistant earns its place.</p></details></section>
       <section class="srcs"><h2>Sources</h2><ol><li><a href="https://a16z.com/leaders-gainers-and-unexpected-winners-in-the-enterprise-ai-arms-race/" rel="noopener" target="_blank">Leaders, gainers and unexpected winners in the Enterprise AI arms race</a> — Andreessen Horowitz (a16z), 2026-01-30</li><li><a href="https://claude.com/blog/cowork-plugins-across-enterprise" rel="noopener" target="_blank">Cowork and plugins for teams across the enterprise</a> — Anthropic, 2026-02-24</li><li><a href="https://cloud.google.com/blog/products/ai-machine-learning/whats-new-in-gemini-enterprise" rel="noopener" target="_blank">Gemini Enterprise for the agentic task force: introducing long-running agents, agentic collaboration spaces, advanced governance, and more</a> — Google Cloud, 2026-04-22</li><li><a href="https://claude.com/blog/how-anthropics-marketing-operations-team-uses-claude-cowork-to-automate-reporting-and-campaign-builds" rel="noopener" target="_blank">How Anthropic&#39;s marketing operations team uses Claude to automate reporting and campaign builds</a> — Anthropic, 2026-07-08</li><li><a href="https://fortune.com/2026/08/13/buried-in-openais-latest-research-no-correlation-between-ai-use-and-revenue-per-employee/" rel="noopener" target="_blank">OpenAI&#39;s 69-page report on ChatGPT enterprise adoption doesn&#39;t address the biggest question: ROI</a> — Fortune, 2026-08-13</li><li><a href="https://investor.salesforce.com/news/news-details/2026/Salesforce-and-Anthropic-Announce-Claudeforce-The-1-AI-Meets-the-1-AI-CRM/default.aspx" rel="noopener" target="_blank">Salesforce and Anthropic Announce Claudeforce: The #1 AI Meets the #1 AI CRM</a> — Salesforce, 2026-08-26</li></ol></section>
@@ -180,7 +180,7 @@
 <section class="cta" aria-label="Contact">
   <h2>Ready to punch above your weight?</h2>
   <p>See the intelligence stack the big networks guard so closely. No pitch — just a conversation.</p>
-  <div class="row"><a data-defy-lead data-loc="blog_cta" class="btn btn-w" href="mailto:talktous@defygroup.ai" onclick="try{gtag('event','contact_click',{location:'blog_cta'})}catch(e){}">Start a conversation</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_cta'})}catch(e){}">Log in to Defy</a></div>
+  <div class="row"><a data-defy-lead data-loc="blog_cta" class="btn btn-w" href="mailto:talktous@defygroup.ai">Start a conversation</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener" data-loc="blog_cta">Log in to Defy</a></div>
 </section>
 <footer class="df">
   <div class="wrap">
@@ -194,6 +194,7 @@
   </div>
 </footer>
 <script id="lsw-js">document.addEventListener("click",function(e){document.querySelectorAll("details.lsw[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open")})});document.addEventListener("keydown",function(e){if(e.key==="Escape")document.querySelectorAll("details.lsw[open]").forEach(function(d){d.removeAttribute("open");d.querySelector("summary").focus()})});</script>
+<script src="/assets/js/defy-analytics.js" defer></script>
 <script src="/assets/js/defy-contact.js" defer></script>
 </body>
 </html>

@@ -77,15 +77,14 @@
 <link rel="alternate" type="application/rss+xml" title="Defy Journal" href="/blog/feed.xml">
 <link rel="alternate" type="application/rss+xml" title="Defy 洞察" href="/blog/zh/feed.xml">
 <link rel="alternate" type="text/plain" title="LLM index" href="/llms.txt">
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-LPDJLDH8ZT"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-LPDJLDH8ZT');
-</script>
+<!-- Google Tag Manager (GA4 G-LPDJLDH8ZT and all site events are configured in GTM) -->
+<script>window.dataLayer=window.dataLayer||[];(function(){var s=function(c,n,p){if(c!=='event')return;var o={event:n};p=p||{};for(var k in p)o[k]=p[k];window.dataLayer.push(o);};s.__defyShim=true;window.gtag=window.gtag||s;})();
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-WFZD3C46');</script>
+<!-- End Google Tag Manager -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,800;0,900;1,400;1,900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
@@ -96,6 +95,7 @@
 
 </head>
 <body>
+<!-- Google Tag Manager (noscript) --><noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WFZD3C46" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript><!-- End Google Tag Manager (noscript) -->
 <a class="skip" href="#main">On this page</a>
 <header class="dh">
   <div class="wrap dh-in">
@@ -108,8 +108,8 @@
       <a href="/blog/" class="on">Journal</a>
     </nav>
     <div class="dh-r">
-      <a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_header'})}catch(e){}">Log in</a>
-      <a data-defy-book data-loc="blog_header" class="btn btn-r" href="https://calendly.com/harry-defygroup/30min" target="_blank" rel="noopener" onclick="try{gtag('event','contact_click',{location:'blog_header'})}catch(e){}">Book a demo</a>
+      <a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" data-loc="blog_header">Log in</a>
+      <a data-defy-book data-loc="blog_header" class="btn btn-r" href="https://calendly.com/harry-defygroup/30min" target="_blank" rel="noopener">Book a demo</a>
       <button class="menu" aria-label="Menu" aria-expanded="false" onclick="var n=document.querySelector('.dh-nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">☰</button>
     </div>
   </div>
@@ -160,7 +160,7 @@
       <section class="prop" aria-label="How Defy helps">
         <div class="ph"><div class="eyebrow">Defy Monitor · Defy MCP · Growth Studio</div><h2>How Defy helps<span class="sq"></span></h2></div>
         <div class="pb prose"><p>MMM tells you which channels worked. Defy helps enterprise teams understand what inside those channels did the work, and builds that capability into your own team.</p><ul><li><strong>Defy Monitor</strong> ingests posts and ads from your brand, your competitors and your category, understands what each says, who it is for and how it performed, and keeps a live map of the category.</li><li><strong>Defy MCP</strong> lets analysts and planners ask that data anything inside Claude, with every insight linked back to the real content behind it.</li><li><strong>Growth Studio insourcing enablement</strong> helps your team write skills, configure agents and train people to run this analysis in-house.</li><li><strong>Growth Studio managed service</strong> plugs Defy Monitor into your team's Claude and supports it with real strategists, designers and creatives.</li></ul><p>Take your last MMM readout, pick the channel with the widest confidence range, and ask what content sat behind it.</p></div>
-        <div class="pa"><a data-defy-lead data-loc="article_prop" class="btn btn-r" href="mailto:talktous@defygroup.ai?subject=Marketing%20mix%20modelling%20in%20the%20AI%20era%3A%20how%20to%20measure%20when%20the%20clicks%20disappear" onclick="try{gtag('event','contact_click',{location:'article_prop',article:'D74'})}catch(e){}">Start a conversation</a><a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'article_prop',article:'D74'})}catch(e){}">Log in to Defy</a></div>
+        <div class="pa"><a data-defy-lead data-loc="article_prop" class="btn btn-r" href="mailto:talktous@defygroup.ai?subject=Marketing%20mix%20modelling%20in%20the%20AI%20era%3A%20how%20to%20measure%20when%20the%20clicks%20disappear">Start a conversation</a><a class="btn btn-o" href="https://cloud.defygroup.ai" rel="noopener" data-loc="article_prop">Log in to Defy</a></div>
       </section>
       <section class="faq" aria-label="Frequently asked questions"><h2>Frequently asked questions</h2><details open><summary>What is marketing mix modelling?</summary><p>Marketing mix modelling (MMM) is a statistical method that estimates how much each marketing channel and outside factor, such as price, seasonality or promotions, contributes to sales. It uses aggregate data, usually weekly spend and sales by channel and market, rather than tracking individual users. That makes it resilient to privacy rules and to journeys that leave no clicks.</p></details><details><summary>What is the difference between MMM and incrementality testing?</summary><p>MMM estimates the contribution of every channel at once from historical data, so it is good for budget allocation but can confuse correlation with cause. Incrementality testing runs a controlled experiment, such as switching media off in some regions, to measure what one channel or campaign actually caused. The best programmes use tests to calibrate the model.</p></details><details><summary>Is Google Meridian or Meta Robyn better for marketing mix modelling?</summary><p>Both are free, open-source MMM frameworks and both can be calibrated with experiment results. Robyn, from Meta, treats calibration against lift tests as central to its design. Meridian, from Google, adds features such as channel-level priors and non-media variables, and is being brought into Google Analytics 360. The better choice depends on your team&#39;s skills, data and need for independence.</p></details><details><summary>How often should an enterprise refresh its marketing mix model?</summary><p>Quarterly is a realistic target for most large organisations, and monthly is possible where data pipelines are automated and analysts have capacity. AI tools that check data quality and speed up model building are making faster refreshes more practical. Whatever the cadence, tie each refresh to a planning decision so the results are actually used.</p></details><details><summary>How does AI search affect marketing measurement?</summary><p>AI answers in search engines and assistants often satisfy a query without a click. Ahrefs found AI Overviews are associated with a 58% lower click-through rate for the top-ranking page. Fewer clicks means click-based attribution sees less of the journey, so aggregate methods such as MMM and controlled experiments become more important for judging what marketing really drives.</p></details><details><summary>How do you measure AI ROI in marketing measurement itself?</summary><p>Track three things: time to produce a model refresh, how often the model&#39;s recommendations are used in budget decisions, and how closely its forecasts match results and experiments. If AI cuts refresh time from months to weeks but nobody uses the output, the return is zero. Report the decisions changed, not the dashboards built.</p></details></section>
       <section class="srcs"><h2>Sources</h2><ol><li><a href="https://martech.org/75-of-marketers-say-their-measurement-systems-are-falling-short/" rel="noopener" target="_blank">75% of marketers say their measurement systems are falling short</a> — MarTech, 2026-02-04</li><li><a href="https://ahrefs.com/blog/ai-overviews-reduce-clicks-update/" rel="noopener" target="_blank">Update: AI Overviews Reduce Clicks by 58%</a> — Ahrefs, 2026-02-04</li><li><a href="https://blog.google/products/ads-commerce/updates-smarter-budget-decisions-meridian/" rel="noopener" target="_blank">New updates to drive smarter budget decisions with Meridian</a> — Google, 2025-09-30</li><li><a href="https://blog.google/products/marketingplatform/analytics/meridian-google-analytics-360/" rel="noopener" target="_blank">Turn data into decisions with unified measurement</a> — Google, 2026-05-20</li><li><a href="https://marketingdive.com/news/googles-upgrades-meridian-with-agentic-ai-upper-funnel-capabilities/830253" rel="noopener" target="_blank">Google upgrades Meridian with agentic AI, upper-funnel capabilities</a> — Marketing Dive, 2026-09-14</li><li><a href="https://arxiv.org/pdf/2403.14674v2" rel="noopener" target="_blank">Packaging Up Media Mix Modeling: An Introduction to Robyn&#39;s Open-Source Approach</a> — arXiv, 2024-03-08</li></ol></section>
@@ -180,7 +180,7 @@
 <section class="cta" aria-label="Contact">
   <h2>Ready to punch above your weight?</h2>
   <p>See the intelligence stack the big networks guard so closely. No pitch — just a conversation.</p>
-  <div class="row"><a data-defy-lead data-loc="blog_cta" class="btn btn-w" href="mailto:talktous@defygroup.ai" onclick="try{gtag('event','contact_click',{location:'blog_cta'})}catch(e){}">Start a conversation</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_cta'})}catch(e){}">Log in to Defy</a></div>
+  <div class="row"><a data-defy-lead data-loc="blog_cta" class="btn btn-w" href="mailto:talktous@defygroup.ai">Start a conversation</a><a class="btn btn-ow" href="https://cloud.defygroup.ai" rel="noopener" data-loc="blog_cta">Log in to Defy</a></div>
 </section>
 <footer class="df">
   <div class="wrap">
@@ -194,6 +194,7 @@
   </div>
 </footer>
 <script id="lsw-js">document.addEventListener("click",function(e){document.querySelectorAll("details.lsw[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open")})});document.addEventListener("keydown",function(e){if(e.key==="Escape")document.querySelectorAll("details.lsw[open]").forEach(function(d){d.removeAttribute("open");d.querySelector("summary").focus()})});</script>
+<script src="/assets/js/defy-analytics.js" defer></script>
 <script src="/assets/js/defy-contact.js" defer></script>
 </body>
 </html>
